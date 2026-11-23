@@ -1,6 +1,74 @@
 [
  {
   "firma": "AVEVA",
+  "url": "https://www.aveva.com/en/solutions/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/aveva/www-aveva-com-en-solutions__2026-11-16.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [
+   "CONNECT"
+  ],
+  "neue_themen": [
+   "browserbasiert",
+   "streaming_grosser_daten"
+  ],
+  "entfernte_themen": [
+   "cloud_und_saas"
+  ],
+  "neue_aussagen": [
+   "balance operating expenses",
+   "customize data visualization"
+  ],
+  "entfernte_aussagen": [
+   "secure access",
+   "digital maturity calculator"
+  ],
+  "neue_branchen": [
+   "process industries"
+  ],
+  "entfernte_branchen": [
+   "pulp and paper"
+  ],
+  "entfernte_ctas": [
+   "video"
+  ],
+  "datum": "2026-11-23"
+ },
+ {
+  "firma": "Siemens Teamcenter Visualization",
+  "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-16.json",
+  "neue_ueberschriften": [
+   "What's the state of AI in PLM?"
+  ],
+  "entfernte_ueberschriften": [
+   "Siemens recognized as a Leader in PLM software"
+  ],
+  "entfernte_themen": [
+   "fertigung_und_produktion"
+  ],
+  "neue_aussagen": [
+   "digital thread",
+   "embedded ai",
+   "scalable for growth"
+  ],
+  "entfernte_aussagen": [
+   "instant-on for fast time to value",
+   "grow with your business",
+   "digital backbone for global growth"
+  ],
+  "neue_branchen": [
+   "discrete manufacturing"
+  ],
+  "neue_ctas": [
+   "video",
+   "download"
+  ],
+  "datum": "2026-11-23"
+ },
+ {
+  "firma": "AVEVA",
   "url": "https://www.aveva.com/en/our-industrial-life/type/article/modular-construction-a-storied-alternative-for-epc-firms/",
   "art": "geändert",
   "vorher": "schnappschuesse/aveva/www-aveva-com-en-our-industrial-life-type-article-modular-construction-a-storied-alternati__2026-11-09.json",

@@ -1232,32 +1232,32 @@
   "themen": [
    "digitaler_zwilling",
    "zusammenarbeit",
+   "design_review",
    "plm_integration",
-   "ki_und_agenten",
    "cloud_und_saas",
+   "ki_und_agenten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi",
-   "design_review",
-   "fertigung_und_produktion"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "single source of truth",
    "faster decisions with ai",
    "cloud saas plm",
-   "instant-on for fast time to value",
-   "grow with your business",
-   "digital backbone for global growth"
+   "digital thread",
+   "embedded ai",
+   "scalable for growth"
   ],
   "branchen": [
-   "industrial machinery"
+   "industrial machinery",
+   "discrete manufacturing"
   ],
   "cta_typen": [
    "preise",
    "kontakt_vertrieb",
+   "video",
    "dokumentation",
-   "sonstiges",
-   "sonstiges",
+   "download",
    "sonstiges",
    "sonstiges",
    "sonstiges"
@@ -1497,22 +1497,23 @@
  "https://www.aveva.com/en/solutions/": {
   "themen": [
    "digitaler_zwilling",
-   "plm_integration",
+   "zusammenarbeit",
    "sicherheit_und_datenschutz",
-   "cloud_und_saas",
    "skalierbarkeit_enterprise",
    "kosten_und_roi",
    "nachhaltigkeit",
-   "zusammenarbeit",
+   "plm_integration",
+   "browserbasiert",
+   "streaming_grosser_daten",
    "design_review"
   ],
   "wertversprechen": [
    "optimize value",
    "increase efficiency",
    "maximize collaboration",
-   "secure access",
-   "flexible purchasing",
-   "digital maturity calculator"
+   "balance operating expenses",
+   "customize data visualization",
+   "flexible purchasing"
   ],
   "branchen": [
    "energy",
@@ -1520,13 +1521,13 @@
    "oil and gas",
    "marine",
    "power",
-   "pulp and paper"
+   "process industries"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "video",
-   "kontakt_vertrieb",
    "dokumentation",
+   "kontakt_vertrieb",
+   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Our industrial software solutions drive value and sustainability by applying technologies and expertise to continuously improve plant and facilities operations."

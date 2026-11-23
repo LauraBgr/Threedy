@@ -76,12 +76,12 @@
   "name": "Tripo AI",
   "art": "wettbewerber",
   "region": "USA",
-  "gefahr": 4,
-  "produkt": "Tripo Agentic Canvas",
-  "begruendung": "Tripo AI's Tripo Agentic Canvas enables AI agents to build and execute 3D workflows, which aligns with Threedy's 'Agentic 3D' vision. This represents a strong overlap in AI-driven 3D content creation and workflow automation.",
+  "gefahr": 3,
+  "produkt": "Agentic Canvas",
+  "begruendung": "Tripo AI's Agentic Canvas enables visual, node-based 3D workflow automation, indicating a move toward AI-driven 3D content creation and manipulation—potentially overlapping with Threedy's 'Agentic 3D' vision and use in design and configurator applications.",
   "schlagwoerter": [
    "Agentic Canvas",
-   "AI agent",
+   "AI 3D",
    "3D workflows"
   ],
   "quellen": [
@@ -93,8 +93,8 @@
    }
   ],
   "erstmals": "2026-11-04",
-  "zuletzt": "2026-11-16",
-  "laeufe": 3,
+  "zuletzt": "2026-11-23",
+  "laeufe": 4,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -162,7 +162,7 @@
   "zuletzt": "2026-11-04",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 6,
+  "erwaehnungen": 15,
   "website": "http://www.aveva.com/"
  },
  "relexsolutions": {
@@ -170,12 +170,12 @@
   "art": "wettbewerber",
   "region": "USA",
   "gefahr": 3,
-  "produkt": "Agentic AI platform for value chain orchestration",
-  "begruendung": "RELEX's agentic AI platform aims to orchestrate the entire value chain, which could integrate 3D data and digital twins for supply chain and manufacturing optimization, placing it in a strategic adjacent space to Threedy.",
+  "produkt": "Agentic Operating Capabilities",
+  "begruendung": "RELEX's agentic AI platform for orchestrating supply chains could extend into industrial 3D visualization and digital twin integration, especially in logistics and manufacturing, creating potential overlap with Threedy's digital twin and configurator use cases.",
   "schlagwoerter": [
    "Agentic AI",
-   "value chain",
-   "orchestrate"
+   "value chain orchestration",
+   "RELEX Open platform"
   ],
   "quellen": [
    {
@@ -186,8 +186,8 @@
    }
   ],
   "erstmals": "2026-11-04",
-  "zuletzt": "2026-11-16",
-  "laeufe": 3,
+  "zuletzt": "2026-11-23",
+  "laeufe": 4,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -249,7 +249,7 @@
   "zuletzt": "2026-11-04",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 47,
+  "erwaehnungen": 55,
   "website": "http://www.schneider-electric-dms.com"
  },
  "nvidia": {
@@ -334,13 +334,12 @@
   "art": "wettbewerber",
   "region": "USA",
   "gefahr": 3,
-  "produkt": "Digital twins for chipmakers and data centers",
-  "begruendung": "MetAI Technology uses digital twins to prevent costly construction mistakes in chip manufacturing and data centers, indicating a strong focus on high-value industrial 3D visualization and AI integration, relevant to Threedy's digital twin use cases.",
+  "produkt": "Digital twins for chipmakers",
+  "begruendung": "MetAI Technology uses digital twins to prevent construction mistakes in chip manufacturing, indicating a strong focus on high-fidelity 3D simulation and visualization for industrial applications—directly relevant to Threedy’s digital twin and industrial visualization use cases.",
   "schlagwoerter": [
    "digital twins",
    "chipmakers",
-   "data center builders",
-   "AI"
+   "TSMC"
   ],
   "quellen": [
    {
@@ -351,8 +350,8 @@
    }
   ],
   "erstmals": "2026-11-09",
-  "zuletzt": "2026-11-09",
-  "laeufe": 1,
+  "zuletzt": "2026-11-23",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -361,11 +360,12 @@
   "art": "wettbewerber",
   "region": "USA",
   "gefahr": 3,
-  "produkt": "Agentic AI services",
-  "begruendung": "Quantiphi is recognized as a leader in Agentic AI services, with a focus on enterprise AI delivery. Its capabilities could extend into industrial 3D data workflows, making it a potential future competitor in AI-driven 3D applications.",
+  "produkt": "Agentic AI Services",
+  "begruendung": "Quantiphi is recognized as a leader in Agentic AI services and could develop or integrate 3D visualization capabilities for industrial applications, potentially expanding into Threedy's domain of AI-driven 3D workflows and digital twins.",
   "schlagwoerter": [
-   "Agentic AI services",
-   "Leader in Agentic AI Services"
+   "Agentic AI",
+   "AI services",
+   "ISG Provider Lens"
   ],
   "quellen": [
    {
@@ -376,8 +376,8 @@
    }
   ],
   "erstmals": "2026-11-09",
-  "zuletzt": "2026-11-16",
-  "laeufe": 2,
+  "zuletzt": "2026-11-23",
+  "laeufe": 3,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -510,14 +510,15 @@
  },
  "kpipartners": {
   "name": "KPI Partners",
-  "art": "wettbewerber",
+  "art": "partner",
   "region": "USA",
-  "gefahr": 3,
+  "gefahr": 2,
   "produkt": "Agentic and enterprise AI delivery",
-  "begruendung": "KPI Partners is expanding its Hyderabad office to scale enterprise AI delivery, including agentic AI. This indicates a growing focus on industrial AI solutions that could integrate 3D data and visualization, posing a potential future threat.",
+  "begruendung": "KPI Partners is expanding its AI delivery capabilities in Hyderabad, focusing on enterprise AI, but does not appear to offer 3D visualization or CAD streaming, so its impact on Threedy is limited to potential collaboration rather than competition.",
   "schlagwoerter": [
    "Agentic AI",
-   "enterprise AI delivery"
+   "enterprise AI",
+   "Hyderabad"
   ],
   "quellen": [
    {
@@ -528,8 +529,8 @@
    }
   ],
   "erstmals": "2026-11-16",
-  "zuletzt": "2026-11-16",
-  "laeufe": 1,
+  "zuletzt": "2026-11-23",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -564,5 +565,160 @@
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 3
+ },
+ "boschrexroth": {
+  "name": "Bosch Rexroth",
+  "art": "wettbewerber",
+  "region": "EU",
+  "gefahr": 3,
+  "produkt": "Agentic AI and humanoid robotics",
+  "begruendung": "Bosch Rexroth's demonstration of Agentic AI and mobile humanoid robotics at SPS 2026 signals a strategic push into intelligent industrial automation, which may include 3D visualization and digital twin integration, aligning with Threedy's industrial AI and digital twin use cases.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "humanoid robotics",
+   "SPS 2026"
+  ],
+  "quellen": [
+   {
+    "titel": "Bosch Rexroth zeigt Agentic AI und mobile humanoide Robotik auf der SPS 2026",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMkJXWTZFb1N6eEpISG0xZzdnanJiMHQ2SGlwd2Y5UDlpc2lhZTRQOXEzR3BrcWVmLVJPc0pkemI0TG1BQS0zVC1xZnVfMEVLd0RYSE40T0prTHVwbnBvSkNRaGRaRU55X3pXOVo4dWEyWjVfSTBBaTlxQVphV3F5WjViOWxCcGNCeXJkSlVwdWI2b3NKS0ItVm12dzJmVU9qRjhiSVlidTl0WjNoLVdCLXpwU0x3VUZGNmlCU3BJbVYtQ3M1MXV3LURfcFFkZGE3bGxZQ01NSkJfeVlnQjdscTNXOA?oc=5",
+    "datum": "2026-11-03",
+    "quelle": "PresseBox"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "keysight": {
+  "name": "Keysight Technologies",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 3,
+  "produkt": "Agentic AI solution",
+  "begruendung": "Keysight’s launch of an Agentic AI solution for high-speed data testing suggests a move toward intelligent, AI-driven engineering tools that may eventually integrate 3D visualization for complex system design, creating potential overlap with Threedy’s industrial AI and 3D visualization focus.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "XR3 oscilloscope",
+   "electronica 2026"
+  ],
+  "quellen": [
+   {
+    "titel": "What Do Keysight Technologies (KEYS) New XR3 And Agentic AI Launches Mean?",
+    "link": "https://finance.yahoo.com/technology/ai/articles/keysight-technologies-keys-xr3-agentic-201154709.html",
+    "datum": "2026-11-03",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "systra": {
+  "name": "Systra",
+  "art": "partner",
+  "region": "EU",
+  "gefahr": 2,
+  "produkt": "Virtual twins for infrastructure",
+  "begruendung": "Systra partners with Dassault Systèmes on virtual twins for transportation infrastructure, indicating a focus on 3D digital twin applications, but its role as a consultancy limits direct competitive threat to Threedy’s core streaming and visualization platform.",
+  "schlagwoerter": [
+   "virtual twins",
+   "infrastructure",
+   "Dassault Systèmes"
+  ],
+  "quellen": [
+   {
+    "titel": "Virtuelle Zwillinge: Dassault und Systra kooperieren",
+    "link": "https://www.produktion.de/technik/virtuelle-zwillinge-dassault-und-systra-kooperieren/2762664",
+    "datum": "2026-11-04",
+    "quelle": "Produktion Online"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "enmovilsolutions": {
+  "name": "Enmovil Solutions",
+  "art": "partner",
+  "region": "EU",
+  "gefahr": 2,
+  "produkt": "Agentic AI for supply chain",
+  "begruendung": "Enmovil partners with Tangentia to deliver AI-driven supply chain solutions, but its focus is on logistics and operations rather than 3D visualization, making it a low-risk partner with minimal direct overlap with Threedy’s product.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "supply chain",
+   "Tangentia"
+  ],
+  "quellen": [
+   {
+    "titel": "Enmovil partners with Tangentia to expand into Canada’s manufacturing and automotive markets",
+    "link": "https://cxotoday.com/media-coverage/enmovil-partners-with-tangentia-to-expand-into-canadas-manufacturing-and-automotive-markets/",
+    "datum": "2026-11-13",
+    "quelle": "CXOtoday"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "shelly": {
+  "name": "Shelly",
+  "art": "kunde",
+  "region": "EU",
+  "gefahr": 1,
+  "produkt": "Smart home devices",
+  "begruendung": "Shelly is a smart home company being acquired by Schneider Electric, and its product domain is consumer IoT, not industrial 3D visualization or CAD streaming, so it poses no competitive threat to Threedy.",
+  "schlagwoerter": [
+   "Smart-Home-Anbieter",
+   "Schneider Electric"
+  ],
+  "quellen": [
+   {
+    "titel": "Schneider Electric schluckt Shelly – was bedeutet das für Nutzer?",
+    "link": "https://www.computerbild.de/artikel/News-Smart-Home-Schneider-Electric-schluckt-Shelly-was-bedeutet-das-fuer-Nutzer-7f3dcc4-41252009.html",
+    "datum": "2026-11-03",
+    "quelle": "COMPUTER BILD"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "logisticsreply": {
+  "name": "Logistics Reply",
+  "art": "kunde",
+  "region": "EU",
+  "gefahr": 1,
+  "produkt": "Warehouse management software",
+  "begruendung": "Logistics Reply is a leader in warehouse management software, but its focus is on logistics execution and not on 3D visualization or CAD data streaming, so it is not a competitive threat to Threedy.",
+  "schlagwoerter": [
+   "warehouse management",
+   "IDC MarketScape",
+   "supply chain"
+  ],
+  "quellen": [
+   {
+    "titel": "Logistics Reply named a Leader in the IDC MarketScape: Worldwide Warehouse Management for Retail and Manufacturing",
+    "link": "https://www.afp.com/en/agency/inside-afp/external-press-releases/logistics-reply-named-leader-idc-marketscape-worldwide",
+    "datum": "2026-11-09",
+    "quelle": "Agence France-Presse"
+   }
+  ],
+  "erstmals": "2026-11-23",
+  "zuletzt": "2026-11-23",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
  }
 }

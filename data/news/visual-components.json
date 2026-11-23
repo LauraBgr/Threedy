@@ -1,6 +1,6 @@
 {
  "firma": "Visual Components",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "Visual Components launches FactoryLens with NVIDIA for industrial digital twins",
@@ -25,13 +25,13 @@
    "erstmals": "2026-11-09"
   },
   {
-   "titel": "Visual Components launches FactoryLens, extending its collaboration with NVIDIA for industrial digital twins",
-   "link": "https://news.cision.com/san-francisco-oy/r/visual-components-launches-factorylens--extending-its-collaboration-with-nvidia-for-industrial-digit,c4401393",
-   "quelle": "cision.com",
-   "datum": "2026-09-28",
-   "auszug": "FactoryLens brings NVIDIA Omniverse libraries and OpenUSD into Visual Components' simulation platform, helping manufacturers turn ...",
-   "region": "EU",
-   "herkunft": "Bing News",
+   "titel": "Visual Components Launches FactoryLens, Extending its Collaboration with NVIDIA for Industrial Digital Twins",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETHNzZTYzQWFjYnd4TFRzN3ZfTktEdi1sLVNGOGdNSWEyenpCTjFfanRnYzJjSmlCaGhKRmNsSkNTMTZJanRtbWEwd2dNNGc5c0lBU3FhNWtYTmdJbWpv?oc=5",
+   "quelle": "AZoRobotics",
+   "datum": "2026-09-29",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
   },
@@ -58,6 +58,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Visual Components brings NVIDIA Omniverse technology into factory simulation",
+   "link": "https://www.pandct.com/news/visual-components-brings-nvidia-omniverse-technology-into-factory-simulation",
+   "quelle": "Process Control Today",
+   "datum": "2026-09-28",
+   "auszug": "FactoryLens brings NVIDIA Omniverse libraries and OpenUSD into Visual Components' simulation platform, helping manufacturers turn ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Visual Components Launches Nvidia-Powered Factorylens For Digital Twins",
    "link": "https://menafn.com/1111727951/Visual-Components-Launches-Nvidia-Powered-Factorylens-For-Digital-Twins",
    "quelle": "Mena FN",
@@ -67,6 +78,39 @@
    "herkunft": "Bing News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Visual Components: Automation to Optimize Manufacturing Cost",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXdEtlQ281NnZLOVNJcGtWRzNENnZsbkJrT3Nvc1NISGFDOE5YOE11MGpJQzVZU1NpVFNOQk42N2V5djVTRVBoR2w4WEx4TGtJV09xMjVGSFE3YW82?oc=5",
+   "quelle": "CIOReview",
+   "datum": "2026-08-18",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Visual Components 5.1: Mehr Präzision und Skalierbarkeit für Fertigungssimulationen",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWp3b0pWbXJHOXUydVZ4cFJ4d0R6cWtHVjhZRzVkTmJhRnpGUlUyQ2hDcmhIcXd6Yk9rOHd1YU1mbzVidEtaY0M2NVc3SUIyZEhJZ3hWVzBBdmNzSGFwT2VpWkdLOE1WQ1FhNm5mYVB4MjR6b2wtS2E4WGFNblZPOV8xS0N3bFBzZEpTY0p2aUVzUk91aUNJN1lQdkpKQnY0aE1Ga0R6YmJPSElia0hKVGVTaWI2RUVmR1hHVWhuRjdXTzl0U0I2ZzJjVHc0Vk9nd2hQeA?oc=5",
+   "quelle": "Automationspraxis",
+   "datum": "2026-06-16",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Visual Components launches new version of its factory simulation software",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSENXbC1BZkR3Njk5R1drWERzYkxfa2FKQWVBNWFOSDdwc3FMekZUYmFFeEVCWTVQWFRvMTY1bTA0MkpETFdnMzAtc0luRGFDRU41SFpzT25fRmxlNEhYSkkzdF81ZWpvcjltQUlOYzVUclNlMEF2Q01IOFNuQ1NCVnNGRWdRMVpmOTdZb0IwVGRRd1g3all2RXFVUjB2WklDUEI3TFNWaS10anFZNjM3VkF5QnRuYW5qc3JQeE9uM2tXdEhoMnhCQlJn?oc=5",
+   "quelle": "Robotics & Automation News",
+   "datum": "2026-06-11",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Simulation vs. digital twin: A strategic lens on virtual manufacturing",
@@ -91,6 +135,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Kuka baut Simulation in der Automatisierung aus",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnpjYlhlZTY2RUl3Z1F3WU14WGpQcjBMSGNFNzdfR1c5TjFWZUVTVlZpQUs4VXJIVE5Mb0VVbVJTbFNUM0poaHBBc0l1VEVCbXgyeHNOdkpDYXc2dE1TOGZITHVYOUliWU9JemdiN1RlbnNpVGVIa1E4Y0ZWUUtFeHNfRzJWV0lCdTRNRENzUTFmUXhEVFNEOTl4WnZrZDIxa3RfYXVXSDNSWTg5TmNBay1pR25SRk9nMC1rTjlLMTB4aE1L?oc=5",
+   "quelle": "B4B Schwaben",
+   "datum": "2026-05-07",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Kuka Group Advances Manufacturing Efficiency Through Visual Components Simulation Technology",
    "link": "https://www.plasticstoday.com/automation/kuka-group-advances-manufacturing-efficiency-through-visual-components-simulation-technology",
    "quelle": "Plastics Today",
@@ -102,9 +157,20 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Industrial Simulation Drives Automation Innovation",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2p4LXpEVFBtUnlwdUdRVm5xNHV4TXJJSVVKY0EyckhTaEs3LUZ1WmtMcWpBMFhNQndwdm50ZmFyTnJiejhERmhMRVB6d01vdG00VHg3VmNtUm5HczR6UUYzMEpobmw0Q0gtMkVPWXdHZlVNejQ3S1pndTNGbXZKeXI2ZThUaFRVcTluam80bzUtYTViSjdCejVxaldEc1pZc20zOWgtRklyU3lMVTVvbGxIbzZSWElsTUktYk5yWklxUHgwOU9nTEFkZzhXUQ?oc=5",
+   "quelle": "PlasticsToday",
+   "datum": "2026-05-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Simulation Validates Your Vision of the Future",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZFlaM1N5ejJVU2xrNXNtdnp0elNfZmN5Vno3em94LWZoSXNmTnA3ZFpVUHpRSENOeG9Bb3BfV19qdkVhaE5pUzliSWZKNzJfR1BRUGFLbmdtaGJSZ2F4emJaNGxlYjJUYWtGRUkzcDFIb1Nhcjc5VTJKcmJhZ1lOR0tZTlFjUW5UajN3QzFtbGZJR0RjcUZCRFVpU281QlZER2JfeGpBS2g2WG5HRnN5Wnk1R2IwVmJ5ellleXIzWGIyTGRMTjIzQVIySEpPMmltWGJtbkxuUHRVWUZNYmpfOW1kNHpZVGdzQmUwNGU5c0VxUQ?oc=5",
-   "quelle": "Advanced Manufacturing",
+   "quelle": "AdvancedManufacturing.org",
    "datum": "2026-04-08",
    "auszug": "",
    "region": "USA",
@@ -155,6 +221,17 @@
    "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Schlüsseltechnologien für effiziente Produktion: Ein Podcast des MM Maschinenmarkt",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTUVMczBxa3F1ZWxnOGMtbEtVdWc0czBrMVRRR0phNUl3dGNIOEhReWdBcUV1OEV3c0lLdEdsNVhkZXkzZW9pd05FQ3ZrQ2FNZ2hlX2FQT2xmUGNWTmtXMzZoM2VrRnphTEVjV2FqTlRkQWxWTnBxM2pZS0N0aTNROFIyeEhvS1o2UkRMX1R3VEIxdU5lR1RQb2VfaG85aVo3TVNDX18wS1BRaHdvWHE3Qk91eE9UVXB6UHBrb05hdFlwdw?oc=5",
+   "quelle": "MM MaschinenMarkt",
+   "datum": "2026-01-22",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Visual Studio Product Lifecycle and Servicing",
@@ -245,6 +322,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Kone optimiert Montageplanung mit 3D-Simulation",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2ZEclYwTmNFbUppQU1qaWJhNkRjaVlPOXNYY3FXSHg1MlJGd3NGb1NhT3ZKdkRxbU1fVXpIYndDSFJ0VWhxcHhLaXBsc2lYRWFOSHdPSHFfSmJzN3BwUTJhZ0kxV3h4ZlJfeE0yUlQ5VmliNDFJNTZ0WVZXSlZpVy1VQUZkc3FFNTJORU4yUTgyLVJ5eVFvR1BGb2pzdlR1dFdNUEUyZzVkeXd3UUNibUNQUmNsWkNnUWlMclZjQ2VqTERm?oc=5",
+   "quelle": "DIGITAL ENGINEERING Magazin",
+   "datum": "2025-07-31",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Visual Components 5.0 - Revolution in 3D-Fertigung und Robotik-Programmierung",
    "link": "https://www.maschinenmarkt.vogel.de/visual-components-5-0-innovation-3d-fertigung-robotik-programmierung-a-cb65835f490b9e90402ae08562535829/",
    "quelle": "Maschinen Markt",
@@ -257,12 +345,12 @@
   },
   {
    "titel": "Realtime Robotics Launches Visual Components and MELSOFT Gemini Integrations for Resolver",
-   "link": "https://finance.yahoo.com/news/realtime-robotics-launches-visual-components-070000981.html",
-   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaEIxSzZWbTZ2a0ZGcEtHVEt5TDV1a2xjUldJbkJYZzliTDhCMkVaaS10RTk0MGFDYVZqRERQSUl4am9zZ19BTXh6T3JzaWs0UE9rUXZ3alR0TFpIN245dXdPM1g0NlpVZXZXZ29GNHhQRHRUSmdxcEZDQWFDdlVHc1RxN0tFTXl5VGNyc1M1OFk5ZmJzX3lLLXE5TUx2QVpTS3E0LWEzWHNlWnRweDl4bUlYMEdMb0JBWW9aREdCMnN2VF9rNllodnFmVEk5SlFOeHZneC15aTY3QXdqOUxZ?oc=5",
+   "quelle": "Business Wire",
    "datum": "2025-06-24",
-   "auszug": "BOSTON & MUNICH, June 24, 2025--(BUSINESS WIRE)--Automatica 2025 - Realtime Robotics, the leader in automated collision-free motion planning, control, and optimization, today announced the release of ...",
+   "auszug": "",
    "region": "USA",
-   "herkunft": "Bing News",
+   "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
   },
@@ -279,7 +367,7 @@
   },
   {
    "titel": "Visual Components: Simulation ist nicht gleich Simulation",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEtndnYzay1Md0VzVUE1RlpaLVdDamZkMVRJcHRBUE4wUmxSeFo3TV9mYWUyelFoUHVDclU2RGE3Y0FuVGNuM0xwY0thMHd4NmhsdGgyMUJXdV8zOFRVaXF0TTRLZmJ6Ym9DcTJPSnRlS3BwT2tIenF4aU1GWFVNd0Z6Ukc0MHQ1YzRF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEQ5RllVR1hOLVJtWkpfYTg1ZkNUR1JFNlFJV21nb3RMekZQcl96MklyaTlXVDNsUEQ3dGJFc3hOQnFHdFZsSzMxbWFEZG9mSnlCWnhyUUtkdEJaT0gtbWFXVHJoZXJQN3JsQnBDSlBkRTNjSHpaWk1PXzg2bGZjUXJVZl9Ld1VBN0M4TENQV0lwR09IYW1Z?oc=5",
    "quelle": "Automationspraxis",
    "datum": "2025-05-19",
    "auszug": "",
@@ -298,6 +386,28 @@
    "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Visual Components’ immersive simulation experience at Automate 2025",
+   "link": "https://www.todaysmedicaldevelopments.com/product/visual-components-to-deliver-an-immersive-simulation-experience-at-automate-2025/",
+   "quelle": "Today's Medical Developments",
+   "datum": "2025-03-23",
+   "auszug": "Visual Components, leading developer of 3D manufacturing process simulation and offline robotic programming software, will awe ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Visual Components at FABTECH 2024 – Welding Automation & Simulation",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVE0waFprRFREMnlvaTlWQzYzVTNRYndZV0s5NW9aaVN3ZVlITXNxcVIyYWhpbUJHUWdXQlUxMHdVX3BmNk44LWJhWDJEXzRFNzVjakVKdVR5UUlzVG1Cc01yWDAzQUN6bFdRa0VFSjU0SzRXRWdHM0pDRnhkVk9XcUFCMktWU3VBZXZ0NWhDRk8?oc=5",
+   "quelle": "Cutting Tool Engineering",
+   "datum": "2025-01-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Key Components of Audio Visual Equipment and Their Role in Effective Systems Installation",

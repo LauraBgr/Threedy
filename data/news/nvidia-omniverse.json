@@ -1,7 +1,73 @@
 {
  "firma": "NVIDIA Omniverse",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
+  {
+   "titel": "Rockwell Automation enhances Emulate3D with NVIDIA technologies",
+   "link": "https://www.msn.com/en-us/news/other/rockwell-automation-enhances-emulate3d-with-nvidia-technologies/ar-AA2hIGO3",
+   "quelle": "Zacks Investment Research on MSN",
+   "datum": "2026-11-18",
+   "auszug": "Rockwell Automation, Inc. ROK announced that it is integrating NVIDIA Corporation’s NVDA NVIDIA Omniverse, NVIDIA RTX and OpenUSD technologies with its Emulate3D software. This move will expand the ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell Emulate3D adds NVIDIA Omniverse to factory digital twin but cites no accuracy data",
+   "link": "https://www.msn.com/en-us/technology/hardware-and-devices/rockwell-emulate3d-adds-nvidia-omniverse-to-factory-digital-twin-but-cites-no-accuracy-data/ar-AA2hB7gV",
+   "quelle": "Tech Times on MSN",
+   "datum": "2026-11-17",
+   "auszug": "Rockwell Emulate3D NVIDIA Omniverse integration, announced Nov. 16 from Milwaukee, adds OpenUSD and RTX rendering to Rockwell Automation's factory simulation software so engineers can run virtual ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D Digital Twin Software",
+   "link": "https://www.automation.com/article/rockwell-integrates-nvidia-omniverse-into-emulate3d-digital-twin-software",
+   "quelle": "Automation.com",
+   "datum": "2026-11-16",
+   "auszug": "Manufacturers can simulate larger, more complex systems and accelerate AI-powered factory design before physical deployment.",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell Automation, Inc.: Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-11/70145443-rockwell-automation-inc-rockwell-automation-integrates-nvidia-omniverse-into-emulate3d-to-advance-industrial-simulation-and-ai-powered-factory-desi-008.htm",
+   "quelle": "FinanzNachrichten.de",
+   "datum": "2026-11-16",
+   "auszug": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design Manufacturers can simulate larger, more complex systems and accelerate ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design",
+   "link": "https://www.stocktitan.net/news/ROK/rockwell-automation-integrates-nvidia-omniverse-into-emulate3d-to-vz7jdrcs96i2.html",
+   "quelle": "Stock Titan",
+   "datum": "2026-11-16",
+   "auszug": "The update pairs Emulate3D testing with NVIDIA RTX and OpenUSD, letting manufacturers validate production designs and AI workflows before commissioning.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell Automation Integrates NVIDIA Omniverse Into Emulate3D",
+   "link": "https://www.automationworld.com/analytics/news/55419158/rockwell-automation-integrates-nvidia-omniverse-into-emulate3d",
+   "quelle": "Automation World",
+   "datum": "2026-11-15",
+   "auszug": "Rockwell Automation is expanding its Emulate3D platform with NVIDIA technologies to help manufacturers simulate, test and optimize entire factory environments before ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
   {
    "titel": "TCS and Volvo explore Physical AI for adaptive industrial robotics with NVIDIA Omniverse Libraries",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMk83eTFPT01pYnZHaDVZTlVneWk3OEhmQnZBNEdSSDNKdWppRS1TLU1wNUhxdWMzb1BRYzBHU2F0ekFleDlaYW1ySTNKTmFqbEp0d3V3dHVSMzBNOXVuM2RIQlBrdTg2eXM5X1N1ZXN1Rjdva0ZnUjk4MFFDa0RiemxaOWdaTGY4RjhDOHN6SGlGbWtJbDdr?oc=5",
@@ -15,10 +81,10 @@
   },
   {
    "titel": "Schneider Electric, Nscale and Start Campus Bring the NVIDIA Omniverse DSX Blueprint into a Live AI Factory Environment",
-   "link": "https://www.theglobeandmail.com/investing/markets/stocks/SBGSY/pressreleases/8473338/schneider-electric-nscale-and-start-campus-bring-the-nvidia-omniverse-dsx-blueprint-into-a-live-ai-factory-environment/",
-   "quelle": "The Globe and Mail",
+   "link": "https://markets.businessinsider.com/news/stocks/schneider-electric-nscale-and-start-campus-bring-the-nvidia-omniverse-dsx-blueprint-into-a-live-ai-factory-environment-1036670716",
+   "quelle": "Markets Insider",
    "datum": "2026-10-27",
-   "auszug": "Detailed price information for Schneider Elec ADR (SBGSY) from The Globe and Mail including charting and trades.",
+   "auszug": "Built using the NVIDIA Omniverse DSX Blueprint, the Immersive Twin pilot connects Schneider Electric, AVEVA, and ETAP technology in one digital ...",
    "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
@@ -80,6 +146,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "NVIDIA Omniverse for Industrial Digital Twins and Simulation",
+   "link": "https://www.eventbrite.com/e/nvidia-omniverse-for-industrial-digital-twins-and-simulation-tickets-2003559522466",
+   "quelle": "eventbrite",
+   "datum": "2026-10-18",
+   "auszug": "Industrial organisations are increasingly exploring digital twins and simulation technologies to improve how they design ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Toyota Material Handling develops simulation environment for autonomous industrial trucks",
    "link": "https://logistra.de/en/news/toyota-material-handling-develops-simulation-environment-autonomous-industrial-trucks-525668.html",
    "quelle": "LOGISTRA",
@@ -122,6 +199,17 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "NVIDIA und Global Industrial Software Giants bringen Design, Engineering und Fertigung in die AI Era",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUXR6TjBKNUVEa0xWMUZqSVFuNmE4S2lKVVZpb3FIdk5sd2ZQZ2FUYW9FTnVDRXFWckF5N2tUVmc1VDAxQVB0YW9PYlFiNWZlVTg0Zi1naDM1TTFtNzFHN1ZFWml2bXEyWDFDYng1bFhtSTM0YWJwdWtiMVF6VWpNSExVTnU3a0w0QVkwaXU4X1VEaTRZbjR6YVMtM2VWN1BERVg0eVFUNEVSM0pHVW14V3E0THdRalVWOWtOLURBRkFqTllSaXBiR19GQWZ4bUpjX2JRQXIyeVY2aks5Q2Rv?oc=5",
+   "quelle": "Spherical Insights",
+   "datum": "2026-07-10",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Vertiv announces industry-first converged infrastructure digital twin for NVIDIA Omniverse DSX",
@@ -261,6 +349,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "NVIDIA's Omniverse Pushes Manufacturing Into Simulation-First Era",
+   "link": "https://blockchain.news/news/nvidia-omniverse-simulation-manufacturing",
+   "quelle": "blockchain",
+   "datum": "2026-04-28",
+   "auszug": "NVIDIA (NASDAQ: NVDA) is spearheading a transformation in the manufacturing sector with its Omniverse platform, which enables ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "ABB Genix™ advances industrial digital twins through immersive 3D visualization with NVIDIA Omniverse and Microsoft Azure",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX2RPRS1rVGdDd2g5Vk5BTXJ0SGhSWkFxVldqQVhoM2k2dVVGWGd0U3JDS1JieHNWUVhPWTZudnhBckJ1aDhiUkpqRkpOSlNHMldFaGNDb0dWeW55Z1BpSlVJVDNQN1JheFlBVVFNWlhfWU1vRFZJcFYxWEpocGxET0ZiTFp5N05JQTRsODBzSnJNRkM0X3hoQ0tsWDVmUURDVU5QYWVNVUVGdnZ0ekVrUXVXV0hmU1VuRXdOQUxER1JfdWZJSEhjNEd2TW5EWUJBbVFybXU5YjhxWEtqelBKcnpUS1Uxck9obmVrenZsaW0?oc=5",
    "quelle": "ABB",
@@ -281,6 +380,17 @@
    "herkunft": "Google News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover Messe 2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LU29ILTByZ3pTQzljSTVtQVBvajVuZ2xFYlpvTURjbjhQSThoZmE3WmRPVUhEVlU0d2FUNm9hUldpWHdDQ1JUVF9RcFdOYnpvZFBZX2NXTGgxMWRCVjc0c19FdGJMX2kxa1Bsck5hSQ?oc=5",
+   "quelle": "NVIDIA Blog",
+   "datum": "2026-04-20",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Aras Joins the Alliance for OpenUSD to Advance Interoperable, Lifecycle-Connected Digital Twins with NVIDIA Omniverse",
@@ -310,6 +420,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Aras tritt der \"Alliance for OpenUSD\" bei, um interoperable, lifecycle-vernetzte Digital Twins mit NVIDIA Omniverse voranzutreiben",
+   "link": "https://www.ots.at/presseaussendung/OTS_20260414_OTS0058/aras-tritt-der-alliance-for-openusd-bei-um-interoperable-lifecycle-vernetzte-digital-twins-mit-nvidia-omniverse-voranzutreiben",
+   "quelle": "ots",
+   "datum": "2026-04-13",
+   "auszug": "Aras, ein führender Anbieter von Digital-Thread-Lösungen für Product Lifecycle Management (PLM) und Engineering-KI, ist der ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Integrate Physical AI Capabilities into Existing Apps with NVIDIA Omniverse Libraries",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEF3MXdOVW53NFhnVHFWUy12U01oVV9Vd0RrT3BCRXE1bnVTeWtSQk5jVjhOVnJfbExCWnh5TWxrMVpsU19Hc3hTVG14cmgtVjVya2V0TWc0eTNoZVQyUEtzRm00UVR6Zlctak1HYU9Fd3kwcjFPS1V6bEhJTlI3dlNRTnhtdG44eGxsWmhUQko5LVp2Z2V1enBWMEg5TFR1cDhvOTNwdERDOEotZnZPQmx5TFQ0blh5UUxuYg?oc=5",
    "quelle": "NVIDIA Developer",
@@ -327,6 +448,17 @@
    "quelle": "NVIDIA",
    "datum": "2026-04-06",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Into the Omniverse: NVIDIA GTC Showcases Virtual Worlds Powering the Physical AI Era",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sVllyazZpOHBMcFplVmdrRGNPV3hZS1o3RVZDcGZCVG5sMk9fUExwVDk5NzZYY1B3YnFraGhuNkJXVVc4YjFEak5FaWZacHROVmU1RU5veHA4V19kWlU4U1Y5Y2FheHlXMjNiS1NhbGRfeE5S?oc=5",
+   "quelle": "NVIDIA Blog",
+   "datum": "2026-03-26",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Korea's top conglomerates adopt Nvidia Omniverse to drive autonomous factories",
@@ -388,8 +520,8 @@
    "link": "https://finance.yahoo.com/news/delta-ushers-era-ai-digital-203500774.html",
    "quelle": "Yahoo Finance",
    "datum": "2026-03-16",
-   "auszug": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or ...",
-   "region": "EU",
+   "auszug": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-04"
@@ -439,6 +571,50 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Assembling Industrial Digital Twins with OpenUSD and NVIDIA Omniverse Libraries",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdnVzX29xOHFqSG90R3p1bjZIekxOZnVRaW5feUtTUTFnVmh2TE8xSVpGTS1CN0NQZ1NDdGlFb1pJT1BtRWlkZjhpMVZrUk83Ti0yaGNHWW0wMG5MUC1ZNmR1b2xDb2JmQ3hvdzZ0Y18?oc=5",
+   "quelle": "NVIDIA",
+   "datum": "2026-03-15",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Into the Omniverse: How Industrial AI and Digital Twins Accelerate Design",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HN21QWnFUeWNkMHhRVEoyd05hUmpIdklTQUtURmgwVWVKaFpiV3Q5U0R3VHhPUy0xZnBteXNMVXdYeGRLa05wNGJ6WjZnVnBRbHdPM1FwXzZna1BUTl9OVFlWZHh1aXBWd0EzcldFZjd3ZjZScDg0?oc=5",
+   "quelle": "NVIDIA Blog",
+   "datum": "2026-03-12",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "ABB Robotics Taps NVIDIA Omniverse to Deliver Industrial‑Grade Physical AI at Scale",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IZlVtUUF5QlBjR1J1dzM1TWtiZmdsQldIczRlT3ZENFNibXYzMDdHc29sX2lybWtIRHRiOGtseWwxd0l6Y2hPYW9DSUFhT1JGSHBWUjlLRmltd2tvQmFCczdOaw?oc=5",
+   "quelle": "NVIDIA Blog",
+   "datum": "2026-03-09",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Deloitte unveils physical AI solutions built with NVIDIA Omniverse Libraries to help accelerate industrial transformation",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzl6NkNxczBnQjNEQ0pvUFYzeUZBbjdieDZOQUNlRjZxVHh3WWhId3RHR0kwSHNFYU8xX1lxR2llNm5TUy1JVE1DeEpWVnFWY0FEUHN2VjJNODM4NHI0c0NqS0pzWk05TWw4UGo0cjhTX0hGa1FhU3Q1RUozbmtCSjZNUDdLTUU5TWs5SWwwZWVESUkwdmJHeDFLN2N5TkFvcVlnYWFRQmhldVFtaTFmaA?oc=5",
+   "quelle": "Deloitte",
+   "datum": "2026-03-02",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Tata Consulting Engineers Launches Cognitive Digital Twin and Industrial AI Platform Built on NVIDIA Technology",
    "link": "https://cxotoday.com/media-coverage/tata-consulting-engineers-launches-cognitive-digital-twin-and-industrial-ai-platform-built-on-nvidia-technology/",
    "quelle": "CXO Today",
@@ -450,6 +626,28 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Dassault Systèmes und Nvidia bauen Industrial-AI-Plattform",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclppUzluaXZrTmpSc21XeGJrVFNxRkJnZ3JEeUEzQ0tOY1FSZUp2VWdTMzRVdEZhMHE1THZUaDRodUc4U0NGRHVQZUJVM1lQUGV2dmRXQ25Ua3hBVXFRVXYzN1dUNlQxVnQ1NFBZak80Y3R1WEJJZGxSU3BQQTVnbUFhNnFvWU02UUVjb1J0OGFjSExwWjFuTl9KSHpuMXEza3Ew?oc=5",
+   "quelle": "produktion.de",
+   "datum": "2026-02-04",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Dassault Systèmes and NVIDIA Partner to Build Industrial AI Platform Powering Virtual Twins",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1BjODQ2T1lSRWZJUWFXV2laMjl6dElWODlZa0Y1M295UENQS09BMHR6VHJUTlpRcmFsUmhXclU4bnoxd2NBaHRTQjUtMDRmNG1Ob0QwTkgtaEtiNUFLbUtIUmVZWXFkVFBHUVVPSUF6UWw5N1hyWHJMQ29zeFlHZFduMEUwdjd1UXBFUTFKLXctOWNJWi0zSldSV1ZOTW5EZGJHelUwMFprSUlKLW9XY25kRjBMallKeTI4b0U0amRuYzlyTzhCNjlqS1U?oc=5",
+   "quelle": "Dassault Systèmes",
+   "datum": "2026-02-03",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "BizzTech Launches NVIDIA Omniverse Integration for Industrial & City-Scale Operational Digital Twins",
    "link": "https://www.freep.com/press-release/story/143841/bizztech-launches-nvidia-omniverse-integration-for-industrial-city-scale-operational-digital-twins/",
    "quelle": "Detroit Free Press",
@@ -459,6 +657,17 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Wie das Nvidia Omniverse KI-Fabriken Realität macht",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0pHV1BsbkNWX25lbGxreFdfR2dZMldJWm93T1BCYUxqX1gzZU9Zd1BmY190eWFrUGx1X0pBT09sUWZjXzd3TW9OMEZmdVV1ZTYwZlpIWnNkd0ExMVBFWUtxRTVGT2tXQlRMTEdoTTVYdnAydG1xMXk4N3R3T1p6ellPamNqWi1pb0pvbmMxaFE0SDlDblduU0JFZzRJZUZDbjZUWm81RjV2MzhjWG9DVW9wbk9JclBzWDFYb0Uxb1JIdw?oc=5",
+   "quelle": "Produktion Online",
+   "datum": "2026-01-28",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Siemens brings the industrial metaverse to life with Digital Twin Composer",
@@ -483,6 +692,50 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Siemens erweckt das industrielle Metaversum mit Digital Twin Composer zum Leben",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRHhYa0NycXlIaWxmYy1ObHluR1BIVjMxcEh6dU9JNHduYlBiSGRMbVpUVDc3endKSWM5YmdudmZJZ183UVFFTE04a0hoRjUyeWxURzNqVkkxZG1ZLWNKb2trQmkwX1BOYWhLRjR4WQ?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-01-06",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens unveils Digital Twin Composer",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jcWE0NzZnbUZ6VEVHdmFESW5OYjNiTk1WNktkeFJjZkVZODJSajE0d09UdXpOLXctZzFfSGJMVGpoYnRlVEN1eFhjVWJYR3VNMGFlTngxVC1KRHpoWnBVTXpsOFhtblhJbWFhMHhMZw?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-01-06",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Top 10: Digital Twin Platforms",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVkh5Q18zR3JqRzZhcUdCNDJPUWQ5VDlHTWJrRWlVMEtLTkc4amg0cnBzSWJqM1V3b1djWDVxMFRyMzhFa1NOVzY3SGdwc1UwRXZPX05XRHZtNkF4Mm1CU1Q4bnlGdlNrWXdEUmRDN1phd2hi?oc=5",
+   "quelle": "Technology Magazine",
+   "datum": "2025-11-19",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Visual Components: Nvidia Omniverse-Add-on für Fabriklayouts",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaTdaNjNaZnhhaXpDc3FLOVVfMVFaN00xUXFqTnZockE0TElvQ0FWOGh6eTFSaFVhVjlZdFh0cWdaTm1wVXVvXzdvSVZ2SHR2VWs1YVVkVk00aXRyeC1yQTltS3J6Nmd3Z1JVYUM3SVlRaHZhZTJlR3dLbDl6NUt6WXcxdHpNTXJwd09TY1luSC1CblF6c1VRYml1ZnU4RTBZVkxLVnJ2VGlxb001WnFkYlQ1bkZRcmszdEh4ZkVyT3JXbGVRYV9oQk0xV3hPaG9pTmRUUg?oc=5",
+   "quelle": "Digital Manufacturing Magazin",
+   "datum": "2025-11-11",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Samsung Teams With NVIDIA To Lead the Transformation of Global Intelligent Manufacturing Through New AI Megafactory",
    "link": "https://news.samsung.com/global/samsung-teams-with-nvidia-to-lead-the-transformation-of-global-intelligent-manufacturing-through-new-ai-megafactory",
    "quelle": "Samsung",
@@ -498,11 +751,22 @@
    "link": "https://www.engineering.com/u-s-manufacturers-adopt-nvidia-omniverse-for-ai-driven-factories/",
    "quelle": "Engineering",
    "datum": "2025-10-29",
-   "auszug": "Caterpillar is applying Omniverse to build digital twins of its factories and supply chains, for use in advanced manufacturing capabilities such as predictive maintenance and dynamic scheduling, ...",
-   "region": "EU",
+   "auszug": "Companies use Omniverse to design digital twins, enhance robotics and accelerate automation across U.S. industrial sectors. NVIDIA announced that several U.S. manufacturers, industrial software ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "NVIDIA and US Manufacturing and Robotics Leaders Drive America’s Reindustrialization With Physical AI",
+   "link": "https://www.stocktitan.net/news/NVDA/nvidia-and-us-manufacturing-and-robotics-leaders-drive-america-s-tnnnpcdu76wp.html",
+   "quelle": "stocktitan",
+   "datum": "2025-10-28",
+   "auszug": "Rhea-AI Sentiment reads the wording of the document, how positive or negative its language is on a 1 to 5 scale. The balance of ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Nvidia GTC 2025: GM and Nvidia Go Deeper in AI, the Omniverse, and Manufacturing–Autonomous Tech Partnership",
@@ -528,8 +792,8 @@
   },
   {
    "titel": "AsiaInfo Technologies Integrates with NVIDIA Omniverse to Accelerate Smart Manufacturing Transformation",
-   "link": "https://www.finanzen.net/nachricht/aktien/asiainfo-technologies-integrates-with-nvidia-omniverse-to-accelerate-smart-manufacturing-transformation-14661347",
-   "quelle": "Finanzen",
+   "link": "https://www.finanzen.at/nachrichten/aktien/asiainfo-technologies-integrates-with-nvidia-omniverse-to-accelerate-smart-manufacturing-transformation-1034943787",
+   "quelle": "finanzen",
    "datum": "2025-07-27",
    "auszug": "BEIJING, CHINA- Media OutReach Newswire - 28 July 2025 - AsiaInfo Technologies Limited (\"AsiaInfo Technologies\" or the \"Company ...",
    "region": "EU",
@@ -602,50 +866,6 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "NVIDIA Announces Omniverse Real-Time Physics Digital Twins With Industry Software Leaders",
-   "link": "https://www.nasdaq.com/press-release/nvidia-announces-omniverse-real-time-physics-digital-twins-industry-software-leaders",
-   "quelle": "Nasdaq",
-   "datum": "2024-11-18",
-   "auszug": "ATLANTA, Nov. 18, 2024 (GLOBE NEWSWIRE) -- SC24 -- NVIDIA today announced an NVIDIA Omniverse™ Blueprint that enables industry software developers to help their computer-aided engineering (CAE) ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Nvidia unveils Omniverse real-time physics digital twins",
-   "link": "https://venturebeat.com/games/nvidia-unveils-omniverse-real-time-physics-digital-twins/",
-   "quelle": "VentureBeat",
-   "datum": "2024-11-18",
-   "auszug": "Nvidia announced its Nvidia Omniverse Blueprint, a technology that enables industry software developers to build digital twins with realistic real-time physics. It enables computer-aided engineering ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Rockwell Automation Bolsters Its Digital Twin Tools with NVIDIA Omniverse",
-   "link": "https://www.designnews.com/automation/rockwell-automation-bolsters-its-digital-twin-tools-with-nvidia-omniverse",
-   "quelle": "Design News",
-   "datum": "2024-11-12",
-   "auszug": "Rockwell Automation, Inc. will integrate the NVIDIA Omniverse application programming interfaces into its Emulate3D digital twin software. The goal is to enhance factory operations through artificial ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Rockwell Automation Brings Autonomous Operations to Life Using NVIDIA Omniverse",
-   "link": "https://www.nasdaq.com/press-release/rockwell-automation-brings-autonomous-operations-life-using-nvidia-omniverse-2024-11",
-   "quelle": "Nasdaq",
-   "datum": "2024-11-11",
-   "auszug": "MILWAUKEE--(BUSINESS WIRE)-- Rockwell Automation, Inc. (NYSE: ROK), the world's largest company dedicated to industrial automation and digital transformation, today announced it is integrating NVIDIA ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-04"
   }
  ]
 }

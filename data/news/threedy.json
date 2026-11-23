@@ -1,6 +1,6 @@
 {
  "firma": "Threedy",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "Threedy releases instant3Dhub 3.12",
@@ -75,11 +75,11 @@
   },
   {
    "titel": "Frost & Sullivan: Congratulations to Threedy on This Year's European 3D Data Access and Collaboration Infrastructure Customer Value Leadership Recognition",
-   "link": "https://ca.finance.yahoo.com/news/frost-sullivan-congratulations-threedy-years-130000310.html",
+   "link": "https://finance.yahoo.com/technology/ai/articles/frost-sullivan-congratulations-threedy-years-130000092.html",
    "quelle": "Yahoo Finance",
    "datum": "2026-08-20",
-   "auszug": "Recognition highlights instant3Dhub's ability, a scalable 3D data infrastructure platform, to make live engineering data ...",
-   "region": "EU",
+   "auszug": "Recognition highlights instant3Dhub's ability, a scalable 3D data infrastructure platform, to make live engineering data available enterprise-wide through any browser, inside existing workflows, and ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Threedy\" 3D",
    "erstmals": "2026-11-04"
@@ -132,14 +132,25 @@
   },
   {
    "titel": "Keiner kann 3-D schneller als Threedy in Darmstadt",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVR4UzRCTFh2Rnp5MnRkZW1Ma1Z0dUlzOE5ZcFFzN09CYmZkTGlHWjRocW5tZnhKd3l5Ui02akdxcENUX2o3LTdLUDNxZ3hjUUpoOTYzcDVyMWYwT3VmVnJHZjViQnlSdktWSGdiQk4tRnJiQlFxWmtUcUVEa1ZQcEc1WEI1V2lnNGlaa1FLUURiM0E?oc=5",
-   "quelle": "aktiv - Meine Arbeit. Mein Leben. Meine Zukunft.",
+   "link": "https://www.aktiv-online.de/news/keiner-kann-3-d-schneller-als-threedy-in-darmstadt-19802",
+   "quelle": "aktiv-online",
    "datum": "2024-12-18",
-   "auszug": "",
+   "auszug": "CEO Christian Stein erzählt im aktiv-Interview, wie das Darmstädter Start-up Threedy Informationen in Rekordzeit als Bilder ...",
    "region": "EU",
-   "herkunft": "Google News",
+   "herkunft": "Bing News",
    "suche": "\"Threedy\" 3D",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Neuer Geschäftsführer und Chief Commercial Officer bei Threedy",
+   "link": "https://freie-pressemitteilungen.de/modules.php?name=PresseMitteilungen&file=print&sid=294559",
+   "quelle": "Freie PresseMitteilungen",
+   "datum": "2024-11-24",
+   "auszug": "Der Experte für Unternehmenssoftware bringt zwei Jahrzehnte Erfahrung mit, um in der neu geschaffenen Position des ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Threedy\" 3D",
+   "erstmals": "2026-11-23"
   },
   {
    "region": "EU",

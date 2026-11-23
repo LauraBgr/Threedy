@@ -1,6 +1,6 @@
 {
  "firma": "PTC Creo View",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "Success Stories of MBD Development Utilizing 3DA Models with Creo",
@@ -36,6 +36,17 @@
    "erstmals": "2026-11-16"
   },
   {
+   "titel": "Codebeamer von PTC übernimmt ALM-Steuerung bei Hamilton Medical",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFg4TUFlX2FFOUMycWxzaFkxcGtlTkYzUnBsTkVWWGUwTjEyblBSaDNmNl9KdVVCWm5JZDFBc0FKZlJoNjhEZFpGdGd4b3dYTU9HSHpIT0FGa24xd21KUzBYdlIyLVNjTk50V3EzNEhwUTEyS2hzazN0WWtUeDBmalVZZnVjbUtfZF9kTlE0dkIybHZMbjB3YVRzSXI?oc=5",
+   "quelle": "med-eng.de",
+   "datum": "2026-11-03",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "PTC Solutions for Realizing a 'Digital Thread' in the Medical Device Industry",
    "link": "https://note.com/ptcjapan/n/ne25e5f063dbd?hl=en",
    "quelle": "note",
@@ -45,6 +56,17 @@
    "herkunft": "Bing News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "PTC acquisition positions Schneider Electric to challenge Siemens",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3pZNUFqMUJXN1lscVRkNUllUXhYdmp3SGJRcWs3VUw3bi1uYnJVLTY5QmU3SjVlVVBhVTY1MzYtOVBBcU83R1BwZjVoandxRjFGSjQyemF0cVJVTUxwdC04TmYxN1Z1ajJJbzlhVFpMYjJzWGVkbTBTbTRUejM2eGkxYi11b2hXbGdOMG4wV1pYYnhkb05mTVlR?oc=5",
+   "quelle": "The Robot Report",
+   "datum": "2026-10-07",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-11-23"
   },
   {
    "region": "EU",
@@ -96,6 +118,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Schneider Electric’s Proposed PTC Acquisition Could Redefine the Industrial Digital Thread",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0hYandFeEE4UDBRZm5NZWlmUEtzblUtcXBqck52anZtS1F5UEtrXy0tMEh3eWZJNHRkMnZQbkpqdlc3VkZUaVhQNGdOdnhJTWxxenZaOGVZcjZvbllVOE9UZXoyclNlYVFmUDlOOGprRXBiN0pXV0xya29YX3kzQVdFT3lKZms4OThyWUhqYlRwUGFzQ0tQYjZQZEFlTlBmYkRCSEs3VFM4YThFU2t2Z29yYw?oc=5",
+   "quelle": "ARC Advisory Group",
+   "datum": "2026-10-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Liebherr sprengt Datensilos für smarte Baumaschinen",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakhyZHR1bnBxV01nTnpYanRCRy04Y0liN1lONzQ0TTlrWXJpOGJ2MV9FRi1yRjlReTRSbUNvSWVJY2JReWZHY3NORlVoTC1OX0l5dWw0Rmltc3BtcmZ2dXJPdlh3ZlZXQmxaTUdsQ1B5QzV0Snh5aFdQVWl3ZFNLdDQ0aGdEd2Z2YzA0ZmVfOVNJT19vcjhN?oc=5",
    "quelle": "CIO DE",
@@ -126,6 +159,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "PTC (PTC) Has a Digital-Thread Workflow Platform Bigger Than a CAD Label",
+   "link": "https://news.alphastreet.com/ptc-ptc-has-a-digital-thread-workflow-platform-bigger-than-a-cad-label/",
+   "quelle": "AlphaStreet",
+   "datum": "2026-06-24",
+   "auszug": "PTC still gets framed too often as a legacy CAD vendor, but that label misses where the company’s economics now come from.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Future of AI, digital thread with PTC: Automotive executive exchange in Delhi",
    "link": "https://www.msn.com/en-in/money/news/future-of-ai-digital-thread-with-ptc-automotive-executive-exchange-in-delhi/ar-AA23a78z",
    "quelle": "MSN",
@@ -145,6 +189,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Creo View 6.0安装指南",
+   "link": "https://finance.sina.com.cn/roll/2026-02-13/doc-inhmrhtr6282324.shtml",
+   "quelle": "新浪网",
+   "datum": "2026-02-12",
+   "auszug": "许多初学者对Creo View 6.0的安装操作尚不熟悉，实际上过程非常简单。下面将详细介绍该软件的安装步骤，帮助用户快速完成配置与部署。 1、 双击运行setup.vbs，选择中文语言进入安装界面。",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Creo View\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Wie Fresenius Medical Care die gesamte Wertschöpfungskette digitalisiert",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVoxWUwtSkJEWHJuWmdtOFhLV2dwQll0a3pzZXZ6V0NWR0RtZjFrXzd6RElvOEJvSTBGUmlhS2FHWlNiazZqYkxjYWgwWVNMUTFIOV8tQk82VGg0cjFtemFQMlh5U0dWR0dhX2RPOFFmUmtWUy1oZW5QemhILV92dktITUg3Uk9ycnYzMERkNkplX1JoeUUxSWxkOTlTSDI4eFdSZVN4Q3hVUjdvcEx3eER6UQ?oc=5",
    "quelle": "CIO DE",
@@ -158,7 +213,7 @@
   {
    "titel": "3HTi Launches AI-Driven Engineering Solutions & Support with PTC Creo, Windchill, and Codebeamer",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmp1bUR4cHlfb3dzM3JXa00zd21FLURSb1lTM3JOUU5tdFA3NzFvMVY0STRidk9Ic253WkhfZ1Y0UUwzU2dCNk1PWGZybE5mcHVJZndwX0VHemR3VnBKNTFhWkJzZ1psSTd2eDlTOHVyTm9kZjNZWUx2S0tMR0VSenZacXc0cnhJVndlUTI2NUIyMktUOHVHTWlOMmVkUWVEMnBTbllvYWdpQWI3OC13STA0RFNrWkluODBfUVd0R3Q2RUJMN0ZtSVJaX1FvenAt?oc=5",
-   "quelle": "Issuewire.com",
+   "quelle": "Issuewire",
    "datum": "2025-12-17",
    "auszug": "",
    "region": "USA",
@@ -198,12 +253,12 @@
   },
   {
    "titel": "PTC’s IoT dream ends with sale of ThingWorx and Kepware",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMkhwd0hHa1dYYng2dkZTLWJyOTRiUlhieEpGYTZuekNtVUJkVFhRclBaaHlpU1BneWZoVTRVQU1RbEFpLU84My1OS2dxY1R1WXVZa2ZRQmZKS1FUaFRSUVVhTk5DNVFoLXJjSXJtUFhVTjlyc0JiZUJ3UWh5WmR0TDBJOEd2U0Q4YzhN?oc=5",
-   "quelle": "Engineering.com",
+   "link": "https://www.engineering.com/ptcs-iot-dream-ends-with-sale-of-thingworx-and-kepware/",
+   "quelle": "Engineering",
    "datum": "2025-11-11",
-   "auszug": "",
+   "auszug": "They gave it their best shot, but now it’s time to focus on another tech trend. You’re reading Engineering Paper, and here’s the latest design and simulation software news. PTC has announced that it’s ...",
    "region": "USA",
-   "herkunft": "Google News",
+   "herkunft": "Bing News",
    "suche": "\"PTC\" visualization 3D",
    "erstmals": "2026-11-04"
   },
@@ -229,7 +284,7 @@
   {
    "titel": "Warum Geschwindigkeit zur kritischen Ressource der Verteidigungsindustrie wird",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkZtNjBORnNCSmh4STVxeFo2NURUYTJkSWZSQTk3MFpJSzFDLUlKNl9CNTBpRVprR2JxZmdIRkl4alh6RWxLdjRPVFd3OF9NanZtSnh6Z0R6dC1PWGpDdFl0WS1ORGxUTUtDd09CU21IZnJuUG01cWI0cGpCTlFKSHVaLUE3dHlwcVZRNVI0SlRRSGZQcnd5alc0UUo0RG11cV9sWFNoT0tpZHdIejF0Z3dPQVIzSlVfTENQbDN5MUhISUU0QS10S2Vmcw?oc=5",
-   "quelle": "ESUT",
+   "quelle": "ESUT - Europäische Sicherheit & Technik",
    "datum": "2025-08-20",
    "auszug": "",
    "region": "EU",
@@ -249,6 +304,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "PTC Expands NVIDIA Collaboration to Enable Real-Time Design and Simulation for AI Infrastructure",
+   "link": "https://www.arcweb.com/blog/ptc-expands-nvidia-collaboration-enable-real-time-design-simulation-ai-infrastructure",
+   "quelle": "arcweb",
+   "datum": "2025-08-01",
+   "auszug": "PTC integrates Omniverse libraries into Creo and Windchill to streamline complex product development and joins the Alliance for ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"PTC\" visualization 3D",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "“Burning the Backlog”: PTC CEO Neil Barua’s Vision for Faster Product Development and Industrial Transformation",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2EwTnFDbTFZVHgtT3ZqcUUtdG1MUG9VQkN3bTQzU3E3OThaRXVsRzV4RU00dkVVQk95Z1pPVmoxeXpubEx2U1dTV1N4R2ltZmo2V0laYlZkdWwydDNURGl1SkYzY2FaNW41Y2xWczl2RWk0cm8zSmlac0hUOGJPcDFZeVNvNnlpUjd5VDdINmM2ZW00TWc?oc=5",
    "quelle": "DirectIndustry e-Magazine",
@@ -258,6 +324,17 @@
    "herkunft": "Google News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "40周年を迎えるPTCを象徴する3D CADツールの最新版が公開",
+   "link": "https://news.mynavi.jp/techplus/article/20250610-3350090/",
+   "quelle": "マイナビニュース",
+   "datum": "2025-06-10",
+   "auszug": "1985年に設立されたPTCは、今年40周年という節目を迎える。その設立初期から現在に至るまで、同社の代表的な製品として提供を続けているのが3D CADソフトであり、Creoは現在の主力製品として ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"PTC\" visualization 3D",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "PTC präsentiert mit Windchill AI ein KI-basiertes PLM auf der Hannover Messe 2025, PTC, Story",
@@ -286,8 +363,8 @@
    "link": "https://diginomica.com/servicemax-building-data-store-digital-thread-ptc-products",
    "quelle": "Diginomica",
    "datum": "2025-02-10",
-   "auszug": "Two years after being acquired by PTC, ServiceMax has taken its place as one of the PLM vendor's four flagship products, after an ...",
-   "region": "EU",
+   "auszug": "Two years after being acquired by PTC, ServiceMax has taken its place as one of the PLM vendor's four flagship products, after an internal reorganization last year. The fruits of that new focus are ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-11-04"

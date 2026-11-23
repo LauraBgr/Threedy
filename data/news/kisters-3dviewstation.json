@@ -1,6 +1,6 @@
 {
  "firma": "KISTERS 3DViewStation",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "3DViewStation – finden statt suchen",
@@ -12,6 +12,17 @@
    "herkunft": "Bing News",
    "suche": "\"3DViewStation\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "CAD: Integration des 3DViewStation WebViewers in Mendix",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUpfNkZZWm1vLWpxTDg1R0p4ZlpfUXlDSzZ1MVFsVmdZOGN3N2NzSXNPdnFNZlVuaEVmWjJNN1V6Z3luQ1c5ejExVFdPTFRlTnF5a2ExUFlMUTdFZFRhWWZLdEVtTF9ZNTJ0Y21FekJuN1pYOFlHc3BLN2ROdlhjRmtYeXRvUEpJejF4RldQSGs5Tm9Lci1jc0ZBSTFSZG9ONVVQYlpzbUV4MUdXamZlWXM5WFVfQUVJWUlyMndPVkhPQVExdkx2Rjc2ZjJtZ0d6c3BDSA?oc=5",
+   "quelle": "DIGITAL ENGINEERING Magazin",
+   "datum": "2026-09-21",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "KISTERS 3DViewStation WebViewer Integration for Mendix Available",
@@ -90,15 +101,37 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "KISTERS 3DViewStation is the Leading Integration Solution for Visualization in Automotive Product Configurators",
-   "link": "https://www.jsonline.com/press-release/story/148036/kisters-3dviewstation-is-the-leading-integration-solution-for-visualization-in-automotive-product-configurators/",
-   "quelle": "Milwaukee Journal Sentinel",
-   "datum": "2026-02-20",
-   "auszug": "The goal is not to work with reduced data, but to use and to have access to the 100% model at all times, both for internal administration in the system (e-file) and in the graphical representation.” — ...",
+   "titel": "KISTERS 3DViewStation Integrations for Siemens Teamcenter and Active Workspace now Available",
+   "link": "https://www.freep.com/press-release/story/189493/kisters-3dviewstation-integrations-for-siemens-teamcenter-and-active-workspace-now-available/",
+   "quelle": "Detroit Free Press",
+   "datum": "2026-05-12",
+   "auszug": "Users of Siemens PLM systems benefit from user-friendly 2D and 3D CAD visualization SAN ANTONIO, TX, UNITED STATES, May 12, 2026 /EINPresswire.com/ — KISTERS ...",
    "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "KISTERS 3DViewStation is the Leading Integration Solution for Visualization in Automotive Product Configurators",
+   "link": "https://www.amarillo.com/press-release/story/89647/kisters-3dviewstation-is-the-leading-integration-solution-for-visualization-in-automotive-product-configurators/",
+   "quelle": "Amarillo Globe-News",
+   "datum": "2026-02-21",
+   "auszug": "The goal is not to work with reduced data, but to use and to have access to the 100% model at all times, both for internal ...",
+   "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"KISTERS\" 3D viewer",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "BLÚ LT Modular Control System",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13N2NLMUJrS2dNbTJ1LWdhXzJsTGI2TE5hUzJMMzhzN1NkVnJGRFNvSXFtRnBoVXN4b3M4R1YzNk5GNVZoR0QtcGZRTXdQN3ByZXlmMmRnSUR4d09mZDdBaVhuMGVBN3k1TWc?oc=5",
+   "quelle": "Cutting Tool Engineering",
+   "datum": "2026-01-20",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-11-23"
   },
   {
    "region": "USA",
@@ -120,13 +153,24 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Kisters’ 3DViewStation accelerating CAD quality assurance",
+   "link": "https://www.design-engineering.com/products/kisters-3dviewstation-accelerating-cad-quality-assurance/",
+   "quelle": "design-engineering.com",
+   "datum": "2025-07-29",
+   "auszug": "Kisters new 3DViewStation delivers a durable, high-speed 3D CAD visualization and analysis platform that streamlines quality ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "3DViewStation Sets New Standard for High-Performance 3D CAD Visualization and Analysis",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSks5Mm93ZUlBSllDeHQ3QnVfZ0hNcWQzaVNUYmVfUlAxeF9VeGZxVlg3Yi1udTZxWUhVZWxBLW5oWWpvMkFxWmRvVXp2STlqUi1BZm1xR3BBVDBiUkhNUkZLa2puQnNNMjI0YmhtSTlyZEx1cEtIS1ZqV1h1RVBUZnExQ19XN3BEOGs0UXM5ZndRZmZpVTNPbnNyVC1wTDZCT3F5TWh6MEtBTUs5SUE4?oc=5",
-   "quelle": "Metrology and Quality News",
-   "datum": "2025-06-13",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
+   "link": "https://metrology.news/3dviewstation-sets-new-standard-for-high-performance-3d-cad-visualization-and-analysis/",
+   "quelle": "metrology",
+   "datum": "2025-06-12",
+   "auszug": "Companies around the world are facing the challenge of using ever larger and more complex 3D CAD data efficiently – whether in ...",
+   "region": "EU",
+   "herkunft": "Bing News",
    "suche": "\"3DViewStation\"",
    "erstmals": "2026-11-04"
   },
@@ -140,6 +184,17 @@
    "herkunft": "Google News",
    "suche": "\"3DViewStation\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "KISTERS 3DViewStation: verbesserte Effizienz durch optimierte Bedienoberfläche",
+   "link": "https://www.pressebox.de/pressemitteilung/kisters-ag/KISTERS-3DViewStation-verbesserte-Effizienz-durch-optimierte-Bedienoberflche/boxid/1239339",
+   "quelle": "PresseBox",
+   "datum": "2025-03-05",
+   "auszug": "Beim neuen Release 3DViewStation v2025.0 hat KISTERS den Fokus auf die Optimierung der Office-ähnlichen Bedienoberfläche gelegt.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-11-23"
   },
   {
    "region": "USA",

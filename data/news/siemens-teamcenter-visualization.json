@@ -1,6 +1,6 @@
 {
  "firma": "Siemens Teamcenter Visualization",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "HPC-Simulationen mit Siemens Teamcenter und AWS ParallelCluster schneller ausführen",
@@ -59,12 +59,12 @@
   },
   {
    "titel": "Siemens unveils new 3D electrical systems design workflow for electromechanical innovation",
-   "link": "https://www.design-reuse.com/news/202530607-siemens-unveils-new-3d-electrical-systems-design-workflow-for-electromechanical-innovation/",
-   "quelle": "Design-Reuse",
-   "datum": "2026-06-03",
-   "auszug": "Best-in-class Capital software develops and validates electrical systems in a shared 3D environment that connects wiring and physical design to reduce risk and rework Cross-domain teams can accelerate ...",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bVN5S2o3Qkx0SFdFUnVldkY5cWFXYTZJNjNWRXhXWTBMSXlsMkpkby1qOVFNSFZaZ05hOU8zcFozWlhPTlZFekoxMmx3YnV3UTIyTV9yOU02aTlaUmtOaWVtYm41Y3EyaFN0TUFxQU1JU1JpaDdV?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-06-02",
+   "auszug": "",
    "region": "USA",
-   "herkunft": "Bing News",
+   "herkunft": "Google News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-04"
   },
@@ -132,6 +132,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Siemens Launches Teamcenter Digital Reality Viewer and Digital Twin Composer in India",
+   "link": "https://www.arcweb.com/blog/siemens-launches-teamcenter-digital-reality-viewer-digital-twin-composer-india",
+   "quelle": "arcweb",
+   "datum": "2026-03-26",
+   "auszug": "Siemens has launched Teamcenter Digital Reality Viewer and the Digital Twin Composer as key building blocks of its Industrial AI Operating System. The solutions, showcased at Transform – Innovation ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Teamcenter\" visualization",
+   "erstmals": "2026-11-23"
+  },
+  {
    "region": "USA",
    "titel": "Digital Reality Viewer & Digital Twin Composer - India - Siemens Newsroom",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HZXlBYWRpc2VQQm90Rk9jN2g5M18tdGNrX1pzZU5iUFI0bnpvZ3pwOXNSQ1RybmNIRDNxbEFwY0gyM2JnLXlSclpBSVBMSjBLQUNOeVh6QVh0YUxDdTdFZWFUNE02U2U4djRyemtwTkRqSDRySk4w?oc=5",
@@ -160,6 +171,17 @@
    "herkunft": "Google News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Fallstudien aus NX für das verarbeitende Gewerbe",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUzFaQmJOcjRibFY5VW1zT0xlLVNxbmhEUV83RGNMUEFjbU0xWkgwRHNraWpxMXJzTGd0SGkyZmR4UVAtYzUwMWNfbzFNck4tbHVvTmk4Qm5XRzZ5eWV2eUVMaEZwNFN5bjlfV29ZQ2N2RUxkdkxqSUFjczRXWklyamtLak0?oc=5",
+   "quelle": "Siemens",
+   "datum": "2026-02-13",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Siemens adds Simcenter X Advanced to cloud simulation platform",
@@ -196,7 +218,7 @@
   },
   {
    "titel": "Siemens' NX X delivers cloud-based 3D CAD & engineering",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SVV9QZnBpa1o2ZENqcmE1UWVJQzRqOEVfY0tLSWpyNUxqNFFHcEwydm10dmc1TFhlYU5tQVZlNV85UUxoRHVQdktlRzVHLV9nNGl5LTJSQjYtb2tTeEE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RMkFyTllieVoyU2tNOERoaGRyNVROZDFETzVvSGtfSzgwZjVXTWNRaTFzOU8ydDJHUjluNmZGQ2xhU0tXYjUtcUdTUlBRbWo4NFRjVHBuVWFXNnNGYlE?oc=5",
    "quelle": "Siemens Newsroom",
    "datum": "2025-08-26",
    "auszug": "",
@@ -250,6 +272,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "A demonstration of a lightweight PLM (Product Lifecycle Management) system inspired by Teamcenter, showcasing part lifecycle management and 3D model visualization capabilities.",
+   "link": "https://github.com/TLodosDurak/teamcenter-plm-demo",
+   "quelle": "GitHub",
+   "datum": "2025-04-18",
+   "auszug": "This project demonstrates a simplified version of enterprise PLM functionality, specifically focusing on part lifecycle ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Teamcenter\" visualization",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Bombardier will den Entwicklungsprozess von Flugzeugen mit Siemens Xcelerator digitalisieren – vom Konzept bis zur Produktion",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMk5zTFhSYjVqeFJRLVdqcVRGQ29ja256RnJuNHlfVjNzVm9rQ1VJOXYtd2RCUUx4b1E1V3RBU1k0OWdLbzFQYy1fVkxPM0lmUHM3OG9ZWXZuVnpiWFZveHhPaHFvQmMtMjd3OC13?oc=5",
    "quelle": "Siemens Newsroom",
@@ -259,6 +292,17 @@
    "herkunft": "Google News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Teamcenter-Visualization-Mockup-Manual-pdf-download-gratuit-qttih.md",
+   "link": "https://github.com/rifertifiso/nob9d/blob/main/Teamcenter-Visualization-Mockup-Manual-pdf-download-gratuit-qttih.md",
+   "quelle": "GitHub",
+   "datum": "2025-02-08",
+   "auszug": "Controllo magistrale questa guida svela i segreti del tuo nuovo Teamcenter Visualization Mockup Manual e ti consente di ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Teamcenter\" visualization",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Teamcenter Digital Reality Viewer adds photorealistic viz with Nvidia Omniverse",

@@ -1,16 +1,66 @@
 {
  "firma": "Tech Soft 3D",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
   {
    "titel": "3 Wege, wie Ihre CAD-Daten wertvoller sind, als Sie dachten",
    "link": "https://www.techsoft3d.com/de/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
    "quelle": "eigene Website",
-   "datum": "2026-11-11",
+   "datum": "2026-11-18",
    "auszug": "Engineering-Daten werden immer wertvoller. Basierend auf einem Webinar mit VNTANA sind hier 3 Wege, wie die Engineering-Daten, die Sie bereits haben, mehr wert sein können, als Sie erwarten.",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "3 Ways Your CAD Data Is More Valuable Than You Thought",
+   "link": "https://www.techsoft3d.com/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-18",
+   "auszug": "Engineering data is only getting more valuable. Based on a webinar with VNTANA, here are 3 ways the engineering data you already have may be worth more than you expect.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-16"
+  },
+  {
+   "titel": "Unlocking the Power of CAD Data in AI",
+   "link": "https://www.techsoft3d.com/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-18",
+   "auszug": "Why is CAD data so hard to use in AI? Learn the challenges of training machine learning models on CAD, and how HOOPS AI helps developers close the gap.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "5 Myths of CAD Data Translation",
+   "link": "https://www.techsoft3d.com/resources/blog/5-myths-of-cad-data-translation/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-18",
+   "auszug": "Misconceptions about testing, STEP files, healing, and built-in CAD: We explain five CAD data translation myths and better approaches.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "HOOPS Exchange vs. 3D InterOp by Spatial",
+   "link": "https://www.techsoft3d.com/resources/blog/hoops-exchange-vs-3d-interop-by-spatial/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-18",
+   "auszug": "HOOPS Exchange and 3D InterOp by Spatial serve as the premium-tier offerings for CAD data translation toolkits. Learn about how they stack up to each other here. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Switching To Hoops Exchange When To Do It How To Do It And What To Expect for Resources | Tech Soft 3D",
+   "link": "https://www.techsoft3d.com/resources/blog/switching-to-hoops-exchange-when-to-do-it-how-to-do-it-and-what-to-expect/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-18",
+   "auszug": "",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "HOOPS Envision Ajoute une Visualisation des Particules",
@@ -38,26 +88,6 @@
    "quelle": "eigene Website",
    "datum": "2026-11-11",
    "auszug": "HOOPS Envisionの新しい粒子可視化は、デスクトップ、ウェブ、およびPython全体でDEM、SPH、およびその他の個別粒子シミュレーションデータを読み取り、レンダリングします。",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "3 Ways Your CAD Data Is More Valuable Than You Thought",
-   "link": "https://www.techsoft3d.com/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-11",
-   "auszug": "Engineering data is only getting more valuable. Based on a webinar with VNTANA, here are 3 ways the engineering data you already have may be worth more than you expect.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "Unlocking the Power of CAD Data in AI",
-   "link": "https://www.techsoft3d.com/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-09",
-   "auszug": "Why is CAD data so hard to use in AI? Learn the challenges of training machine learning models on CAD, and how HOOPS AI helps developers close the gap.",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-09"
@@ -142,10 +172,43 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Tech Soft 3D Leitfaden zum Teilen von CAD-Modellen mit sicherem 3D-PDF",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRmxmVl8zWUV6QkhWZFpIc2tvUEpXODdZdXVBcXltaUdTYnAxcFN0ZDVRWkk4U0F6SEVDNWVmZW5rNGNiNmVRR3U0VTZXaUprWVZtV191dDBjUGloUzFLWHlrN2JZN3RWMHFtRFl0Y0pmZzlGWlJHZnEyY0JON085WWhEM1JfUmxiN0M4TzgzQUdyaUpFa0w0YTMtRmh3RHRsdkE3T3lFNnI?oc=5",
+   "quelle": "Foro3D",
+   "datum": "2026-10-31",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Tech Soft 3D hebt Zusammenarbeit mit US Farathane hervor: Vereinfachter CAD-Zugriff für die Konstruktion und Fertigung von Kunststoffteilen",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWmhtbG1CU0VYZEppVy1ndTBFWmV2ZXpmRWJBanZVOS14WE1wcTMwN3FJUVFEVkI4clA5ODdYN0pEQ0FMM0dPLTlzX1BUM0dmSHRiazBZb0h6X2VtcGdLWHZ1NXVPYWpCQ1ItN2RHX2c5MUx0Y0F2UW55U1VkbmF1ZWlTZTdYZGdJTG16X0tNdzY5Skp2cnRPNERzVE83OEYyRFF5WEVHOUNDZWtCVVV3bFdkYk5uZkk4eWVuUFNOZ3ZETm1kX1hLNzk3RERaYmEwVkxwdWR2TWtQZEVnZmdHTVlicFhyRUsxQ05rajFfSzA5M3c1MFdjSm5SLVd2Ums3VkhNb1RleDRaR3RMZ2I2WUFnM2k3ME54NGZzY2llcVpiaVNTN0ZMeHJNakxSQVlURlY4c3pn?oc=5",
+   "link": "https://www.pressebox.de/pressemitteilung/tech-soft-3d-gmbh/tech-soft-3d-hebt-zusammenarbeit-mit-us-farathane-hervor-vereinfachter-cad-zugriff-fr-die-konstruktion-und-fertigung-von-kunststoffteilen/boxid/1318484",
    "quelle": "PresseBox",
    "datum": "2026-10-29",
+   "auszug": "Tech Soft 3D, Entwickler der SpinFire-Produktfamilie für CAD-Visualisierung, -Konvertierung und -Kollaboration, hat heute seine ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Tech Soft 3D veröffentlicht Originalstudie zu Lösungen für 3D-Daten: Selbst entwickeln oder zukaufen?",
+   "link": "https://www.pressebox.de/pressemitteilung/tech-soft-3d-gmbh/tech-soft-3d-verffentlicht-originalstudie-zu-lsungen-fr-3d-daten-selbst-entwickeln-oder-zukaufen/boxid/1318469",
+   "quelle": "PresseBox",
+   "datum": "2026-10-29",
+   "auszug": "Tech Soft 3D, ein führender Anbieter von Software-Entwicklungstoolkits für das Engineering und von Industrieanwendungen, hat ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Marktgröße für 3D-Rendering- und Visualisierungssoftware [2034]",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmxfMzhWdGozc0ctSGpwQ2wzNW1kUnBHWjNZa2hWelNKSWtLbDkxVVN2U3JhWEN1clRYWm0yNnUyWUlsS0FwOVBOcXU5S0Q0QUlSZzJfZ29GLVRoNm1BYTkweVA0TXhVUlN1T3J4S2JJNkFHU25OM01UVDl2OFNZOGxwQklnYWt0?oc=5",
+   "quelle": "Fortune Business Insights",
+   "datum": "2026-10-26",
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
@@ -158,17 +221,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmxfMzhWdGozc0ctSGpwQ2wzNW1kUnBHWjNZa2hWelNKSWtLbDkxVVN2U3JhWEN1clRYWm0yNnUyWUlsS0FwOVBOcXU5S0Q0QUlSZzJfZ29GLVRoNm1BYTkweVA0TXhVUlN1T3J4S2JJNkFHU25OM01UVDl2OFNZOGxwQklnYWt0?oc=5",
    "quelle": "Fortune Business Insights",
    "datum": "2026-10-05",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Marktgröße für 3D-Rendering- und Visualisierungssoftware [2034]",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmxfMzhWdGozc0ctSGpwQ2wzNW1kUnBHWjNZa2hWelNKSWtLbDkxVVN2U3JhWEN1clRYWm0yNnUyWUlsS0FwOVBOcXU5S0Q0QUlSZzJfZ29GLVRoNm1BYTkweVA0TXhVUlN1T3J4S2JJNkFHU25OM01UVDl2OFNZOGxwQklnYWt0?oc=5",
-   "quelle": "Fortune Business Insights",
-   "datum": "2026-10-05",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },
   {
@@ -198,8 +250,8 @@
    "link": "https://finance.yahoo.com/technology/articles/tech-soft-3d-unveils-independent-130000117.html",
    "quelle": "Yahoo Finance",
    "datum": "2026-09-15",
-   "auszug": "New qualitative research from Tech-Clarity explores how manufacturing leaders are expanding access to engineering data, balancing ...",
-   "region": "EU",
+   "auszug": "New qualitative research from Tech-Clarity explores how manufacturing leaders are expanding access to engineering data, balancing custom development with commercial solutions, and preparing for ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
@@ -225,12 +277,12 @@
   },
   {
    "titel": "Oasys LS-DYNA Environment Uses Tech Soft 3D's HOOPS Exchange to Expand CAD Import Support in Oasys PRIMER 23",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnhlbHFkYWZQWmhyUXFPTVZNTVBaeU1wU0NMeV9qVFh6MmVNNkMzNmExcWVTanpMOXBGS0kwNGIyTWQxQ0Y5OElETGFadXV5aHE0NmZtR2xzejlnZm5iNHU4M2Z1UUNTWHpHOWFVT2xUZFZIMS0ta1VDRzZZeVVtVFU1MzZ5M2pIQjh2dnBqVzJIQWVBeTVEX1VFaVpOb1VhblZ0Z0xFNlpnajVRRTdDMms1ak5SWk01bmtlR0Rab09pNjg4T0g3aFBhNTYyblIzLU1DaGVYSEMyaGdtUXhPaThHLTlUSEhlcDNLUFNGVXZEcG5JalVV?oc=5",
+   "link": "https://www.businesswire.com/news/home/20260701764524/en/Oasys-LS-DYNA-Environment-Uses-Tech-Soft-3Ds-HOOPS-Exchange-to-Expand-CAD-Import-Support-in-Oasys-PRIMER-23/",
    "quelle": "Business Wire",
-   "datum": "2026-07-01",
-   "auszug": "",
+   "datum": "2026-06-30",
+   "auszug": "BEND, Ore. & LONDON--(BUSINESS WIRE)--Tech Soft 3D, the leading provider of engineering software development toolkits and industrial applications for CAD and CAE data conversion, visualization, and ...",
    "region": "USA",
-   "herkunft": "Google News",
+   "herkunft": "Bing News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },
@@ -263,12 +315,12 @@
   },
   {
    "titel": "Tech Soft 3D Announces Full Launch of HOOPS AI, Adding Embeddings & Linux Support",
-   "link": "https://finance.yahoo.com/sectors/technology/articles/tech-soft-3d-announces-full-120000691.html",
-   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0I0ci1lMkhXWmhoM01kOHJEVjdIX0l4b2dSdjByWW9MYzV3OWp6eUxpYTU1T3dJZDJ4eFdhM0VPUEo0cHVER2VrUy0wT1FMVWhkakx5Q3hsNzJBcncyc095LWI0eEEzb2VjdzV5YUVYOUN2ZDNNQjRmUUQ2S2N5b3pJVXZEdVpjYVVhcFRJZ3FXdTFsUHZGbzBjaklwTDd1RzJHSHlMTlJVTFh5Rk9ZUzdtcHFsWXdUMW92QlNDaGpuT1NBWmdqWFlXb2xiRGRP?oc=5",
+   "quelle": "Business Wire",
    "datum": "2026-03-30",
-   "auszug": "BEND, Ore., March 30, 2026--(BUSINESS WIRE)--Tech Soft 3D, the world leader in providing engineering software development ...",
-   "region": "EU",
-   "herkunft": "Bing News",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },
@@ -326,12 +378,12 @@
   },
   {
    "titel": "Tech Soft 3D Names Robbie Payne Chief Executive Officer to Drive Next Phase of Growth",
-   "link": "https://finance.yahoo.com/news/tech-soft-3d-names-robbie-150000564.html",
-   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRTUzWWs1Sk1JZHlRLTVtQlIyZXlMZlNicFNQbUZRaFNwcjhPTkdraHZCaF9iSGhtbGY2YXRiT1I3UFY2RTFKMXl2a0JWN1cxN0YtcWVINFlVdVpwTzdKQ3c3SjJKSnZIUndXaGRoQ0JjSms4dVhrQUdoOUdQR2JLNzdId0Z3RjV0LVZiN1E0SzBWb08wZDV4OEdzMHRvOU1BM1BQOW9SMUlXQUJMd09TMlBkS0NzLXdHcVJtUEItYVNWY1pRSTBaRVc4U2FnUGFjNjU4X0paelRVQQ?oc=5",
+   "quelle": "Business Wire",
    "datum": "2025-11-03",
-   "auszug": "BEND, Ore., November 03, 2025--(BUSINESS WIRE)--Tech Soft 3D, a global leader in engineering software toolkits and 3D data ...",
-   "region": "EU",
-   "herkunft": "Bing News",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },

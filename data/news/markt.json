@@ -1,14 +1,124 @@
 {
  "firma": "_markt",
- "abgerufen": "2026-11-16",
+ "abgerufen": "2026-11-23",
  "artikel": [
+  {
+   "titel": "Siemens uses Agentic AI to automate additive manufacturing workflows",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qa242SDRoRUt2WFVSVFZKSFBEWGFTQXlPMkQ3cXJ4VkxoX3RKYktmVG5oaDJULW12WkM3Z3R0cDM1TEozeEsyZW5lcEhiTEpNNFM2U0xMNGZkSUhGVk9xYnlBUmpRa250dGo5Q2VoNmhJdFk?oc=5",
+   "quelle": "3d adept",
+   "datum": "2026-11-19",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens & AGIBOT: Agentic AI for Additive Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaTUtSTZZT0RkTEVQdzZsRDhEWUJzUklSVXQ3RDdmcThxSHp4MWVCYWllWGdRT1VaeEJ4Z1Y4Mklpa2Y3VU9jVDd6UFlkcXh0cVYzSjlrQkRwWHpqOHpnQ2F2N1lSN0xhdEwzZ09Sc1dnM2JXMXFXbDVWdlk5S2J4SVd2TVFJVWRlcFdVX01xcEtMemha?oc=5",
+   "quelle": "Manufacturing Digital",
+   "datum": "2026-11-18",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens Integrates Agentic AI Into Additive Manufacturing To Enable Adaptive Production",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxObF9xb1pYajhBM3U3QnQtSEZYa2thOXB0Y2dTYjNwZlR6WGcxTkJZVkJ0SkZ1MzBMUUNoWF94NWgyWlpGSzVpVHljdDNWN19nX1hjaU5uVlo5c1AzQjJoRW5kTVI3VlA3aEVhYzItMEJDTExDWjJ5S1NNcFpqNkZTczV5ZVdWTXVVUjViQ2hYQ3ljblJ0TTBaYzdSNnBtT0RxZmlacmFybk9wNG12YnppZEhFcllIMTV5Z0pDUUpiM3o1QXJDYjFlN2JDcTRGY2RvUjZfS2FOSnc3ckxHZGNMWC1rTl9HQ0M0V0ROZ3J6UUI2NnItT3pzdGtJR1pVV2NyMGViMjluMXpxZFNsaVNWUWJnZzlyME8tOEUxdlFR?oc=5",
+   "quelle": "Automation World",
+   "datum": "2026-11-18",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "„Mit Agentic AI folgt der nächste große Entwicklungssprung“",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDZ3bUpkOWE4ZUYxVVNkT043TTBydEVUU1RIXzNYZW0yY1JpdDNFMEh2SGF4Z1VaemRDZVhUZy16Y1psRXY0R0hJdFJEYXRxLV9CWWlZUVVIY0NEMGxqczN4TUNmTmxvdHFFX2ZjaEt3Ulp3bzN4b1FONjZfM0R3X1RnQXZneU9SYXc0c0QyVmZOOFN0YmducEhsampGOERkbDBvWjFYMTBNTDE2clBUMUZRRkY2ZmktazNkWGxtSFJGWjlWdmlqM2Fxaw?oc=5",
+   "quelle": "Vogel Communications Group",
+   "datum": "2026-11-17",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Samsara Brings Agentic AI to European Operations",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3MtZGJOLTdEN1NRSUdGTnVpWlUxWnpraWhTVUpjQ3NkR2p5NjFBa2NIWTRFc2FiWU1IR3pHSHRjV3poaHktOGpTdzZSdTFfdHVEcnRKTC0wb09FbURVc1A1SWlMWVpmbm1rUHkzcE5Obnd2alB1Q3IwcnZzSHdnWGhKVFhQNXhlUXJqOENxRENNUFQwRWJCWU1Nb19vTzhrdFM0eFhKSWd3aVp5cko4cEh5QnN2ODZFNUE?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "datum": "2026-11-17",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "2027 Manufacturing Industry Outlook",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaExYSjNBLW1OTXdrTXBMazNIdEp6LVFYSUl0aWt4cUY1dEIxVFN6Q1plNm5KWUd5eDJHbk9BSVpLX01FdktXMl9JOG4tVnVpU2dhX0ZxckVOOVdQejZXWk1FTXdvMko0cmJCTld4QmNHWDNyVjBqSU1vMkp0RFNIb05oWmVMTVNSRk1ra3F0bmc4TmtwcFoyUnl0X3lfTk9WbEdGU3BKRmxRSmlwaTJqRzRoZGozVmlZMnc?oc=5",
+   "quelle": "Deloitte",
+   "datum": "2026-11-17",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens verbindet Agentic AI mit additiver Fertigung: Greifer per Prompt, Produktionszelle in Erlangen geplant",
+   "link": "https://3druck.com/industrie/siemens-verbindet-agentic-ai-mit-additiver-fertigung-greifer-per-prompt-produktionszelle-in-erlangen-geplant-16165759/",
+   "quelle": "3Druck.com",
+   "datum": "2026-11-16",
+   "auszug": "Siemens will Engineering und Produktion in der additiven Fertigung über Industrial AI zu einem durchgängigen Digital Thread verknüpfen. Erstmals ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens Demonstrates Agentic AI Workflow for Prompt-Based Engineering of 3D Printed Robotic Grippers",
+   "link": "https://3dprinting.com/news/siemens-demonstrates-agentic-ai-workflow-for-prompt-based-engineering-of-3d-printed-robotic-grippers/",
+   "quelle": "3dprinting.com",
+   "datum": "2026-11-16",
+   "auszug": "Siemens shows an agentic AI workflow turning a prompt into a robot gripper design ready for 3D printing and plans a production cell with EOS in Erlangen.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens Connects Agentic AI with Additive Manufacturing: Gripper by Prompt, Production Cell Planned in Erlangen",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRmV5cHVUTkdjVFlYRnphcUFuN1pEQVBpSzVTZkNmd013d1N0dHQ2b0Q0UmJXTWdheXhQZTBTMkJLVmRfM2NVcnFwdGFVaGt1YUw5ZDZSQ29OSlhRVzVkd0N1aTkyNjRHWGtpczYwWHIyWnFYRHpBS0I2S0d2Zlk4cVpfNm1DWWhOUXZLUFhaNk45b2hOa1hrWDVwUUJPSUpxclkxQ3BEWnhIWFVmdklFZV9JbFNtUGN2RzFOaTBsRnk2V25XTjhkU0syWklCQUZ1d1I5cXJ3SVpNbGUxTTBDQXRIUnhRUQ?oc=5",
+   "quelle": "3Druck.com",
+   "datum": "2026-11-16",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Siemens verbindet Industrial AI und additive Fertigung für adapti ...",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQXcwek9MbG1VVGdEYTJUOWpPQjluRUNXbHVsTVZDRC0wZ2tZY3N5Z1huOTZLLVdXM3UzaU1CaUlpS1JmZ2t2ZWhVS3BxNFdjOV9pOHA1R2NJbXZpOU1KZGdBd3c5bnEzc0FjQzJfUjMtbEZmLWI4ak56eXppVjlDZm0yc3lvQnlyRHc0bENOOWxLR2lQOHRJQ2xtR292MlhfeFVtZnR4UThxMHg2QTV1SnhXeUtEUUtONjR5RFZ3?oc=5",
+   "quelle": "Siemens Press",
+   "datum": "2026-11-16",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
   {
    "titel": "Agentic AI is forcing a rethink of network architecture and security: Brink Sanders",
    "link": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/agentic-ai-is-forcing-a-rethink-of-network-architecture-and-security-brink-sanders/135869774",
    "quelle": "ETCISO",
    "datum": "2026-11-15",
    "auszug": "Discover how Agentic AI is reshaping enterprise networking and security, pushing organizations toward modernization, and what it means for the future of technology.",
-   "region": "EU",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-16"
@@ -146,6 +256,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Siemens spart 20 Prozent Fertigungskosten mit KI von Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTJxY2Z4b0FVN1FLWlBxTHllNTFsRUJZb00ySHFyT0pNUlF6MWpRZkkyclRtOWwtMXBia1Q0N0FxQkJNQzlOdGhUN19JT05fcVhqTE9jWUwxajN3bV9JX2lHSEFucUtrOFpqQmFwdVVDX1lxRmliSjhDNjB0Q1dYSjlxeHA0SFVYSnhCcWdLdzJWVWZTeFhVUDByUmRZWUdS?oc=5",
+   "quelle": "CIO DE",
+   "datum": "2026-11-06",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"digitaler Zwilling\" Fertigung",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "3D-Scan und Digital Twin: BeeWaTec digitalisiert Fabriken für eine präzisere Layoutplanung und optimierte Materialflüsse",
    "link": "https://www.pressebox.de/pressemitteilung/beewatec-gmbh/3d-scan-und-digital-twin-beewatec-digitalisiert-fabriken-fr-eine-przisere-layoutplanung-und-optimierte-materialflsse/boxid/1318243",
    "quelle": "PresseBox",
@@ -223,6 +344,28 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Siemens-Aktie: KI-Partnerschaft mit NVIDIA wird industriell konkret",
+   "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/siemens-aktie-ki-partnerschaft-mit-nvidia-wird-industriell-konkret/70450096",
+   "quelle": "AD HOC NEWS",
+   "datum": "2026-11-03",
+   "auszug": "Nach Angaben von Siemens dient das Werk als Labor für industrielle KI und als Blaupause für die spätere Skalierung. Die seit Januar 2026 ausgebaute Zusammenarbeit mit NVIDIA soll künstliche ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"digitaler Zwilling\" Fertigung",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Bosch Rexroth zeigt Agentic AI und mobile humanoide Robotik auf der SPS 2026",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMkJXWTZFb1N6eEpISG0xZzdnanJiMHQ2SGlwd2Y5UDlpc2lhZTRQOXEzR3BrcWVmLVJPc0pkemI0TG1BQS0zVC1xZnVfMEVLd0RYSE40T0prTHVwbnBvSkNRaGRaRU55X3pXOVo4dWEyWjVfSTBBaTlxQVphV3F5WjViOWxCcGNCeXJkSlVwdWI2b3NKS0ItVm12dzJmVU9qRjhiSVlidTl0WjNoLVdCLXpwU0x3VUZGNmlCU3BJbVYtQ3M1MXV3LURfcFFkZGE3bGxZQ01NSkJfeVlnQjdscTNXOA?oc=5",
+   "quelle": "PresseBox",
+   "datum": "2026-11-03",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "RELEX Advances Agentic AI Platform to Orchestrate the Value Chain",
    "link": "https://www.prnewswire.com/news-releases/relex-advances-agentic-ai-platform-to-orchestrate-the-value-chain-302926381.html",
    "quelle": "PR Newswire",
@@ -243,6 +386,28 @@
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Diskussionsrunde ´Agentic AI for Machine Vision´",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUtscVVycjA1M1ZKc2pkUU96TFBFNU5lMzBRN2c4RGloT0JsSHZwLXBZa1NBMk9uS3NvOHZtT3lmYVBLZmxUWnMxcEUyMEFyeFl0WWJfWTdsZ1pBUTg1QWN6YnZNaXpveUNnV1NwTUw1U0I4UlJPSm9EN09OLWx6TlgzUi1obkIxZWlWb1B5QkN3Tk0?oc=5",
+   "quelle": "inVISION | Bildverarbeitung",
+   "datum": "2026-11-02",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Agentic AI im Kundenservice: Was der Mittelstand braucht",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxYm12b1NyWHpJM1QtdUJSczRseUZua0w1eTU4TkdiQVJfUERrZ1hSQ1JEbUp0YjRzcFpNTjk1b3R1T2N0TEdwMUM4akxXRGZMRVRzLTNxRjRfNWI5aEhveTdldzY2ZjJMTmFiUHpxLWY?oc=5",
+   "quelle": "Salesforce",
+   "datum": "2026-11-02",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "[Field Report] Toyota Industry Festa 2026: The Future of Construction Shown Through VR and the Next-Generation Possibilities Opened by 3D Technology",
@@ -300,6 +465,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "AWS Agentic AI Innovation Forum München mit",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUVfZk1NMGk5RmJ5eGpfSHJldnpTcXNUSG1fNjg0T1VINzlUeVN4NWF6VjdzbGFoVUZ5U0EzZU4yYURGSXZMN19VMi1HbWZDc09DUF9Vek4zQjctUGZRaG9SOGVzYXBWbmZDa0JlZ1NPa192akNNS0RqbTNMMl9NSQ?oc=5",
+   "quelle": "NTT Data",
+   "datum": "2026-10-28",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "[Digital Twin] Digital Models, Digital Shadows, and the Challenge of Digital Twins",
    "link": "https://note.com/pacificspatial/n/n367d310d968c?hl=en",
    "quelle": "note",
@@ -309,6 +485,17 @@
    "herkunft": "Bing News",
    "suche": "\"digital twin\" manufacturing 3D",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Allsides 3D Digital Twin Factory gets underway, in partnership with Nvidia for Physical AI on an industrial scale",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWM5Z1JCM1AyZUVMN1FPdXpvcDdSRHctLVhTRzlnMUZqTUhRWDVsa1U3Sk4ybVFaYmczXzVzTTR5b29HbHJjd2V1YUljUlhqMnNLQmRxeW5uMUoya3NSNFFXNnQ5YXQzN3pRTHlCbTdhc2pCaExITkhuem8tclozTkZydU56bUxqUFZyMy1oUGF6amdyV0hpTTBrc0NZenhaNWo4R29fT3p4ZXZHT192UDVYRkhkZw?oc=5",
+   "quelle": "Il Sole 24 ORE",
+   "datum": "2026-10-24",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"digital twin\" manufacturing 3D",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "From manufacturing challenge to SAP-recognized AI innovation: How Varun Kumar Reddy Gaddam helped shape MyPSAAI",
@@ -342,6 +529,17 @@
    "herkunft": "Bing News",
    "suche": "\"CAD viewer\" browser",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Siemens and NVIDIA advance AI-powered PCB inspection from Digital Twin to factory",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpUDQwOWk3ZEZEckJPVG5DN2lkNV9ZSWlIMlZQOEZpcFoxSEdTeVZJVlVaMC1aMEhIazhfSllPVUdXR0ctSGpRRWFoYkQweFIwQ2RKZ25JdGJsaTRhZVdYSUlIY0ZvODlLLVRENlVSUmxzNDBCRVJRWFN6aHY?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-10-22",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"digital twin\" manufacturing 3D",
+   "erstmals": "2026-11-23"
   },
   {
    "titel": "Why Agentic AI Is The Future Of Continuous Improvement",
@@ -393,7 +591,7 @@
    "quelle": "Harvard Business Review",
    "datum": "2026-10-14",
    "auszug": "The enterprise AI landscape is shifting from generative AI chatbots to agentic AI capabilities that autonomously execute tasks and drive measurable business outcomes. Yet, many organizations struggle ...",
-   "region": "EU",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-16"
@@ -454,6 +652,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Digital Twins in Industrial Manufacturing: Virtualizing Factory Operations for Simulation, Optimization, and Product Development",
+   "link": "https://www.techtimes.com/articles/328266/20260930/digital-twins-industrial-manufacturing-virtualizing-factory-operations-simulation-optimization.htm",
+   "quelle": "techtimes",
+   "datum": "2026-09-29",
+   "auszug": "Industrial manufacturing is undergoing a significant transformation as manufacturers increasingly combine digital engineering ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"digital twin\" manufacturing 3D",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Agentic AI Enters The Physical World",
    "link": "https://www.forbes.com/councils/forbestechcouncil/2026/09/25/agentic-ai-enters-the-physical-world/",
    "quelle": "Forbes",
@@ -469,8 +678,8 @@
    "link": "https://www.industryweek.com/webinars/webinar/55404650/what-manufacturing-leaders-need-to-know-about-scaling-agentic-ai",
    "quelle": "IndustryWeek",
    "datum": "2026-09-13",
-   "auszug": "Already registered? Click here to log in. Manufacturing is further along the AI curve than most industries — but being further ...",
-   "region": "EU",
+   "auszug": "Already registered? Click here to log in. Manufacturing is further along the AI curve than most industries — but being further along doesn't mean being further ahead at scale. IT, OT, and IoT data ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-04"
@@ -502,8 +711,8 @@
    "link": "https://biztechmagazine.com/article/2026/09/how-manufacturers-can-use-agentic-ai-take-production-next-level",
    "quelle": "BizTech",
    "datum": "2026-09-02",
-   "auszug": "Automation has helped manufacturers improve their productivity and efficiency for decades, but the emergence of artificial intelligence has had a massive impact on the industry in recent years. As ...",
-   "region": "USA",
+   "auszug": "Automation has helped manufacturers improve their productivity and efficiency for decades, but the emergence of artificial ...",
+   "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-04"
@@ -619,6 +828,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "QAD | Redzone Brings the Future of Agentic AI in Manufacturing to Hannover Messe 2026",
+   "link": "https://www.morningstar.com/news/business-wire/20260419929663/qad-redzone-brings-the-future-of-agentic-ai-in-manufacturing-to-hannover-messe-2026",
+   "quelle": "Morningstar%2c Inc.",
+   "datum": "2026-04-19",
+   "auszug": "The company will showcase how agentic AI is driving real-time execution so manufacturers can operate faster, adapt continuously and deliver measurable business outcomes. QAD | Redzone, the company ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
+  },
+  {
    "titel": "Digitaler Zwilling: Warum das Backbone jetzt jedes Schiff am Meeresgrund belauscht",
    "link": "https://www.it-daily.net/spezial/digital-twins/digitaler-zwilling-backbone-schiffe",
    "quelle": "it-daily.net",
@@ -630,169 +850,37 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Making Lean, Agile and Digital Twins Work in Custom Jobs",
-   "link": "https://www.industryweek.com/operations/continuous-improvement/article/55361718/making-lean-agile-and-digital-twins-work-in-custom-jobs",
-   "quelle": "IndustryWeek",
-   "datum": "2026-03-03",
-   "auszug": "Adopting agile scrum methodology allows for iterative development, early client feedback, and faster approvals, reducing rework in custom signage projects. Digital twin technology provides virtual ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "4dviz Launches High-Precision 3D Rendering and Architectural Visualization Services for Industrial and Commercial Brands",
-   "link": "https://www.app.com/press-release/story/35036/4dviz-launches-high-precision-3d-rendering-and-architectural-visualization-services-for-industrial-and-commercial-brands/",
-   "quelle": "app.com",
-   "datum": "2026-02-20",
-   "auszug": "Supports manufacturers, developers, and infrastructure projects with technically accurate, true-to-scale 3D visualization solutions. DHAKA, DHAKA DIVISION, BANGLADESH ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"industrial 3D visualization\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "3D Visualization Option - 3D Digital Design BFA",
-   "link": "https://www.rit.edu/study/3d-digital-design-bfa-3d-visualization-option",
-   "quelle": "Rochester Institute of Technology",
-   "datum": "2026-02-18",
-   "auszug": "3D Visualization Lecturers: 3D Visualization professionals are invited to RIT to lead lectures, discussions, and demos that give you an informed industry perspective. Industry Networking: Take part in ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"industrial 3D visualization\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "SLICED: Latest news from the 3D Printing Industry",
-   "link": "https://3dprintingindustry.com/news/sliced-latest-news-from-the-3d-printing-industry-18-248858/",
-   "quelle": "3DPrintingIndustry",
-   "datum": "2026-02-12",
-   "auszug": "In this edition of SLICED, the 3D Printing Industry news digest, we compile the latest developments across the additive ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"industrial 3D visualization\"",
-   "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "Maxon Introduces Digital Twin for Streamlined Product Marketing",
-   "link": "https://www.3dprintingindustry.com/news/maxon-introduces-digital-twin-for-streamlined-product-marketing-248166/",
-   "quelle": "3DPrintingIndustry",
-   "datum": "2026-01-15",
-   "auszug": "Maxon, a software company specializing in professional 3D graphics, modeling, and rendering tools, has unveiled Digital Twin, a ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Maxon Pairs Its 3D Graphics With New Digital Twin App",
-   "link": "https://www.forbes.com/sites/dbloom/2026/01/09/maxon-pairs-its-3d-graphics-with-new-digital-twin-app/",
-   "quelle": "Forbes",
-   "datum": "2026-01-09",
-   "auszug": "Maxon Computer, the German-based company whose motion-graphics and other 3D software is used across Hollywood, has announced ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "PepsiCo Deploys AI-Powered Digital Twins of Manufacturing Facilities to Test Expansion Plans",
-   "link": "https://www.retailtouchpoints.com/news/pepsico-deploys-ai-powered-digital-twins-of-manufacturing-facilities-to-test-expansion-plans/156301/",
-   "quelle": "Retail TouchPoints",
-   "datum": "2026-01-07",
-   "auszug": "PepsiCo is using AI agents and physics-based digital twins as “co-designers” to simulate, validate and optimize manufacturing ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Polygnomes bringt Game-Development-Expertise in die 3D-Visualisierung für E-Commerce und Fertigung",
-   "link": "https://www.openpr.de/news/1298294/Polygnomes-bringt-Game-Development-Expertise-in-die-3D-Visualisierung-fuer-E-Commerce-und-Fertigung.html",
-   "quelle": "Pressemitteilungen",
-   "datum": "2025-12-08",
-   "auszug": "(openPR) Polygnomes kombiniert Game-Development-Erfahrung mit präziser 3D-Visualisierung, um fotorealistische Produktbilder, 360-Grad-Ansichten und effiziente Marketinglösungen für diverse Branchen zu ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Digitaler Zwilling und Materialfluss in der Intralogistik",
-   "link": "https://www.pressebox.de/pressemitteilung/cosys-ident-gmbh/digitaler-zwilling-und-materialfluss-in-der-intralogistik/boxid/1274286",
-   "quelle": "PresseBox",
-   "datum": "2025-12-01",
-   "auszug": "Der Materialfluss ist das Herzstück moderner Intralogistik. Nur wenn Materialien, Komponenten und Waren im richtigen Moment am ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digitaler Zwilling\" Fertigung",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "SymphonyAI’s IRIS Foundry on Microsoft Azure Integrates with NVIDIA Omniverse Libraries to Enable Real-Time 3D Simulation and Visualization for Industrial Operations",
-   "link": "https://uk.finance.yahoo.com/news/symphonyai-iris-foundry-microsoft-azure-163000555.html",
+   "titel": "Athena Launches FabOrchestrator™ -- Agentic AI for Manufacturing",
+   "link": "https://finance.yahoo.com/sectors/technology/articles/athena-launches-faborchestrator-agentic-ai-170300322.html",
    "quelle": "Yahoo Finance",
-   "datum": "2025-11-18",
-   "auszug": "With Microsoft Azure and NVIDIA Omniverse libraries, IRIS Foundry connects operational data, AI, and simulation to drive next ...",
+   "datum": "2026-04-15",
+   "auszug": "FREMONT, Calif., April 15, 2026 /PRNewswire/ -- Athena Technology Solutions, a premier provider of advanced MES solutions, today ...",
    "region": "EU",
    "herkunft": "Bing News",
-   "suche": "\"industrial 3D visualization\"",
-   "erstmals": "2026-11-09"
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
   },
   {
-   "titel": "SymphonyAI Iris Foundry auf Microsoft Azure integriert Nvidia Omniverse-Bibliotheken für Echtzeit-3D-Simulation und Visualisierung in der Industrie",
-   "link": "https://de.marketscreener.com/boerse-nachrichten/symphonyai-iris-foundry-auf-microsoft-azure-integriert-nvidia-omniverse-bibliotheken-fuer-echtzeit-3d-ce7d5ed8d08bf020",
-   "quelle": "de.marketscreener",
-   "datum": "2025-11-18",
-   "auszug": "SymphonyAI hat eine bedeutende Integration der NVIDIA Omniverse®-Bibliotheken in seine IRIS Foundry DataOps-Plattform und den ...",
+   "titel": "Agentic AI Transforms Manufacturing by Collapsing Silos & Optimizing Supply Chains",
+   "link": "https://www.designnews.com/automation/agentic-ai-transforms-manufacturing-by-collapsing-silos-optimizing-supply-chains",
+   "quelle": "Design News",
+   "datum": "2026-04-10",
+   "auszug": "Global supply chains are becoming increasingly complex. To cope with this, Agentic AI is creating pathways for manufacturers to ...",
    "region": "EU",
    "herkunft": "Bing News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-16"
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
   },
   {
-   "titel": "Digital Twins Replace Metaverse Dreams in Manufacturing",
-   "link": "https://www.pymnts.com/big-tech/2025/amazon-nvidia-bring-metaverse-technology-factory-floors-supply-chain-pressures-mount/",
-   "quelle": "pymnts",
-   "datum": "2025-08-20",
-   "auszug": "The hype around the metaverse fizzled out, but its core technologies, like real-time 3D modeling, simulation and synthetic environments, have found practical use in manufacturing, particularly through ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Wie ist die Idee zu RIIICO entstanden und wer steht hinter dem Unternehmen?",
-   "link": "https://startupvalley.news/de/riiico/",
-   "quelle": "startupvalley",
-   "datum": "2025-07-21",
-   "auszug": "RIIICO wurde inmitten der Covid-19 Pandemie von drei Alumni der RWTH Aachen gegründet. In dieser Zeit trat deutlich zum ...",
+   "titel": "Agentic AI Meets Manufacturing Reality: Why ERP and CRM Transformation Is Harder Than It Looks",
+   "link": "https://cio.economictimes.indiatimes.com/news/brand-solution/agentic-ai-meets-manufacturing-reality-why-erp-and-crm-transformation-is-harder-than-it-looks/129947248",
+   "quelle": "ETCIO",
+   "datum": "2026-04-01",
+   "auszug": "Manufacturing leaders met to discuss agentic AI's potential to transform ERP and CRM systems. However, the shift faces ...",
    "region": "EU",
    "herkunft": "Bing News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Startseite Investigativ Welches Sicherheitsrisiko birgt das Projekt \"Digitaler Zwilling\"?",
-   "link": "https://www.tagesschau.de/investigativ/ndr-wdr/geodaten-digitaler-zwilling-nrw-100.html",
-   "quelle": "Tagesschau",
-   "datum": "2025-05-22",
-   "auszug": "Der nordrhein-westfälische Innenminister Herbert Reul (CDU) war voll des Lobes, als sein Ministerium im September 2024 in einer ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digitaler Zwilling\" Fertigung",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Neuer 3D-Online-Konfigurator der Much Gruppe optimiert Planung und Angebotserstellung",
-   "link": "https://www.baulinks.de/webplugin/2025/0579.php4",
-   "quelle": "Baulinks",
-   "datum": "2025-04-24",
-   "auszug": "(25.4.2025) Der 3D Online Hallenkonfigurator der Much Gruppe erlaubt die individuelle Konfiguration von Leichtbauhallen bei ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-04"
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-11-23"
   }
  ]
 }
