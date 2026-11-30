@@ -1,5 +1,186 @@
 [
  {
+  "firma": "Dassault 3DEXPERIENCE",
+  "url": "https://www.3ds.com/3dexperience",
+  "art": "geändert",
+  "vorher": "schnappschuesse/dassault-3dexperience/www-3ds-com-3dexperience__2026-11-23.json",
+  "neue_ueberschriften": [
+   "Industry Powered by AI",
+   "AI for Industries",
+   "Multi-Agent Orchestration",
+   "Memory & Knowledge",
+   "Trust & Governance",
+   "Models & Performance",
+   "Agentic Platform Benefits",
+   "Physics-Validated Virtual Twin Data"
+  ],
+  "entfernte_ueberschriften": [
+   "Synchronized Data as Industrial Knowledge",
+   "Data Forward",
+   "Featured Topics",
+   "How does 3DEXPERIENCE connect people, data and processes across an organization?",
+   "How is AI Integrated into 3DEXPERIENCE?",
+   "Learn What 3DEXPERIENCE Can Do for You",
+   "Get Started",
+   "Get Help"
+  ],
+  "neue_themen": [
+   "fertigung_und_produktion"
+  ],
+  "entfernte_themen": [
+   "streaming_grosser_daten"
+  ],
+  "neue_aussagen": [
+   "unified environment",
+   "sovereign ai",
+   "governed agents",
+   "physics-validated data",
+   "auditable processes"
+  ],
+  "entfernte_aussagen": [
+   "synchronized data as industrial knowledge",
+   "science-grade ai",
+   "single source of truth",
+   "actionable knowledge",
+   "connected data and decisions"
+  ],
+  "neue_ctas": [
+   "download",
+   "video"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
+  "firma": "Siemens Teamcenter Visualization",
+  "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-23.json",
+  "neue_ueberschriften": [
+   "Cost Engineering with Teamcenter Product Cost Management",
+   "Product lifecycle management (PLM) ROI calculator predicts the payback",
+   "Free PDM software white paper: Getting started with key capabilities and benefits",
+   "Best PLM strategies to  satisfy requirements and meet delivery deadlines",
+   "Effective product data management improves product development performance"
+  ],
+  "entfernte_ueberschriften": [],
+  "neue_themen": [
+   "fertigung_und_produktion"
+  ],
+  "neue_aussagen": [
+   "ai built for plm"
+  ],
+  "entfernte_aussagen": [
+   "embedded ai"
+  ],
+  "entfernte_ctas": [
+   "dokumentation",
+   "download"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
+  "firma": "KISTERS 3DViewStation",
+  "url": "https://viewer.kisters.de/en/products/3dviewstation-product-family.html",
+  "art": "geändert",
+  "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en-products-3dviewstation-product-family-html__2026-11-23.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [],
+  "neue_themen": [
+   "kosten_und_roi"
+  ],
+  "entfernte_themen": [
+   "cloud_und_saas"
+  ],
+  "neue_aussagen": [
+   "fast 3d cad viewer",
+   "multi cad capable",
+   "no software installation",
+   "cost efficient",
+   "secure visualization"
+  ],
+  "entfernte_aussagen": [
+   "cost-efficient",
+   "multi-cad capable",
+   "fast loading",
+   "no client installation",
+   "secure data access"
+  ],
+  "neue_ctas": [
+   "testversion"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
+  "firma": "KISTERS 3DViewStation",
+  "url": "https://viewer.kisters.de/en/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en__2026-11-23.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [],
+  "neue_aussagen": [
+   "easy handling"
+  ],
+  "entfernte_aussagen": [
+   "easy integration"
+  ],
+  "neue_ctas": [
+   "testversion",
+   "event"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
+  "firma": "Threedy",
+  "url": "https://www.threedy.io/instant-visualization",
+  "art": "geändert",
+  "vorher": "schnappschuesse/threedy/www-threedy-io-instant-visualization__2026-11-23.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [
+   "Value Across the Whole Product Lifecycle"
+  ],
+  "entfernte_themen": [
+   "kosten_und_roi"
+  ],
+  "neue_aussagen": [
+   "full fidelity rendering",
+   "multi-cad support"
+  ],
+  "entfernte_aussagen": [
+   "multi cad formats",
+   "browser based"
+  ],
+  "neue_branchen": [
+   "industrial machinery"
+  ],
+  "entfernte_branchen": [
+   "industrial equipment"
+  ],
+  "neue_ctas": [
+   "video"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
+  "firma": "Threedy",
+  "url": "https://www.threedy.io/product-newsletter",
+  "art": "geändert",
+  "vorher": "schnappschuesse/threedy/www-threedy-io-product-newsletter__2026-11-23.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [],
+  "neue_aussagen": [
+   "secure plm integration",
+   "ai agents with live data"
+  ],
+  "entfernte_aussagen": [
+   "secure ai integration",
+   "plm master copy control"
+  ],
+  "entfernte_ctas": [
+   "dokumentation"
+  ],
+  "datum": "2026-11-30"
+ },
+ {
   "firma": "AVEVA",
   "url": "https://www.aveva.com/en/solutions/",
   "art": "geändert",

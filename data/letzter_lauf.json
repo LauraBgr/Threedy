@@ -1,5 +1,5 @@
 {
- "datum": "2026-11-23",
+ "datum": "2026-11-30",
  "seiten": 39,
  "fehler": [
   {
@@ -13,23 +13,47 @@
    "fehler": "robots.txt verbietet den Abruf"
   },
   {
-   "firma": "_markt",
+   "firma": "AVEVA",
    "url": "News",
-   "fehler": "Google News USA '\"3D-Visualisierung\" Industrie': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "fehler": "Google News USA '\"AVEVA\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   }
  ],
  "aenderungen": [
   {
+   "firma": "Threedy",
+   "url": "https://www.threedy.io/product-newsletter",
+   "art": "geändert",
+   "vorher": "schnappschuesse/threedy/www-threedy-io-product-newsletter__2026-11-23.json"
+  },
+  {
+   "firma": "Threedy",
+   "url": "https://www.threedy.io/instant-visualization",
+   "art": "geändert",
+   "vorher": "schnappschuesse/threedy/www-threedy-io-instant-visualization__2026-11-23.json"
+  },
+  {
+   "firma": "KISTERS 3DViewStation",
+   "url": "https://viewer.kisters.de/en/",
+   "art": "geändert",
+   "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en__2026-11-23.json"
+  },
+  {
+   "firma": "KISTERS 3DViewStation",
+   "url": "https://viewer.kisters.de/en/products/3dviewstation-product-family.html",
+   "art": "geändert",
+   "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en-products-3dviewstation-product-family-html__2026-11-23.json"
+  },
+  {
    "firma": "Siemens Teamcenter Visualization",
    "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
    "art": "geändert",
-   "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-16.json"
+   "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-23.json"
   },
   {
-   "firma": "AVEVA",
-   "url": "https://www.aveva.com/en/solutions/",
+   "firma": "Dassault 3DEXPERIENCE",
+   "url": "https://www.3ds.com/3dexperience",
    "art": "geändert",
-   "vorher": "schnappschuesse/aveva/www-aveva-com-en-solutions__2026-11-16.json"
+   "vorher": "schnappschuesse/dassault-3dexperience/www-3ds-com-3dexperience__2026-11-23.json"
   }
  ]
 }

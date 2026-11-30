@@ -14139,5 +14139,2008 @@
     "grund": "Only AVEVA mentions sustainability, and it’s not a differentiator in the current market. Threedy’s positioning is technical and operational, not environmental."
    }
   ]
+ },
+ "20d7058e4099933f|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "instant3Dhub gives every team instant access to live 3D CAD data in any browser. No exports, no conversions, no CAD license required.",
+  "ueberschriften": [
+   "Visualize Complex Products Instantly, Across Your Entire Organization",
+   "The Bottleneck Isn't the Design. It's Access to It",
+   "Why the Real Model Rarely Reaches the People Who Need It",
+   "What Changes When Access Is Instant",
+   "How instant3Dhub Makes It Instant"
+  ],
+  "keywords": [
+   "instant 3d visualization",
+   "cad data access",
+   "browser based 3d viewer",
+   "plm integration",
+   "streaming large data",
+   "multi cad formats",
+   "no software installation",
+   "real time collaboration",
+   "digital twin",
+   "3d model sharing",
+   "engineering review",
+   "cloud saas",
+   "api integration",
+   "secure 3d access",
+   "enterprise scalability"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "ctas": [
+   "Contact Us",
+   "Book a Demo Book a Demo",
+   "Talk to an Expert",
+   "Book a Demo",
+   "contact@threedy.io",
+   "Talk to an Expert About Instant Visualization",
+   "See how fast your teams can go from CAD source to shared understanding."
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "sonstiges"
+  ],
+  "belege": [
+   "~99% Faster load times for large assemblies at Daimler Truck, from around 30 seconds to instant.",
+   "250,000 Machines made visually accessible on demand at Trumpf.",
+   "0 CAD licenses needed to open a model",
+   "instant3dhub was hardened over more than 15 years alongside leading German OEMs"
+  ],
+  "kunden": [
+   "Daimler Truck",
+   "Trumpf"
+  ],
+  "branchen": [
+   "automotive",
+   "industrial machinery",
+   "manufacturing",
+   "engineering"
+  ],
+  "zielgruppe": "Engineering, IT, Manufacturing, Quality, Sales, Service, Suppliers",
+  "differenzierung": "instant3Dhub streams live 3D CAD data directly from source systems without conversions, exports, or CAD licenses, enabling instant access for every team across the organization.",
+  "wertversprechen": [
+   "instant 3d access",
+   "no cad licenses",
+   "live model streaming",
+   "no conversions needed",
+   "full fidelity rendering",
+   "multi-cad support"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaboration across teams",
+   "service and maintenance",
+   "sales presentations",
+   "manufacturing planning",
+   "supplier collaboration"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "plm software",
+    "cad viewer",
+    "cloud saas",
+    "digital twin",
+    "api integration",
+    "streaming grosser daten",
+    "multi cad formate"
+   ],
+   "produkt": [
+    "instant3dhub",
+    "threedy"
+   ],
+   "problem": [
+    "share large cad files",
+    "reduce prototypes",
+    "collaborate without cad",
+    "avoid version drift",
+    "enable non-engineers to view cad"
+   ]
+  },
+  "beleg_arten": [
+   "zahlen",
+   "kundenlogos",
+   "technische_tiefe",
+   "sicherheit",
+   "enterprise"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "b3616134308291af|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Use 3D CAD data for everyone – through a fast, intuitive and easy-to-use viewer.",
+  "ueberschriften": [
+   "Kisters 3DViewStation 3D Viewer",
+   "300.000",
+   "3D Viewer: why us?",
+   "KISTERS 3DViewStation: KISTERS Viewer, 3D Viewer, CatPart Viewer",
+   "180+ functionalities"
+  ],
+  "keywords": [
+   "3d viewer",
+   "kisters 3dviewstation",
+   "catpart viewer",
+   "cad viewer",
+   "multicad",
+   "native cad formats",
+   "neutral cad formats",
+   "2d file format support",
+   "webviewer",
+   "desktop viewer",
+   "mobile viewer",
+   "vr viewer",
+   "api integration",
+   "plm integration",
+   "3d visualization"
+  ],
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Contact",
+   "Expert Call",
+   "Free Trial",
+   "Download free trial now",
+   "Download & Online trial",
+   "Get in touch",
+   "Talk to us now",
+   "Register for newsletter"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "demo",
+   "download",
+   "event",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "300.000 users",
+   "25+ years customer satisfaction",
+   "3,000 companies trust us",
+   "1 day API integration",
+   "500 MB in 4 seconds",
+   "180+ functionalities",
+   "25+ years experience"
+  ],
+  "kunden": [],
+  "branchen": [
+   "mechanical engineering",
+   "automotive",
+   "aerospace",
+   "defense industry",
+   "plant construction",
+   "petrochemical",
+   "shipbuilding"
+  ],
+  "zielgruppe": "Engineering, IT, Service, Management",
+  "differenzierung": "Only we combine high performance with rich functionality, easy handling, Multi CAD and integration capability.",
+  "wertversprechen": [
+   "fast intuitive viewer",
+   "no training required",
+   "multi cad viewing",
+   "browser based",
+   "high performance",
+   "easy handling"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "service documentation",
+   "plm integration",
+   "sales configurator",
+   "digital twin",
+   "technical documentation"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "cad viewer",
+    "multicad",
+    "webviewer",
+    "desktop viewer",
+    "mobile viewer",
+    "vr viewer",
+    "plm integration",
+    "3d visualization",
+    "api integration"
+   ],
+   "produkt": [
+    "kisters 3dviewstation",
+    "catpart viewer"
+   ],
+   "problem": [
+    "share large cad files",
+    "view multiple cad formats",
+    "collaborate on 3d models",
+    "integrate 3d into plm",
+    "visualize cad data without software"
+   ]
+  },
+  "beleg_arten": [
+   "zahlen",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 4
+ },
+ "c8248e61065220cd|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Cost-Efficient & MultiCAD-Capable Viewer | 3DViewStation",
+  "ueberschriften": [
+   "3DViewStation product family",
+   "Powerful 3D/2D visualization for your business: for desktops, browsers, mobile devices and VR",
+   "An overview",
+   "Desktop Version",
+   "WebViewer"
+  ],
+  "keywords": [
+   "3dviewstation",
+   "cad viewer",
+   "3d viewer",
+   "multi cad",
+   "browser based",
+   "webviewer",
+   "desktop viewer",
+   "vr edition",
+   "kas",
+   "file formats",
+   "plm integration",
+   "api",
+   "digital mockup",
+   "dmu",
+   "pmi"
+  ],
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Contact",
+   "Expert Call",
+   "Free Trial",
+   "Download & Online Test",
+   "Get in touch",
+   "Talk to us now - we will be happy to advise you"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "testversion",
+   "download",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "Over 3,000 companies",
+   "125.000 parts aircraft assembly line as 3DVS: 1 sec",
+   "400.000 parts plant as 3DVS: 7 sec",
+   "Passenger ship with 10 million parts, as 3DVS: 15 sec",
+   "3DVS much faster than JT",
+   "50.000 parts turbine JT: 13 seconds, 3DVS: 1 sec"
+  ],
+  "kunden": [],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial"
+  ],
+  "zielgruppe": "Engineering, IT, Service, Management",
+  "differenzierung": "3DViewStation is a cost-efficient, multi-CAD capable, fast 3D/2D viewer with extensive integration capabilities and secure, zero-installation access across desktop, browser, mobile, and VR, making it ideal for enterprise-wide visualization and collaboration.",
+  "wertversprechen": [
+   "fast 3d cad viewer",
+   "multi cad capable",
+   "no software installation",
+   "cost efficient",
+   "easy integration",
+   "secure visualization"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaboration",
+   "service and maintenance",
+   "sales configurator",
+   "digital twin",
+   "plm integration"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "cad viewer",
+    "plm integration",
+    "api",
+    "digital mockup",
+    "browser based",
+    "vr edition",
+    "file formats"
+   ],
+   "produkt": [
+    "3dviewstation",
+    "webviewer",
+    "desktop version",
+    "visshare",
+    "vr-edition",
+    "kas"
+   ],
+   "problem": [
+    "share large cad files",
+    "reduce prototypes",
+    "secure data sharing",
+    "integrate cad into plm",
+    "view cad without installation",
+    "collaborate on cad data"
+   ]
+  },
+  "beleg_arten": [
+   "zahlen",
+   "technische_tiefe",
+   "roi",
+   "technische_tiefe",
+   "technische_tiefe",
+   "technische_tiefe"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "6e005a5d1ec5e981|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software.",
+  "ueberschriften": [
+   "Teamcenter PLM software",
+   "What's the state of AI in PLM?",
+   "Why Teamcenter?",
+   "Leverage the digital twin",
+   "Collaborate and innovate"
+  ],
+  "keywords": [
+   "teamcenter plm",
+   "product lifecycle management",
+   "digital twin",
+   "ai in plm",
+   "collaborative review",
+   "cloud plm",
+   "saas plm",
+   "multi cad formats",
+   "plm software",
+   "product data management",
+   "engineering data",
+   "manufacturing integration",
+   "product cost management",
+   "plm roi",
+   "digital backbone"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "zusammenarbeit",
+   "design_review",
+   "plm_integration",
+   "cloud_und_saas",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "fertigung_und_produktion"
+  ],
+  "ctas": [
+   "Plans and pricing",
+   "Contact us",
+   "Read the eBook",
+   "Learn more",
+   "Explore solutions",
+   "Read more",
+   "Calculate your ROI",
+   "Explore",
+   "Teamcenter X",
+   "View more customer experiences"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "video",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "preise",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "Gartner 2026 Gartner® Magic Quadrant™ for Product Lifecycle Management (PLM) software",
+   "ABI Research Product Lifecycle Management (PLM) for large discrete manufacturers",
+   "Forrester Research The Forrester Wave™: Product Lifecycle Management for Discrete Manufacturers, Q3 2025",
+   "2026 Gartner® AI Vendor Race, Siemens Is the Company to Beat in Manufacturing AI",
+   "Forrester Consulting study - The Total Economic Impact™ of Siemens Teamcenter X",
+   "Movu Robotics case study"
+  ],
+  "kunden": [
+   "Movu Robotics"
+  ],
+  "branchen": [
+   "industrial machinery",
+   "discrete manufacturing"
+  ],
+  "zielgruppe": "Engineering, IT, Management",
+  "differenzierung": "Siemens Teamcenter bietet eine einheitliche, künstliche Intelligenz-optimierte Plattform mit umfassender Integration von digitalen Zwillingen, Cloud-SaaS-Optionen und bewährten ROI-Nachweisen, die sich von anderen PLM-Lösungen durch technische Tiefe und Geschäftsskala unterscheidet.",
+  "wertversprechen": [
+   "single source of truth",
+   "faster decisions with ai",
+   "cloud saas plm",
+   "digital thread",
+   "ai built for plm",
+   "scalable for growth"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "product development",
+   "cost engineering",
+   "digital twin",
+   "collaborative innovation",
+   "service documentation"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "plm software",
+    "digital twin",
+    "product data management",
+    "cloud plm",
+    "saas plm",
+    "multi cad formats",
+    "plm roi",
+    "digital backbone"
+   ],
+   "produkt": [
+    "teamcenter",
+    "teamcenter x",
+    "teamcenter copilot",
+    "siemens teamcenter"
+   ],
+   "problem": [
+    "share large cad files",
+    "reduce prototypes",
+    "meet delivery deadlines",
+    "satisfy product requirements",
+    "manage global regulations",
+    "improve product development performance"
+   ]
+  },
+  "beleg_arten": [
+   "fallstudie",
+   "zahlen",
+   "auszeichnung",
+   "zertifikat",
+   "enterprise",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 4
+ },
+ "95bf1b00c7b61585|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "3DEXPERIENCE brings together virtual companions, collective intelligence and science-grade AI in one unified environment, supporting faster product development.",
+  "ueberschriften": [
+   "3DEXPERIENCE | Industry Powered by AI | AI for Industries | Multi-Agent Orchestration | Memory & Knowledge | Trust & Governance | Models & Performance | Agentic Platform Benefits | Physics-Validated Virtual Twin Data | AI Governance & Sovereignty by Design | The Industrial Edge Starts with Sovereign AI | For Engineers | One Compass for Everyone | For Business & Operations | 3DEXPERIENCE By Discipline | News & Offers | Customer Stories | Dassault Aviation | E-Seminars | E-Book and Other Resources | From the Communities | Blog | 3DEXPERIENCE FAQs | What does 3DEXPERIENCE make possible? | Why does 3DEXPERIENCE matter for modern industrial businesses? | What are Industrial World Models and how do they power 3DEXPERIENCE? | How is a virtual companion different from a generic AI assistant? | Can I integrate the platform with my existing information system and AI agents? | Which AI models does the platform use? | Connect with 3DEXPERIENCE"
+  ],
+  "keywords": [
+   "3dexperience",
+   "agentic platform",
+   "virtual companion",
+   "ai for industries",
+   "multi-agent orchestration",
+   "virtual twin",
+   "industrial ai",
+   "dassault systèmes",
+   "cloud platform",
+   "enterprise data science",
+   "collaborative innovation",
+   "ai governance",
+   "sustainable innovation",
+   "digital transformation",
+   "industrial world models"
+  ],
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Get in touch",
+   "Visit a user community",
+   "Learn more",
+   "Read the article",
+   "Download",
+   "Watch the replay",
+   "Join a user community",
+   "Watch more 3DEXPERIENCE E-Seminars",
+   "Visit 3DEXPERIENCE Resource Center"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "event",
+   "dokumentation",
+   "download",
+   "video",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "Dassault Aviation",
+   "Mahindra & Mahindra",
+   "Renault Group",
+   "Valeo",
+   "Sonaca España",
+   "Silesian Phoenix",
+   "ITEROP",
+   "R2027x MAJOR upgrade",
+   "3DEXPERIENCE Cloud Eligibility Checker tool",
+   "NVIDIA Nemotron"
+  ],
+  "kunden": [
+   "Dassault Aviation",
+   "Mahindra & Mahindra",
+   "Renault Group",
+   "Valeo",
+   "Sonaca España",
+   "Silesian Phoenix",
+   "ITEROP"
+  ],
+  "branchen": [
+   "aerospace",
+   "automotive",
+   "energy",
+   "defense",
+   "manufacturing",
+   "education"
+  ],
+  "zielgruppe": "Engineering, IT, Business & Operations, Management, Service",
+  "differenzierung": "Das Unternehmen unterscheidet sich durch eine einheitliche, wissenschaftlich validierte, souveräne KI-Plattform mit virtuellen Begleitern, die industrielle Prozesse durch kooperierende Agenten und Governance automatisiert und beschleunigt.",
+  "wertversprechen": [
+   "faster product development",
+   "unified environment",
+   "sovereign ai",
+   "governed agents",
+   "physics-validated data",
+   "auditable processes"
+  ],
+  "anwendungsfaelle": [
+   "engineering cycles",
+   "business workflows",
+   "maintenance and repair",
+   "asset performance",
+   "part procurement",
+   "digital continuity"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "agentic platform",
+    "virtual twin",
+    "industrial ai",
+    "multi-agent orchestration",
+    "enterprise data science",
+    "collaborative innovation",
+    "ai governance",
+    "digital transformation"
+   ],
+   "produkt": [
+    "3dexperience",
+    "aura",
+    "leo",
+    "marie",
+    "dassault systèmes",
+    "3dexperience platform"
+   ],
+   "problem": [
+    "faster product development",
+    "governed agents",
+    "sovereign ai",
+    "digital continuity",
+    "data silos",
+    "manual errors"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 4
+ },
+ "0700ee7c69de29d6|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business.",
+  "ueberschriften": [
+   "AI Agents and Live 3D Data: What Works in Production",
+   "For Teams Working With Large CAD and PLM Data",
+   "How Your AI Works With Live 3D Data",
+   "Proven at Enterprise Scale",
+   "Written by Practitioners"
+  ],
+  "keywords": [
+   "3d data access",
+   "live cad data",
+   "ai agents",
+   "plm integration",
+   "browser-based 3d viewer",
+   "instant3dhub",
+   "mcp integration",
+   "copilot integration",
+   "teams integration",
+   "large cad files",
+   "enterprise scale",
+   "real-time collaboration",
+   "data security",
+   "agentic 3d",
+   "cloud saas"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Contact Us",
+   "Book a Demo Book a Demo",
+   "Browse the Archive",
+   "Stay Updated"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "99% Faster 3D data access at Daimler Truck, from 35 minutes to seconds",
+   "30,000+ Active instant3Dhub users",
+   "50+ GB Full-vehicle models at full fidelity in a standard browser",
+   "0 GPUs Needed on server or client",
+   "Frost & Sullivan, 2026 European Customer Value Leadership Recognition"
+  ],
+  "kunden": [
+   "BMW",
+   "Daimler Truck",
+   "TRUMPF"
+  ],
+  "branchen": [
+   "automotive",
+   "industrial"
+  ],
+  "zielgruppe": "Engineering, IT, PLM, Management",
+  "differenzierung": "Threedy enables AI agents to work directly with live CAD data from PLM via secure, browser-based access without transferring geometry, ensuring data integrity and scalability.",
+  "wertversprechen": [
+   "real-time 3d data access",
+   "no cad geometry transfer",
+   "secure plm integration",
+   "ai agents with live data",
+   "browser-based access",
+   "zero gpu requirement"
+  ],
+  "anwendungsfaelle": [
+   "design validation",
+   "sales support",
+   "service guidance",
+   "engineering review",
+   "ai integration",
+   "plm data sharing"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "plm software",
+    "ai integration",
+    "cloud saas",
+    "3d data access",
+    "browserbasiert",
+    "streaming_grosser_daten",
+    "multi_cad_formate",
+    "design_review",
+    "zusammenarbeit"
+   ],
+   "produkt": [
+    "instant3dhub",
+    "threedy",
+    "mcp",
+    "microsoft copilot",
+    "teams"
+   ],
+   "problem": [
+    "share large cad files",
+    "integrate ai with cad",
+    "reduce 3d data access time",
+    "secure cad data sharing",
+    "enable ai with live models"
+   ]
+  },
+  "beleg_arten": [
+   "zahlen",
+   "enterprise",
+   "technische_tiefe",
+   "sicherheit",
+   "roi",
+   "auszeichnung"
+  ],
+  "ton": "technisch",
+  "klarheit": 5
+ },
+ "news|11e12576081f6bc6|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Tech Soft 3D's strategic focus on AI integration, particularly through its HOOPS AI platform, positioning the company as a key enabler for AI-driven CAD data utilization. Recent activities center on product enhancements, partnerships (e.g., with Synera and Oasys), and thought leadership via research and guides, reinforcing its role in digital twin, CAD data translation, and collaborative visualization ecosystems.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-25",
+    "art": "produkt",
+    "beschreibung": "Synera releases an advanced AI add-in powered by Tech Soft 3D's HOOPS AI, alongside the release of HOOPS AI 1.1.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-11",
+    "art": "produkt",
+    "beschreibung": "HOOPS Envision adds particle visualization for discrete simulation data like DEM and SPH across desktop, web, and Python.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-04",
+    "art": "produkt",
+    "beschreibung": "SpinFire Insight enables conversion of CAD files to HTML with preserved PMI and browser-based access.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-10-29",
+    "art": "kunde",
+    "beschreibung": "Tech Soft 3D highlights collaboration with US Farathane to simplify CAD access for plastic part design and manufacturing.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-09-29",
+    "art": "event",
+    "beschreibung": "Tech Soft 3D publishes a guide on using Extended Reality to close communication gaps and accelerate design reviews in shipbuilding.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-09-22",
+    "art": "event",
+    "beschreibung": "Tech Soft 3D releases a guide on choosing between CAD viewers, CAD translation, and 3D-PDF for technical data exchange.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-07-14",
+    "art": "produkt",
+    "beschreibung": "Synera releases an advanced AI add-in powered by Tech Soft 3D's HOOPS AI.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-04-19",
+    "art": "produkt",
+    "beschreibung": "HOOPS AI reaches general availability with new features to address the CAD-ML gap.",
+    "quelle": "3D Printing Industry"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "design_review",
+   "digitaler_zwilling",
+   "sdk_und_api",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "plm_integration"
+  ],
+  "botschaften": [
+   "Engineering data is only getting more valuable.",
+   "How can you analyze CAD data in a viewer?",
+   "Why is CAD data so hard to use in AI?",
+   "Learn the challenges of training machine learning models on CAD, and how HOOPS AI helps developers close the gap.",
+   "Convert CAD files to HTML with SpinFire Insight and share interactive 3D models that open in any browser, with PMI preserved and no software to install."
+  ],
+  "keywords": [
+   "cad",
+   "ai",
+   "hoops",
+   "data",
+   "visualization",
+   "conversion",
+   "html",
+   "3d",
+   "engineering",
+   "sdk"
+  ]
+ },
+ "news|765cdd927ecbee70|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights KISTERS 3DViewStation's strategic focus on seamless integration within PLM ecosystems, particularly with Siemens Teamcenter and Mendix, emphasizing its role in enabling efficient, browser-based collaboration across design, manufacturing, and supply chains. The consistent messaging around performance, scalability, and cost savings underscores a positioning as a high-efficiency, enterprise-ready solution for handling large CAD datasets.",
+  "ereignisse": [
+   {
+    "datum": "2026-09-21",
+    "art": "produkt",
+    "beschreibung": "Integration of 3DViewStation WebViewer into Mendix platform announced.",
+    "quelle": "DIGITAL ENGINEERING Magazin"
+   },
+   {
+    "datum": "2026-05-12",
+    "art": "produkt",
+    "beschreibung": "KISTERS 3DViewStation integrations for Siemens Teamcenter and Active Workspace made available.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2025-07-29",
+    "art": "produkt",
+    "beschreibung": "KISTERS 3DViewStation introduced as a solution for accelerating CAD quality assurance.",
+    "quelle": "design-engineering.com"
+   },
+   {
+    "datum": "2025-06-12",
+    "art": "produkt",
+    "beschreibung": "3DViewStation launched with improved performance and high-speed visualization capabilities.",
+    "quelle": "metrology"
+   },
+   {
+    "datum": "2025-03-05",
+    "art": "produkt",
+    "beschreibung": "Release of 3DViewStation v2025.0 with optimized, Office-like user interface.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2024-07-23",
+    "art": "kunde",
+    "beschreibung": "3DViewStation enables 3D CAD collaboration with suppliers highlighted.",
+    "quelle": "Metrology and Quality News"
+   },
+   {
+    "datum": "2024-06-12",
+    "art": "kunde",
+    "beschreibung": "3DViewStation recognized for reducing CAD license costs.",
+    "quelle": "Metrology and Quality News"
+   },
+   {
+    "datum": "2026-02-20",
+    "art": "kunde",
+    "beschreibung": "KISTERS 3DViewStation named leading solution for visualization in automotive product configurators.",
+    "quelle": "Knoxville News Sentinel"
+   }
+  ],
+  "themen": [
+   "browserbasiert",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "streaming_grosser_daten",
+   "kosten_und_roi",
+   "skalierbarkeit_enterprise",
+   "digitaler_zwilling"
+  ],
+  "botschaften": [
+   "finden statt suchen",
+   "100% model at all times",
+   "user-friendly 2D and 3D CAD visualization",
+   "improved efficiency through optimized user interface",
+   "accelerating CAD quality assurance"
+  ],
+  "keywords": [
+   "3dviewstation",
+   "cad",
+   "visualization",
+   "plm",
+   "integration",
+   "browserbasiert",
+   "streaming",
+   "kosten",
+   "effizienz",
+   "enterprise"
+  ]
+ },
+ "news|d4ffc9a0813647a8|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights PTC Creo View's role within a broader ecosystem focused on digital thread integration, AI-driven product development, and enterprise scalability. Recent strategic moves, including the acquisition by Schneider Electric and expanded partnerships with NVIDIA, underscore a shift toward industrial digital transformation, emphasizing cloud-based collaboration, multi-CAD support, and real-time simulation. The consistent focus on design review, PLM integration, and digital twin capabilities positions Creo View as a central tool in modern engineering workflows.",
+  "ereignisse": [
+   {
+    "datum": "2026-10-05",
+    "art": "uebernahme",
+    "beschreibung": "Schneider Electric acquires PTC for $22.6 billion, marking a major strategic shift in the industrial software landscape.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2025-08-01",
+    "art": "partnerschaft",
+    "beschreibung": "PTC expands collaboration with NVIDIA to integrate Omniverse libraries into Creo and Windchill for real-time design and simulation.",
+    "quelle": "arcweb"
+   },
+   {
+    "datum": "2025-09-19",
+    "art": "produkt",
+    "beschreibung": "PTC introduces Arena AI Assistant for PLM to accelerate AI integration in product development.",
+    "quelle": "develop3d"
+   },
+   {
+    "datum": "2025-07-02",
+    "art": "event",
+    "beschreibung": "PTC CEO Neil Barua presents vision for faster product development at the Automotive Executive Exchange in Delhi.",
+    "quelle": "DirectIndustry e-Magazine"
+   },
+   {
+    "datum": "2025-12-17",
+    "art": "kunde",
+    "beschreibung": "3HTi launches AI-driven engineering solutions using PTC Creo, Windchill, and Codebeamer.",
+    "quelle": "Issuewire"
+   },
+   {
+    "datum": "2026-11-09",
+    "art": "kunde",
+    "beschreibung": "GE Appliances shares success story using Creo and Creo View for MBD development with 3DA models.",
+    "quelle": "note"
+   },
+   {
+    "datum": "2026-11-09",
+    "art": "kunde",
+    "beschreibung": "GE Appliances implements Creo and Creo View for human- and machine-readable 3D model-based development.",
+    "quelle": "note"
+   },
+   {
+    "datum": "2026-11-24",
+    "art": "sonstiges",
+    "beschreibung": "PTC is listed among top key players in digital thread and automation, reflecting its market positioning.",
+    "quelle": "openPR.com"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "plm_integration",
+   "ki_und_agenten",
+   "design_review",
+   "cloud_und_saas",
+   "multi_cad_formate",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "fertigung_und_produktion",
+   "ar_vr"
+  ],
+  "botschaften": [
+   "Burning the Backlog",
+   "real-time design and simulation",
+   "AI-driven engineering solutions",
+   "digital thread",
+   "machine readable"
+  ],
+  "keywords": [
+   "creo",
+   "creo view",
+   "digital thread",
+   "ai",
+   "plm",
+   "nvidia omniverse",
+   "3da",
+   "mbd",
+   "cloud",
+   "collaboration"
+  ]
+ },
+ "news|ac404939e8f0cd30|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Siemens Teamcenter Visualization's strategic focus on integrating advanced visualization, digital twins, and AI-driven workflows within the broader Siemens Xcelerator ecosystem. Key activities center on expanding cloud-based, browser-based access, enhancing collaboration through partnerships (e.g., with NVIDIA, KISTERS), and enabling photorealistic digital twins for design, simulation, and manufacturing across industries.",
+  "ereignisse": [
+   {
+    "datum": "2026-08-14",
+    "art": "produkt",
+    "beschreibung": "Siemens Teamcenter enables faster HPC simulations with AWS ParallelCluster, reducing simulation cycle times from days to hours.",
+    "quelle": "aws.amazon"
+   },
+   {
+    "datum": "2026-05-12",
+    "art": "partnerschaft",
+    "beschreibung": "KISTERS launches 3DViewStation integrations for Siemens Teamcenter and Active Workspace, enhancing CAD visualization capabilities.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-03-26",
+    "art": "produkt",
+    "beschreibung": "Siemens launches Teamcenter Digital Reality Viewer and Digital Twin Composer in India as part of its Industrial AI Operating System.",
+    "quelle": "arcweb"
+   },
+   {
+    "datum": "2025-08-26",
+    "art": "produkt",
+    "beschreibung": "Siemens enhances Teamcenter Digital Reality Viewer with photorealistic digital twin capabilities using NVIDIA Omniverse.",
+    "quelle": "Siemens"
+   },
+   {
+    "datum": "2025-04-22",
+    "art": "produkt",
+    "beschreibung": "Siemens expands Teamcenter X with new Standard and Advanced offerings, including SaaS PLM access for smaller businesses.",
+    "quelle": "Engineering"
+   },
+   {
+    "datum": "2025-04-17",
+    "art": "kunde",
+    "beschreibung": "Bombardier will use Siemens Xcelerator to digitalize aircraft development from concept to production.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2024-03-18",
+    "art": "partnerschaft",
+    "beschreibung": "Siemens and NVIDIA expand collaboration on generative AI for immersive real-time visualization.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2025-01-07",
+    "art": "produkt",
+    "beschreibung": "Teamcenter Digital Reality Viewer adds photorealistic visualization powered by NVIDIA Omniverse.",
+    "quelle": "develop3d"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "browserbasiert",
+   "cloud_und_saas",
+   "plm_integration",
+   "streaming_grosser_daten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "design_review"
+  ],
+  "botschaften": [
+   "digitalisieren – vom Konzept bis zur Produktion",
+   "photorealistic digital twin",
+   "Immersive Engineering for the industrial metaverse",
+   "faster HPC simulations with AWS ParallelCluster",
+   "cloud-based 3D CAD & engineering"
+  ],
+  "keywords": [
+   "teamcenter",
+   "digital twin",
+   "visualization",
+   "cloud",
+   "saas",
+   "ai",
+   "nvidia",
+   "aws",
+   "collaboration",
+   "simulation"
+  ]
+ },
+ "news|087cfe0171bc84d3|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Dassault 3DEXPERIENCE's strategic focus on expanding its industrial AI and digital twin capabilities, particularly in Southeast Asia, through new hubs, partnerships, and customer engagements. The company is reinforcing its cloud-based, collaborative platform as a central enabler for innovation in manufacturing, aerospace, and automotive sectors, while emphasizing AI-driven design and virtual twin technologies across global markets.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-26",
+    "art": "partnerschaft",
+    "beschreibung": "Dassault Systèmes and NAICO launch an aerospace training center in Malaysia with 3,000 cloud licenses to certify 2,500 students and engineers.",
+    "quelle": "Tech Critter"
+   },
+   {
+    "datum": "2026-11-22",
+    "art": "event",
+    "beschreibung": "Dassault Systèmes announces India winners of the 16th AAKRUTI 2026 design challenge for students.",
+    "quelle": "Outlook Business"
+   },
+   {
+    "datum": "2026-11-20",
+    "art": "finanzierung",
+    "beschreibung": "Dassault Systèmes' stock price is assessed as reasonable despite a 56% decline, with focus on cash generation potential.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-11-15",
+    "art": "personal",
+    "beschreibung": "Dassault Systèmes plans to hire over 30 AI professionals for a new ASEAN hub in Singapore.",
+    "quelle": "Human Resources Online"
+   },
+   {
+    "datum": "2026-11-15",
+    "art": "event",
+    "beschreibung": "Dassault Systèmes signs an MOU with Singapore's EDB to establish the ASEAN Industrial AI Virtual Twin Lab.",
+    "quelle": "Frontier Enterprise on MSN"
+   },
+   {
+    "datum": "2026-11-04",
+    "art": "partnerschaft",
+    "beschreibung": "Dassault Systèmes partners with Systra to improve transportation infrastructure planning using digital twins.",
+    "quelle": "Produktion Online"
+   },
+   {
+    "datum": "2026-10-30",
+    "art": "personal",
+    "beschreibung": "Pierre Barnabé is named Chief Operating Officer at Dassault Systèmes.",
+    "quelle": "Dassault Systèmes"
+   },
+   {
+    "datum": "2026-10-28",
+    "art": "produkt",
+    "beschreibung": "Dassault Systèmes reports strong Q3 performance with 25% growth in 3DEXPERIENCE and raises full-year guidance.",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "vertrieb_und_marketing",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "design_review"
+  ],
+  "botschaften": [
+   "3DEXPERIENCE",
+   "Industrial AI",
+   "Virtual Twin",
+   "AI-powered",
+   "digital twin"
+  ],
+  "keywords": [
+   "3dexperience",
+   "ai",
+   "digital twin",
+   "cloud",
+   "industrial ai",
+   "virtual twin",
+   "aerospace",
+   "malaysia",
+   "singapore",
+   "kpi"
+  ]
+ },
+ "news|4c0aad309301c4f1|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights NVIDIA Omniverse's strategic positioning as the central platform for industrial digital twins, emphasizing integration with major industrial software and hardware players. The consistent focus on AI-powered simulation, collaborative 3D workflows, and real-world deployments underscores a clear go-to-market strategy centered on ecosystem partnerships and enterprise scalability.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-16",
+    "art": "partnerschaft",
+    "beschreibung": "Rockwell Automation integrates NVIDIA Omniverse, RTX, and OpenUSD into its Emulate3D software for factory digital twin simulation.",
+    "quelle": "Automation.com"
+   },
+   {
+    "datum": "2026-10-27",
+    "art": "partnerschaft",
+    "beschreibung": "Schneider Electric, Nscale, and Start Campus pilot an AI-powered digital twin using the NVIDIA Omniverse DSX Blueprint.",
+    "quelle": "Markets Insider"
+   },
+   {
+    "datum": "2026-10-21",
+    "art": "event",
+    "beschreibung": "NVIDIA hosts a developer event focused on agent-assisted workflows for AI factory digital twins.",
+    "quelle": "NVIDIA Developer"
+   },
+   {
+    "datum": "2026-09-28",
+    "art": "produkt",
+    "beschreibung": "Visual Components launches FactoryLens, a Nvidia-powered tool for industrial digital twins.",
+    "quelle": "Robotics & Automation News"
+   },
+   {
+    "datum": "2026-07-20",
+    "art": "sonstiges",
+    "beschreibung": "NVIDIA releases technical guidance for integrating RTX sensor simulation into existing applications.",
+    "quelle": "NVIDIA Developer"
+   },
+   {
+    "datum": "2026-06-05",
+    "art": "produkt",
+    "beschreibung": "Vertiv introduces the first converged infrastructure digital twin for NVIDIA Omniverse DSX.",
+    "quelle": "Tech Critter"
+   },
+   {
+    "datum": "2026-06-01",
+    "art": "partnerschaft",
+    "beschreibung": "SK Telecom unveils an Omniverse-based digital twin for SK hynix semiconductor fab.",
+    "quelle": "THE ELEC"
+   },
+   {
+    "datum": "2026-05-31",
+    "art": "produkt",
+    "beschreibung": "NVIDIA releases a major open-source collection of agent tools and skills for Physical AI.",
+    "quelle": "NVIDIA Newsroom"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "cloud_und_saas",
+   "sdk_und_api",
+   "streaming_grosser_daten",
+   "skalierbarkeit_enterprise"
+  ],
+  "botschaften": [
+   "Manufacturing’s Simulation-First Era Has Arrived",
+   "AI-powered digital twins",
+   "collaborative 3D workflows",
+   "OpenUSD-based model",
+   "accelerate AI factory design"
+  ],
+  "keywords": [
+   "omniverse",
+   "digital twin",
+   "ai",
+   "simulation",
+   "factory",
+   "integration",
+   "rtx",
+   "openusd",
+   "collaboration",
+   "industrial"
+  ]
+ },
+ "news|80c0db72c7eb6e81|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights AVEVA's strategic focus on industrial AI, digital twins, and connected data platforms to drive digital transformation across energy, shipbuilding, and infrastructure sectors. Key activities center on expanding partnerships (e.g., with PETROJET, PROSTEP, RIB), launching AI-integrated solutions like Marine Design to Build, and advancing sustainability through cloud-based, scalable platforms. The company positions itself as a leader in unified engineering, data readiness, and enterprise-wide AI deployment.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-23",
+    "art": "produkt",
+    "beschreibung": "AVEVA launched its next-generation Marine Design to Build solution with integrated Industrial AI capabilities for shipbuilding.",
+    "quelle": "ARC Advisory Group"
+   },
+   {
+    "datum": "2026-11-20",
+    "art": "partnerschaft",
+    "beschreibung": "AVEVA signed an MoU with Petrojet to advance digital twin handover and reduce engineering project delays.",
+    "quelle": "Oil Review Middle East"
+   },
+   {
+    "datum": "2026-11-19",
+    "art": "partnerschaft",
+    "beschreibung": "AVEVA and PROSTEP announced a new technology partnership to develop OpenPDM connectors for shipbuilding.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-12",
+    "art": "partnerschaft",
+    "beschreibung": "AVEVA and RIB announced a strategic partnership to enhance project execution offerings in process and plant industries.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-02",
+    "art": "event",
+    "beschreibung": "AVEVA opened a new Customer Experience Center in Hyderabad, India, to support digital transformation in the region.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-10",
+    "art": "personal",
+    "beschreibung": "AVEVA announced its transition to a global subscription business model, transforming industrial software access.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-13",
+    "art": "kunde",
+    "beschreibung": "TotalEnergies began using AVEVA PI System for real-time scope 1 GHG emissions monitoring.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-12",
+    "art": "kunde",
+    "beschreibung": "Fortescue Future Industries selected AVEVA for renewables design projects.",
+    "quelle": "eigene Website"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi",
+   "design_review",
+   "zusammenarbeit"
+  ],
+  "botschaften": [
+   "Better decisions for a more reliable and resilient grid",
+   "Data readiness: The foundation for AI at scale",
+   "Unified Engineering can save up to 30% of engineering efforts during the Engineering Design phase",
+   "The future of oil and gas is connected data ecosystems",
+   "Excellence is everyone’s business"
+  ],
+  "keywords": [
+   "digital twin",
+   "industrial ai",
+   "connected data",
+   "cloud",
+   "sustainability",
+   "data foundation",
+   "engineering",
+   "ai",
+   "project delivery",
+   "subscription"
+  ]
+ },
+ "news|3e998c018e714d77|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Schneider Electric's strategic focus on industrial automation, energy efficiency, and digital transformation in the U.S. market, particularly through partnerships with major industrial players like Nestlé and technology integrations with AWS. Key initiatives emphasize scalable industrial intelligence, AI-driven data center cooling, and software-defined automation, reinforcing its positioning as a leader in digital twins and sustainable industrial solutions.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-30",
+    "art": "partnerschaft",
+    "beschreibung": "Schneider Electric and Nestlé launch a global factory energy efficiency project targeting up to 50% energy savings through optimized air handling units.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-11-29",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric introduces the Modicon M380 ePAC, a mid-range automation controller for industrial modernization with enhanced connectivity and cybersecurity.",
+    "quelle": "ARC Advisory Group"
+   },
+   {
+    "datum": "2026-11-29",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric launches ultra-fast EV charging and battery energy storage solutions in Hong Kong to support commercial fleet electrification.",
+    "quelle": "DATAQUEST"
+   },
+   {
+    "datum": "2026-11-29",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric launches EVlink Pro DC 720 and Schneider Boost Pro in Hong Kong for high-power electric vehicle charging.",
+    "quelle": "Vietnam Investment Review on MSN"
+   },
+   {
+    "datum": "2026-11-27",
+    "art": "partnerschaft",
+    "beschreibung": "Schneider Electric and Rittal form a DACH technology partnership for low-voltage power distribution, enabling integrated digital solutions and faster project delivery.",
+    "quelle": "MM MaschinenMarkt"
+   },
+   {
+    "datum": "2026-11-27",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric integrates its Open Software-Defined Automation with AWS cloud, edge, security, and AI capabilities to scale industrial intelligence.",
+    "quelle": "ARC Advisory Group"
+   },
+   {
+    "datum": "2026-11-26",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric expands European cooling production, doubling liquid cooling capacity in Italy to support growing AI and data center demand.",
+    "quelle": "Blockonomi"
+   },
+   {
+    "datum": "2026-11-25",
+    "art": "produkt",
+    "beschreibung": "Schneider Electric enables faster scaling of Industrial Intelligence by deploying Open Software-Defined Automation on AWS.",
+    "quelle": "Advanced Manufacturing"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "service_und_wartung",
+   "plm_integration",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "up to 50% energy savings",
+   "scale Industrial Intelligence faster",
+   "open, software-defined EcoStruxure™ Automation Expert",
+   "delivers up to 50% energy savings per air handling unit (AHU)",
+   "doubling liquid cooling capacity in Italy"
+  ],
+  "keywords": [
+   "energy savings",
+   "industrial intelligence",
+   "automation",
+   "aws",
+   "ev charging",
+   "data center",
+   "digital twin",
+   "software-defined",
+   "scalable",
+   "sustainability"
+  ]
+ },
+ "news|942712fdc59c3d37|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Synera as a rapidly growing AI-driven engineering platform focused on agentic AI for industrial design and manufacturing. The company is positioning itself as a leader in AI-powered automation across CAD, PLM, and digital twin workflows, with strong emphasis on enterprise scalability and integration. Recent funding, leadership hires, and strategic partnerships underscore a clear expansion strategy in the U.S. and global markets.",
+  "ereignisse": [
+   {
+    "datum": "2026-10-30",
+    "art": "produkt",
+    "beschreibung": "Synera wins Gold, Silver, and Bronze in the 2026 LEAP Awards for software innovation.",
+    "quelle": "Engineering.com"
+   },
+   {
+    "datum": "2026-10-25",
+    "art": "finanzierung",
+    "beschreibung": "Synera raises €35M Series B led by Revaia.",
+    "quelle": "Dealroom"
+   },
+   {
+    "datum": "2026-10-08",
+    "art": "personal",
+    "beschreibung": "Synera appoints ex-Orsted executive as CEO.",
+    "quelle": "reNEWS"
+   },
+   {
+    "datum": "2026-10-01",
+    "art": "personal",
+    "beschreibung": "Synera names Ben Hesseldieck Head of Engineering to advance agentic AI vision.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-07-14",
+    "art": "produkt",
+    "beschreibung": "Synera releases advanced AI add-in powered by Tech Soft 3D’s HOOPS AI.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-07-21",
+    "art": "produkt",
+    "beschreibung": "Synera adds CAD shape intelligence to workflows using HOOPS AI 1.1.",
+    "quelle": "Engineering"
+   },
+   {
+    "datum": "2026-06-01",
+    "art": "partnerschaft",
+    "beschreibung": "Synera partners with NVIDIA to advance AI agents for design and engineering simulation.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-05-05",
+    "art": "personal",
+    "beschreibung": "Synera appoints Ubaldo Rodriguez as first Chief Revenue Officer to lead U.S. expansion.",
+    "quelle": "Business Wire"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "plm_integration",
+   "design_review",
+   "digitaler_zwilling",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "the product development process tenfold faster",
+   "agentic AI for engineering and hardware",
+   "orchestrating the full industrial engineering value chain",
+   "powered by HOOPS AI 1.1",
+   "one of the first companies in the design and simulation space"
+  ],
+  "keywords": [
+   "synera",
+   "ai",
+   "agentic",
+   "engineering",
+   "cad",
+   "plm",
+   "digital twin",
+   "funding",
+   "series b",
+   "nvidia"
+  ]
+ },
+ "news|3bf4cede7d05b904|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Visual Components' strategic focus on advancing industrial digital twins through deep integration with NVIDIA's Omniverse platform, particularly via the launch of FactoryLens. The company is positioning itself as a leader in browser-based, cloud-enabled simulation for manufacturing, emphasizing collaboration, scalability, and real-time visualization across CAD and PLM ecosystems.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-03",
+    "art": "produkt",
+    "beschreibung": "Visual Components launches FactoryLens with NVIDIA for industrial digital twins.",
+    "quelle": "www.machinery.co.uk"
+   },
+   {
+    "datum": "2026-09-29",
+    "art": "produkt",
+    "beschreibung": "Visual Components launches FactoryLens, extending its collaboration with NVIDIA for industrial digital twins.",
+    "quelle": "AZoRobotics"
+   },
+   {
+    "datum": "2026-09-28",
+    "art": "produkt",
+    "beschreibung": "Visual Components launches Nvidia-powered FactoryLens for industrial digital twins.",
+    "quelle": "Robotics & Automation News"
+   },
+   {
+    "datum": "2026-09-28",
+    "art": "produkt",
+    "beschreibung": "FactoryLens brings NVIDIA Omniverse libraries and OpenUSD into Visual Components' simulation platform.",
+    "quelle": "Process Control Today"
+   },
+   {
+    "datum": "2026-07-13",
+    "art": "event",
+    "beschreibung": "Visual Components brings immersive VR experience to FABTECH 2026.",
+    "quelle": "Quality Magazine"
+   },
+   {
+    "datum": "2026-05-05",
+    "art": "kunde",
+    "beschreibung": "Kuka Group advances manufacturing efficiency through Visual Components simulation technology.",
+    "quelle": "Plastics Today"
+   },
+   {
+    "datum": "2026-03-13",
+    "art": "produkt",
+    "beschreibung": "Visual Components 5.0 launches with enhanced digital factory planning for the reshoring era.",
+    "quelle": "ad-hoc-news"
+   },
+   {
+    "datum": "2026-01-15",
+    "art": "partnerschaft",
+    "beschreibung": "Purdue Polytechnic partners with Visual Components to create a digital twin of the Smart Learning Factory.",
+    "quelle": "Purdue Polytechnic"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "browserbasiert",
+   "cloud_und_saas",
+   "plm_integration",
+   "ki_und_agenten",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "skalierbarkeit_enterprise",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "Simulation validates your vision of the future",
+   "Industrial simulation is rapidly emerging as a cornerstone of modern manufacturing automation",
+   "Digital factory planning on a new level",
+   "FactoryLens brings NVIDIA Omniverse libraries and OpenUSD into Visual Components' simulation platform",
+   "Visual Components launches FactoryLens with NVIDIA for industrial digital twins"
+  ],
+  "keywords": [
+   "factorylens",
+   "nvidia",
+   "digital twin",
+   "simulation",
+   "manufacturing",
+   "cloud",
+   "browserbasiert",
+   "omniverse",
+   "plm",
+   "vr"
+  ]
+ },
+ "news|903b18a23cf93f02|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights a strong market momentum around digital twins and agentic AI in industrial contexts, particularly in manufacturing, supply chain, and additive production. Key players like Siemens, Samsara, and DuPont are actively integrating AI-driven workflows, emphasizing real-time decision-making, automation, and operational efficiency. The focus is shifting from static visualization to dynamic, intelligent systems that enable predictive and adaptive processes.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-26",
+    "art": "produkt",
+    "beschreibung": "NexCommand AI launches a live digital twin and MERP platform with orchestration AI for factory simulation and decision testing.",
+    "quelle": "StreetInsider.com"
+   },
+   {
+    "datum": "2026-11-16",
+    "art": "produkt",
+    "beschreibung": "Siemens demonstrates an agentic AI workflow for prompt-based design of 3D-printed robotic grippers and plans a production cell in Erlangen.",
+    "quelle": "3Druck.com"
+   },
+   {
+    "datum": "2026-11-12",
+    "art": "partnerschaft",
+    "beschreibung": "DuPont partners with Microsoft and NobleAI to advance agentic AI in R&D for scientific and engineering applications.",
+    "quelle": "Unite.AI"
+   },
+   {
+    "datum": "2026-11-13",
+    "art": "partnerschaft",
+    "beschreibung": "Enmovil partners with Tangentia to expand AI-driven supply chain solutions into Canada’s manufacturing and automotive sectors.",
+    "quelle": "CXOtoday"
+   },
+   {
+    "datum": "2026-11-09",
+    "art": "studie",
+    "beschreibung": "IDC positions Logistics Reply as a Leader in Worldwide Warehouse Management for Retail and Manufacturing.",
+    "quelle": "DATAQUEST"
+   },
+   {
+    "datum": "2026-11-06",
+    "art": "studie",
+    "beschreibung": "ResearchAndMarkets forecasts the AI in 3D Printing market to reach $4.95 billion by 2036 with 25.5% CAGR.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-11-25",
+    "art": "studie",
+    "beschreibung": "Fortune Business Insights projects the global digital twin market to grow from $33.97 billion in 2026 to $384.79 billion by 2034.",
+    "quelle": "PR Newswire"
+   },
+   {
+    "datum": "2026-11-05",
+    "art": "kunde",
+    "beschreibung": "BeeWaTec uses 3D scanning and digital twin technology to digitalize factories for improved layout planning and material flow.",
+    "quelle": "PresseBox"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "fertigung_und_produktion",
+   "design_review",
+   "plm_integration",
+   "streaming_grosser_daten",
+   "browserbasiert",
+   "sicherheit_und_datenschutz"
+  ],
+  "botschaften": [
+   "Agentic AI is forcing a rethink of network architecture and security",
+   "Siemens verbindet Industrial AI und additive Fertigung für adaptiven Produktionsprozess",
+   "Digitaler Zwilling: So zieht Varta Microbattery echten Nutzen aus Daten",
+   "Mit Agentic AI folgt der nächste große Entwicklungssprung",
+   "KPI Partners Inaugurates Expanded Hyderabad Office to Scale Agentic and Enterprise AI Delivery"
+  ],
+  "keywords": [
+   "digital twin",
+   "agentic ai",
+   "3d printing",
+   "manufacturing",
+   "siemens",
+   "ai",
+   "additive manufacturing",
+   "factory",
+   "data",
+   "workflow"
+  ]
+ },
+ "radar|87204105009e0b9e5f5d": {
+  "kandidaten": [
+   {
+    "name": "NexCommand AI",
+    "art": "wettbewerber",
+    "region": "USA",
+    "gefahr": 4,
+    "produkt": "NEO AI Digital Twin Technology",
+    "schlagwoerter": [
+     "Live Digital Twin",
+     "MERP",
+     "3D model of the plant",
+     "factory"
+    ],
+    "begruendung": "NexCommand AI's NEO AI Digital Twin Technology enables real-time simulation and decision-making in a 3D plant model, directly overlapping with Threedy's use cases in industrial digital twin visualization and agentic 3D workflows.",
+    "artikel": [
+     36
+    ]
+   },
+   {
+    "name": "Enmovil Solutions",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "Agentic AI for supply chain decision-making",
+    "schlagwoerter": [
+     "Agentic AI",
+     "supply chain decision-making",
+     "manufacturing"
+    ],
+    "begruendung": "Enmovil partners with Tangentia to deliver Agentic AI in manufacturing, indicating potential integration of 3D visualization for supply chain operations, but no direct 3D visualization product is mentioned.",
+    "artikel": [
+     121
+    ]
+   },
+   {
+    "name": "Tangentia",
+    "art": "partner",
+    "region": "Canada",
+    "gefahr": 2,
+    "produkt": "Agentic AI for manufacturing and automotive",
+    "schlagwoerter": [
+     "Agentic AI",
+     "manufacturing",
+     "automotive"
+    ],
+    "begruendung": "Tangentia is a Canadian digital transformation company focused on Agentic AI in manufacturing, which could eventually integrate 3D visualization, but no direct overlap with Threedy's core offering is evident.",
+    "artikel": [
+     121
+    ]
+   },
+   {
+    "name": "DuPont",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 1,
+    "produkt": "Agentic AI for R&D",
+    "schlagwoerter": [
+     "Agentic AI",
+     "R&D",
+     "research collaboration"
+    ],
+    "begruendung": "DuPont is collaborating with Microsoft and NobleAI on Agentic AI for R&D, but there is no indication of 3D visualization or CAD data handling, so no competitive threat to Threedy.",
+    "artikel": [
+     126
+    ]
+   },
+   {
+    "name": "Logistics Reply",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 1,
+    "produkt": "Warehouse Management for Retail and Manufacturing",
+    "schlagwoerter": [
+     "warehouse management",
+     "supply chain execution"
+    ],
+    "begruendung": "Logistics Reply is a leader in warehouse management software, but no mention of 3D visualization or CAD data handling, so no direct relevance to Threedy's core business.",
+    "artikel": [
+     141
+    ]
+   },
+   {
+    "name": "Innover Digital",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "Agentic AI for core operations",
+    "schlagwoerter": [
+     "Agentic AI",
+     "core operations"
+    ],
+    "begruendung": "Innover Digital is an OpenAI Select Partner delivering Agentic AI solutions, but no indication of 3D visualization or CAD data integration, so low threat to Threedy.",
+    "artikel": [
+     117
+    ]
+   },
+   {
+    "name": "VARTA Microbattery",
+    "art": "kunde",
+    "region": "EU",
+    "gefahr": 1,
+    "produkt": "Digital Twin for battery data",
+    "schlagwoerter": [
+     "Digitaler Zwilling",
+     "Daten"
+    ],
+    "begruendung": "VARTA uses digital twins for battery data, but no mention of 3D visualization or CAD streaming, so no competitive overlap with Threedy.",
+    "artikel": [
+     91
+    ]
+   },
+   {
+    "name": "Planon",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "Intelligent buildings with AI and connected data",
+    "schlagwoerter": [
+     "intelligent buildings",
+     "AI",
+     "connected data"
+    ],
+    "begruendung": "Planon partners with Schneider Electric on intelligent buildings, which may involve 3D models, but no direct 3D visualization or CAD streaming is mentioned.",
+    "artikel": [
+     57
+    ]
+   },
+   {
+    "name": "Arup",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "Sustainable built environment technologies",
+    "schlagwoerter": [
+     "sustainable",
+     "built environment",
+     "co-develop"
+    ],
+    "begruendung": "Arup collaborates with Schneider Electric on sustainable technologies, potentially involving 3D modeling, but no direct 3D visualization product is indicated.",
+    "artikel": [
+     50,
+     106
+    ]
+   },
+   {
+    "name": "Petrojet",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 1,
+    "produkt": "Digital twin EPC projects",
+    "schlagwoerter": [
+     "digital twin",
+     "EPC projects"
+    ],
+    "begruendung": "Petrojet partners with AVEVA on digital twin EPC projects, but no indication of 3D visualization or CAD streaming, so no competitive threat to Threedy.",
+    "artikel": [
+     70,
+     71,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81
+    ]
+   },
+   {
+    "name": "GIGABYTE",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "NVIDIA Vera Rubin NVL72 for AI infrastructure",
+    "schlagwoerter": [
+     "NVIDIA Vera Rubin NVL72",
+     "AI infrastructure"
+    ],
+    "begruendung": "GIGABYTE partners with Schneider Electric on AI infrastructure, but no mention of 3D visualization or CAD data handling, so no direct threat to Threedy.",
+    "artikel": [
+     114
+    ]
+   },
+   {
+    "name": "Samsara",
+    "art": "wettbewerber",
+    "region": "USA",
+    "gefahr": 3,
+    "produkt": "Agentic AI for European operations",
+    "schlagwoerter": [
+     "Agentic AI",
+     "European operations"
+    ],
+    "begruendung": "Samsara is expanding Agentic AI into European operations, which could include industrial 3D visualization for asset monitoring, indicating a potential adjacent threat in industrial AI platforms.",
+    "artikel": [
+     96
+    ]
+   }
+  ]
+ },
+ "sicht|8a4e59cd6b80d3b0": "1. Autodesk Viewer – A free, cloud-based tool that enables real-time viewing, markup, and sharing of large CAD models directly in a web browser, supporting formats like DWG, DXF, and STEP.\n\n2. Dassault Systèmes 3DEXPERIENCE Platform – Offers robust web-based visualization and collaboration for large CAD models across engineering teams, with integrated data management and simulation tools.\n\n3. Siemens Teamcenter Visualize – Provides high-performance web visualization of complex CAD data, enabling secure sharing and collaboration across departments and external partners.\n\n4. Onshape – A cloud-native CAD platform that allows real-time viewing, editing, and sharing of large models in a browser, with version control and team collaboration features.\n\n5. Trimble SketchUp Viewer (Web) – Enables lightweight web-based viewing of large 3D models, especially effective for architectural and construction projects using SketchUp formats.\n\n6. GrabCAD Workbench – A collaborative platform that supports web-based viewing and sharing of large CAD files, with strong support for STEP, IGES, and native CAD formats.\n\n7. Autodesk Fusion 360 (Web) – Offers browser-based access to large CAD models with design, simulation, and collaboration tools, ideal for product development teams.\n\n8. PTC Creo View – A dedicated web-based visualization tool for large CAD models, supporting multiple formats and enabling secure sharing across enterprise teams.",
+ "sicht|4dd2b69c314ba1da": "1. Siemens – Offers the Digital Twin technology via its Siemens Digital Industries Software suite, including Teamcenter and Simcenter for industrial digital twins with advanced 3D visualization.  \n2. Dassault Systèmes – Provides 3DEXPERIENCE platform with 3D visualization capabilities for industrial digital twins through solutions like ENOVIA and DELMIA.  \n3. PTC – Delivers ThingWorx and Vuforia Studio for creating interactive 3D visualizations in industrial digital twin applications.  \n4. GE Digital – Offers Predix platform with 3D visualization tools for industrial digital twins in manufacturing and energy sectors.  \n5. Autodesk – Supplies Autodesk Factory Design Suite and BIM 360 for 3D modeling and visualization in industrial digital twin environments.  \n6. SAP – Provides SAP Digital Manufacturing Cloud with integrated 3D visualization for digital twin development in industrial settings.  \n7. Ansys – Offers Ansys Twin Builder with 3D visualization and simulation tools for creating high-fidelity industrial digital twins.  \n8. Rockwell Automation – Delivers FactoryTalk InnovationSuite with 3D visualization features for digital twin implementation in industrial automation.",
+ "sicht|8d4b02aa4b8e8b52": "1. Autodesk Viewer – Allows technicians to view and interact with 3D CAD models directly in a web browser without installing CAD software.  \n2. Dassault Systèmes 3DEXPERIENCE – Provides cloud-based access to 3D models with built-in collaboration tools and no local CAD installation required.  \n3. Siemens Teamcenter Visual – Offers web-based visualization of 3D CAD data with markup and measurement tools for technicians.  \n4. PTC ThingWorx – Delivers 3D model visualization and augmented reality support through a browser for service use.  \n5. Onshape – Enables real-time access to 3D CAD designs via any web browser with no software installation.  \n6. GrabCAD Workbench – Allows secure sharing and viewing of 3D models in a browser with annotation and collaboration features.  \n7. Microsoft Azure Digital Twins – Integrates 3D models into cloud-based digital twins for remote access and diagnostics.  \n8. SolidWorks Visualize Cloud – Offers web-based rendering and viewing of 3D CAD models for technical documentation and service use.",
+ "sicht|c78046d59158d10c": "Autodesk Fusion 360 offers real-time collaborative design reviews for large 3D assemblies with cloud-based sharing and markup tools.  \nSiemens Teamcenter provides integrated collaborative review capabilities with version control and annotation features for complex 3D models.  \nDassault Systèmes 3DEXPERIENCE enables multi-user collaboration on large assemblies with immersive visualization and review tools.  \nPTC Windchill supports collaborative design reviews with integrated 3D markup, approval workflows, and secure access to large assemblies.  \nNVIDIA Omniverse supports real-time collaboration on large 3D assemblies using photorealistic rendering and simulation across distributed teams.  \nOnshape offers browser-based collaborative design with live multi-user editing and review tools for large 3D models.  \nTrimble SketchUp Viewer allows teams to review and annotate large 3D assemblies in a web browser with shared markup and comment features.  \nSolidWorks Visualize enables collaborative review of 3D assemblies with interactive presentations and real-time feedback tools.",
+ "sicht|d22248cc48bddd78": "Autodesk Fusion 360 integrates with PLM systems like Teamcenter and Windchill, offering seamless 3D visualization and product data management.  \nSiemens NX provides deep integration with Teamcenter, enabling advanced 3D visualization within a unified PLM environment.  \nPTC Creo supports integration with Windchill, allowing real-time 3D visualization and collaborative design within the PLM workflow.",
+ "sicht|cfcc1ddc919b6c6c": "1. Autodesk Viewer – Ermöglicht die reibungslose Ansicht großer CAD-Dateien im Browser ohne Installation, unterstützt viele Formate wie DWG, IFC und STEP.  \n2. Trimble Connect – Bietet Cloud-basierte Zusammenarbeit mit CAD- und BIM-Daten, inklusive 3D-Visualisierung direkt im Browser.  \n3. Onshape – Cloud-native CAD-Plattform mit integrierter Browser-Visualisierung und Echtzeit-Kooperation für Teams.  \n4. GrabCAD Workbench – Plattform zur Speicherung, Freigabe und Visualisierung von CAD-Dateien im Browser mit Unterstützung für große Modelle.  \n5. Siemens Teamcenter Visualize – Spezialisiert auf die Visualisierung und Freigabe komplexer Produktmodelle im Unternehmen.  \n6. Dassault Systèmes 3DEXPERIENCE – Umfassende Plattform mit Browser-basierter 3D-Visualisierung und Zusammenarbeit für große CAD-Daten.  \n7. CloudCompare – Open-Source-Tool zur Visualisierung und Analyse von 3D-Scans und CAD-Daten im Browser über Web-Interface.  \n8. Sketchfab – Plattform zur Online-Präsentation und Freigabe von 3D-Modellen, unterstützt auch CAD-Importe über Konvertierung.",
+ "sicht|1fc01358649a4677": "1. Siemens AG – Anbieter von Teamcenter und NX mit integrierter 3D-Visualisierung für die Fertigungsplanung.  \n2. Dassault Systèmes – Entwickelt 3DEXPERIENCE Plattform mit 3D-Visualisierungsfunktionen für Produktentwicklung und Fertigung.  \n3. Autodesk – Bietet Fusion 360 und Navisworks für 3D-Visualisierung und Zusammenarbeit in der Fertigungsindustrie.  \n4. PTC – Anbieter von Creo und Vuforia für 3D-Visualisierung und digitale Zwillinge in der Fertigung.  \n5. SAP – Liefert SAP Digital Manufacturing Cloud mit 3D-Visualisierung für Produktionsprozesse und Anlagen.  \n6. Rockwell Automation – Bietet FactoryTalk InnovationSuite mit 3D-Visualisierung für Fertigungsanlagen und Prozesse.  \n7. GE Digital – Anbieter von Predix Platform mit 3D-Visualisierung für industrielle Fertigungsanlagen.  \n8. Hexagon Manufacturing Intelligence – Bietet 3D-Visualisierungslösungen für Qualitätssicherung und Fertigungsprozesse.",
+ "luecken|26e2f7dbaab1ac580e10": {
+  "positionierung": "Threedy stands as a specialized enabler of real-time, browser-based access to large-scale 3D CAD data, with strong positioning in PLM integration, multi-CAD support, and enterprise collaboration. While competitors emphasize broader digital twin ecosystems or AI-driven platforms, Threedy differentiates through its focus on instant, secure, and infrastructure-light streaming—particularly for complex assemblies—without requiring CAD licenses or data exports.",
+  "empfehlungen": [
+   {
+    "titel": "Highlight streaming of million-part assemblies as a unique capability",
+    "prioritaet": "hoch",
+    "art": "beleg",
+    "begruendung": "Competitors like Vertex Software, Tech Soft 3D, and PTC Creo View mention 'large CAD data' or 'complex assemblies' in 3 out of 8 news mentions, but none explicitly state 'million-part' streaming. Threedy is the only one with this technical claim in its messaging.",
+    "empfehlung": "Add a dedicated proof point on the homepage and product page stating 'Stream million-part CAD assemblies live from PLM to any browser' with a supporting case study or customer quote.",
+    "beispiel": "Stream million-part CAD assemblies live—no exports, no conversions, no CAD seats required."
+   },
+   {
+    "titel": "Introduce ROI and cost savings messaging in marketing content",
+    "prioritaet": "hoch",
+    "art": "thema",
+    "begruendung": "74% of competitors mention 'cost' or 'ROI' in their content, but Threedy only does so in 75% of its themes. Competitors like Tech Soft 3D and AVEVA explicitly link their solutions to cost efficiency and licensing savings.",
+    "empfehlung": "Create a new section on the website titled 'Reduce CAD licensing costs by up to 90%' with a comparison table showing savings vs. traditional CAD access models.",
+    "beispiel": "Cut CAD licensing costs by 90% with instant3Dhub—no seats, no conversions, no overhead."
+   },
+   {
+    "titel": "Add a 'free trial' CTA to reduce friction in lead generation",
+    "prioritaet": "hoch",
+    "art": "cta",
+    "begruendung": "8 out of 9 competitors use 'test version' CTAs, but Threedy uses none. This is a major gap in conversion optimization, especially in the EU and USA where competitors like Tech Soft 3D and NVIDIA Omniverse lead with trial offers.",
+    "empfehlung": "Add a prominent 'Start Free Trial' CTA on the homepage and product page, with a 14-day trial that includes access to million-part assembly streaming.",
+    "beispiel": "Start your free 14-day trial—stream live CAD data in any browser, no credit card required."
+   },
+   {
+    "titel": "Leverage AI/Agentic 3D as a differentiator in messaging",
+    "prioritaet": "hoch",
+    "art": "botschaft",
+    "begruendung": "Competitors like Siemens, Dassault, and NVIDIA emphasize 'AI' and 'agentic' capabilities in 40% of their recent news. Threedy mentions 'Agentic 3D' in its news but not in core messaging, missing a key trend.",
+    "empfehlung": "Reposition 'Agentic 3D' as a core brand message, using it in headlines, product descriptions, and press releases to align with market momentum around AI-driven industrial workflows.",
+    "beispiel": "Agentic 3D: AI-powered collaboration that understands your CAD data, not just displays it."
+   },
+   {
+    "titel": "Publish customer proof points with specific ROI metrics",
+    "prioritaet": "mittel",
+    "art": "beleg",
+    "begruendung": "Vertex Software uses 350,000+ users and 500,000+ daily sessions as proof points. Threedy has 15 customers but lacks quantified impact. Competitors like AVEVA and Dassault use named enterprise clients with measurable outcomes.",
+    "empfehlung": "Add 3 customer case studies with specific metrics (e.g., 'reduced design review time by 60%') and include them on the homepage and in sales decks.",
+    "beispiel": "One customer reduced CAD review time from 4 hours to 40 minutes using instant3Dhub."
+   },
+   {
+    "titel": "Use 'multi-CAD formats' as a keyword in SEO and headlines",
+    "prioritaet": "mittel",
+    "art": "keyword",
+    "begruendung": "Competitors like Vertex Software and Siemens mention 'multi-CAD formats' in 30% of their content, but Threedy only uses it in 88% of themes without consistent keyword placement.",
+    "empfehlung": "Optimize product page headlines and meta descriptions with 'multi-CAD formats' and 'support for 20+ CAD formats' to improve search visibility.",
+    "beispiel": "Instant3Dhub supports 20+ CAD formats—no conversions, no exports, no CAD license needed."
+   },
+   {
+    "titel": "Add a 'service and maintenance' section to build trust",
+    "prioritaet": "mittel",
+    "art": "thema",
+    "begruendung": "Only 19% of competitors mention 'service and maintenance', but Threedy has only 62% coverage. Competitors like PTC and Dassault emphasize support as a differentiator.",
+    "empfehlung": "Create a dedicated 'Support & Service' page with SLAs, onboarding timelines, and 24/7 support availability to address enterprise concerns.",
+    "beispiel": "Enterprise-grade support: 24/7 service, dedicated account manager, and 99.9% uptime SLA."
+   },
+   {
+    "titel": "Expand 'enterprise scalability' messaging in product documentation",
+    "prioritaet": "niedrig",
+    "art": "thema",
+    "begruendung": "Competitors like NVIDIA Omniverse and AVEVA use 'enterprise scalability' in 30% of their content, but Threedy only mentions it in 82% of themes without emphasis.",
+    "empfehlung": "Add a section in the documentation titled 'Scaling for Global Enterprises' with examples of large-scale deployments and integration with enterprise IAM systems.",
+    "beispiel": "Scale instantly across 10,000+ users with secure, role-based access and enterprise-grade IAM integration."
+   }
+  ],
+  "nicht_verfolgen": [
+   {
+    "luecke": "Focus on AR/VR integration",
+    "grund": "Threedy’s core strength is browser-based streaming, not immersive visualization. Competitors like PTC and Dassault mention AR/VR in only 17% of content, and Threedy’s product is not designed for head-mounted displays."
+   },
+   {
+    "luecke": "Sustainability as a primary messaging theme",
+    "grund": "Only AVEVA mentions sustainability, and Threedy has no coverage. The product does not directly support carbon tracking or lifecycle analysis, making it a misalignment with current capabilities."
+   },
+   {
+    "luecke": "Direct pricing page with cost tiers",
+    "grund": "Threedy’s focus is on enterprise sales and custom solutions. Competitors like PTC and Dassault use pricing pages, but Threedy’s model is better suited to consultative selling, not self-service pricing."
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "firma": "NVIDIA Omniverse",
- "abgerufen": "2026-11-23",
+ "abgerufen": "2026-11-30",
  "artikel": [
   {
    "titel": "Rockwell Automation enhances Emulate3D with NVIDIA technologies",
@@ -48,14 +48,25 @@
   },
   {
    "titel": "Rockwell Automation Integrates NVIDIA Omniverse into Emulate3D to Advance Industrial Simulation and AI-Powered Factory Design",
-   "link": "https://www.stocktitan.net/news/ROK/rockwell-automation-integrates-nvidia-omniverse-into-emulate3d-to-vz7jdrcs96i2.html",
-   "quelle": "Stock Titan",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-integrates-nvidia-omniverse-170000756.html",
+   "quelle": "Yahoo Finance",
    "datum": "2026-11-16",
-   "auszug": "The update pairs Emulate3D testing with NVIDIA RTX and OpenUSD, letting manufacturers validate production designs and AI workflows before commissioning.",
-   "region": "EU",
+   "auszug": "Rockwell Automation, Inc. (NYSE: ROK), the world's largest company dedicated to industrial automation and digital transformation, today announced the integration of NVIDIA Omniverse, NVIDIA RTX and ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Rockwell ergänzt Emulate3D um NVIDIA Omniverse für Simulationen im Fabrikmaßstab",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcndaMzJhdzhXM0FwM2dMNEV4cmtBWVpnLVU1eTRjY1VaR3NCdS1rSnJOTWpybWdCdmhPZDE1TFJjTXBEREM2Tzg4TkhMQktlcWhkbzdQWkV5WFlpZm1HZkhXb2NGb2dHQ1dwaXBfT2dreG1lZ0o3YW83dzF4M3BkYzVxZzg3QQ?oc=5",
+   "quelle": "Unite.AI",
+   "datum": "2026-11-16",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "Rockwell Automation Integrates NVIDIA Omniverse Into Emulate3D",
@@ -593,6 +604,17 @@
    "erstmals": "2026-11-23"
   },
   {
+   "titel": "Nvidia's Omniverse Brings Industrial AI to Manufacturing",
+   "link": "https://www.techbuzz.ai/articles/nvidia-s-omniverse-brings-industrial-ai-to-manufacturing",
+   "quelle": "techbuzz",
+   "datum": "2026-03-12",
+   "auszug": "Nvidia is pushing deeper into industrial markets with an expanded vision for its Omniverse platform, positioning digital twins ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-30"
+  },
+  {
    "titel": "ABB Robotics Taps NVIDIA Omniverse to Deliver Industrial‑Grade Physical AI at Scale",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IZlVtUUF5QlBjR1J1dzM1TWtiZmdsQldIczRlT3ZENFNibXYzMDdHc29sX2lybWtIRHRiOGtseWwxd0l6Y2hPYW9DSUFhT1JGSHBWUjlLRmltd2tvQmFCczdOaw?oc=5",
    "quelle": "NVIDIA Blog",
@@ -624,6 +646,17 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Dassault Systèmes und NVIDIA schließen Partnerschaft zum Aufbau einer industriellen KI-Plattform für virtuelle Zwillinge",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWpWMDI2SUg2SU5hZzdReWhIYVBfYTZRcUMycnFIWVB6bDk1RjVmNE9fRXp6Rk8tTVl2aU1mOTlxN0loOWVoY0hocTJiRGpEaGVlbVI4c1BtZDd4NWJQZ3FSZ2pZaS1wRDBEX3JCMVJtVFpZbVBJSlg0cTUyVlhnSFhOMnJfLWtTcXFsc2ZjWVlEcHFtNGVFTWZpTmpHUEJWdnFJYnk3MkZ2b1pESzhEOWxpek1wMzB1am5CaEttLVZWWU53TFU0Vm9zajB6WW5a?oc=5",
+   "quelle": "Dassault Systèmes",
+   "datum": "2026-02-11",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "Dassault Systèmes und Nvidia bauen Industrial-AI-Plattform",
@@ -661,7 +694,7 @@
   {
    "titel": "Wie das Nvidia Omniverse KI-Fabriken Realität macht",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0pHV1BsbkNWX25lbGxreFdfR2dZMldJWm93T1BCYUxqX1gzZU9Zd1BmY190eWFrUGx1X0pBT09sUWZjXzd3TW9OMEZmdVV1ZTYwZlpIWnNkd0ExMVBFWUtxRTVGT2tXQlRMTEdoTTVYdnAydG1xMXk4N3R3T1p6ellPamNqWi1pb0pvbmMxaFE0SDlDblduU0JFZzRJZUZDbjZUWm81RjV2MzhjWG9DVW9wbk9JclBzWDFYb0Uxb1JIdw?oc=5",
-   "quelle": "Produktion Online",
+   "quelle": "produktion.de",
    "datum": "2026-01-28",
    "auszug": "",
    "region": "EU",
@@ -781,14 +814,25 @@
   },
   {
    "titel": "Synopsys Introduces Digital Twin Racetrack and NVIDIA Omniverse to STEM Racing",
-   "link": "https://www.finanzen.net/nachricht/aktien/synopsys-introduces-digital-twin-racetrack-and-nvidia-omniverse-to-stem-racing-14921038",
-   "quelle": "Finanzen",
+   "link": "https://www.prnewswire.com/news-releases/synopsys-introduces-digital-twin-racetrack-and-nvidia-omniverse-to-stem-racing-302568656.html",
+   "quelle": "irblog.prnewswire.com",
    "datum": "2025-09-29",
-   "auszug": "Ansys, part of Synopsys, created a digital twin racetrack for STEM Racing (formerly F1 in Schools) that enables students to ...",
-   "region": "EU",
+   "auszug": "SUNNYVALE, Calif., Sept. 29, 2025 /PRNewswire/ -- Synopsys, Inc. (NASDAQ: SNPS) unveiled a digital twin racetrack experience featuring Discovery accelerated by NVIDIA Omniverse libraries at the Aramco ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "What is NVIDIA Omniverse and How Will it Affect U.S. Manufacturing?",
+   "link": "https://www.automate.org/ai/blogs/what-is-nvidia-omniverse-and-how-will-it-affect-u-s-manufacturing",
+   "quelle": "automate",
+   "datum": "2025-09-16",
+   "auszug": "NVIDIA Omniverse is redefining what it means to design, operate, and optimize industrial systems in a digital age. More than a ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "AsiaInfo Technologies Integrates with NVIDIA Omniverse to Accelerate Smart Manufacturing Transformation",
@@ -822,50 +866,6 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Digital Twins Rise to “Power”",
-   "link": "https://www.electronicdesign.com/technologies/power/article/55264074/electronic-design-building-digital-twins-to-boost-power-density",
-   "quelle": "Electronic Design",
-   "datum": "2025-01-27",
-   "auszug": "What is a digital twin? Digitally modeling a power plant with a digital twin. Omniverse-based digital twins for predictive plant maintenance. Digital twins have the potential to play a major role in ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Siemens Highlights Industrial AI and Digital Twin Technology at CES 2025",
-   "link": "https://www.arcweb.com/blog/siemens-highlights-industrial-ai-digital-twin-technology-ces-2025",
-   "quelle": "arcweb",
-   "datum": "2025-01-10",
-   "auszug": "At the recent CES event in the US (aka the Consumer Electronics Show), industrial automation, infrastructure, mobility, and healthcare provider Siemens showcased its vision for the future, when data, ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "NVIDIA Expands Omniverse with Generative Physical AI",
-   "link": "https://www.engineering.com/nvidia-expands-omniverse-with-generative-physical-ai/",
-   "quelle": "Engineering",
-   "datum": "2025-01-07",
-   "auszug": "New models, such as Cosmos World Foundation Models and Omniverse Mega Factory, along with the Robotic Digital Twin Blueprint, lay the foundation for industrial AI. “Physical AI will revolutionize the ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "Siemens unveils breakthrough innovations in industrial AI and digital twin technology at CES 2025",
-   "link": "https://www.streetinsider.com/PRNewswire/Siemens+unveils+breakthrough+innovations+in+industrial+AI+and+digital+twin+technology+at+CES+2025/24176122.html",
-   "quelle": "streetinsider",
-   "datum": "2025-01-06",
-   "auszug": "LAS VEGAS and MUNICH, Jan. 6, 2025 /PRNewswire/ -- Siemens is showcasing its vision for the future where data, AI and software-defined automation will converge to enable unprecedented flexibility, ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-16"
   }
  ]
 }

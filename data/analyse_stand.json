@@ -100,26 +100,26 @@
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "instant 3d access",
    "no cad licenses",
    "live model streaming",
    "no conversions needed",
-   "multi cad formats",
-   "browser based"
+   "full fidelity rendering",
+   "multi-cad support"
   ],
   "branchen": [
    "automotive",
-   "industrial equipment",
+   "industrial machinery",
    "manufacturing",
    "engineering"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
+   "video",
    "sonstiges"
   ],
   "hauptbotschaft": "instant3Dhub gives every team instant access to live 3D CAD data in any browser. No exports, no conversions, no CAD license required."
@@ -296,9 +296,9 @@
   "wertversprechen": [
    "real-time 3d data access",
    "no cad geometry transfer",
-   "secure ai integration",
+   "secure plm integration",
+   "ai agents with live data",
    "browser-based access",
-   "plm master copy control",
    "zero gpu requirement"
   ],
   "branchen": [
@@ -309,8 +309,7 @@
    "kontakt_vertrieb",
    "demo",
    "newsletter",
-   "sonstiges",
-   "dokumentation"
+   "sonstiges"
   ],
   "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business."
  },
@@ -658,179 +657,6 @@
   ],
   "hauptbotschaft": "Whether you’re building an ambitious engineering application or looking for best-in-class tools and apps, we've got you covered"
  },
- "https://www.techsoft3d.com/developers/solutions/": {
-  "themen": [
-   "sdk_und_api",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "plm_integration",
-   "streaming_grosser_daten",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
-  ],
-  "wertversprechen": [
-   "launch faster",
-   "focus on differentiation",
-   "fast and accurate access",
-   "smooth collaboration",
-   "high-performance simulation",
-   "instant visualization"
-  ],
-  "branchen": [
-   "construction",
-   "manufacturing",
-   "aerospace",
-   "automotive",
-   "energy"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "demo"
-  ],
-  "hauptbotschaft": "Tech Soft 3D’s Software Development Kits (SDKs) power hundreds of leading engineering applications worldwide. Offload core features like data access, 3D visualization, simulation and analysis, and 3D modeling so you can launch faster and focus on what makes your software stand out."
- },
- "https://www.techsoft3d.com/developers/industries/": {
-  "themen": [
-   "sdk_und_api",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "plm_integration",
-   "ar_vr",
-   "fertigung_und_produktion",
-   "ki_und_agenten",
-   "streaming_grosser_daten",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
-  ],
-  "wertversprechen": [
-   "advanced cad data access",
-   "high-performance visualization",
-   "seamless interoperability",
-   "robust data access",
-   "accelerate innovation",
-   "reduce complexity"
-  ],
-  "branchen": [
-   "aerospace",
-   "automotive",
-   "additive_manufacturing",
-   "shipbuilding",
-   "mining",
-   "geosciences",
-   "plm",
-   "digital_factory",
-   "cae",
-   "eda"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb"
-  ],
-  "hauptbotschaft": "Discover how Tech Soft 3D SDKs power innovative applications across industries with advanced CAD data access, visualization, and interoperability."
- },
- "https://www.techsoft3d.com/enterprise/product-lifecycle-management/": {
-  "themen": [
-   "plm_integration",
-   "sdk_und_api",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
-   "vertrieb_und_marketing",
-   "fertigung_und_produktion",
-   "service_und_wartung"
-  ],
-  "wertversprechen": [
-   "seamless data processing",
-   "no workflow disruption",
-   "automated batch processing",
-   "direct cad translation",
-   "secure data control",
-   "lightweight 3d formats"
-  ],
-  "branchen": [
-   "automotive",
-   "aerospace",
-   "manufacturing",
-   "industrial equipment",
-   "energy"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "kontakt_vertrieb",
-   "dokumentation"
-  ],
-  "hauptbotschaft": "Tech Soft 3D provides CAD data conversion solutions that can be integrated into existing workflows and PLM environments, enabling seamless data processing within controlled workflows."
- },
- "https://www.techsoft3d.com/developers/industries/cam/": {
-  "themen": [
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
-  ],
-  "wertversprechen": [
-   "robust cad access",
-   "real-time 3d visualization",
-   "advanced modeling",
-   "reduce complexity",
-   "faster development",
-   "universal 3d pdf access"
-  ],
-  "branchen": [
-   "manufacturing",
-   "engineering",
-   "industrial automation",
-   "aerospace",
-   "automotive"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb"
-  ],
-  "hauptbotschaft": "Trusted by industry leaders, Tech Soft 3D’s SDKs give CAM developers robust CAD access, real-time 3D visualization, and advanced modeling to reduce complexity."
- },
- "https://www.techsoft3d.com/developers/industries/cpq/": {
-  "themen": [
-   "sdk_und_api",
-   "multi_cad_formate",
-   "design_review",
-   "plm_integration",
-   "digitaler_zwilling",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
-  ],
-  "wertversprechen": [
-   "best-in-class cad data access",
-   "high-performance visualization",
-   "multi-cad support",
-   "preserve engineering data",
-   "web-based 3d visualization",
-   "seamless integration"
-  ],
-  "branchen": [
-   "manufacturing",
-   "engineering",
-   "automotive",
-   "aerospace",
-   "industrial equipment"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "kontakt_vertrieb"
-  ],
-  "hauptbotschaft": "HOOPS SDKs are here to make that journey easier with best-in-class CAD data access and visualization toolkits."
- },
  "https://www.techsoft3d.com/enterprise/spinfire-insight/pricing/": {
   "themen": [
    "browserbasiert",
@@ -1091,8 +917,8 @@
    "no training required",
    "multi cad viewing",
    "browser based",
-   "easy integration",
-   "high performance"
+   "high performance",
+   "easy handling"
   ],
   "branchen": [
    "mechanical engineering",
@@ -1105,8 +931,10 @@
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "download",
+   "testversion",
    "demo",
+   "download",
+   "event",
    "newsletter",
    "sonstiges"
   ],
@@ -1121,17 +949,17 @@
    "digitaler_zwilling",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
-   "cost-efficient",
-   "multi-cad capable",
-   "fast loading",
-   "no client installation",
-   "secure data access",
-   "easy integration"
+   "fast 3d cad viewer",
+   "multi cad capable",
+   "no software installation",
+   "cost efficient",
+   "easy integration",
+   "secure visualization"
   ],
   "branchen": [
    "manufacturing",
@@ -1142,8 +970,10 @@
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "download",
    "demo",
+   "testversion",
+   "download",
+   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Cost-Efficient & MultiCAD-Capable Viewer | 3DViewStation"
@@ -1238,14 +1068,15 @@
    "ki_und_agenten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "kosten_und_roi",
+   "fertigung_und_produktion"
   ],
   "wertversprechen": [
    "single source of truth",
    "faster decisions with ai",
    "cloud saas plm",
    "digital thread",
-   "embedded ai",
+   "ai built for plm",
    "scalable for growth"
   ],
   "branchen": [
@@ -1256,8 +1087,10 @@
    "preise",
    "kontakt_vertrieb",
    "video",
-   "dokumentation",
-   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "preise",
    "sonstiges",
    "sonstiges",
    "sonstiges"
@@ -1267,7 +1100,6 @@
  "https://www.3ds.com/3dexperience": {
   "themen": [
    "browserbasiert",
-   "streaming_grosser_daten",
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
@@ -1275,6 +1107,7 @@
    "ki_und_agenten",
    "ar_vr",
    "service_und_wartung",
+   "fertigung_und_produktion",
    "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
@@ -1284,30 +1117,28 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "synchronized data as industrial knowledge",
-   "science-grade ai",
    "faster product development",
-   "single source of truth",
-   "actionable knowledge",
-   "connected data and decisions"
+   "unified environment",
+   "sovereign ai",
+   "governed agents",
+   "physics-validated data",
+   "auditable processes"
   ],
   "branchen": [
    "aerospace",
    "automotive",
    "energy",
-   "manufacturing",
    "defense",
+   "manufacturing",
    "education"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "event",
    "dokumentation",
+   "download",
+   "video",
    "newsletter",
-   "sonstiges",
-   "sonstiges",
-   "sonstiges",
-   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "3DEXPERIENCE brings together virtual companions, collective intelligence and science-grade AI in one unified environment, supporting faster product development."

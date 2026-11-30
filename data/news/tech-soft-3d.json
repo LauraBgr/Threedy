@@ -1,7 +1,57 @@
 {
  "firma": "Tech Soft 3D",
- "abgerufen": "2026-11-23",
+ "abgerufen": "2026-11-30",
  "artikel": [
+  {
+   "titel": "Synera Releases Advanced AI Add-in Powered by Tech Soft 3D’s HOOPS AI",
+   "link": "https://www.techsoft3d.com/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Tech Soft 3D and Synera are excited to highlight the release Synera’s Advanced AI module , powered by Tech Soft 3D’s HOOPS AI, alongside the release of HOOPS AI 1.1. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Synera veröffentlicht fortschrittliches KI-Add-in, unterstützt von HOOPS AI von Tech Soft 3D",
+   "link": "https://www.techsoft3d.com/de/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Tech Soft 3D und Synera freuen sich, die Veröffentlichung des fortschrittlichen KI-Moduls von Synera, unterstützt von HOOPS AI von Tech Soft 3D, zusammen mit der Veröffentlichung von HOOPS AI 1.1 zu präsentieren. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Synera lance un add-in d'IA avancé propulsé par HOOPS AI de Tech Soft 3D",
+   "link": "https://www.techsoft3d.com/fr/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Tech Soft 3D et Synera sont ravis de mettre en avant le lancement du module d'IA avancé de Synera, propulsé par HOOPS AI de Tech Soft 3D, en parallèle du lancement de HOOPS AI 1.1. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Synera lanza complemento avanzado de IA impulsado por HOOPS AI de Tech Soft 3D",
+   "link": "https://www.techsoft3d.com/es/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Tech Soft 3D y Synera están emocionados de destacar el lanzamiento del módulo avanzado de IA de Synera, impulsado por HOOPS AI de Tech Soft 3D, junto con el lanzamiento de HOOPS AI 1.1. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Synera、Tech Soft 3D の HOOPS AI によって強化された高度な AI アドインをリリース",
+   "link": "https://www.techsoft3d.com/ja-jp/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Tech Soft 3D と Synera は、Tech Soft 3D の HOOPS AI によって強化された Synera の高度な AI モジュールのリリースを、HOOPS AI 1.1 のリリースと共に強調することに興奮しています。 ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-30"
+  },
   {
    "titel": "3 Wege, wie Ihre CAD-Daten wertvoller sind, als Sie dachten",
    "link": "https://www.techsoft3d.com/de/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
@@ -239,7 +289,7 @@
    "link": "https://www.pressebox.de/pressemitteilung/tech-soft-3d-gmbh/tech-soft-3d-verffentlicht-leitfaden-zur-wahl-zwischen-cad-viewern-cad-bersetzung-und-3d-pdf-fr-den-austausch-technischer-konstruktionsdaten/boxid/1313256",
    "quelle": "PresseBox",
    "datum": "2026-09-22",
-   "auszug": "Tech Soft 3D veröffentlicht Leitfaden zur Wahl zwischen CAD-Viewern, CAD-Übersetzung und 3D-PDF für den Austausch technischer Konstruktionsdaten Neuer Leitfaden von Tech Soft 3D zeigt, wie Engineering ...",
+   "auszug": "Neuer Leitfaden von Tech Soft 3D zeigt, wie Engineering-Teams CAD-Viewer, CAD-Übersetzung und 3D-PDF für den richtigen ...",
    "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"Tech Soft 3D\"",
@@ -265,24 +315,13 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Synera Releases Advanced AI Add-in Powered by Tech Soft 3D’s HOOPS AI",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjBZTy1pU3lvd0JYdHg1YXJiT2dyZ1pXY0RXd2NScW5PeUFMaXRZUXRXaGU2ZG41cGlYdUFxbkI3VHFLaExKblBPc3pIdE9DQm1kQ0NlYjd5R1hRN2NDbFR4N0hkQUxHWG9Uc09Fb0ZEVHhwanQ4TUhOR2YyelM2VVRYa1BqZm9kT25zcW4xNUpKc200SjVyTnFpWlV3TnFXUU5Oa1ktVGlaWUVzVy1VdDVXMnlBTDRreHdBVmUwX2dBckk?oc=5",
+   "titel": "Oasys LS-DYNA Environment Uses Tech Soft 3D's HOOPS Exchange to Expand CAD Import Support in Oasys PRIMER 23",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnhlbHFkYWZQWmhyUXFPTVZNTVBaeU1wU0NMeV9qVFh6MmVNNkMzNmExcWVTanpMOXBGS0kwNGIyTWQxQ0Y5OElETGFadXV5aHE0NmZtR2xzejlnZm5iNHU4M2Z1UUNTWHpHOWFVT2xUZFZIMS0ta1VDRzZZeVVtVFU1MzZ5M2pIQjh2dnBqVzJIQWVBeTVEX1VFaVpOb1VhblZ0Z0xFNlpnajVRRTdDMms1ak5SWk01bmtlR0Rab09pNjg4T0g3aFBhNTYyblIzLU1DaGVYSEMyaGdtUXhPaThHLTlUSEhlcDNLUFNGVXZEcG5JalVV?oc=5",
    "quelle": "Business Wire",
-   "datum": "2026-07-14",
+   "datum": "2026-07-01",
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Tech Soft 3D\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Oasys LS-DYNA Environment Uses Tech Soft 3D's HOOPS Exchange to Expand CAD Import Support in Oasys PRIMER 23",
-   "link": "https://www.businesswire.com/news/home/20260701764524/en/Oasys-LS-DYNA-Environment-Uses-Tech-Soft-3Ds-HOOPS-Exchange-to-Expand-CAD-Import-Support-in-Oasys-PRIMER-23/",
-   "quelle": "Business Wire",
-   "datum": "2026-06-30",
-   "auszug": "BEND, Ore. & LONDON--(BUSINESS WIRE)--Tech Soft 3D, the leading provider of engineering software development toolkits and industrial applications for CAD and CAE data conversion, visualization, and ...",
-   "region": "USA",
-   "herkunft": "Bing News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },
@@ -304,6 +343,17 @@
    "herkunft": "Google News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Leo AI can now generate full CAD assemblies",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zR1I3SW9Mc3Z0aUlEMHpVaFpmalBsWXpSS0lKTTF6TW1hWVB4bDJwd0tNMDNxcUZzLTNZdUMxblpKZmFuU0hXbU1tSEVnZHpFMlF3Z0RPb1g3MTVqaTV0UEdnTlkzZ0lPZl9tbEZIUTdXVjJyVGEwWjQ0Z2U?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-03-31",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-30"
   },
   {
    "region": "USA",
@@ -347,6 +397,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Tech Soft 3D introduces HOOPS AI for CAD apps",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tVUVQNGhTcjkxdVFGNFNjWTFKajllYWpfWGRQNy1acHZBSk9yWW5WcjgxTk95RnFDcnlfazRYeGk2dThPZlBTeFE4ZkYtUnJQc0RqRlBEdldCNUFoV25XU2JHQUE0RkV2WXlzTDJkcjVqYllQOTJQRThPbmRsVzQ?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2025-11-10",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-30"
+  },
+  {
    "region": "USA",
    "titel": "Tech Soft 3D launches HOOPS AI - 3D Printing Industry",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PVGpQVS10aEZHUHdJY01NTXlQQ0xyTFRnOE1LVWtzS0pHS3NtZUJCOF9FXzl1SHVOUzBONDlnNnJybG5kTWctQmlSSEljb0k5WWJCV0hBUEpqdU9fMEFCOGVtRy1KbFRuOWJGamNMYWpHMVkxdk9qMGl2RFpvdGc?oc=5",
@@ -367,12 +428,12 @@
   },
   {
    "titel": "Tech Soft 3D Launches HOOPS AI: The First AI Framework to Bring Machine Learning into CAD Applications",
-   "link": "https://markets.financialcontent.com/prnews.pressre/article/bizwire-2025-11-6-tech-soft-3d-launches-hoops-ai-the-first-ai-framework-to-bring-machine-learning-into-cad-applications",
-   "quelle": "markets.financialcontent",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOHFNaHlMSWJUX0pjNi1ESHp1bndNMi11OUFKNE1mVzRVdmE4UUVlMjBoSTNBSWxEZTQ4dWxsNHplaWNQcFJGQmtxcjJRTTB3cjJGUHFmdDJzRkN4SXp0Zy1tc3c4d0dQejVaNGxnWTcwN3dqeEtsU256LVJRZlhHcGNUZTA1RmlPUlZJOUY0WHBaRDVINkgzb01tU0RBZFE0ejVXLVU3cVdQUFQ1Vktvay1NS0c3U0dxdlJCTGtIUUIwT1IyRXVESldFVnpiUmZjX1FBZ0lTOVVPb2tGYzhBZmNnOUZBZl9kOXJnbHFGZw?oc=5",
+   "quelle": "Business Wire",
    "datum": "2025-11-06",
-   "auszug": "ⓘ This article is third-party content and does not represent the views of this site. We make no guarantees regarding its ...",
-   "region": "EU",
-   "herkunft": "Bing News",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
   },

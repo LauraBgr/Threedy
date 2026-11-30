@@ -1,7 +1,17 @@
 {
  "firma": "AVEVA",
- "abgerufen": "2026-11-23",
+ "abgerufen": "2026-11-30",
  "artikel": [
+  {
+   "titel": "Better decisions for a more reliable and resilient grid",
+   "link": "https://www.aveva.com/en/perspectives/blog/better-decisions-for-a-more-reliable-and-resilient-grid/",
+   "quelle": "eigene Website",
+   "datum": "2026-11-25",
+   "auszug": "Learn how utilities can improve grid resilience by connecting operational intelligence, asset management, and capital planning across the asset life cycle.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-30"
+  },
   {
    "titel": "AVEVA Introduces Marine Design to Build Solution with Industrial AI Capabilities",
    "link": "https://www.arcweb.com/blog/aveva-introduces-marine-design-build-solution-industrial-ai-capabilities",
@@ -238,6 +248,17 @@
    "erstmals": "2026-11-16"
   },
   {
+   "titel": "Aveva named finalist in Microsoft's 2026 Sustainability Awards",
+   "link": "https://www.msn.com/en-xl/africa/other/aveva-named-finalist-in-microsoft-s-2026-sustainability-awards/ar-AA2hn27X",
+   "quelle": "AllAfrica on MSN",
+   "datum": "2026-11-13",
+   "auszug": "UK-based industrial software AVEVA has been named a finalist in the 2026 Microsoft Sustainability Changemaker Partner of the Year Awards, recognizing its use of cloud computing and artificial ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
+  },
+  {
    "titel": "Global Green Energy Company Fortescue Future Industries chooses AVEVA for renewables design projects",
    "link": "https://www.aveva.com/en/about/news/press-releases/2022/global-green-energy-company-fortescue-future-industries-chooses-aveva-for-renewables-design-projects/",
    "quelle": "eigene Website",
@@ -297,6 +318,17 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "AVEVA、デジタルツインとAIが電力危機を救う--既存インフラを最大化する「グリッドDX」",
+   "link": "https://japan.zdnet.com/article/35253938/",
+   "quelle": "ZDNet",
+   "datum": "2026-11-03",
+   "auszug": "生成AIの急速な普及により、世界の電力需要はかつてない増加を見せている。データセンターの ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "AVEVA Highlights India’s Digital Transformation with Opening of New Hyderabad Customer Experience Center",
@@ -384,12 +416,23 @@
    "titel": "Folge 59: Aveva-Manager Robert Langbein über die Grundlagen erfolgreicher Digitalisierung",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnhhcUZySGhPODJOVkY3SFJBSFpndXN0cnpkTFdCQlZOZklSRFhYNmVjU3p3SmNYYVNVRnNpajdoY21HX29JcXMzVVlWaWxRN2U0bjc5TG9GYWhOTWJhNllzejQxSWpOdzI3UTVLakw1NlhUdlVzQTR0aUVzY1VRUUM3azdEUWNSd3lNdTBiZkoyOGN2Ny01T3VJQ1RzaEpMMkF5SDZnYmk5R0h1YllpYmQ1dU45U1BxeGh3cEI5SG1zY0E4UGYwSUR2R09jWENDdTlMcFA5SHo?oc=5",
    "quelle": "RTL+",
-   "datum": "2026-10-14",
+   "datum": "2026-10-15",
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Oddo: Inzaghi non aveva tecnica, ma segnava sempre",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWs5NzctdU91S29YQVpnSGRsbXRiZmlWaTZNVVhCQ2o3QWUwWlZoVmhMd2VScTdpVGVzRF9yMkdkdlRadk1fQ3FUQUV1aGctallFVWl5V21ORlNwSDRncE5qZzM5WHFfM2ZYM192eGhQVmRRS1oyLW84OE1JQTlFMHItOTlvV3dyU0dCVw?oc=5",
+   "quelle": "AllFootball",
+   "datum": "2026-10-14",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "AVEVA、産業用AIビジョンと成長戦略を発表--データ基盤「CONNECT」で実現すること",
@@ -412,6 +455,17 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "AVEVA Pipeline Integrity Monitor",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-253-01",
+   "quelle": "cisa",
+   "datum": "2026-09-10",
+   "auszug": "v3 8.4 AVEVA AVEVA Pipeline Integrity Monitor Use of Hard-coded Cryptographic Key, Use of a Broken or Risky Cryptographic ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "Aveva Appoints Brock Ballard as CRO effective 1st October 2026",
@@ -731,6 +785,28 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Is Agentic AI the Next Big Industrial AI Application Since AI Data Analytics?",
+   "link": "https://www.automationworld.com/analytics/article/55283897/aveva-agentic-ai-in-industrial-operations-autonomous-task-execution-and-human-ai-synergy",
+   "quelle": "Automation World",
+   "datum": "2025-04-22",
+   "auszug": "If you haven’t yet heard much about agentic AI yet, brace yourself because you’re about to get flooded with references to it. Why? Because it’s fast becoming an integral aspect of artificial ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "施耐德AvevaAPC培训教程中文版：掌握先进控制系统的不二之选",
+   "link": "https://blog.csdn.net/gitblog_06725/article/details/147241495",
+   "quelle": "blog.csdn",
+   "datum": "2025-04-15",
+   "auszug": "【下载地址】施耐德AvevaAPC培训教程中文版 施耐德Aveva APC培训教程中文版，为您提供全面深入的 ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-11-30"
   },
   {
    "titel": "AVEVA Announces Strategic Partnerships and Portfolio Enhancements",

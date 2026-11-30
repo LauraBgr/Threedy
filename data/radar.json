@@ -162,7 +162,7 @@
   "zuletzt": "2026-11-04",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 15,
+  "erwaehnungen": 16,
   "website": "http://www.aveva.com/"
  },
  "relexsolutions": {
@@ -249,7 +249,7 @@
   "zuletzt": "2026-11-04",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 55,
+  "erwaehnungen": 75,
   "website": "http://www.schneider-electric-dms.com"
  },
  "nvidia": {
@@ -647,14 +647,14 @@
  "enmovilsolutions": {
   "name": "Enmovil Solutions",
   "art": "partner",
-  "region": "EU",
+  "region": "USA",
   "gefahr": 2,
-  "produkt": "Agentic AI for supply chain",
-  "begruendung": "Enmovil partners with Tangentia to deliver AI-driven supply chain solutions, but its focus is on logistics and operations rather than 3D visualization, making it a low-risk partner with minimal direct overlap with Threedy’s product.",
+  "produkt": "Agentic AI for supply chain decision-making",
+  "begruendung": "Enmovil partners with Tangentia to deliver Agentic AI in manufacturing, indicating potential integration of 3D visualization for supply chain operations, but no direct 3D visualization product is mentioned.",
   "schlagwoerter": [
    "Agentic AI",
-   "supply chain",
-   "Tangentia"
+   "supply chain decision-making",
+   "manufacturing"
   ],
   "quellen": [
    {
@@ -665,8 +665,8 @@
    }
   ],
   "erstmals": "2026-11-23",
-  "zuletzt": "2026-11-23",
-  "laeufe": 1,
+  "zuletzt": "2026-11-30",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -693,19 +693,18 @@
   "zuletzt": "2026-11-23",
   "laeufe": 1,
   "status": "beobachtet",
-  "erwaehnungen": 1
+  "erwaehnungen": 2
  },
  "logisticsreply": {
   "name": "Logistics Reply",
   "art": "kunde",
-  "region": "EU",
+  "region": "USA",
   "gefahr": 1,
-  "produkt": "Warehouse management software",
-  "begruendung": "Logistics Reply is a leader in warehouse management software, but its focus is on logistics execution and not on 3D visualization or CAD data streaming, so it is not a competitive threat to Threedy.",
+  "produkt": "Warehouse Management for Retail and Manufacturing",
+  "begruendung": "Logistics Reply is a leader in warehouse management software, but no mention of 3D visualization or CAD data handling, so no direct relevance to Threedy's core business.",
   "schlagwoerter": [
    "warehouse management",
-   "IDC MarketScape",
-   "supply chain"
+   "supply chain execution"
   ],
   "quellen": [
    {
@@ -716,7 +715,293 @@
    }
   ],
   "erstmals": "2026-11-23",
-  "zuletzt": "2026-11-23",
+  "zuletzt": "2026-11-30",
+  "laeufe": 2,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "nexcommandai": {
+  "name": "NexCommand AI",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "NEO AI Digital Twin Technology",
+  "begruendung": "NexCommand AI's NEO AI Digital Twin Technology enables real-time simulation and decision-making in a 3D plant model, directly overlapping with Threedy's use cases in industrial digital twin visualization and agentic 3D workflows.",
+  "schlagwoerter": [
+   "Live Digital Twin",
+   "MERP",
+   "3D model of the plant",
+   "factory"
+  ],
+  "quellen": [
+   {
+    "titel": "NexCommand AI Joins Orchestration AI, a Live Digital Twin and MERP in One Manufacturing Platform",
+    "link": "https://www.streetinsider.com/GetNews/NexCommand+AI+Joins+Orchestration+AI%2C+a+Live+Digital+Twin+and+MERP+in+One+Manufacturing+Platform/27405050.html",
+    "datum": "2026-11-26",
+    "quelle": "StreetInsider.com"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "tangentia": {
+  "name": "Tangentia",
+  "art": "partner",
+  "region": "andere",
+  "gefahr": 2,
+  "produkt": "Agentic AI for manufacturing and automotive",
+  "begruendung": "Tangentia is a Canadian digital transformation company focused on Agentic AI in manufacturing, which could eventually integrate 3D visualization, but no direct overlap with Threedy's core offering is evident.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "manufacturing",
+   "automotive"
+  ],
+  "quellen": [
+   {
+    "titel": "Enmovil partners with Tangentia to expand into Canada’s manufacturing and automotive markets",
+    "link": "https://cxotoday.com/media-coverage/enmovil-partners-with-tangentia-to-expand-into-canadas-manufacturing-and-automotive-markets/",
+    "datum": "2026-11-13",
+    "quelle": "CXOtoday"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "dupont": {
+  "name": "DuPont",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 1,
+  "produkt": "Agentic AI for R&D",
+  "begruendung": "DuPont is collaborating with Microsoft and NobleAI on Agentic AI for R&D, but there is no indication of 3D visualization or CAD data handling, so no competitive threat to Threedy.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "R&D",
+   "research collaboration"
+  ],
+  "quellen": [
+   {
+    "titel": "DuPont Partners with Microsoft and NobleAI on Agentic AI for R&D",
+    "link": "https://www.unite.ai/dupont-partners-with-microsoft-and-nobleai-on-agentic-ai-for-r-and-d/",
+    "datum": "2026-11-12",
+    "quelle": "Unite.AI"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "innoverdigital": {
+  "name": "Innover Digital",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Agentic AI for core operations",
+  "begruendung": "Innover Digital is an OpenAI Select Partner delivering Agentic AI solutions, but no indication of 3D visualization or CAD data integration, so low threat to Threedy.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "core operations"
+  ],
+  "quellen": [
+   {
+    "titel": "Innover Digital Named an OpenAI Select Partner to Help Enterprises Put Agentic AI to Work in Core Operations",
+    "link": "https://cxotoday.com/media-coverage/innover-digital-named-an-openai-select-partner-to-help-enterprises-put-agentic-ai-to-work-in-core-operations/",
+    "datum": "2026-11-15",
+    "quelle": "CXOtoday"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "vartamicrobattery": {
+  "name": "VARTA Microbattery",
+  "art": "kunde",
+  "region": "EU",
+  "gefahr": 1,
+  "produkt": "Digital Twin for battery data",
+  "begruendung": "VARTA uses digital twins for battery data, but no mention of 3D visualization or CAD streaming, so no competitive overlap with Threedy.",
+  "schlagwoerter": [
+   "Digitaler Zwilling",
+   "Daten"
+  ],
+  "quellen": [
+   {
+    "titel": "Digitaler Zwilling: So zieht Varta Microbattery echten Nutzen aus Daten",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU01YaUI1STVWQkFxcWhDZUY2MkpxSGtvYlFVMkxweFE3UThyZ0dHTGZXNlVaV2tEX3k2Q3AzVnVJbEhPTnRJR1dKX245R09fM19kZ0NuUlNhR3RudmNWS0VpdWVLODV0dVhjNC1rYVo5MVhjek1LTzBYVEF5QV91cHM2SkZveFV2TElUWHpEQW5reDg?oc=5",
+    "datum": "2026-11-18",
+    "quelle": "CIO DE"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "planon": {
+  "name": "Planon",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Intelligent buildings with AI and connected data",
+  "begruendung": "Planon partners with Schneider Electric on intelligent buildings, which may involve 3D models, but no direct 3D visualization or CAD streaming is mentioned.",
+  "schlagwoerter": [
+   "intelligent buildings",
+   "AI",
+   "connected data"
+  ],
+  "quellen": [
+   {
+    "titel": "Planon, Schneider Electric and WORKTECH Academy release new global research on the future of intelligent buildings",
+    "link": "https://www.tmcnet.com/usubmit/2026/11/24/10487003.htm",
+    "datum": "2026-11-23",
+    "quelle": "TMCnet"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "arup": {
+  "name": "Arup",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Sustainable built environment technologies",
+  "begruendung": "Arup collaborates with Schneider Electric on sustainable technologies, potentially involving 3D modeling, but no direct 3D visualization product is indicated.",
+  "schlagwoerter": [
+   "sustainable",
+   "built environment",
+   "co-develop"
+  ],
+  "quellen": [
+   {
+    "titel": "Schneider Electric and Arup to Co-Develop Technologies For a More Sustainable, Low-Carbon Built Environment",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOHhJcnBCTFB2NWtlZERVZEsyMU9oSTVNVHJ3U1dQVmRXN2lBV3pSVjJ0bUhWUEJ2ZzRjWmRkU0ZuMU50aGUxZG5rWnN4MGpiSmRzMXl6Y2VIOTNmZW8zUktuR25Sd1RBdm1QOVNQUXZGY2VjSTZMWkJOT0loVkFlV3NCSHRHYzlKT3dqOW9qcjI1cnFqSDlhWTJ5M3VDNDl6dEJPM09lMndpRlZIeVFBdEtHSS1LTW1Zc1JjMWRjWFFCSjNmaVhsM0RZTG1SQmtD?oc=5",
+    "datum": "2026-11-23",
+    "quelle": "PropTech Connect"
+   },
+   {
+    "titel": "Schneider Electric Announces Partnership With Arup",
+    "link": "https://tedmag.com/schneider-electric-announces-partnership-with-arup/",
+    "datum": "2026-11-16",
+    "quelle": "tedmag"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 2
+ },
+ "petrojet": {
+  "name": "Petrojet",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 1,
+  "produkt": "Digital twin EPC projects",
+  "begruendung": "Petrojet partners with AVEVA on digital twin EPC projects, but no indication of 3D visualization or CAD streaming, so no competitive threat to Threedy.",
+  "schlagwoerter": [
+   "digital twin",
+   "EPC projects"
+  ],
+  "quellen": [
+   {
+    "titel": "Aveva signs MoU with Petrojet for digital transformation",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2lOckdOamRBVzlxVFpURzU5Smk3VXRhckVpM2ZZck5jTmZJUkZaNXdDN2ZEWElCNldfdkZvNVVrdXhsVkZEcjQxaGk4NU9qMkhmWm5iY3VPMVVXMUl3clUwNlZrV0FiSnVJbDlDVi1MQ0VxMmtuUGJtZkxvTzNpVXFkOFZMeFhkT1lEMUVhZDM2NUh1dGI3MWljQ2NBRFJuSGs0YVhVcw?oc=5",
+    "datum": "2026-11-20",
+    "quelle": "Oil Review Middle East"
+   },
+   {
+    "titel": "AVEVA, PETROJET target digital twin handover to cut costly engineering project delays",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMURhZGxfb181QjNSQ3NEM09lcThFLXhLS2wyNm1kWmRpd3NBaElhQW1FbTNuTTJ0VHB4VkxFam5ydTY0ZDl1dnR1emd4WDJkYkZFcGI0YzFleDR0TU9pYjZJRko5NGNpX2J1V0oyNTB0Q3FkUWNMRHZKWlU5M2t3YXprR3hCaW9JTl84YjhPRWV6OW5GcXYyUG9LUTM2a3o1VWJHQkplMUx1TDNhM1NOVzBPN01RR2ZldHhQZ0R3?oc=5",
+    "datum": "2026-11-20",
+    "quelle": "Business News Nigeria"
+   },
+   {
+    "titel": "AVEVA, PETROJET partner on digital twin EPC projects",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW9mZUhvd3N3bEVmb1BwTG9hMFA4MGVIenM2YWszQXJkUWN4YUw1OHR6SWpXcVg4RlZVUmVxUGs3Ukt0ZGs0R25qc1ExeFdpbWoxRy1NVHM4cUg4Tl9xdDZpV1pUdkExUHF0bTdzUlpObEN5RXI3X0xGU2ZHd0o0ZktESjItQjRTcmNWdVFLMEdZSXBy?oc=5",
+    "datum": "2026-11-19",
+    "quelle": "Daily News Egypt"
+   },
+   {
+    "titel": "AVEVA and PETROJET Sign MoU to Advance Digital Engineering Across EPC Projects",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmxQN01ud3dORmpFcXgyd0lFLXVhQTNPTDBFUGtIN2x5eVhkdFhYSUNSZHlPcnFaTWVRemlYLTBndnBtLWhRdUtxWlJlODV3Qll4V0JidjNTdWh6VldvNjFyck9fcXlZcm9Id3NBWEdWUnJSOUdpZU5BY2NuY2tINGpNVTVLY01hZVRuQXY4Z05RaXd0RHZQTmdGU2VKR3loRVJnSUFFN1JvdUhVZXVFel95ZHN4UjZN?oc=5",
+    "datum": "2026-11-19",
+    "quelle": "TechAfrica News"
+   },
+   {
+    "titel": "AVEVA, PETROJET Sign MoU to Advance Digital Transformation in EPC Projects",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkVDZUZYLW9kZ0ZzVUlkQnYtajRRVXlnNzJUcmlmRHpnUTIwWlhJd0I0YXVkc2pvVWtUZE9SR3liR3Y0TnFoM2tyMXpHWUJXNnQzMzVTcUk3VXprZ1laYU9ITWlaMm5UTjVDZmlaQ3JwVzBMaFZSR0thS2Q2WlFacjB4anhGQWRLRWVtN1ZfNU9IMGFsdEN1STFFV1BWcXV3Vk1NRy0zMA?oc=5",
+    "datum": "2026-11-19",
+    "quelle": "Egypt Oil & Gas"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 9
+ },
+ "gigabyte": {
+  "name": "GIGABYTE",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "NVIDIA Vera Rubin NVL72 for AI infrastructure",
+  "begruendung": "GIGABYTE partners with Schneider Electric on AI infrastructure, but no mention of 3D visualization or CAD data handling, so no direct threat to Threedy.",
+  "schlagwoerter": [
+   "NVIDIA Vera Rubin NVL72",
+   "AI infrastructure"
+  ],
+  "quellen": [
+   {
+    "titel": "Schneider Electric Aktie: Neue Schaltanlage kommt ohne SF₆ aus",
+    "link": "https://trading-treff.de/aktien/schneider-electric-aktie-neue-schaltanlage-kommt-ohne-sf%E2%82%86-aus",
+    "datum": "2026-11-15",
+    "quelle": "trading-treff"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "samsara": {
+  "name": "Samsara",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 3,
+  "produkt": "Agentic AI for European operations",
+  "begruendung": "Samsara is expanding Agentic AI into European operations, which could include industrial 3D visualization for asset monitoring, indicating a potential adjacent threat in industrial AI platforms.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "European operations"
+  ],
+  "quellen": [
+   {
+    "titel": "Samsara Brings Agentic AI to European Operations",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3MtZGJOLTdEN1NRSUdGTnVpWlUxWnpraWhTVUpjQ3NkR2p5NjFBa2NIWTRFc2FiWU1IR3pHSHRjV3poaHktOGpTdzZSdTFfdHVEcnRKTC0wb09FbURVc1A1SWlMWVpmbm1rUHkzcE5Obnd2alB1Q3IwcnZzSHdnWGhKVFhQNXhlUXJqOENxRENNUFQwRWJCWU1Nb19vTzhrdFM0eFhKSWd3aVp5cko4cEh5QnN2ODZFNUE?oc=5",
+    "datum": "2026-11-17",
+    "quelle": "FinanzNachrichten.de"
+   }
+  ],
+  "erstmals": "2026-11-30",
+  "zuletzt": "2026-11-30",
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 1
