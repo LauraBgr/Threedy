@@ -43,7 +43,7 @@ def scorecard(firmen, log):
                           ["regional", "Regional variation"], ["cta", "CTA strategy"], ["aenderungen", "Change activity"]], "zeilen": zeilen}
 
 
-def kpis(cfg, firmen, luecken, log, fehler):
+def kpis(cfg, firmen, luecken, log, fehler, ads=None):
     andere = [f for f in firmen if f["seiten"] and not f["referenz"]]
     eu = [f for f in andere if f["region"] == "EU"]
     us = [f for f in andere if f["region"] == "USA"]
@@ -70,5 +70,8 @@ def kpis(cfg, firmen, luecken, log, fehler):
         {"name": "Regional differences", "wert": len(regional), "detail": "themes with ≥ 34 pt EU/USA difference", "definition": "Number of clear differences found between EU and US messaging or keyword strategy.", "liste": regional},
         {"name": "Gaps for Threedy", "wert": len(t_luecken) + len(cta_luecken) + min(10, len(kw_luecken)), "detail": f"{len(t_luecken)} themes · {len(cta_luecken)} CTA types · {min(10, len(kw_luecken))} keywords · {empf} AI recommendations",
          "definition": "Number of actionable whitespace opportunities identified for messaging, SEO or paid media."},
+        *([{"name": "Ads keywords on Threedy's pages", "wert": f"{sum(z['threedy'] for z in ads['ziele'] if z['gruppe'] == 'loesungen')}/{ads['anzahl']['loesungen']}",
+             "detail": f"{sum(z['status'] == 'luecke' for z in ads['ziele'])} used by competitors but not by Threedy",
+             "definition": "Solution keywords Threedy buys in Google Ads that appear word for word on Threedy's captured pages."}] if ads and ads.get("aktiv") else []),
         {"name": "Update frequency", "wert": takt, "detail": f"last run {dt.date.today().isoformat()} · {len(fehler)} capture errors", "definition": "How often the dashboard, dataset and change log are refreshed."},
     ]

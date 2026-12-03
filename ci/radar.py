@@ -15,7 +15,7 @@ import json
 import re
 from urllib.parse import quote, urlparse
 
-from . import ki
+from . import keywords, ki
 from .pfade import DATEN, PROMPTS, lies_json, schreib_json
 from .sammeln import SITZUNG
 
@@ -80,6 +80,7 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
         zeilen = "\n".join(f"{i} | {a.get('datum') or '?'} | {a.get('quelle', '')} | {a.get('region', '')} | {a['titel']}"
                            + (f" | {a['auszug'][:200]}" if a.get("auszug") else "") for i, a in enumerate(artikel))
         gesperrt = bekannte + list((cfg.get("radar") or {}).get("ausschliessen") or [])
+        vorlage = vorlage.replace("{nicht_zielmarkt}", ", ".join((cfg.get("radar") or {}).get("nicht_zielmarkt") or []) or "–")
         k = "radar|" + hashlib.sha256((zeilen + vorlage + ",".join(gesperrt) + ki.konfiguration()["modell"]).encode()).hexdigest()[:20]
         antwort = cache.get(k)
         if antwort is None:
@@ -115,11 +116,21 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
         radar[k] = {**alt, **c, "erstmals": alt.get("erstmals", heute), "zuletzt": heute, "laeufe": laeufe or 1,
                     "quellen": (c["quellen"] + [q for q in alt.get("quellen", []) if q not in c["quellen"]])[:6],
                     "status": alt.get("status", "beobachtet")}
+    negative = (cfg.get("keywords") or {}).get("negativ", []) if keywords.filter_einstellungen(cfg)["radar"] else []
+    ignorieren = keywords.filter_einstellungen(cfg)["ignorieren"]
     for k, c in radar.items():
         treffer = sum(1 for t in alle_texte if c["name"].lower() in t)
         c["erwaehnungen"] = max(c.get("erwaehnungen", 0), treffer)
         if k in e["ausschliessen"]:
             c["status"] = "ausgeschlossen"
+        elif c.get("status") != "aufgenommen":
+            # Negativ-Keywords von Threedy: Firmenname oder Produkt passt zu einem Thema, das Threedy nicht verfolgt
+            neg = (keywords.negativ_treffer(c["name"], negative, ignorieren)
+                   or keywords.negativ_treffer(c.get("produkt", ""), negative, ignorieren, nur_mehrteilig=True)) if negative else None
+            if neg:
+                c["status"], c["negativ"] = "ausgeschlossen", neg
+            elif c.get("negativ"):   # Keyword wurde aus der Liste entfernt
+                c["status"] = "beobachtet"; c.pop("negativ")
 
     # Automatisch aufnehmen
     auto = lies_json(AUTO, []) or []

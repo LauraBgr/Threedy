@@ -1,4 +1,4 @@
-"""Aufruf: python -m ci [alles|sammeln|auswerten|seite|modelle]"""
+"""Aufruf: python -m ci [alles|sammeln|auswerten|seite|modelle|keywords <Berichte.xlsx>]"""
 import os
 import sys
 from pathlib import Path
@@ -22,7 +22,13 @@ def main():
     lade_env()
     befehl = sys.argv[1] if len(sys.argv) > 1 else "alles"
     cfg = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
-    from . import auswerten, ki, radar, sammeln, seite
+    from . import auswerten, keywords, ki, radar, sammeln, seite
+    if befehl == "keywords":   # Google-Ads-Berichte nach config/keywords.yaml übernehmen
+        if len(sys.argv) < 3:
+            sys.exit("Aufruf: python -m ci keywords <Bericht1.xlsx> <Bericht2.xlsx> ...")
+        keywords.importieren(sys.argv[2:])
+        return
+    cfg["keywords"] = keywords.laden()                    # Threedys Google-Ads-Keywords
     cfg["wettbewerber"] += radar.auto_wettbewerber(cfg)   # vom Radar automatisch aufgenommene Firmen
     if befehl == "modelle":
         for m in ki.modelle():

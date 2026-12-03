@@ -63,7 +63,7 @@ def berechnen(firmen, texte, themen, cta_typen):
             "themen": [{"thema": z["thema"], "firmen": len(z["firmen"])} for z in tabelle if z["status"] == "luecke"]}
 
 
-def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print):
+def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print, ads=None):
     """Eine KI-Anfrage: konkrete Empfehlungen aus der Lückenanalyse."""
     vorlage = (PROMPTS / "luecken_empfehlungen.md").read_text(encoding="utf-8")
     ref = firmen[luecken["referenz"]]
@@ -77,6 +77,12 @@ def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print):
         "regions": {f["name"]: f["region"] for f in firmen.values()},
         "market_news": (markt_analyse or {}).get("einordnung", ""),
     }
+    if ads and ads.get("aktiv"):
+        ziele = [z for z in ads["ziele"] if z["gruppe"] == "loesungen"]
+        daten["threedy_target_keywords"] = [{"keyword": z["keyword"], "status": {"luecke": "gap", "offen": "nobody uses it", "gleichauf": "on par", "staerke": "strength"}[z["status"]],
+                                             "used_by": z["firmen"], "on_threedy_pages": z["threedy"], "ads_impressions": z["impressionen"]} for z in ziele]
+        daten["threedy_brand_slogans_missing"] = [z["keyword"] for z in ads["ziele"] if z["gruppe"] == "marke" and not z["threedy"] and " " in z["keyword"]]
+        daten["threedy_negative_examples"] = ads.get("negativ_beispiele", [])[:25]
     roh = json.dumps(daten, ensure_ascii=False)
     k = "luecken|" + hashlib.sha256((roh + vorlage + ki.konfiguration()["modell"]).encode()).hexdigest()[:20]
     if k in cache:

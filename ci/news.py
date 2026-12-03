@@ -19,7 +19,7 @@ from urllib.parse import parse_qs, quote_plus, urlparse
 
 from bs4 import BeautifulSoup
 
-from . import ki
+from . import keywords, ki
 from .pfade import DATEN, PROMPTS, lies_json, schreib_json, slug
 from .sammeln import SITZUNG, abrufen, sitemap_eintraege
 
@@ -202,9 +202,18 @@ def auswerten(cfg, cache, themen, themen_muster, mit_ki, protokoll=print):
     pv = hashlib.sha256(vorlage.encode()).hexdigest()[:8]
     heute = dt.date.today().isoformat()
     namen = [(w["name"], w["region"]) for w in cfg["wettbewerber"]] + [("_markt", "EU und USA")]
+    negative = (cfg.get("keywords") or {}).get("negativ", [])
+    nf = keywords.filter_einstellungen(cfg)
     ergebnis = {}
     for name, region in namen:
         artikel = (lies_json(DATEN / "news" / f"{slug(name)}.json", {}) or {}).get("artikel", [])
+        gefiltert = []
+        if name == "_markt" and negative and nf["markt_news"]:   # Themen, für die Threedy nicht gefunden werden will
+            behalten = []
+            for a in artikel:
+                treffer = keywords.negativ_treffer(a["titel"], negative, nf["ignorieren"])
+                (gefiltert if treffer else behalten).append(dict(a, negativ=treffer) if treffer else a)
+            artikel = behalten
         for a in artikel:
             a["neu"] = a.get("erstmals") == heute
         auswahl = artikel[:35]
@@ -226,5 +235,5 @@ def auswerten(cfg, cache, themen, themen_muster, mit_ki, protokoll=print):
         if analyse is None:
             analyse = _ersatz(auswahl, themen_muster)
             analyse["ersatz"] = True
-        ergebnis[name] = {"artikel": artikel, "analyse": analyse}
+        ergebnis[name] = {"artikel": artikel, "analyse": analyse, "gefiltert": gefiltert}
     return ergebnis

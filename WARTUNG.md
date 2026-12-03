@@ -47,6 +47,27 @@ Die KI liest jede Woche alle Markt- und Wettbewerber-Artikel und nennt Firmen, d
 
 Die automatisch aufgenommenen Firmen stehen in `data/auto_wettbewerber.json`. Im Dashboard tragen sie den Hinweis „Added by radar“.
 
+## Threedys eigene Keywords (Google Ads)
+
+In `config/keywords.yaml` stehen Threedys Keywords aus Google Ads, getrennt nach vier Gruppen:
+
+| Gruppe | Wofür das Programm sie nutzt |
+|---|---|
+| `marke` | prüft, ob Slogans und Namensvarianten auf Threedys eigenen Seiten stehen (der Markenname vorne wird dabei weggelassen) |
+| `loesungen` | prüft für jedes Keyword, ob Threedy und die Wettbewerber es auf ihren Seiten verwenden. **Lücke** = ein Wettbewerber nutzt die Phrase, Threedy nicht. Fließt in die KI-Empfehlungen ein |
+| `wettbewerber` | ordnet jedes Keyword über Name und `aliase` einer beobachteten Firma zu. Was nicht zugeordnet werden kann, zeigt das Dashboard mit den meisten Impressionen zuerst. Kommt dort eine Marke öfter vor, sollte man sie als Wettbewerber oder Alias aufnehmen |
+| `negativ` | filtert Markt-News (Treffer im Titel) und Radar-Firmen (Treffer im Namen oder als mehrteiliger Begriff im Produkt) |
+
+**Aktualisieren:** Die Berichte in Google Ads als .xlsx exportieren. Im Dateinamen muss `branded`, `solution`, `competitor` bzw. `negative` vorkommen. Dann:
+
+```bash
+.venv/bin/python -m ci keywords "Branded….xlsx" "Solution Awareness.xlsx" "Competitors….xlsx" "Negative….xlsx"
+```
+
+Danach `config/keywords.yaml` hochladen (committen). Einzelne Keywords kann man auch direkt in der Datei ergänzen oder löschen, eine Zeile = ein Keyword.
+
+Einstellungen in `wettbewerber.yaml` unter `negativ_filter:`: `markt_news` und `radar` schalten den Filter ein oder aus. Unter `ignorieren` stehen Negativ-Keywords, die zu allgemein sind, um News zu filtern (z. B. „architecture“ würde sonst „network architecture“ treffen). Was gefiltert wurde, zeigt die Ansicht „Target keywords“ ganz unten. Unter `radar: nicht_zielmarkt:` steht in Worten, welche Märkte Threedy nicht verfolgt. Die KI bewertet Firmen dort niedrig.
+
 ## Begriffe vereinheitlichen
 
 Unter `keyword_synonyme:` werden Varianten zusammengefasst, z. B. zählen „collaborative review“ und „engineering review“ als „design review“. Einfach neue Zeilen ergänzen.
@@ -98,6 +119,7 @@ Kleine Textänderungen im Fließtext lösen bewusst keinen Alarm aus.
 | andere Seitenarten bevorzugen | `seiten_stichworte` |
 | mehr oder ältere Artikel | `max_news_pro_firma`, `news_max_alter_tage` |
 | Dashboard an neue Marktprioritäten anpassen | Themenliste (siehe oben), Käuferfragen, Markt-Suchbegriffe, Radar-Regeln |
+| Google-Ads-Keywords aktualisieren | `python -m ci keywords <Berichte.xlsx>` (siehe „Threedys eigene Keywords“) |
 | ältere Schnappschüsse | werden automatisch gelöscht, es bleiben die letzten 8 je Seite |
 
 ## Wenn etwas nicht funktioniert

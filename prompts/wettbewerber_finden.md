@@ -4,6 +4,8 @@ Below are recent news articles (market news and articles about known competitors
 
 Already monitored or excluded (do not list these): {bekannte}
 
+Markets Threedy does NOT target (companies active only there get "gefahr" 1 or 2): {nicht_zielmarkt}
+
 Each article line: number | date | source | market | title | excerpt
 
 Answer ONLY with a JSON object in exactly this format:

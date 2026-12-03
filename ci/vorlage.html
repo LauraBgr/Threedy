@@ -208,6 +208,8 @@ const presseArtikel = alleArtikel.filter((a) => a.herkunft !== "Website");
 const neueArtikel = alleArtikel.filter((a) => a.neu).length;
 const luecken = (L.themen_tabelle || []).filter((z) => z.status === "luecke" || z.status === "schwach");
 const gefaehrlich = R.kandidaten.filter((k) => k.gefahr >= 4 && k.status !== "ausgeschlossen");
+const A = D.ads_keywords || { aktiv: false };
+const adsLuecken = A.aktiv ? A.ziele.filter((z) => z.status === "luecke").length : 0;
 
 $("#stand").textContent = `Updated ${datum(D.erstellt)} · ${firmen.length} companies · ${firmen.reduce((a, f) => a + f.seiten.length, 0)} pages · ${alleArtikel.length} articles · Analysis: ${modus}`;
 
@@ -285,10 +287,10 @@ function monatsreihe(artikel, n = 12) {
 // ---------- Views ----------
 const VIEWS = {
   "Overview": overview, "Questions": questions, "Gaps for Threedy": gaps, "Scorecard": scorecard, "Radar": radar, "News": news, "AI answers": aiAnswers,
-  "Themes": themes, "EU vs. USA": euUsa, "Keywords": keywords, "Calls to action": cta, "Proof points": proof, "Changes": changes, "Sources": sources,
+  "Themes": themes, "EU vs. USA": euUsa, "Keywords": keywords, "Target keywords": zielKeywords, "Calls to action": cta, "Proof points": proof, "Changes": changes, "Sources": sources,
 };
 const alarme = (D.aenderungen || []).filter((a) => a.art !== "neu erfasst" && a.datum === (D.erstellt || "").slice(0, 10));
-const BADGE = { "Gaps for Threedy": luecken.length, "Radar": gefaehrlich.length, "News": neueArtikel, "Changes": alarme.length };
+const BADGE = { "Target keywords": adsLuecken, "Gaps for Threedy": luecken.length, "Radar": gefaehrlich.length, "News": neueArtikel, "Changes": alarme.length };
 let aktiv = decodeURIComponent(location.hash.slice(1)) || "Overview";
 function zeige(name) {
   aktiv = VIEWS[name] ? name : "Overview";
@@ -413,7 +415,7 @@ function radar(m) {
       el("td", { class: "zahl" }, String(c.erwaehnungen || 0)),
       el("td", { style: "min-width:260px" }, c.begruendung, c.schlagwoerter.length ? el("div", { class: "tags" }, c.schlagwoerter.map((s) => el("span", { class: "tag" }, s))) : null,
         c.quellen.length ? el("div", { style: "margin-top:4px" }, c.quellen.slice(0, 2).map((q) => el("div", { class: "klein" }, el("a", { href: q.link, target: "_blank", rel: "noopener" }, q.titel.slice(0, 80)), ` · ${q.datum}`))) : null),
-      el("td", {}, status(c.status), el("div", { class: "klein" }, `since ${c.erstmals}`)))))));
+      el("td", {}, status(c.status), c.negativ ? el("div", { class: "klein" }, `Threedy negative keyword: “${c.negativ}”`) : null, el("div", { class: "klein" }, `since ${c.erstmals}`)))))));
   m.append(el("p", { class: "klein", style: "margin-top:10px" }, "To stop monitoring a company, add its name under radar → ausschliessen in config/wettbewerber.yaml."));
 }
 
@@ -504,6 +506,49 @@ function keywords(m) {
   };
   fText.addEventListener("input", render); render();
   m.append(el("div", { class: "filter" }, fText), tab);
+}
+
+function zielKeywords(m) {
+  m.append(el("h2", {}, "Threedy's target keywords"), el("p", { class: "unter" }, `Threedy's own Google Ads keywords (config/keywords.yaml${A.stand ? ", imported " + A.stand : ""}): do Threedy and the competitors use them on their captured pages?`));
+  if (!A.aktiv) { m.append(el("p", { class: "leer" }, "No keywords imported yet. Run: python -m ci keywords <Google Ads reports.xlsx>")); return; }
+  const loes = A.ziele.filter((z) => z.gruppe === "loesungen"), marke = A.ziele.filter((z) => z.gruppe === "marke");
+  const zugeordnet = A.anzahl.wettbewerber - A.anzahl_ohne_zuordnung;
+  const gefiltert = (M.gefiltert || []).length, radarNeg = R.kandidaten.filter((k) => k.negativ).length;
+  m.append(kacheln([
+    [`${loes.filter((z) => z.threedy).length}/${loes.length}`, "Solution keywords on Threedy's pages", "word for word"],
+    [adsLuecken, "Gaps", "a competitor uses it, Threedy does not"],
+    [`${marke.filter((z) => z.threedy).length}/${marke.length}`, "Brand keywords on Threedy's pages", "slogans and name variants"],
+    [`${zugeordnet}/${A.anzahl.wettbewerber}`, "Competitor keywords matched", "to a monitored company"],
+    [gefiltert + radarNeg, "Filtered by negative keywords", `${gefiltert} market articles · ${radarNeg} radar companies`],
+  ]));
+  const haken = (z) => z.threedy ? el("span", { class: "status s-staerke" }, el("i", {}, "✓"), "on page") : z.threedy_woerter ? el("span", { class: "status s-gleichauf" }, el("i", {}, "~"), "words only") : el("span", { class: "klein" }, "–");
+  m.append(el("h2", { class: "abschnitt" }, "Solution keywords"), el("p", { class: "unter" }, "Status: Gap = at least one competitor uses the phrase, Threedy does not · Open field = nobody uses it word for word · “words only” = all words appear on the pages, but not as a phrase. Ads figures are all-time values from the report."));
+  m.append(el("div", { class: "tabwrap" }, el("table", {},
+    el("tr", {}, el("th", {}, "Keyword"), el("th", {}, "Status"), el("th", {}, "Threedy"), el("th", {}, "Competitors using it"), el("th", { class: "zahl" }, "News"), el("th", { class: "zahl" }, "Ads impr."), el("th", { class: "zahl" }, "Ads clicks"), el("th", {}, "Ads status")),
+    loes.map((z) => tip(el("tr", {}, el("td", {}, el("strong", {}, z.keyword), el("div", { class: "klein" }, z.typ)), el("td", {}, status(z.status)), el("td", {}, haken(z)),
+      el("td", {}, z.firmen.length ? el("div", { class: "tags", style: "margin:0" }, z.firmen.map((f) => el("span", { class: "tag" }, f))) : el("span", { class: "klein" }, "–"),
+        z.nur_woerter.length ? el("div", { class: "klein" }, "words only: " + z.nur_woerter.join(", ")) : null),
+      el("td", { class: "zahl" }, String(z.news)), el("td", { class: "zahl" }, z.impressionen.toLocaleString("en-GB")), el("td", { class: "zahl" }, z.klicks.toLocaleString("en-GB")), el("td", { class: "klein" }, z.status_ads)),
+      z.keyword, [`EU: ${z.eu.join(", ") || "–"}`, `USA: ${z.usa.join(", ") || "–"}`, `Articles mentioning it: ${z.news}`])))));
+
+  const unten = el("div", { class: "raster r2 abschnitt" });
+  unten.append(el("div", { class: "karte" }, el("h3", {}, "Brand keywords"), el("p", { class: "unter" }, "Do Threedy's brand slogans from Google Ads appear on Threedy's own pages?"),
+    el("div", { class: "tabwrap", style: "border:0" }, el("table", {}, el("tr", {}, el("th", {}, "Keyword"), el("th", {}, "On Threedy's pages"), el("th", { class: "zahl" }, "Impr."), el("th", { class: "zahl" }, "Clicks")),
+      marke.map((z) => el("tr", {}, el("td", {}, z.keyword), el("td", {}, haken(z)), el("td", { class: "zahl" }, z.impressionen.toLocaleString("en-GB")), el("td", { class: "zahl" }, z.klicks.toLocaleString("en-GB"))))))));
+  const wz = A.wettbewerber.filter((w) => w.keywords.length);
+  unten.append(el("div", { class: "karte" }, el("h3", {}, "Competitor keywords per monitored company"), el("p", { class: "unter" }, "Threedy's competitor keywords, matched via company name and aliases. Hover for examples."),
+    wz.length ? balken(wz.map((w) => ({ label: w.firma, wert: w.keywords.length, w })), { tipp: (z) => [`${z.w.impressionen.toLocaleString("en-GB")} impressions · ${z.w.klicks} clicks`, z.w.keywords.slice(0, 8).join(", ")] }) : el("p", { class: "leer" }, "none"),
+    A.wettbewerber.filter((w) => !w.keywords.length).length ? el("p", { class: "klein", style: "margin-top:8px" }, "Monitored, but no Threedy keyword: " + A.wettbewerber.filter((w) => !w.keywords.length).map((w) => w.firma).join(", ")) : null,
+    el("h3", { class: "abschnitt" }, `Not matched to a monitored company (${A.anzahl_ohne_zuordnung})`), el("p", { class: "unter" }, "Highest impressions first. A recurring brand here may be worth adding to config/wettbewerber.yaml (or as an alias)."),
+    el("div", { class: "tags" }, A.ohne_zuordnung.slice(0, 40).map((z) => el("span", { class: "tag" }, z.keyword + (z.impressionen ? ` · ${z.impressionen}` : ""))))));
+  m.append(unten);
+
+  const neg = el("div", { class: "karte abschnitt" }, el("h3", {}, `Negative keywords (${A.anzahl.negativ})`),
+    el("p", { class: "unter" }, "Topics Threedy does not want to be found for. Market news with such a term in the title and matching radar companies are left out (settings: negativ_filter in config/wettbewerber.yaml)."));
+  if (gefiltert) neg.append(el("div", {}, M.gefiltert.slice(0, 20).map((a) => el("div", { class: "artikel" }, el("a", { href: a.link, target: "_blank", rel: "noopener" }, a.titel), el("div", { class: "meta" }, el("span", { class: "chip" }, a.negativ), a.quelle, a.datum)))));
+  if (radarNeg) neg.append(el("p", { class: "klein" }, "Radar companies excluded: " + R.kandidaten.filter((k) => k.negativ).map((k) => `${k.name} (“${k.negativ}”)`).join(", ")));
+  if (!gefiltert && !radarNeg) neg.append(el("p", { class: "leer" }, "Nothing filtered in this run."));
+  m.append(neg);
 }
 
 function cta(m) {

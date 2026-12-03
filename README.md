@@ -7,7 +7,7 @@ Prototyp aus dem PFH-Praxisprojekt (WiSe 2026/27). Er beobachtet, wie Wettbewerb
 1. **Sammeln:** öffentliche Webseiten (Startseite, Produkt-, Lösungs-, Preis- und Vergleichsseiten über die Sitemap), Nachrichten (Google News und Bing News, EU und USA), eigene Presse- und Blogseiten der Firmen, Markt-News
 2. **Auswerten:** eine KI liest jede Seite mit einem festen Prompt und liefert immer dasselbe Format: Botschaft, Wertversprechen, Keywords (Kategorie/Produkt/Problem), Themen, CTAs, Belege und Belegarten, Branchen, Ton, Klarheit. Dazu News-Zusammenfassungen je Firma
 3. **Beobachten:** Wettbewerber-Radar (neue Firmen in den Nachrichten, automatisch aufgenommen bei hoher Gefahr) und Sichtbarkeit in KI-Antworten (AISEO)
-4. **Vergleichen:** Änderungen seit dem Vorlauf, Scorecard nach festen Kriterien, Lücken und Empfehlungen für Threedy, KPIs aus dem Projektauftrag
+4. **Vergleichen:** Änderungen seit dem Vorlauf, Scorecard nach festen Kriterien, Lücken und Empfehlungen für Threedy, KPIs aus dem Projektauftrag, Abgleich mit Threedys eigenen Google-Ads-Keywords (Negativ-Keywords filtern Markt-News und Radar)
 5. **Zusammenfassen:** What changed, Why it matters, Market patterns, EU vs. USA, What Threedy should do next
 6. **Veröffentlichen:** `docs/index.html` wird neu gebaut und über GitHub Pages bereitgestellt: https://laurabgr.github.io/Threedy/
 
@@ -16,6 +16,7 @@ Prototyp aus dem PFH-Praxisprojekt (WiSe 2026/27). Er beobachtet, wie Wettbewerb
 | Ordner | Inhalt |
 |---|---|
 | `config/wettbewerber.yaml` | **die Liste der Wettbewerber und Quellen**, das einzige, was man regelmäßig anpasst |
+| `config/keywords.yaml` | Threedys Google-Ads-Keywords (Marke, Lösungen, Wettbewerber, Negativ), Import mit `python -m ci keywords <Berichte.xlsx>` |
 | `prompts/` | die beiden Prompts als Text, ändern ohne Programmieren |
 | `ci/` | das Programm (Python) |
 | `data/` | gesammelte Schnappschüsse, Auswertungen, Änderungsprotokoll |

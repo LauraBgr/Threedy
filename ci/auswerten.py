@@ -5,7 +5,7 @@ import json
 import re
 from collections import Counter
 
-from . import bewertung, ki, ki_sichtbarkeit, luecken as lueckenmodul, news, radar
+from . import bewertung, keywords, ki, ki_sichtbarkeit, luecken as lueckenmodul, news, radar
 from .pfade import DATEN, PROMPTS, lies_json, schreib_json, slug
 
 THEMEN = ["browserbasiert", "streaming_grosser_daten", "multi_cad_formate", "design_review", "zusammenarbeit", "digitaler_zwilling",
@@ -193,8 +193,9 @@ def auswerten(cfg, protokoll=print):
     for f in firmen.values():
         n = nachrichten.get(f["name"], {"artikel": [], "analyse": {}})
         f.update(news=n["artikel"], news_analyse=n["analyse"])
-    markt = nachrichten.get("_markt", {"artikel": [], "analyse": {}})
+    markt = nachrichten.get("_markt", {"artikel": [], "analyse": {}, "gefiltert": []})
     schreib_json(DATEN / "analyse_cache.json", cache)
+    ads = keywords.auswerten(cfg, firmen, texte, nachrichten)   # Threedys Google-Ads-Keywords
     radar_daten = radar.pruefen(cfg, nachrichten, cache, mit_ki, protokoll)
     schreib_json(DATEN / "analyse_cache.json", cache)
 
@@ -204,7 +205,7 @@ def auswerten(cfg, protokoll=print):
     # Lücken für Threedy
     luecken = lueckenmodul.berechnen(list(firmen.values()), texte, THEMEN, CTA_TYPEN)
     if mit_ki and luecken.get("referenz"):
-        luecken["ki"] = lueckenmodul.empfehlungen(luecken, firmen, markt["analyse"], cache, protokoll)
+        luecken["ki"] = lueckenmodul.empfehlungen(luecken, firmen, markt["analyse"], cache, protokoll, ads)
         schreib_json(DATEN / "analyse_cache.json", cache)
 
     # Änderungsprotokoll fortschreiben
@@ -236,8 +237,8 @@ def auswerten(cfg, protokoll=print):
     schreib_json(DATEN / "analyse_stand.json", seiten_jetzt)
 
     ergebnis = {"erstellt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "modus": modus,
-                "firmen": list(firmen.values()), "luecken": luecken, "markt": markt, "radar": radar_daten, "ki_sichtbarkeit": sichtbarkeit,
-                "scorecard": bewertung.scorecard(list(firmen.values()), log), "kpis": bewertung.kpis(cfg, list(firmen.values()), luecken, log, lauf.get("fehler", [])),
+                "firmen": list(firmen.values()), "luecken": luecken, "markt": markt, "radar": radar_daten, "ki_sichtbarkeit": sichtbarkeit, "ads_keywords": ads,
+                "scorecard": bewertung.scorecard(list(firmen.values()), log), "kpis": bewertung.kpis(cfg, list(firmen.values()), luecken, log, lauf.get("fehler", []), ads),
                 "beleg_arten": BELEG_ARTEN, "toene": TOENE, "aenderungen": log[:60],
                 "fehler": lauf.get("fehler", []), "themenliste": THEMEN, "cta_typen": CTA_TYPEN}
 

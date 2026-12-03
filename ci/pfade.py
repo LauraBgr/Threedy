@@ -7,6 +7,7 @@ DATEN = WURZEL / "data"
 DOCS = WURZEL / "docs"
 PROMPTS = WURZEL / "prompts"
 CONFIG = WURZEL / "config" / "wettbewerber.yaml"
+KEYWORDS = WURZEL / "config" / "keywords.yaml"
 
 
 def lies_json(pfad, standard=None):
