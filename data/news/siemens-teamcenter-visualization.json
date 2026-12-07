@@ -1,7 +1,29 @@
 {
  "firma": "Siemens Teamcenter Visualization",
- "abgerufen": "2026-11-30",
+ "abgerufen": "2026-12-07",
  "artikel": [
+  {
+   "titel": "BSH Uses Data to Accelerate the Transition From Product Development to Production",
+   "link": "https://www.automation.com/article/bsh-uses-data-to-accelerate-the-transition-from-product-development-to-production",
+   "quelle": "Automation.com",
+   "datum": "2026-11-30",
+   "auszug": "Through becoming a Digital Enterprise, BSH is bridging the gap between product development and production. This has increased engineering productivity by up to 30% and reduced time-to-market by up to ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Siemens Realize Live 2026",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNVHVaWW1PYkdtTU10YzBZem1nM3lUaGRObUk0U0VjV0Y2T2Q0OXlWQ25yUWhlTnRUTXM3eUpWUllEbXlPZjhQckEyb0MyT0J6dlNEMUxGT0F3azQyc3Z1Rm9B?oc=5",
+   "quelle": "Develop3D",
+   "datum": "2026-09-02",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
   {
    "titel": "HPC-Simulationen mit Siemens Teamcenter und AWS ParallelCluster schneller ausführen",
    "link": "https://aws.amazon.com/de/blogs/germany/hpc-simulationen-mit-siemens-teamcenter-und-aws-parallelcluster-schneller-ausfuehren/",
@@ -12,6 +34,17 @@
    "herkunft": "Bing News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Simple Energy Expands Siemens Xcelerator Adoption To Scale EV Engineering",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdy1ZLXhhQ2ZaN1hLdWJUZUxaWDdMLXY0V1lhelNPV3VkQWVVOWlIUl9weV9kSWRBT2VKNUNRWWp3M1NNbm1acnFqLWZQM0lkMjFuZjdNQUtJNlllOGpwOS1xYnBJd3d1TFlzaDdydlBiYlBDR2xBeGV2UG05UHhxblRlWE81Mk5ycGNwYTBvYjRXQ2VMNFFaRjJkRHgtMDJOZmlRUS1RNmhIX3p4ZXFVSmxR0gGyAUFVX3lxTFB3LVkteGFDZlo3WEt1YlRlTFpYN0wtdjRXWWF6U09XdWRBZVU5aUhSX3B5X2RJZEFPZUo1Q1FZanczU01ubVpycWotZlAzSWQyMW5mN01BS0k2WWU4anA5LXFicEl3d3VMWXNoN3J2UGJiUENHbEF4ZXZQbTlQeHFuVGVYTzUyTnJwY3BhMG9iNFdDZUw0UVpGMmREeC0wMk5maVFRLVE2aEhfenhlcVVKbFE?oc=5",
+   "quelle": "CIOL",
+   "datum": "2026-08-06",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Simple Energy expands Siemens Xcelerator adoption to scale electric vehicle engineering",
@@ -36,6 +69,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Simple Energy scales EV design with Siemens software",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHktY1JNZ3ltbW9MaXlzSmhndEdxeU9tdjVlOFRneV93YldGc05zdVp0YWpOTVNSX3d6cUdHOWU0TWdtWkxwV3VKQ2ZWRy1DMl8yaGxKOElDT3ZyMEdqdVZqTDloRGNDeEhjWUo4OFQwcWtYalNHcTRQMXlDcFdHX3ZLWE5VaXNydjNzNGVQMjdDTGVm?oc=5",
+   "quelle": "Automotive World",
+   "datum": "2026-08-04",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Delta IT - [New] Siemens UG NX 3D CAD PLM Teamcenter",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkZzSFVLaHdZS2lqN0R4S0pyeU5rWmszNGszanU5MkZ0a2VzWWdMblZ1aHJkcUtYRGZmWTJHRzJQWGFQcnZiUnd0ZUpSWllHZ1N2Uzdnc01WeUNIZ2RqQzBSQ3h2TDdCT3g0MWl6a1c3MzhKY1NFRmFQU2taWE5BdmRTOA?oc=5",
    "quelle": "다아라",
@@ -47,8 +91,19 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Rolls-Royce – wrestling back control",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hdmdnbU0wcFdTeVk0Vk9JWnhCSDBDRk8wVFg1eFViVGQ1RkhyNjViU08xY1BpdUpWN1lONjg5cVlOVmstcUZ1WGpzZFZnXzFDSkNzSm9yQzJ2Q1RnX09Cd0ZmakV5WDB1QkFUSVJ3SUNrN3l0eHAyNEs3eFk?oc=5",
+   "quelle": "develop3d",
+   "datum": "2026-07-08",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Siemens is a Leader in Gartner Magic Quadrant for PLM Softwa",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QbVV0QkpaTGNYNk1ndjIzbnhaNWxvbm5LR2loMjNqMjZVcUtEXzFTMDRhMjdVdEd4X1E4ZmNwZ0lyVkM4VWZDd28zWVJ6R244WTlLRUNGUkRjcjZrVUFsaDhUY1BrQ0VTNmMybFlnZGRabFBZWkQtcGFTWTI2M0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobUxtanI1cXNsS1hRa0dVSzRrTzNtMUo0aFh3cFB6QnlzWHh0QnBid3dkTXF6NzQ2MmtDcDMxX2ViVjlGX1JON0dhdjIxZ1JkNzFwMENBclVCQU5GNmxmTVhWT3FPamZlMDBaa0JrUVNnUFpoTERJRXI3OG0yLTA?oc=5",
    "quelle": "Siemens Newsroom",
    "datum": "2026-06-10",
    "auszug": "",
@@ -162,6 +217,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Diversified marine services business Birdon selects Siemens’ software for digital shipyard",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcXZQWnE4aUgxZTVIREhEMFA5d3JYcUxUZUI4Ym53TG0xcmFwNnkzODBLWDI0dXhnbF9jNEpTc2J4bDRMVGtGQzBBSGVxTDkxU0swMElRcHNQbkxhejR3LXNVelJ2ZTExS2huVnhfYVlVdVdreFh6a0NEZTc4Y2F4SFpjRjA2d001SC1YZg?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-02-14",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Digital unterwegs: Hymer denkt das Reisemobil neu",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlFhSDlrNkxWOUE2YXJFeG9zSzlvUWhIWmdjT3dHRGxIY25QWUpPUXFaaTFQZk1zT081Rm1sWFd1Z1JhVm1yekpQZmxZWlBCZVlSV05nR2N2alhtV0JBNGMzamNOTzU5d1A5UkNZWFF1RmxJV2RwSEhSVDlKS0pXcXI1NTNuYnhBdEVlWTVlY2Exdw?oc=5",
    "quelle": "Siemens",
@@ -195,6 +261,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Siemens & ASE collaborate on 3Dblox workflows",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KSHNtWnI3dVdtN3Q4QzNqRjRSRzE0Z1VGRkdlLTJHT0xEY3Z0cEdOUHkxd0tTT0hHZm0yZUdTUE9DcktyQ2lyNjdYeUU3RWJxQ2xfUjQ2Z1NMLUpzc3V0TnFjal9qN0NZV2NxVVpn?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2025-09-25",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Siemens collaborates with SPIL to deliver a 3D verification workflow for fan-out wafer-level packaging",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14N0F0eHJUYjkyVWtJSkpHNWZxTzRVaEdJN3ZrTzdoLThyaHp2QlJwanUzRTlrZkFoekRiaWZmckpGUEpNbl9uZmNEZWxwM1VPc2dPUm8wWQ?oc=5",
    "quelle": "Siemens Newsroom",
@@ -218,7 +295,7 @@
   },
   {
    "titel": "Siemens' NX X delivers cloud-based 3D CAD & engineering",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RMkFyTllieVoyU2tNOERoaGRyNVROZDFETzVvSGtfSzgwZjVXTWNRaTFzOU8ydDJHUjluNmZGQ2xhU0tXYjUtcUdTUlBRbWo4NFRjVHBuVWFXNnNGYlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SVV9QZnBpa1o2ZENqcmE1UWVJQzRqOEVfY0tLSWpyNUxqNFFHcEwydm10dmc1TFhlYU5tQVZlNV85UUxoRHVQdktlRzVHLV9nNGl5LTJSQjYtb2tTeEE?oc=5",
    "quelle": "Siemens Newsroom",
    "datum": "2025-08-26",
    "auszug": "",
@@ -265,11 +342,22 @@
    "link": "https://www.engineering.com/siemens-expands-teamcenter-x-to-broaden-plm-access-for-all-businesses/",
    "quelle": "Engineering",
    "datum": "2025-04-22",
-   "auszug": "New Teamcenter X Standard and Advanced offerings provide greater flexibility for faster setup and productivity. Siemens’ Teamcenter X Essentials brings scalable SaaS PLM capabilities to smaller ...",
-   "region": "USA",
+   "auszug": "New Teamcenter X Standard and Advanced offerings provide greater flexibility for faster setup and productivity. Siemens ...",
+   "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Bombardier expands use of Siemens Software to modernize aircraft development",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbjcxXzF5dnpTNV9xOXhjaVZXYnFGZ0hVdVc4MGlCSlVZRWJjWHVTWmVycUk4QVR5eF8za0p3bHk0a0JCclJWZl96UFJHRlo3QzlLV3F6bWlYbWZxYkc4Mkw3WUVPMFRaUWlfb29tTXp2dFRicEtFNjh0RGlPTVBSV1R2Mm5YUlN6eE40LXp2X3dWVXhHTzFFSmhxNXE0NjkxcW9sRTkzYUtvZW04RVViTDNOUEpkOU5teXRPUVZaZGkzYWx0T3kwT0VvWUZoZXE0dDVkQ2FkQlRJcU9BQ3N1bzZ3?oc=5",
+   "quelle": "Military Aerospace",
+   "datum": "2025-04-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Teamcenter\" Siemens 3D",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "A demonstration of a lightweight PLM (Product Lifecycle Management) system inspired by Teamcenter, showcasing part lifecycle management and 3D model visualization capabilities.",

@@ -1,0 +1,17 @@
+{
+ "firma": "Autodesk",
+ "region": "USA",
+ "url": "https://aps.autodesk.com/viewer-sdk",
+ "datum": "2026-12-07",
+ "fingerabdruck": "8e9e3094d509061b",
+ "titel": "Viewer SDK | Autodesk Platform Services",
+ "beschreibung": "",
+ "sprache": "en",
+ "ueberschriften": [
+  "Display Your Designs In a Web Browser",
+  "Customize your Viewer and add contextual behavior",
+  "Ready to Explore the SDK Further?"
+ ],
+ "cta_kandidaten": [],
+ "text": "Display Your Designs In a Web Browser Display 2D and 3D model views of your designs on your website by utilizing the Viewer SDK to embed a web-based 3D viewer in a web page. Enable powerful tools that let your audience interactively control section cuts, explode assemblies, and take measurements in a browser. Site visitors can also control the display of individual objects and layers, markup and print their views, and easily share a link of the viewer and models with others. View an example Customize your Viewer and add contextual behavior Use the Viewer SDK to customize the appearance and behavior of the model viewer. Selectively hide or enable existing or custom controls, and have views and data react to one another. See how to add toolbar buttons to the viewer Ready to Explore the SDK Further? The Viewer SDK from Autodesk Platform Services gives you access to Autodesk's core products and cloud services. Learn more about what you can create with the SDK."
+}

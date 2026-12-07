@@ -22,30 +22,29 @@
   "wertversprechen": [
    "instant 3d visualization",
    "no software installation",
+   "single source of truth",
    "secure browser-based access",
-   "live cad data access",
-   "ai agents with live 3d data",
-   "single source of truth"
+   "ai-ready 3d data",
+   "zero gpu requirement"
   ],
   "branchen": [
    "automotive",
-   "industrial manufacturing",
+   "industrial",
    "engineering",
-   "aerospace",
-   "energy"
+   "manufacturing",
+   "energy",
+   "aerospace"
   ],
   "cta_typen": [
-   "kontakt_vertrieb",
    "demo",
+   "kontakt_vertrieb",
    "video",
    "dokumentation",
    "download",
-   "event",
-   "preise",
    "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices."
+  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business."
  },
  "https://www.threedy.io/3d-visualization": {
   "themen": [
@@ -167,51 +166,6 @@
   ],
   "hauptbotschaft": "instant3Dhub streams million-part CAD assemblies live from your PLM to any browser. No exports, no conversions, no CAD seats."
  },
- "https://www.threedy.io/product/instant3dhub-lkd": {
-  "themen": [
-   "browserbasiert",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "ki_und_agenten",
-   "ar_vr",
-   "service_und_wartung",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
-   "live 3d from plm",
-   "no exports or conversions",
-   "instant streaming",
-   "browser-based access",
-   "multi-cad formats",
-   "single source of truth"
-  ],
-  "branchen": [
-   "automotive",
-   "oem",
-   "industrial"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "demo",
-   "video",
-   "dokumentation",
-   "download",
-   "event",
-   "newsletter",
-   "sonstiges"
-  ],
-  "hauptbotschaft": "instant3Dhub streams million-part CAD assemblies live from your PLM to any browser. No exports, no conversions, no CAD seats. Trusted by BMW and Porsche."
- },
  "https://www.threedy.io/pricing": {
   "themen": [
    "browserbasiert",
@@ -312,6 +266,88 @@
    "sonstiges"
   ],
   "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business."
+ },
+ "https://www.threedy.io/spare-parts": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "accurate parts identification",
+   "always up to date",
+   "no manual updates",
+   "single source of truth",
+   "seamless integration",
+   "web-based access"
+  ],
+  "branchen": [
+   "industrial",
+   "engineering",
+   "manufacturing",
+   "service",
+   "after-sales"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Generate accurate 3D spare parts catalogs from live CAD data. Enable precise parts identification and reduce service errors."
+ },
+ "https://www.threedy.io/3d-documentation": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "live cad reference",
+   "no software installation",
+   "automatic updates",
+   "browserbased access",
+   "secure data streaming",
+   "multi cad formats"
+  ],
+  "branchen": [
+   "engineering",
+   "manufacturing",
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "energy"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "dokumentation",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Create technical documentation directly from live 3D data, ensuring accuracy and consistency as products evolve."
  },
  "https://vertex3d.com/": {
   "themen": [
@@ -898,6 +934,78 @@
   ],
   "hauptbotschaft": "SpinFire Insightの柔軟な価格オプションをご確認いただき、貴社のビジネスニーズに合わせたソリューションを見つけましょう。"
  },
+ "https://www.techsoft3d.com/enterprise/spinfire-insight/": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "no cad license required",
+   "fast multi-cad viewing",
+   "enterprise visualization",
+   "intuitive interface",
+   "format neutral",
+   "unlimited licensing"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "construction",
+   "consumer products",
+   "manufacturing",
+   "injection molding"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "demo",
+   "dokumentation",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "View, measure, and share 3D CAD data across your organization - no CAD license required. Fast, multi-CAD enterprise visualization made easy."
+ },
+ "https://www.techsoft3d.com/de/enterprise/": {
+  "themen": [
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "digitaler_zwilling",
+   "ar_vr"
+  ],
+  "wertversprechen": [
+   "nahtlose cad-übersetzung",
+   "intuitive cad-anzeige",
+   "impressive 3d-visualisierung",
+   "plm-integration",
+   "mobile unterstützung",
+   "automatisierte stapelverarbeitung"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "manufacturing",
+   "industrial equipment",
+   "energy"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Konvertieren, anzeigen und erleben Sie CAD-Daten mit SpinFire Convert, SpinFire Insight und SpinFire XR — intuitive Werkzeuge für den Datenaustausch, die Zusammenarbeit und immersive 3D-Visualisierung."
+ },
  "https://viewer.kisters.de/en/": {
   "themen": [
    "browserbasiert",
@@ -1062,13 +1170,13 @@
   "themen": [
    "digitaler_zwilling",
    "zusammenarbeit",
-   "design_review",
    "plm_integration",
-   "cloud_und_saas",
    "ki_und_agenten",
+   "cloud_und_saas",
+   "kosten_und_roi",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi",
+   "design_review",
    "fertigung_und_produktion"
   ],
   "wertversprechen": [
@@ -1076,12 +1184,16 @@
    "faster decisions with ai",
    "cloud saas plm",
    "digital thread",
-   "ai built for plm",
+   "embedded ai",
    "scalable for growth"
   ],
   "branchen": [
    "industrial machinery",
-   "discrete manufacturing"
+   "discrete manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "electronics"
   ],
   "cta_typen": [
    "preise",
@@ -1148,39 +1260,311 @@
    "digitaler_zwilling",
    "ki_und_agenten",
    "fertigung_und_produktion",
-   "sicherheit_und_datenschutz",
+   "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
+   "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "simulation-ready worlds",
+   "physical ai simulation",
    "agent-ready workflows",
    "gpu-accelerated physics",
+   "simulation-ready worlds",
    "openusd interoperability",
-   "no replacement of existing tools",
-   "free for development and production"
+   "real-time rendering"
   ],
   "branchen": [
    "industrial",
-   "automotive",
    "manufacturing",
+   "automotive",
    "robotics",
-   "ai_factory",
-   "energy"
+   "energy",
+   "aerospace"
   ],
   "cta_typen": [
    "demo",
    "testversion",
-   "download",
-   "video",
    "dokumentation",
+   "download",
    "event",
-   "newsletter",
    "sonstiges"
   ],
   "hauptbotschaft": "Build industrial digital twins and robotics simulation applications using NVIDIA Omniverse, a collection of libraries and microservices."
+ },
+ "https://www.colabsoftware.com/": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "streaming_grosser_daten",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "ai-powered design reviews",
+   "faster decision-making",
+   "automated knowledge capture",
+   "real-time collaboration",
+   "single source of truth",
+   "reduced copq"
+  ],
+  "branchen": [
+   "automotive",
+   "industrial",
+   "manufacturing",
+   "energy",
+   "engineering"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Run AI-powered design reviews, capture expert feedback, and turn engineering knowledge into faster decisions."
+ },
+ "https://www.colabsoftware.com/product/overview": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "faster design reviews",
+   "no software installation",
+   "single source of truth",
+   "ai-powered suggestions",
+   "secure cloud integration",
+   "real-time collaboration"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "energy",
+   "medical devices"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "CoLab is AI-powered engineering collaboration that accelerates design reviews and turns institutional knowledge into actionable insights."
+ },
+ "https://www.colabsoftware.com/product/comparisons": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "sdk_und_api",
+   "cloud_und_saas"
+  ],
+  "wertversprechen": [
+   "side-by-side viewing",
+   "automated difference highlighting",
+   "faster design reviews",
+   "pull feedback forward",
+   "full context comparison",
+   "no tool switching"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Compare CAD models, drawings, and documents side by side to spot changes and validate revisions faster."
+ },
+ "https://www.colabsoftware.com/competitors/colab-vs-teamcenter-compare": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "sicherheit_und_datenschutz",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "30% shorter lead times",
+   "8 figures annual cost savings",
+   "15% copq improvement",
+   "4x faster supplier reviews",
+   "$3m savings in one va event",
+   "no software installation"
+  ],
+  "branchen": [
+   "hardware engineering",
+   "automotive",
+   "aerospace",
+   "industrial equipment"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Hardware engineering teams use CoLab to engage in productive design conversations, so they can catch preventable mistakes and get to market faster."
+ },
+ "https://www.colabsoftware.com/product-updates": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api"
+  ],
+  "wertversprechen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Dive into new features, enhancements, and fixes in our most recent product updates."
+ },
+ "https://www.colabsoftware.com/product-design-cad-collaboration-for-mechanical-engineers": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "digitaler_zwilling",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "twice-as-fast design reviews",
+   "full mechanical context",
+   "standardized collaboration",
+   "native cad-plm integrations",
+   "revision control",
+   "metadata capture"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "manufacturing",
+   "energy"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "CoLab is the best collaborative CAD tool for enterprises building complex products, enabling faster, standardized design reviews with full mechanical context and native integrations with CAD and PLM systems."
+ },
+ "https://www.colabsoftware.com/a-step-by-step-roadmap-for-implementing-advanced-product-quality-planning": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "digitaler_zwilling",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "centralize design reviews",
+   "contextualize feedback",
+   "streamline supplier communication",
+   "track revisions automatically",
+   "support continuous improvement",
+   "secure collaboration"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "industrial",
+   "engineering"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Master Advanced Product Quality Planning with this comprehensive roadmap that guides your product from concept to production through five structured stages."
+ },
+ "https://aps.autodesk.com/viewer-sdk": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "sdk_und_api",
+   "cloud_und_saas"
+  ],
+  "wertversprechen": [
+   "web-based 3d viewer",
+   "interactive controls",
+   "easy sharing",
+   "customizable interface",
+   "cloud integration",
+   "multi-cad support"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "dokumentation"
+  ],
+  "hauptbotschaft": "The Viewer SDK from Autodesk Platform Services gives you access to Autodesk's core products and cloud services."
+ },
+ "https://viewer.autodesk.com/": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "cloud_und_saas"
+  ],
+  "wertversprechen": [
+   "free online viewer",
+   "no software installation",
+   "supports multiple cad formats",
+   "browser-based access"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "download"
+  ],
+  "hauptbotschaft": "Autodesk Viewer is a free online viewer for 2D and 3D designs including AutoCAD DWG, DXF, Revit RVT and Inventor IPT, as well as STEP, SolidWorks, CATIA and others."
  },
  "http://www.aveva.com/": {
   "themen": [

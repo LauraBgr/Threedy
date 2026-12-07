@@ -1,7 +1,18 @@
 {
  "firma": "Vertex Software",
- "abgerufen": "2026-11-30",
+ "abgerufen": "2026-12-07",
  "artikel": [
+  {
+   "titel": "Vertex Connect",
+   "link": "https://github.com/piranow/vertex-connect/tree/main",
+   "quelle": "GitHub",
+   "datum": "2026-11-21",
+   "auszug": "Vertex Connect is a desktop-grade, real-time collaboration and chat application. It provides an all-in-one messaging workspace ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Vertex Connect\"",
+   "erstmals": "2026-11-23"
+  },
   {
    "titel": "Vertex Software",
    "link": "https://github.com/Vertexvis",
@@ -100,17 +111,6 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Vertex Connect",
-   "link": "https://github.com/Thirudjr/Vertex-Connect",
-   "quelle": "GitHub",
-   "datum": "2026-08-23",
-   "auszug": "Vertex Connect is a desktop-grade, real-time collaboration and chat application. It provides an all-in-one messaging workspace ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Vertex Connect\"",
-   "erstmals": "2026-11-23"
-  },
-  {
    "titel": "The Digital Thread Breaks at File Export: Extending Governance Across the Lifecycle",
    "link": "https://vertex3d.com/resources/blog/the-digital-thread-breaks-at-file-export-extending-governance-across-the-lifecycle",
    "quelle": "eigene Website",
@@ -149,6 +149,17 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Vertex 3D Platform Reviews & Ratings 2026",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wM1AzTTFYZHE4RVI2Sld6dko2T1ZYOGY5UHlpeDNGTUl5b2N5WkRNSmQ5S3ZsRWlaLVd0Y2x0Z25nSjdRSTlwNHNXanNOR2RlVmVtZ2RsaFBmbDluV3dCV2k5akRuRVItU2c?oc=5",
+   "quelle": "Gartner",
+   "datum": "2026-02-11",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Vertex Software\" 3D",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Localized geometry detection in scale-free random graphs | Journal of Applied Probability",

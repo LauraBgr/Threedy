@@ -1,16 +1,56 @@
 {
  "firma": "Tech Soft 3D",
- "abgerufen": "2026-11-30",
+ "abgerufen": "2026-12-07",
  "artikel": [
   {
-   "titel": "Synera Releases Advanced AI Add-in Powered by Tech Soft 3D’s HOOPS AI",
-   "link": "https://www.techsoft3d.com/resources/news/synera-releases-advanced-ai-add-in-powered-by-tech-soft-3d-s-hoops-ai/",
+   "titel": "3 Wege, wie Ihre CAD-Daten wertvoller sind, als Sie dachten",
+   "link": "https://www.techsoft3d.com/de/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
    "quelle": "eigene Website",
-   "datum": "2026-11-25",
-   "auszug": "Tech Soft 3D and Synera are excited to highlight the release Synera’s Advanced AI module , powered by Tech Soft 3D’s HOOPS AI, alongside the release of HOOPS AI 1.1. ",
+   "datum": "2026-12-04",
+   "auszug": "Engineering-Daten werden immer wertvoller. Basierend auf einem Webinar mit VNTANA sind hier 3 Wege, wie die Engineering-Daten, die Sie bereits haben, mehr wert sein können, als Sie erwarten.",
    "herkunft": "Website",
    "region": "",
-   "erstmals": "2026-11-04"
+   "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Unlocking the Power of CAD Data in AI",
+   "link": "https://www.techsoft3d.com/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-04",
+   "auszug": "Why is CAD data so hard to use in AI? Learn the challenges of training machine learning models on CAD, and how HOOPS AI helps developers close the gap.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "HOOPS Envision Ajoute une Visualisation des Particules",
+   "link": "https://www.techsoft3d.com/fr/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-04",
+   "auszug": "La nouvelle visualisation des particules de HOOPS Envision lit et rend les données de simulation de particules discrètes DEM, SPH et autres sur bureau, web et Python.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "HOOPS Envision Añade Visualización de Partículas",
+   "link": "https://www.techsoft3d.com/es/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-04",
+   "auszug": "La nueva visualización de partículas de HOOPS Envision lee y renderiza datos de simulación de partículas discretas, como DEM y SPH, en el escritorio, la web y Python.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "HOOPS Envision に粒子可視化が追加されました",
+   "link": "https://www.techsoft3d.com/ja-jp/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-04",
+   "auszug": "HOOPS Envisionの新しい粒子可視化は、デスクトップ、ウェブ、およびPython全体でDEM、SPH、およびその他の個別粒子シミュレーションデータを読み取り、レンダリングします。",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-09"
   },
   {
    "titel": "Synera veröffentlicht fortschrittliches KI-Add-in, unterstützt von HOOPS AI von Tech Soft 3D",
@@ -53,16 +93,6 @@
    "erstmals": "2026-11-30"
   },
   {
-   "titel": "3 Wege, wie Ihre CAD-Daten wertvoller sind, als Sie dachten",
-   "link": "https://www.techsoft3d.com/de/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-18",
-   "auszug": "Engineering-Daten werden immer wertvoller. Basierend auf einem Webinar mit VNTANA sind hier 3 Wege, wie die Engineering-Daten, die Sie bereits haben, mehr wert sein können, als Sie erwarten.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
-  },
-  {
    "titel": "3 Ways Your CAD Data Is More Valuable Than You Thought",
    "link": "https://www.techsoft3d.com/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
    "quelle": "eigene Website",
@@ -71,16 +101,6 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "Unlocking the Power of CAD Data in AI",
-   "link": "https://www.techsoft3d.com/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-18",
-   "auszug": "Why is CAD data so hard to use in AI? Learn the challenges of training machine learning models on CAD, and how HOOPS AI helps developers close the gap.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
   },
   {
    "titel": "5 Myths of CAD Data Translation",
@@ -111,36 +131,6 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "HOOPS Envision Ajoute une Visualisation des Particules",
-   "link": "https://www.techsoft3d.com/fr/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-11",
-   "auszug": "La nouvelle visualisation des particules de HOOPS Envision lit et rend les données de simulation de particules discrètes DEM, SPH et autres sur bureau, web et Python.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "HOOPS Envision Añade Visualización de Partículas",
-   "link": "https://www.techsoft3d.com/es/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-11",
-   "auszug": "La nueva visualización de partículas de HOOPS Envision lee y renderiza datos de simulación de partículas discretas, como DEM y SPH, en el escritorio, la web y Python.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "HOOPS Envision に粒子可視化が追加されました",
-   "link": "https://www.techsoft3d.com/ja-jp/resources/blog/3-ways-your-cad-data-is-more-valuable-than-you-thought/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-11",
-   "auszug": "HOOPS Envisionの新しい粒子可視化は、デスクトップ、ウェブ、およびPython全体でDEM、SPH、およびその他の個別粒子シミュレーションデータを読み取り、レンダリングします。",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-09"
   },
   {
    "titel": "How to Convert CAD to HTML with SpinFire Insight",
@@ -307,6 +297,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Synera Releases Advanced AI Add-in Powered by Tech Soft 3D’s HOOPS AI",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjBZTy1pU3lvd0JYdHg1YXJiT2dyZ1pXY0RXd2NScW5PeUFMaXRZUXRXaGU2ZG41cGlYdUFxbkI3VHFLaExKblBPc3pIdE9DQm1kQ0NlYjd5R1hRN2NDbFR4N0hkQUxHWG9Uc09Fb0ZEVHhwanQ4TUhOR2YyelM2VVRYa1BqZm9kT25zcW4xNUpKc200SjVyTnFpWlV3TnFXUU5Oa1ktVGlaWUVzVy1VdDVXMnlBTDRreHdBVmUwX2dBckk?oc=5",
+   "quelle": "Business Wire",
+   "datum": "2026-07-14",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Tech Soft 3D\"",
+   "erstmals": "2026-11-04"
+  },
+  {
    "region": "USA",
    "titel": "Synera Releases Advanced AI Add-in Powered by Tech Soft 3D’s HOOPS AI - Business Wire",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYjBZTy1pU3lvd0JYdHg1YXJiT2dyZ1pXY0RXd2NScW5PeUFMaXRZUXRXaGU2ZG41cGlYdUFxbkI3VHFLaExKblBPc3pIdE9DQm1kQ0NlYjd5R1hRN2NDbFR4N0hkQUxHWG9Uc09Fb0ZEVHhwanQ4TUhOR2YyelM2VVRYa1BqZm9kT25zcW4xNUpKc200SjVyTnFpWlV3TnFXUU5Oa1ktVGlaWUVzVy1VdDVXMnlBTDRreHdBVmUwX2dBckk?oc=5",
@@ -324,6 +325,28 @@
    "herkunft": "Google News",
    "suche": "\"Tech Soft 3D\"",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Thales, Arquus Explore Integration of SpinFire Mortars Across Arquus Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MVjVNa0l0dzJPemRfQm5VbXJIRV9SbV8wZTlJNS1iSnpfWnZaNExzZHBmNjROZFNxSy00R0kzYnQyWkJJb2FCdUxRelVURGxQcFZsdGpKUVhRQVIwamRuMzd6M3EzcUpfbWNrUXlCNHM5UnFIODRXSnFR0gF_QVVfeXFMUHNjcko5Z1M1S21GOXVjWmkwTkhQTXlDWV90TkFmb3h3RGlMUnhPTUhuMExvWjFqbWJuZm1GVnpHSVBVMzk5LWFnWXJaQVhDMG95LVo1ZmVveHE5U1ZVTXBZbVVxb09pVFFyZU9UQnI2U0JmOHFncnQ0WEkxbzI2SQ?oc=5",
+   "quelle": "The Defense Post",
+   "datum": "2026-06-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"SpinFire\" OR \"Theorem Solutions\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Eurosatory 2026: Thales and Arquus to integrate SpinFire mortars on light tactical vehicles",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEFwcXk4VUQ4RGtMVFYzWXNWTjI4T3RSejlzY1l4MmdMVTFuVWQzbVhOeV9ZVFpxYk5ndXB6NGlwMUZIbjdYQXlWbVpsd2dHbTg0cjdkRlkyLUNESVBBUmxYREFKeVN4RnRHQVVtNC15Y2pPYWNTdnk1clUycUc5WGw5czFaRmJYZC1wdDV2b3ZneHU3bUdxZzNpbTRraXlveG1LME9aUFliaUFZNTdmd0xB?oc=5",
+   "quelle": "MILMAG",
+   "datum": "2026-06-19",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"SpinFire\" OR \"Theorem Solutions\"",
+   "erstmals": "2026-12-07"
   },
   {
    "region": "USA",

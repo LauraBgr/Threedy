@@ -1,59 +1,116 @@
 {
- "datum": "2026-11-30",
- "seiten": 39,
+ "datum": "2026-12-07",
+ "seiten": 49,
  "fehler": [
-  {
-   "firma": "Threedy",
-   "url": "https://www.threedy.io/digital-machine-file-at-trumpf-for-on-demand-visualization-of-250-000-machines",
-   "fehler": "kaum Text auf der Seite (evtl. nur per JavaScript geladen)"
-  },
   {
    "firma": "KISTERS 3DViewStation",
    "url": "https://viewer.kisters.de/de/produkte/3dviewstation-produktfamilie.html",
    "fehler": "robots.txt verbietet den Abruf"
   },
   {
-   "firma": "AVEVA",
-   "url": "News",
-   "fehler": "Google News USA '\"AVEVA\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/portals-product-tour-guest-user",
+   "fehler": "kaum Text auf der Seite (evtl. nur per JavaScript geladen)"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/overview",
+   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/products/fusion-360/overview"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/fusion-manage",
+   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/products/fusion-360/fusion-manage"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/de/products/fusion-360/overview",
+   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/de/products/fusion-360/overview"
   }
  ],
  "aenderungen": [
   {
    "firma": "Threedy",
-   "url": "https://www.threedy.io/product-newsletter",
+   "url": "https://threedy.io/",
    "art": "geändert",
-   "vorher": "schnappschuesse/threedy/www-threedy-io-product-newsletter__2026-11-23.json"
+   "vorher": "schnappschuesse/threedy/threedy-io__2026-11-30.json"
   },
   {
    "firma": "Threedy",
-   "url": "https://www.threedy.io/instant-visualization",
-   "art": "geändert",
-   "vorher": "schnappschuesse/threedy/www-threedy-io-instant-visualization__2026-11-23.json"
+   "url": "https://www.threedy.io/spare-parts",
+   "art": "neu erfasst"
   },
   {
-   "firma": "KISTERS 3DViewStation",
-   "url": "https://viewer.kisters.de/en/",
-   "art": "geändert",
-   "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en__2026-11-23.json"
+   "firma": "Threedy",
+   "url": "https://www.threedy.io/3d-documentation",
+   "art": "neu erfasst"
   },
   {
-   "firma": "KISTERS 3DViewStation",
-   "url": "https://viewer.kisters.de/en/products/3dviewstation-product-family.html",
-   "art": "geändert",
-   "vorher": "schnappschuesse/kisters-3dviewstation/viewer-kisters-de-en-products-3dviewstation-product-family-html__2026-11-23.json"
+   "firma": "Tech Soft 3D",
+   "url": "https://www.techsoft3d.com/enterprise/spinfire-insight/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Tech Soft 3D",
+   "url": "https://www.techsoft3d.com/de/enterprise/",
+   "art": "neu erfasst"
   },
   {
    "firma": "Siemens Teamcenter Visualization",
    "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
    "art": "geändert",
-   "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-23.json"
+   "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-30.json"
   },
   {
-   "firma": "Dassault 3DEXPERIENCE",
-   "url": "https://www.3ds.com/3dexperience",
+   "firma": "NVIDIA Omniverse",
+   "url": "https://www.nvidia.com/en-us/omniverse/",
    "art": "geändert",
-   "vorher": "schnappschuesse/dassault-3dexperience/www-3ds-com-3dexperience__2026-11-23.json"
+   "vorher": "schnappschuesse/nvidia-omniverse/www-nvidia-com-en-us-omniverse__2026-11-30.json"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/product/overview",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/product/comparisons",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/competitors/colab-vs-teamcenter-compare",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/product-updates",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/product-design-cad-collaboration-for-mechanical-engineers",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/a-step-by-step-roadmap-for-implementing-advanced-product-quality-planning",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://aps.autodesk.com/viewer-sdk",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://viewer.autodesk.com/",
+   "art": "neu erfasst"
   }
  ]
 }

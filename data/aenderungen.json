@@ -1,5 +1,185 @@
 [
  {
+  "firma": "Autodesk",
+  "url": "https://viewer.autodesk.com/",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Autodesk",
+  "url": "https://aps.autodesk.com/viewer-sdk",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/a-step-by-step-roadmap-for-implementing-advanced-product-quality-planning",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/product-design-cad-collaboration-for-mechanical-engineers",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/product-updates",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/competitors/colab-vs-teamcenter-compare",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/product/comparisons",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/product/overview",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "NVIDIA Omniverse",
+  "url": "https://www.nvidia.com/en-us/omniverse/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/nvidia-omniverse/www-nvidia-com-en-us-omniverse__2026-11-30.json",
+  "neue_ueberschriften": [
+   "Prepare and Manage Simulation Content",
+   "AVEVA",
+   "Rockwell Automation"
+  ],
+  "entfernte_ueberschriften": [
+   "Check Asset Readiness",
+   "Skild AI",
+   "Lightwheel"
+  ],
+  "neue_themen": [
+   "plm_integration"
+  ],
+  "neue_aussagen": [
+   "physical ai simulation",
+   "real-time rendering"
+  ],
+  "entfernte_aussagen": [
+   "no replacement of existing tools",
+   "free for development and production"
+  ],
+  "neue_branchen": [
+   "aerospace"
+  ],
+  "entfernte_branchen": [
+   "ai_factory"
+  ],
+  "entfernte_ctas": [
+   "video",
+   "newsletter"
+  ],
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Siemens Teamcenter Visualization",
+  "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-30.json",
+  "neue_ueberschriften": [
+   "Calculate the value of cloud PLM"
+  ],
+  "entfernte_ueberschriften": [
+   "Calculate the value of PLM on the cloud"
+  ],
+  "neue_aussagen": [
+   "embedded ai"
+  ],
+  "entfernte_aussagen": [
+   "ai built for plm"
+  ],
+  "neue_branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "electronics"
+  ],
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Tech Soft 3D",
+  "url": "https://www.techsoft3d.com/de/enterprise/",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Tech Soft 3D",
+  "url": "https://www.techsoft3d.com/enterprise/spinfire-insight/",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Threedy",
+  "url": "https://www.threedy.io/3d-documentation",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Threedy",
+  "url": "https://www.threedy.io/spare-parts",
+  "art": "neue Seite",
+  "datum": "2026-12-07"
+ },
+ {
+  "firma": "Threedy",
+  "url": "https://threedy.io/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/threedy/threedy-io__2026-11-30.json",
+  "neue_ueberschriften": [
+   "What does the buying process look like?",
+   "How does instant3Dhub integrate with existing systems?",
+   "What security standards are supported?",
+   "What hardware is required?",
+   "How long does implementation take?",
+   "How does Threedy help reduce data protection risks when collaborating on CAD data?",
+   "How do AI agents work with our 3D data?",
+   "Is our data used to train AI models?"
+  ],
+  "entfernte_ueberschriften": [],
+  "neue_aussagen": [
+   "ai-ready 3d data",
+   "zero gpu requirement"
+  ],
+  "entfernte_aussagen": [
+   "live cad data access",
+   "ai agents with live 3d data"
+  ],
+  "neue_branchen": [
+   "industrial",
+   "manufacturing"
+  ],
+  "entfernte_branchen": [
+   "industrial manufacturing"
+  ],
+  "entfernte_ctas": [
+   "event",
+   "preise"
+  ],
+  "botschaft_vorher": "Make complex 3D data available in real time across departments and devices.",
+  "botschaft_jetzt": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business.",
+  "datum": "2026-12-07"
+ },
+ {
   "firma": "Dassault 3DEXPERIENCE",
   "url": "https://www.3ds.com/3dexperience",
   "art": "geändert",

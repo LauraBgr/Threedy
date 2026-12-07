@@ -1,7 +1,18 @@
 {
  "firma": "Dassault 3DEXPERIENCE",
- "abgerufen": "2026-11-30",
+ "abgerufen": "2026-12-07",
  "artikel": [
+  {
+   "titel": "Valeo – Smart Mobility Systems",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGJsdHVULWlYeW54X1FTWXF0emN2QU8zTDB4cXZxZS1yN2NJekRaa25OMWRsV09iU1BFR1dERmpGdmVhQlMtbldXTTJwRWJUMDNoU1pGZklkWXB2c0JfZl9jemhKNGRjTzE4d0dQYzNNczMzU3FZUHlaZ0IweThxc1BnZw?oc=5",
+   "quelle": "Dassault Systèmes",
+   "datum": "2026-11-30",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"3DEXPERIENCE\" Dassault",
+   "erstmals": "2026-11-30"
+  },
   {
    "titel": "Dassault Systèmes and NAICO open an aerospace training center in Malaysia with 3,000 cloud licenses",
    "link": "https://www.tech-critter.com/dassault-systemes-naico-3dexperience-industry-training-centre-myaero/",
@@ -58,13 +69,35 @@
    "erstmals": "2026-11-23"
   },
   {
-   "titel": "Dassault Systèmes plans to hire more than 30 AI professionals for new ASEAN hub in Singapore",
-   "link": "https://www.humanresourcesonline.net/dassault-systemes-plans-to-hire-more-than-30-ai-professionals-for-new-asean-hub-in-singapore",
-   "quelle": "Human Resources Online",
-   "datum": "2026-11-15",
-   "auszug": "A new five-year initiative will focus on AI data centre solutions, virtual twin technologies, and building industrial AI expertise to support businesses across Southeast Asia.",
+   "titel": "Ecolab Launches Premier Liquid Cooling Ecosystem to Shape the Industry’s Most Efficient AI Infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2lCSzZxdGZsSjNOMi1BRmlDUkV2UTNIeVU2bkNEcVplUWVhX0lWckZxbXhVb0tRdk1qOUR5bXlkNkNwV25LZVM1cHJ1V1lOMDJxLXZ3bng1Nk9NaXdNUzJPN3FzN0F2dVMzSHZIYW5Id1p4UTFjRVd0RlllT2hZbHJnU3I3TXRlN0w0b2syTVdzTE94TTJVRFlPRFFJYUJ1NTNiM1p6Y3REUmpLSG1TS1dQYWRMcV9lRlhLcnlfcDdNQXN5cm5BQnhpTF9iSmpSUnh4dFRER09DMGp1c2EzcHlsbS1wZw?oc=5",
+   "quelle": "Ecolab",
+   "datum": "2026-11-17",
+   "auszug": "",
    "region": "USA",
-   "herkunft": "Bing News",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Industrial AI and digital twins could help Vietnam escape assembly trap",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2E0d0xqOVFoVldpaDl2TlZEZkl5bHAzZ1h3Z1NnZWc5T3dkWEJ4V2FLX0x1bWh4SWNnRlJndnF6aGE2Xy0wUHJ2WDlVWWMxYnhGUUNjb19jam1rRlo4NGZfYXY3b1NQU1drdThudDBwYW41bHNQRnlNX3YtV3d2aTN2S3dnbXpuLXBYWER1ampxU0stajJvbjVQM3Nqd2JwZWJtcjE3YmdFbGo3LUE?oc=5",
+   "quelle": "Báo VietNamNet",
+   "datum": "2026-11-17",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Dassault Systèmes plans to hire more than 30 AI professionals for new ASEAN hub in Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOHFPT25HOVRKMk85QkYyVmZuenAwSUVuZk1haHpfSDNzYXFMMDktVV9WYnZJaC1DRF84NzhLbDVBVTZGbl9ma2JZQU4wLXl4YkFRUmNoM200UzJXTzRnVElBRXZfenhnUVAwQkxwT3VjS1Nya0hBSmhMZm5MS1hZbnZuTXhoTko0SklhMThJS05neGdWMEJ2Mk54Z21ENjBsT1J5YTVJc3FqTjgzWkdfYWFiaFdaMWdIZ1o1aUY0M1ZRLVRjMUFtQQ?oc=5",
+   "quelle": "Human Resources Online",
+   "datum": "2026-11-16",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-11-16"
   },
@@ -78,17 +111,6 @@
    "herkunft": "Bing News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Valeo – Smart Mobility Systems",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGJsdHVULWlYeW54X1FTWXF0emN2QU8zTDB4cXZxZS1yN2NJekRaa25OMWRsV09iU1BFR1dERmpGdmVhQlMtbldXTTJwRWJUMDNoU1pGZklkWXB2c0JfZl9jemhKNGRjTzE4d0dQYzNNczMzU3FZUHlaZ0IweThxc1BnZw?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-11-13",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
-   "erstmals": "2026-11-30"
   },
   {
    "titel": "Dassault Systèmes-Aktie: Neues KI-Labor soll ASEAN-Geschäft stärken",
@@ -113,6 +135,39 @@
    "erstmals": "2026-11-30"
   },
   {
+   "titel": "Dassault Systèmes to Set Up ASEAN Industrial AI Virtual Twin Lab in Singapore.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdDUtRndjMF9oOTdhME4yNXNwbFB3VUxna3l5czJxSDVUeV9kejdrVnNFQnlCNU5ieE9ET3VXb0hqUW9YZFBvTU10M3UtOWc2aUg5aW93cFdRRmJkeGpCY2tjSzJfZXJmUGpub1ItbmZfb1dyV1g2Yl9ZVGJTaWZhWmd2XzI5SmpndXBkd3FBTml4TFdoaE9jdTUzWnJBamxKVXM0Yzl1bV9ONWhJcjdj?oc=5",
+   "quelle": "CXO Digitalpulse",
+   "datum": "2026-11-12",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "France's Dassault Systèmes to set up ASEAN Industrial AI Virtual Twin Lab in Singapore",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQalBEQmtRVFBXNU9Sb1FlcWM0YUZUNHU5X1U4QzNhVWlkZnhEN1E4MC0xa3RGLU1iYzFIclktc1AxLTBLRG5fd1BIaHpiXzN6Q21fcTE3RktaWWRmLTllemR3UFo3MUU4TVREYlRPaHNWbzBvRndTbm9VNGRyUjdyaU43QmxFY0RwUkNYM0h1dEFMVEN2cVlzaW81X0VZd0tTOXZDamF2TU9jbWgzN3c4VHNZZUNWMnRlendvRFhR?oc=5",
+   "quelle": "TNGlobal",
+   "datum": "2026-11-11",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Industrial AI and Virtual Twins: Unlocking Vietnam’s next phase of industrial growth",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFRpODd0em1iYVVHMmZYRnM4MXJUM1BRMXdING5WTll2YlR2bXQtZkxEZ2liMlVTWHB2VDBaZ0hQcEdXY05EZjJRWXZuOU9tZ2lTbHNfeUt6Nk5oUm0tNDRkUVgzMFlad1hySFdDV3J3UWt3SS1oN1RRd1kzVVN5OEV3SWpEWXd4aWVRZDlEcFdTbTNSa3N6WXBENW04aFRveDV6cktoSklUck5yTENFcjg4WQ?oc=5",
+   "quelle": "Vietnam Investment Review - VIR",
+   "datum": "2026-11-10",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Dassault AI assistants accelerate Korea design, semiconductors and robots",
    "link": "https://biz.chosun.com/en/en-it/2026/11/06/JTYLIIBA35ELVHQYPLLQUYUJ34/",
    "quelle": "Chosunbiz",
@@ -122,6 +177,17 @@
    "herkunft": "Bing News",
    "suche": "\"3DEXPERIENCE\" Dassault",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Dassault Systèmes advances industrial AI at 3DEXPERIENCE FORUM Vietnam 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjdVU3JKUll5SEpoYmNaUDQ5bGtZWHExQ2llSzcxR2pfVTNvaGd1YjlTN0ZxcDN5b25MaW5ncWUxT2RsZkZVaHI0cGJJQXdZQ083a2lUVkI1ampFWEM3eEpLNDM4bGt1NF9iUFowWnYxVzZxV0JJTGVUNi1QY2pQbm1pc1pUS3RyTlBUZTRDVndvam8wVlBBMHgtOHRSS2UwQ2hRWjdHWDNQZw?oc=5",
+   "quelle": "Vietnam Investment Review - VIR",
+   "datum": "2026-11-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"3DEXPERIENCE\" Dassault",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Virtuelle Zwillinge: Dassault und Systra kooperieren",
@@ -153,8 +219,19 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Dassault Systèmes Advances Industrial AI and Smart Manufacturing at 3DEXPERIENCE Forum Vietnam 2026",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLVRaZUUxZG85TXprd0tUaEVIX3RNY2xvaXUyanNDR2NQb0MwdE1RREdBZU8ycnkxLVNJMS0tQ2hUdjFIMmlYaWpLS3Jqc2xrQW5zbjc3YXUzbUtjVVJmQ09wT1MwUGVSQjlBQkdyZVd2c3llSXczd0NsTnFaZVNjR1FRbUhBekNUTHM3SjNVU0wtQ1JzSVVFRWc1Uk1QbEtlSmdLcFdxbkpsTmhyejRZYy1sbWVsWDlaNmNrc2FQYzRLYWRZX0hOWlVKWGFRTDE0eVdFLU9mZHh4TnB3c2ZReTFHcw?oc=5",
+   "quelle": "Dassault Systèmes",
+   "datum": "2026-11-04",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
   },
   {
    "region": "EU",
@@ -228,6 +305,17 @@
    "erstmals": "2026-11-30"
   },
   {
+   "titel": "Dassault Systèmes and Vertiv Team to Accelerate AI Factory Design and Deployment",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVB3LVpub3dhMnBFQ2Y2ODgzZHZ0b1BHdVluZUxlRlFraHMtUGxwU1RwbmJSYjV4SXFJYTZXQ0l2cmlmdjg2RHQxV3lBZWtHNTJQdkdGNy1sZ04yUEEyLVl2ZjBzMHoxaUtRNTdPX2o5cDhwUTM5TlA1OEdoSmtYVDNCZ1gtd2JSUUNaYlpJTEFQNWNUcXpfWW4zREdsUQ?oc=5",
+   "quelle": "ARC Advisory",
+   "datum": "2026-10-29",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-11-04"
+  },
+  {
    "titel": "Strong Q3 Performance with Improved FY26 Objectives and a Step Change in Life Sciences",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdXFTUUxsZk5mREFyQndJU2kydllKdkxqcTd1X2hxUm45ZVF2cG1zcVJrb25Xd2JBajBHTEppU0xrQllXTTVvS3ZZZ0tPZFMtUWxiVGQ2cWplcTl1MUd2bkdSWlltSmNCSzJ5eHlIcXJ5S1pEVnhxQ1hnREhXdHJVRWJhOEpaUHhhRmFodnZTZWs4T09aQWR0OHduTncwcnhZNE5vS1lEUXJIUFB6NnF1Ql9fWnQzd2dDWmFXeEkxcnNia1UybE9JUEdadlpMMndMVU1ZVA?oc=5",
    "quelle": "Dassault Systèmes",
@@ -272,22 +360,44 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Dassault Systèmes and Vertiv Team to Accelerate AI Factory Design and Deployment",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUMwVXNseEN4ODlKdzBVbE0zeXc2anpwVnl3RWRYOEJsdEdqNDUzYUpNOVBQM3YyakVGM1dBbDRISWRzVHRtYzc4VG50anFzeGNiR2RiWDhsc3VkdmpYTkZPZzluQVpXMllEeERGdHdLSWd5VWY5VWN0VjZGNkxuNUdYazZhb1ZEQWNJYTFHQmJMaXVDSUtaSnBVYnpPcEZkdzFaQzJlaG1ILXJ4S2JWYVhzcGlNMDctOU5lMVRnMXF6NF9BUGtZbGVBd2NUUVRLeXVhRGUyNTZWX204a1Y1ajUyOGk?oc=5",
-   "quelle": "FinanzNachrichten.de",
-   "datum": "2026-10-22",
+   "titel": "Inside Dassault Systèmes and Vertiv's AI Factory Plan",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVpObVFpVzFoMVNzU2dxWjBuaXNOc0p6aHA5ZmFoTnJzOW80M29hLWdoVnlLUml3SGJCczZRcllzN3hSMkVZVnkwaWtuZlRCRGV0cHFkZ3NWazFxazlDRFdsbmFXMk9zQndpdmZlMGRqblBUR3FwNXFOS2puX3FMakk1ZG0tOUpTRWxwM0dOQ1YxQQ?oc=5",
+   "quelle": "Data Centre Magazine",
+   "datum": "2026-10-26",
    "auszug": "",
-   "region": "EU",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"3DEXPERIENCE\" Dassault",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Dassault Systèmes and Vertiv Partner on AI Factory Design and Deployment",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2NjY1NOQmwxdXZydEtPVXBxNkl0U01RQXp0eVc5MkdRZjNId1c1Rk9GTk9PN0Q4NVNaeHFjWFpPZ3BPWUo1UDJPMC1kc0RoeVdQQXlKU3ZsQUlTQmFhdnE5NURWcWlfZUp2UVZ1M0UyV3psdkg5NzJIVEsya0ZVTzY4RFZMNUdWa0hPWWdtMXJWNzc5T29YUTZHWldFQXVaMFlwYVNQQ3lhRGFwUUNPbXJ6RnRqTXRDM2o0eXI4YWM?oc=5",
+   "quelle": "HPCwire",
+   "datum": "2026-10-23",
+   "auszug": "",
+   "region": "USA",
    "herkunft": "Google News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Dassault Systèmes and Vertiv speed AI factory design, cut build time 50%",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mb0pYb2piZ2JrSTlJb1BwaWZ0TFJ2OXFNS3o2d1V1ZzhUc0gyU2RrckJXU3ZvQXNHV0Y3ZUZHRzhNalZDVVlLREFmQ1JMNVZHcVItM0xZdkZQWDNtdWthVHZvTlVGalZpRmpHY0NHY0owc1Nrd293N1930gGOAUFVX3lxTE9nMHZpdGktZkNDUE56ekVqWEFEOUtwV1g1QWQ4STJqcUJfcHpDNlNrLVpuYnlzcUVqMXAzLWYtQ19veGNVSEhsR1hzbEFGYjJhQkFJN2wyQTR2ZnV6a3p6MVl3Z1JNWWh1X3NaZ0ZXZkZGVmRUdXhpa3dMZkRsaHllQlE3c0pQNGdtUGtoNXc?oc=5",
+   "quelle": "Chosunbiz",
+   "datum": "2026-10-23",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Dassault Systèmes expands Malaysia presence with new office",
    "link": "https://www.thestar.com.my/business/business-news/2026/10/22/dassault-systmes-expands-malaysia-presence-with-new-office",
    "quelle": "The Star",
    "datum": "2026-10-22",
-   "auszug": "Dassault Systèmes has opened its renovated Malaysia office in Bandar Utama, Selangor, to support the adoption of industrial artificial intelligence (AI) and virtual twin technology among local ...",
+   "auszug": "From left: Dassault Systèmes Asia Pacific South chief financial officer Tan Pei Fen, French Ambassador to Malaysia Marc Abensour, Digital Minister Gobind Singh Deo, Dassault Systèmes executive ...",
    "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
@@ -303,6 +413,28 @@
    "herkunft": "Google News",
    "suche": "\"3DEXPERIENCE\" Dassault",
    "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Dassault Systèmes deepens Malaysia presence with industrial AI, virtual twin push",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1JEcHFhWXpfaTlscXZFWllLM0pIN2pCV2kwRXp0dXhORTl4Z1JhQVYtdXYzZ1dWQjJmbTI5RWtSM1JpWkpneGZuRmVvZlRZX1MzV192NDExLVVCVmFjajBZWWU3R2hvUHI1NjFFUUdpLW9CdUtXNzdsa0lKb2ZFekhPVUxfNVNDNHZoekE2QkdWM1ZoanVvcmVNVnFVbkVzemx3WGh5VGVENlhGWXduM3Bkb201WnFr?oc=5",
+   "quelle": "CRN Asia",
+   "datum": "2026-10-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Virtual Companions: Industrial AI Agents at Work (Presented by Dassault Systèmes)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TMFRDdFBQQU1BeXpWbE5jSEhlTDNqbFg5TVdCNHl5a2U5MnNBWTNkWVFJVnhJbzlwcktxdFRfZktjdFVQeTBIdFlrUGdhS1BvN09hQ2wtVWJNeWdUaENEX3lTYXRxLXE1OVc2Y2FEdm1pbHl1b1E?oc=5",
+   "quelle": "NVIDIA",
+   "datum": "2026-10-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Dassault Systèmes opens Malaysia office in Bandar Utama to power Industrial AI and Virtual Twin Adoption",
@@ -336,6 +468,17 @@
    "herkunft": "Google News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Audi and NVIDIA Use Agile Robots for Parts Sequencing Trial",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHFHMWJSaUdWNTF5VTdnU3g3eFdaMHZYOUFMbUV5LVE2YlljSUhpa3hYUzhhT3dsSHNMZ1M0OFVZV1c2c2ZEZlhyTVprS21vUjFadlMxeEdUNWZ4cWE3UEFPZllvRHQtbkN3RVgwRUN4cENVRFItZ2xBQW5JcXZXZEdZNTNxa0NjeVg0dGRGY0lNaHdodF9qVkEwcw?oc=5",
+   "quelle": "Supply Chain Digital",
+   "datum": "2026-10-21",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "erstmals": "2026-12-07"
   },
   {
    "titel": "Dassault Systèmes präsentiert KI-gestützte Virtual-Twin-Fabriken auf der NVIDIA GTC Berlin 2026",
@@ -728,146 +871,6 @@
    "region": "EU",
    "herkunft": "Google News",
    "suche": "\"3DEXPERIENCE\" Dassault",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes meldet Ergebnisse für das erste Quartal 2026 im Rahmen der Zielvorgaben und bestätigt Ausblick für das Gesamtjahr",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOREtJNlRucWNONHJ1bWJSX1ZIWE0xNEtNYW1FYlp6TlVQcHVxQjhMQlUyUXpPNVo3SldzY3hmMnpYWThiaXBETm1DRFJ6Wl9HSl9mTW5YQTVQaGhGMjNfLWEyWFJXVlNNTXZXdnluU19XRVZtR1l3blo0MHladXg0ZnVRSGpLWV8zOFhpbXc3TDFuS25hdVZIdDJ3U2t5ZWdQNFRtUlVaQzZveXVDbXk3VGNHQnpzSklaNTUzTGJpNGpuSGM3VG5XTGRJbE1qcHUxSmpVZzNEbnN0ZUlzZnRJ?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-04-28",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes und Neura Robotics kündigen Partnerschaft an",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0NEMGttRXhoTWxvU0t2WmVGWTBxbm9WSllfcVNSeHBpLWhKUi1DaXJTYlZDZWhmNEUyejhNWEM5SEJOV3ZOb2JjV2tvWmhsQ1NzdXE4NzdQeWJ3SXhvR3RHSjVpNzlGeWN3LWtTRFZib0xGXzFXNW9vQ2VyenpOdGwzTWFoclpUWm45dkVyS0g2UDFMeUwxLV9hOC1OVHpydzZNNmZYN3pjNjN2?oc=5",
-   "quelle": "Industrieanzeiger",
-   "datum": "2026-04-27",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Dassault Systèmes kündigt Partnerschaft mit NEURA Robotics an: Skalierung von Physical AI durch virtuelle Zwillinge und reale Automatisierung",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ254SjZ2TkJQbU1ZSnBCbFhqRjlhQjVNVHhCcXpreFUwS1ZTeERnajhfRTFhNGE4UXg5NTlSRzY0M3hWUEFscHJQSGNJMk9TTnU4TUd1dENoRXptRlh0OFdYd24zV3o0Z1ZwVE1NbENPZV9jQl9wdTBUVFVRRDBBUVAtTVlKeU5IVE9CdDRuM3A5Q3JFTFRQZEctbElYN0lsX29DbQ?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-04-24",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Mobile Robots, Industrial AI and Virtual Twins: Dassault Systèmes Builds the Factory of the Future at Hannover Messe",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRE1MQzA1clhuemtudnNLSVRMQ0JaR1Z4ejg0ZEhRVHRnYW90aUp2UEo5NENnWWhGdmFyM3liT2ZoTkV5TGpkbVVZY1V0T2w4WGlfQ0xqbzI4Tkx2ZnlOU3ctYkczaFg0Zldpa2Q4cVc0Q2x5cVhPMkx0NzZZWkR6Rl9wdGVqYWFZTW5tVGkydU8yR19CQ3ZOc2FpSHU2YnBvY0FHMWtkRVRjRkhiUWJRcW5Ga21oV25LMHpic3NXM2Rzb2kwWld0UVVIMTE0SVdLUU92czNjb1dDUQ?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-04-16",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Groupe Rocher and Dassault Systèmes Embark on New Collaboration to Transform Natural Cosmetics Formulation Through Virtual Twin Technology",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHJUZlhQNml2Z05vTHB1M2FNYmxKWGJuTmZQNnptc0VRckVOSlhQVEZncmF5N01EaVROX1RVYUJ1TWNBRmRLNkhlTXhhU1lUTVpPMFBKSVZsYzFjakZrYjNLZEgwOEloY1pQbjhkbmtYX0VlODF3Zk4zM3ZybFYxVnB2SHFwcUJ1dzd5Nmw2R2FoenRBUllNRmxzWEo4OERnaGthOEh0SHFSRnRoUmNTQ1h4QTlxMjlrcC1oMzg0bDhwUDlDT0VUVll2bWVpVkRQNmF6ejlqd3JyLTUyazlBTTdfcmZ1VVFUYWhJc19GRmNDRWJZR1FwRVJyRVlWNkNNcGpBcUtzNA?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-04-14",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Intelligente Fabriken durch KI-gestützte Fertigung",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3U3Wm5EZ012bF83Z3ZlZmFBV2d4WlBaMWxyYmxqMElITzNxMFlRb0g5MlZkRmlUX0JJWnNRQVZHclJ0Zk5FVWtubDB1SVF4dDZIaE9OR0ktY1ZvcE9oNjFVMmE0dUc0bWtlemozdGx3LW9pZ3Rxc19FbVJiVTRpc1VDYk5idHd2dXMyOWNn?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-04-01",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Virtual Twins Are Transforming Health Care",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14ajVqbHlXeWt4Mk1vNFpEZVJhWThCako0ZUxHOEc3dHdlVml5Z2w0bzVmckk2ZlptVk1XVWxHblNRMUk4Z0pqZjJLelhmR1hLLWNMQlJNYW0wdFVubWM4NEJQcF9qbTVXU3NRTw?oc=5",
-   "quelle": "IEEE Spectrum",
-   "datum": "2026-03-19",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "MODS Inc. nutzt Virtual-Twin-Technologie von Dassault Systèmes zur Industrialisierung des modularen Wohnungsbaus",
-   "link": "https://de.marketscreener.com/boerse-nachrichten/mods-inc-nutzt-virtual-twin-technologie-von-dassault-systemes-zur-industrialisierung-des-modularen-ce7e5fd2d88bf124",
-   "quelle": "de.marketscreener",
-   "datum": "2026-03-12",
-   "auszug": "Dassault Systèmes hat bekannt gegeben, dass MODS Inc. seine Virtual-Twin-Technologie nutzt, um den modularen Wohnungsbau zu ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "MODS Inc. Reinvents Multi-Residential Construction and Accelerates Development of Affordable Housing with Dassault Systèmes’ Virtual Twins",
-   "link": "https://finance.yahoo.com/news/mods-inc-reinvents-multi-residential-120000260.html",
-   "quelle": "Yahoo Finance",
-   "datum": "2026-03-12",
-   "auszug": "WALTHAM, Mass., March 12, 2026--(BUSINESS WIRE)--Dassault Systèmes (Euronext Paris: FR0014003TT8, DSY.PA) today announced that MODS Inc., a Canadian leader in modular construction technology, is using ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "region": "EU",
-   "titel": "Dassault Systèmes und NVIDIA schließen Partnerschaft zum Aufbau einer industriellen KI-Plattform für virtuelle Zwillinge - Dassault Systèmes",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWpWMDI2SUg2SU5hZzdReWhIYVBfYTZRcUMycnFIWVB6bDk1RjVmNE9fRXp6Rk8tTVl2aU1mOTlxN0loOWVoY0hocTJiRGpEaGVlbVI4c1BtZDd4NWJQZ3FSZ2pZaS1wRDBEX3JCMVJtVFpZbVBJSlg0cTUyVlhnSFhOMnJfLWtTcXFsc2ZjWVlEcHFtNGVFTWZpTmpHUEJWdnFJYnk3MkZ2b1pESzhEOWxpek1wMzB1am5CaEttLVZWWU53TFU0Vm9zajB6WW5a?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-02-11",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes et Nvidia s’allient pour développer l’IA industrielle",
-   "link": "https://www.silicon.fr/data-ia-1372/dassault-systemes-et-nvidia-sallient-pour-developper-lia-industrielle-225576",
-   "quelle": "les futures affaires",
-   "datum": "2026-02-05",
-   "auszug": "Dassault Systèmes et Nvidia annoncent un partenariat de long terme pour construire une plateforme d’IA industrielle destinée ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes lance une plateforme agentique avec Nvidia pour multiplier par dix la productivité des ingénieurs",
-   "link": "https://www.usine-digitale.fr/intelligence-artificielle/dassault-systemes-lance-une-plateforme-agentique-avec-nvidia-pour-multiplier-par-dix-la-productivite-des-ingenieurs.DO3XUCIYQZH5FA2G6AG6UIQRP4.html",
-   "quelle": "L'Usine Digitale",
-   "datum": "2026-02-04",
-   "auszug": "L’inventeur du jumeau numérique se met aux “world models”, et il le fait avec panache. En intégrant des compagnons IA en ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes and NVIDIA Partner to Build Industrial AI Platform Powering Virtual Twins",
-   "link": "https://markets.financialcontent.com/prnews.pressrelease/article/bizwire-2026-2-3-dassault-systmes-and-nvidia-partner-to-build-industrial-ai-platform-powering-virtual-twins",
-   "quelle": "markets.financialcontent",
-   "datum": "2026-02-03",
-   "auszug": "The partnership elevates the existing collaboration between Dassault Systèmes and NVIDIA to a shared long-term vision for how industrial AI will be built, validated and deployed at scale, through a ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-11-04"
   }
  ]

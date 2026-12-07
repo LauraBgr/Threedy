@@ -95,8 +95,9 @@
   "erstmals": "2026-11-04",
   "zuletzt": "2026-11-23",
   "laeufe": 4,
-  "status": "beobachtet",
-  "erwaehnungen": 1
+  "status": "ausgeschlossen",
+  "erwaehnungen": 1,
+  "negativ": "tripo ai"
  },
  "ltservices": {
   "name": "L&T Technology Services",
@@ -693,7 +694,7 @@
   "zuletzt": "2026-11-23",
   "laeufe": 1,
   "status": "beobachtet",
-  "erwaehnungen": 2
+  "erwaehnungen": 3
  },
  "logisticsreply": {
   "name": "Logistics Reply",
@@ -726,12 +727,12 @@
   "region": "USA",
   "gefahr": 4,
   "produkt": "NEO AI Digital Twin Technology",
-  "begruendung": "NexCommand AI's NEO AI Digital Twin Technology enables real-time simulation and decision-making in a 3D plant model, directly overlapping with Threedy's use cases in industrial digital twin visualization and agentic 3D workflows.",
+  "begruendung": "NexCommand AI offers a manufacturing platform with a live digital twin and 3D visualization for factory planning and decision testing, directly overlapping with Threedy's use cases in industrial digital twins and 3D visualization for production optimization.",
   "schlagwoerter": [
-   "Live Digital Twin",
-   "MERP",
-   "3D model of the plant",
-   "factory"
+   "live digital twin",
+   "3D model",
+   "manufacturing platform",
+   "orchestration AI"
   ],
   "quellen": [
    {
@@ -742,8 +743,8 @@
    }
   ],
   "erstmals": "2026-11-30",
-  "zuletzt": "2026-11-30",
-  "laeufe": 1,
+  "zuletzt": "2026-12-07",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1002,6 +1003,206 @@
   ],
   "erstmals": "2026-11-30",
   "zuletzt": "2026-11-30",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "coretechnologie": {
+  "name": "CoreTechnologie",
+  "art": "wettbewerber",
+  "region": "EU",
+  "gefahr": 4,
+  "produkt": "3D_Evolution Simplifier",
+  "begruendung": "CoreTechnologie's 3D_Evolution Simplifier automates geometry simplification for digital twins, a key preprocessing step for efficient 3D visualization—directly relevant to Threedy’s workflow for streaming large CAD data.",
+  "schlagwoerter": [
+   "3D CAD visualization",
+   "digital twin",
+   "geometrievereinfachung",
+   "automatisiert"
+  ],
+  "quellen": [
+   {
+    "titel": "CoreTechnologie: Version 4.9 des \"3D_Evolution Simplifier\" automatisiert Geometrievereinfachung für Digital Twins",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeXVnbzEyYVViNi1rTVl4Vk1QcEY1SXkxM01hRERmUVMzdmZ1RUdqNHg2bVVsdUJ2UUs5YzcxcHBKWVFCaUFjOXVha2w2TkFzR0xuWFZ0WUZJazgxbnpTRjRrUjVkb19vbU4wNkI0M05hYTNWbHFIVG8tdHF3NVdDc3JSYXZfSUZFVmxEZ0dIdzlISENPNGNHQVU1Y2tZRlZ2SVNzZU4zNFo0dF9Wblh0cld1RmtHMGJvaUwzeldLTVcyamFKaUhxcVQyMndRVGw3T1lIMENCNlZINk9oeTU5eUpxUFVXUUFtaFdFSFpMQVl4QWFyZ18wQXBEOFk0Sk1FamltelZkNWhTNlgwLVZZUWxyOVZlUQ?oc=5",
+    "datum": "2026-12-07",
+    "quelle": "Plasticker"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "emerson": {
+  "name": "Emerson",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "Industrial AI Platform with Agentic Capabilities",
+  "begruendung": "Emerson is expanding its industrial AI platform with agentic capabilities, which could integrate 3D visualization and digital twin workflows—potentially enabling AI agents to interact with 3D data, aligning with Threedy’s 'Agentic 3D' vision.",
+  "schlagwoerter": [
+   "agentic AI",
+   "industrial decision-making",
+   "AI platform"
+  ],
+  "quellen": [
+   {
+    "titel": "Emerson Advances Industrial AI Platform with New Agentic Capabilities",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2pXWDlfWGczcXBYWGg3bm9sblM5RHk0ZDE1b1ZCSjJ3cHh3NkJSUkxlclg2TEtNU3l2aDZQcXZBTVkzMk9SSTU0bUdiU0dqVTliS0VpTWp1ekNBRHZ3QzEweG5GbzRuUW1OODctaEJ5Z3ZSd3d3bDRtaDhvM1dRb3JZRU42VVJiSTlSb0Vzb1dmbE9YNHVOWHl3YjRKQ004dzhVbi1VVWZpUFhPUDZKdE5KbGlkSy1FODBJNk1JaVh5WEE?oc=5",
+    "datum": "2026-12-01",
+    "quelle": "PR Newswire"
+   },
+   {
+    "titel": "Emerson rolls out new agentic AI capabilities to transform industrial decision-making",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMUNLQW5iNXVZS2pHUk5aTUJwWTBjd0RjUHFRZWJKOUgzaEFjWjdOUk1vdXA5b1lpeEZrOXNVallvWkpRMWxzWm5yUDFaeG1DMkI3dU5QYm0zWEZQaEVBMGhSZ1kyb1V6WDl3aEQwMTR2ZUpJYTRVWU1QQ0pLOW1CQVhwT0ZXeDZja1F4VWFpTHhlLVFRNDVKVF9TTUZjd2Zla2dRTndEcmVtdHNzZmlmeWlQZVpIZTdwcVYxcTBEMnVMU2lQY2ZvWHpERVZhRGExUGdmRlR30gHcAUFVX3lxTE45ZFB0UEVjOFpieDF4YklWUUNrc3pQWVAtYWtRZ0hNSDh6VkJlYnkzQUNpU29oMXJ3WmxWNzJXZjRkZk80SEZBTjMzVUhXc29hR0xsS3otaDJYYThneFhhTGh4TldBNHJxeDRYVEJsZ2FoOFMtaC03MUhJQlpFZGNqRUxMTEEzQTZPODhTMUFjMnVoQ3FOQ3pSbVZ6UzBKVUIyWC1fV2NtQnJvdUd4MHY0MkVUa2o5Z2R5MFBJRmRnVW9zYWlOOXFWQXZDaE5Dc2x5dXpPT2VEZVdBdU8?oc=5",
+    "datum": "2026-11-30",
+    "quelle": "Indian Chemical News"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "aufgenommen",
+  "erwaehnungen": 2,
+  "website": "http://www.emerson.com"
+ },
+ "rockwellautomation": {
+  "name": "Rockwell Automation",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 3,
+  "produkt": "Agentic AI for Industrial Automation",
+  "begruendung": "Rockwell Automation is developing agentic AI for industrial automation, often in conjunction with NVIDIA, which could lead to integration with 3D visualization tools for digital twins and factory simulation.",
+  "schlagwoerter": [
+   "agentic AI",
+   "offline",
+   "industrial automation"
+  ],
+  "quellen": [
+   {
+    "titel": "Rockwell Automation and NVIDIA Demonstrate Offline Agentic AI for Industrial Automation",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa05pSm4tdVdEUmRDc09yZzlZZ1FPY2xZanJFRE1jQU9sOHNENDVyQUZpTmlJZEZEakJ0SGt5M2VxcUN3dFhJWlpyaVViZUVTc3FtVHVKOU9SRFI1eWZ6Qlpqa3Y2TTVTVG1ZbjJ6cTJyTlVZbUdxRlRXay1wM2dQbkstMlJ3RzVidHhYY1EzYndzM000V3VVYUcyLXQ5Wmg5Q3h6Rk9NV3dqSjQ?oc=5",
+    "datum": "2026-12-04",
+    "quelle": "ARC Advisory"
+   },
+   {
+    "titel": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmNYU3dNcXpKNEdDSm4zdl9yWFdLaVpIS2JMQmVRWXBkYkpESms5STZmSktQbXNESkZJWjZZVHVXVnNkYnJiV2tjLS1aeVlvc2VNU09mMjBha1ZleEU0WklmZkI0YWt5WHJXVjJHekc3ZDFtSy1zbGpYLTVJRGVPZGtSZHZ4RkFVRDA1U2FiQjYtUXlPZFBiTU1IMjQtdUVYUW1haDZyNFhYY2xIbEhEQ2ctLUhYY25qRm51a0x3?oc=5",
+    "datum": "2026-12-03",
+    "quelle": "TMCnet"
+   },
+   {
+    "titel": "An AI agent can write code for factory machines offline. Rockwell and NVIDIA demonstrated it.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUloeTVJckNWS2FwakozblpWWkhlcHNpZXVMbjhSWGRFMHZKbWpESFRFMVZMd0EyNGdhQTBRSWwxTjJLMG5tU3FUeGQ5UmtOVXBmR0ktX0R1Ui1rY2dpYjBJaS1Ia085NHB0WHVKV3c0Z0ZJQjM4TkdraEV5Qm83alhzODhJWEJ6d0VnaF9ON3VnLW5LMWFSRzFjRTZXcC1jaU4tTUdxSW9NTnptWkE0eG9iTG1zeXVSWGo1MDRTcw?oc=5",
+    "datum": "2026-12-03",
+    "quelle": "Stock Titan"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 3
+ },
+ "deltaelectronics": {
+  "name": "Delta Electronics",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 3,
+  "produkt": "Next-Generation Motion Control Technology",
+  "begruendung": "Delta Electronics partners with Schneider Electric on motion control hardware, which may eventually integrate with digital twin and 3D visualization platforms for industrial automation, creating indirect overlap with Threedy’s ecosystem.",
+  "schlagwoerter": [
+   "motion control",
+   "servo drives",
+   "servomotors",
+   "R&D partnership"
+  ],
+  "quellen": [
+   {
+    "titel": "Delta und Schneider Electric kooperieren bei F&E für Hardware",
+    "link": "https://industrieanzeiger.industrie.de/news/delta-und-schneider-electric-kooperieren-bei-fe/",
+    "datum": "2026-12-04",
+    "quelle": "industrieanzeiger.industrie"
+   },
+   {
+    "titel": "Schneider Electric and Delta Electronics Partner to Develop Next-Generation Motion Control Technology",
+    "link": "https://www.arcweb.com/blog/schneider-electric-delta-electronics-partner-develop-next-generation-motion-control-technology",
+    "datum": "2026-12-04",
+    "quelle": "ARC Advisory Group"
+   },
+   {
+    "titel": "Schneider Electric stock: New Delta partnership targets motion hardware",
+    "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/schneider-electric-stock-new-delta-partnership-targets-motion-hardware/70577205",
+    "datum": "2026-12-02",
+    "quelle": "Ad Hoc News"
+   },
+   {
+    "titel": "Schneider Electric and Delta Electronics partner to accelerate next-generation motion technology",
+    "link": "https://markets.businessinsider.com/news/stocks/schneider-electric-and-delta-electronics-partner-to-accelerate-next-generation-motion-technology-1036815985",
+    "datum": "2026-12-01",
+    "quelle": "Markets Insider"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 3
+ },
+ "veolia": {
+  "name": "Veolia",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Data Center Cooling Services",
+  "begruendung": "Veolia partners with Schneider Electric on data center cooling, a downstream industrial service—no direct overlap with 3D visualization or CAD streaming, so minimal threat.",
+  "schlagwoerter": [
+   "data center",
+   "liquid cooling",
+   "lifecycle services"
+  ],
+  "quellen": [
+   {
+    "titel": "Veolia partners with Schneider Electric on data center cooling services",
+    "link": "https://www.recyclingtoday.com/news/veolia-partners-with-schneider-electric-on-data-center-cooling-services/",
+    "datum": "2026-12-04",
+    "quelle": "Recycling Today"
+   },
+   {
+    "titel": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling",
+    "link": "https://markets.businessinsider.com/news/stocks/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling-1036811789",
+    "datum": "2026-11-30",
+    "quelle": "Markets Insider"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 2
+ },
+ "inneosolutions": {
+  "name": "INNEO Solutions GmbH",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 1,
+  "produkt": "Industrial Automation Solutions",
+  "begruendung": "INNEO Solutions is mentioned as a company without further context, and no indication of 3D visualization or CAD streaming capabilities—likely a customer or partner in automation, not a threat.",
+  "schlagwoerter": [
+   "industrial automation",
+   "solutions"
+  ],
+  "quellen": [
+   {
+    "titel": "INNEO Solutions GmbH",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SMnBYRlQ0cDNGd2hLTnlIdTBPR1VBNE11WUpDWlBDbzlTMlRZQk05LUZjU25haTVhS05zcnNiMzNUYTBwZ2xET0NSQkE5SXh0Ync?oc=5",
+    "datum": "2026-12-05",
+    "quelle": "yespress.io"
+   }
+  ],
+  "erstmals": "2026-12-07",
+  "zuletzt": "2026-12-07",
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 1
