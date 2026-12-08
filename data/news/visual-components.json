@@ -1,7 +1,47 @@
 {
  "firma": "Visual Components",
- "abgerufen": "2026-12-07",
+ "abgerufen": "2026-12-08",
  "artikel": [
+  {
+   "titel": "Why manufacturing simulation is becoming a strategic business capability - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/robotic-machining-check-toolpaths-reach-and-collisions-before-production/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Discover how manufacturers are using simulation and virtual commissioning to accelerate sales, reduce project risk, improve collaboration, shorten commissioning, and enable continuous improvement. Learn from SEJFO Group, Konecranes Agilon, Vaisala, and Pivatic.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Blog Archives - Visual Components",
+   "link": "https://www.visualcomponents.com/category/blog-de/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Arc OLP: From workpiece to robot program - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/avoid-costly-mistakes-find-bottlenecks/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-07",
+   "auszug": "Discover how manufacturers are using simulation and virtual commissioning to accelerate sales, reduce project risk, improve collaboration, shorten commissioning, and enable continuous improvement. Learn from SEJFO Group, Konecranes Agilon, Vaisala, and Pivatic.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Arc OLP: from CAD model to robot-ready welding programs faster - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/weld-more-program-less-with-arc-olp/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-04",
+   "auszug": "Learn how Visual Components Arc OLP simplifies robotic welding programming with automated weld detection, Auto Weld technology, offline simulation, and multi-brand robot support, helping manufacturers reduce programming effort and bring products to production faster.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
   {
    "titel": "DUALIS-Umfrage zeigt: 77 Prozent planen ihre Produktion täglich um",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGUxMDcya1F5YXVIM3lxVDRQbEQyMktKbldBV0hmSm1JS3llSGNRaDE4aHFtaTQ5QVRUVDJyaWdzMTJiWnM3SkI4Wl9UNWI4enRMWE9mcVBvcV9ybzZzandSVHpPLTFNaUZJdXNrTHFYNV8tSGtuS0ROMmJNR0lfcmNiUFp4ZXg5U2FOTGllNWRoekd1RFE?oc=5",
@@ -14,10 +54,30 @@
    "erstmals": "2026-12-07"
   },
   {
+   "titel": "SuperTrak CONVEYANCE now in the Visual Components eCatalog - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/supertrak-conveyance-now-in-the-visual-components-ecatalog/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-01",
+   "auszug": "Visual Components' eCatalog now features components from SuperTrak CONVEYANCE! SuperTrak CONVEYANCE™ is a magnetic conveyance platform that revolutionizes",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "An introduction to virtual commissioning - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/an-introduction-to-virtual-commissioning/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-01",
+   "auszug": "Virtual commissioning is reshaping the manufacturing landscape by employing computer simulations for testing and optimizing production systems before they're physically built. This approach not only simplifies the setup process and reduces expenses but also boosts efficiency, elevates worker proficiency, and enhances factory output. Let's dive deeper into what virtual commissioning involves and ho",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
    "titel": "Visual Components Debuts FactoryLens at FABTECH",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmRWd1FHTWxpSjZkbmoyQmFfM01kWmdWZ19iNWl0V0x6S3I0Nk1sa1JZel91blB5cmw2bVJlamcxNVhuXzg3LWpUY1FvdVFpaDN6aGQxbW5raXFhVHhwamV2d1NjekV4a2NBSG16M1hCc1pmRkFzU2xMTmwyWU1wYlM5ZjctWVRTdkNObVVvR1BoSFk?oc=5",
    "quelle": "Wisevoter",
-   "datum": "2026-11-10",
+   "datum": "2026-11-09",
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",

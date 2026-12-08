@@ -1,7 +1,17 @@
 {
  "firma": "Synera",
- "abgerufen": "2026-12-07",
+ "abgerufen": "2026-12-08",
  "artikel": [
+  {
+   "titel": "NASA Goddard Story: Agentic AI for aerospace engineering",
+   "link": "https://www.synera.ai/news/agentic-ai-aerospace-engineering-nasa-goddard",
+   "quelle": "eigene Website",
+   "datum": "2026-12-07",
+   "auszug": "How NASA explored 100+ bracket designs in an hour with agentic AI for aerospace engineering, and kept existing validation standards",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
   {
    "titel": "SMTJ Chart for Synera Funds Takumi+ ETF",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FUUFCbkF4bE94bjRCS0VVa1ZLc0oxbVNsMGpaSG5IQWxiT2FfYUQycWRKclhSZ3hRRm1Ib2lvLWI2OXlUekJ3NWoxdTVqNDduc0ZVamxzOWkwMXZrclV4ZXJ0b3lnNjNKQkZzUXExcXlvbWs?oc=5",
@@ -12,6 +22,46 @@
    "herkunft": "Google News",
    "suche": "\"Synera\"",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "In unserem Blog finden Sie die neuesten Nachrichten von Synera",
+   "link": "https://www.synera.ai/de/news",
+   "quelle": "eigene Website",
+   "datum": "2026-11-20",
+   "auszug": "Sie finden hier Updates, Artikel, Veröffentlichungen und Einblicke über Synera und vieles mehr. Schauen Sie es sich an und bleiben Sie auf dem Laufenden über Connected Engineering.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Pressebereich - Synera Presse-Kit",
+   "link": "https://www.synera.ai/de/presse",
+   "quelle": "eigene Website",
+   "datum": "2026-11-20",
+   "auszug": "Bleiben Sie auf dem Laufenden mit unseren neuesten Nachrichten, Pressemitteilungen und Medienberichten. Greifen Sie auf Ressourcen zu und kontaktieren Sie unser Presseteam.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Abaqus integration for crash simulation in Synera workflows",
+   "link": "https://www.synera.ai/news/abaqus-integration-crash-simulation",
+   "quelle": "eigene Website",
+   "datum": "2026-11-20",
+   "auszug": "Abaqus integration for crash simulation: run Abaqus/Explicit decks in a Synera workflow with spot welds, rods and shell thickness kept on import and export.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Scaling Agentic AI in Engineering: Why Pilots Stall",
+   "link": "https://www.synera.ai/de/news/scaling-agentic-ai-in-engineering-why-pilots-stall",
+   "quelle": "eigene Website",
+   "datum": "2026-11-09",
+   "auszug": "Agentic AI pilots in engineering rarely fail on tech. Learn the four workstreams and two-speed roadmap that move pilots into daily operations.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "Software wins Gold, Silver, and Bronze in the 2026 LEAP Awards",
@@ -81,8 +131,8 @@
   },
   {
    "titel": "Synera Funds Announces Launch of Takumi+ ETF",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWxLVDFQdW11VTFjbEdLeG05T1Y2TnhvLXJHdFNpWDMwNFFXYUFyNWRaa2Jyd0owWHJ1dmVLUldtWldCZVVoQTBFbU9ub1NadUIyVUF1Qm1tTVFMWXJ6Y3prRDctM2o2cW5UWXEzeTl0cldZcGttcFMxNGtrQy0wSTJtTmd5WldJbmZDREQxTXN4YjdReF9xc3hZdkprYmky?oc=5",
-   "quelle": "PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjJjeUtUcjN6bEE2a0RseDg0d1BjRnROQkY3RUw4T2VtYWxJczBQeVBESko0cFJzOWpjalJkRkprLTdKVlptTVRwODg1S2VjOUctNnljeGxQZTVTSWJoeFZlUTdXY2wtTHFMeTdmdDFJdjQ3NjlDMmN4b2RPV0pLQmlLRzV2SzR2Vl9BSm9n?oc=5",
+   "quelle": "Yahoo! Finance Canada",
    "datum": "2026-10-07",
    "auszug": "",
    "region": "USA",
@@ -103,8 +153,8 @@
   },
   {
    "titel": "Synera Names Ben Hesseldieck Head of Engineering, Advances Agentic AI Vision for Global Product Manufacturing",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZTd5MDhUb0VFUTVrQl9mNmdacDR0SllsalZXU0p2LU9EZVVieTZwelYteXIwVm5XNURlMUdCV3F4bWZzcEJXUGY0eW5kRU5wQnpQOEpIWndNbktacTdyQ2xsTjdpbnJLRWxNeUVpUHZFcFY3Nkw5ZHFfcS1FZDBvTURIQnQ4UTJlZ1JhN1N4VkY1ZHdMMUQ2bGp2QTJyUQ?oc=5",
-   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1hqak1WcXJVM0E5RHFWZ3pzQU1JSTMyRktCVHF4YUxleUZlZXJPcEYxM3FkTmF3aVFTcl9TYWtHc3lHM09YTEM4OHdwRW9iZWxBSFlQY1IwTXFjRjZBaVppbzI3ZVdxeDN3c2FuaVlaemdNdzREU0FPNjd2Mncta2txdy1JSXp1eUZZNE1Ib3pHTmFxQVFYdXlUVWhqLWJtZmlJbVNWa09kMFlHM0U5WVNjQUtsZ2NyN0MzdXJJZkY3S3Z2bmVtbm43eDl1V2xoel9nX0huM3A4aEFMdGQ1emZTWGlsMVVKRTRjU21zSkZySHR2dVZEVQ?oc=5",
+   "quelle": "Business Wire",
    "datum": "2026-10-01",
    "auszug": "",
    "region": "USA",

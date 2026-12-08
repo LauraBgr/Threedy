@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-07",
- "seiten": 49,
+ "datum": "2026-12-08",
+ "seiten": 65,
  "fehler": [
   {
    "firma": "KISTERS 3DViewStation",
@@ -30,86 +30,88 @@
  ],
  "aenderungen": [
   {
-   "firma": "Threedy",
-   "url": "https://threedy.io/",
-   "art": "geändert",
-   "vorher": "schnappschuesse/threedy/threedy-io__2026-11-30.json"
-  },
-  {
-   "firma": "Threedy",
-   "url": "https://www.threedy.io/spare-parts",
+   "firma": "Synera",
+   "url": "https://www.synera.io/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Threedy",
-   "url": "https://www.threedy.io/3d-documentation",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/pricing",
    "art": "neu erfasst"
   },
   {
-   "firma": "Tech Soft 3D",
-   "url": "https://www.techsoft3d.com/enterprise/spinfire-insight/",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/platform",
    "art": "neu erfasst"
   },
   {
-   "firma": "Tech Soft 3D",
-   "url": "https://www.techsoft3d.com/de/enterprise/",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/de/plattform",
    "art": "neu erfasst"
   },
   {
-   "firma": "Siemens Teamcenter Visualization",
-   "url": "https://plm.sw.siemens.com/en-US/teamcenter/",
-   "art": "geändert",
-   "vorher": "schnappschuesse/siemens-teamcenter-visualization/plm-sw-siemens-com-en-us-teamcenter__2026-11-30.json"
-  },
-  {
-   "firma": "NVIDIA Omniverse",
-   "url": "https://www.nvidia.com/en-us/omniverse/",
-   "art": "geändert",
-   "vorher": "schnappschuesse/nvidia-omniverse/www-nvidia-com-en-us-omniverse__2026-11-30.json"
-  },
-  {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/de/solution-partner",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/product/overview",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/analyst-study/gartner-ai-use-cases-manufacturing",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/product/comparisons",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/competitors/colab-vs-teamcenter-compare",
+   "firma": "Synera",
+   "url": "https://www.synera.ai/focused-case-study/design-automation-for-production-equipment",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/product-updates",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/product-design-cad-collaboration-for-mechanical-engineers",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/products/",
    "art": "neu erfasst"
   },
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/a-step-by-step-roadmap-for-implementing-advanced-product-quality-planning",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/solutions/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Autodesk",
-   "url": "https://aps.autodesk.com/viewer-sdk",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/use-cases/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Autodesk",
-   "url": "https://viewer.autodesk.com/",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/industries/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/expertise-in-manufacturing-production-design-since-1999/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/jp/products/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/de/produkte/",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Emerson",
+   "url": "http://www.emerson.com",
    "art": "neu erfasst"
   }
  ]

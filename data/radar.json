@@ -163,7 +163,7 @@
   "zuletzt": "2026-11-04",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 16,
+  "erwaehnungen": 23,
   "website": "http://www.aveva.com/"
  },
  "relexsolutions": {
@@ -249,7 +249,7 @@
   "erstmals": "2026-11-04",
   "zuletzt": "2026-11-04",
   "laeufe": 1,
-  "status": "aufgenommen",
+  "status": "ausgeschlossen",
   "erwaehnungen": 75,
   "website": "http://www.schneider-electric-dms.com"
  },
@@ -909,53 +909,60 @@
   "erwaehnungen": 2
  },
  "petrojet": {
-  "name": "Petrojet",
+  "name": "PETROJET",
   "art": "kunde",
-  "region": "USA",
+  "region": "andere",
   "gefahr": 1,
-  "produkt": "Digital twin EPC projects",
-  "begruendung": "Petrojet partners with AVEVA on digital twin EPC projects, but no indication of 3D visualization or CAD streaming, so no competitive threat to Threedy.",
+  "produkt": "EPC contractor using AVEVA digital twin",
+  "begruendung": "PETROJET is a customer of AVEVA for digital twin deployment in EPC projects. It is not a provider of 3D visualization or AI agents, and thus poses no competitive threat to Threedy.",
   "schlagwoerter": [
-   "digital twin",
-   "EPC projects"
+   "EPC projects",
+   "digital twin handover",
+   "digital transformation"
   ],
   "quellen": [
    {
-    "titel": "Aveva signs MoU with Petrojet for digital transformation",
+    "titel": "AVEVA, PETROJET deepen digital push in engineering projects",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGhWYlBXdWVxMjV3eVhiX0Nub0VRTUZVMmZXaTZBZDZieTZwdWlva3A0S2pXcWZXTlFWUFJuRjFuc3JnSnJBQkxldUJGZU4ySDJUUEZmX2pNMGJVVXlXQWpqNGlPTDd2b2stZ1NGMWJXRll4SnBYM2dNUUkxa05CM3lhdw?oc=5",
+    "datum": "2026-11-25",
+    "quelle": "The Sun Nigeria"
+   },
+   {
+    "titel": "Digital Twin Market Size to Grow from USD 33.97 Billion to USD 384.79 Billion by 2034, at 35.40% CAGR | Fortune Business Insights™",
+    "link": "https://finance.yahoo.com/technology/articles/digital-twin-market-size-grow-100000857.html",
+    "datum": "2026-11-25",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "titel": "Digital Twin Market Projected to Exceed USD 384 Billion by 2034",
+    "link": "https://www.pipelinepub.com/news/fortune-business-insights-digital-twin-market-press-release",
+    "datum": "2026-11-25",
+    "quelle": "Pipeline Magazine"
+   },
+   {
+    "titel": "AVEVA, PETROJET sign MoU to advance data-centric EPC projects with digital twin handover in Egypt, beyond",
+    "link": "https://www.msn.com/en-xl/africa/nigeria/aveva-petrojet-sign-mou-to-advance-data-centric-epc-projects-with-digital-twin-handover-in-egypt-beyond/ar-AA2hVxjY",
+    "datum": "2026-11-21",
+    "quelle": "MSN"
+   },
+   {
+    "titel": "AVEVA signs MoU with PETROJET for digital transformation",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2lOckdOamRBVzlxVFpURzU5Smk3VXRhckVpM2ZZck5jTmZJUkZaNXdDN2ZEWElCNldfdkZvNVVrdXhsVkZEcjQxaGk4NU9qMkhmWm5iY3VPMVVXMUl3clUwNlZrV0FiSnVJbDlDVi1MQ0VxMmtuUGJtZkxvTzNpVXFkOFZMeFhkT1lEMUVhZDM2NUh1dGI3MWljQ2NBRFJuSGs0YVhVcw?oc=5",
     "datum": "2026-11-20",
     "quelle": "Oil Review Middle East"
    },
    {
-    "titel": "AVEVA, PETROJET target digital twin handover to cut costly engineering project delays",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMURhZGxfb181QjNSQ3NEM09lcThFLXhLS2wyNm1kWmRpd3NBaElhQW1FbTNuTTJ0VHB4VkxFam5ydTY0ZDl1dnR1emd4WDJkYkZFcGI0YzFleDR0TU9pYjZJRko5NGNpX2J1V0oyNTB0Q3FkUWNMRHZKWlU5M2t3YXprR3hCaW9JTl84YjhPRWV6OW5GcXYyUG9LUTM2a3o1VWJHQkplMUx1TDNhM1NOVzBPN01RR2ZldHhQZ0R3?oc=5",
+    "titel": "Aveva signs MoU with Petrojet for digital transformation",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2lOckdOamRBVzlxVFpURzU5Smk3VXRhckVpM2ZZck5jTmZJUkZaNXdDN2ZEWElCNldfdkZvNVVrdXhsVkZEcjQxaGk4NU9qMkhmWm5iY3VPMVVXMUl3clUwNlZrV0FiSnVJbDlDVi1MQ0VxMmtuUGJtZkxvTzNpVXFkOFZMeFhkT1lEMUVhZDM2NUh1dGI3MWljQ2NBRFJuSGs0YVhVcw?oc=5",
     "datum": "2026-11-20",
-    "quelle": "Business News Nigeria"
-   },
-   {
-    "titel": "AVEVA, PETROJET partner on digital twin EPC projects",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW9mZUhvd3N3bEVmb1BwTG9hMFA4MGVIenM2YWszQXJkUWN4YUw1OHR6SWpXcVg4RlZVUmVxUGs3Ukt0ZGs0R25qc1ExeFdpbWoxRy1NVHM4cUg4Tl9xdDZpV1pUdkExUHF0bTdzUlpObEN5RXI3X0xGU2ZHd0o0ZktESjItQjRTcmNWdVFLMEdZSXBy?oc=5",
-    "datum": "2026-11-19",
-    "quelle": "Daily News Egypt"
-   },
-   {
-    "titel": "AVEVA and PETROJET Sign MoU to Advance Digital Engineering Across EPC Projects",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmxQN01ud3dORmpFcXgyd0lFLXVhQTNPTDBFUGtIN2x5eVhkdFhYSUNSZHlPcnFaTWVRemlYLTBndnBtLWhRdUtxWlJlODV3Qll4V0JidjNTdWh6VldvNjFyck9fcXlZcm9Id3NBWEdWUnJSOUdpZU5BY2NuY2tINGpNVTVLY01hZVRuQXY4Z05RaXd0RHZQTmdGU2VKR3loRVJnSUFFN1JvdUhVZXVFel95ZHN4UjZN?oc=5",
-    "datum": "2026-11-19",
-    "quelle": "TechAfrica News"
-   },
-   {
-    "titel": "AVEVA, PETROJET Sign MoU to Advance Digital Transformation in EPC Projects",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkVDZUZYLW9kZ0ZzVUlkQnYtajRRVXlnNzJUcmlmRHpnUTIwWlhJd0I0YXVkc2pvVWtUZE9SR3liR3Y0TnFoM2tyMXpHWUJXNnQzMzVTcUk3VXprZ1laYU9ITWlaMm5UTjVDZmlaQ3JwVzBMaFZSR0thS2Q2WlFacjB4anhGQWRLRWVtN1ZfNU9IMGFsdEN1STFFV1BWcXV3Vk1NRy0zMA?oc=5",
-    "datum": "2026-11-19",
-    "quelle": "Egypt Oil & Gas"
+    "quelle": "Oil Review Middle East"
    }
   ],
   "erstmals": "2026-11-30",
-  "zuletzt": "2026-11-30",
-  "laeufe": 1,
+  "zuletzt": "2026-12-08",
+  "laeufe": 2,
   "status": "beobachtet",
-  "erwaehnungen": 9
+  "erwaehnungen": 12
  },
  "gigabyte": {
   "name": "GIGABYTE",
@@ -1010,15 +1017,14 @@
  "coretechnologie": {
   "name": "CoreTechnologie",
   "art": "wettbewerber",
-  "region": "EU",
-  "gefahr": 4,
-  "produkt": "3D_Evolution Simplifier",
-  "begruendung": "CoreTechnologie's 3D_Evolution Simplifier automates geometry simplification for digital twins, a key preprocessing step for efficient 3D visualization—directly relevant to Threedy’s workflow for streaming large CAD data.",
+  "region": "andere",
+  "gefahr": 3,
+  "produkt": "3D_Evolution Simplifier for digital twin geometry",
+  "begruendung": "CoreTechnologie offers a tool for automated geometry simplification in digital twins, which is a key preprocessing step for efficient 3D visualization. While not a full visualization platform, it supports workflows that could integrate with or compete with Threedy’s data preparation pipeline.",
   "schlagwoerter": [
-   "3D CAD visualization",
-   "digital twin",
-   "geometrievereinfachung",
-   "automatisiert"
+   "3D_Evolution Simplifier",
+   "geometry simplification",
+   "digital twin"
   ],
   "quellen": [
    {
@@ -1029,8 +1035,8 @@
    }
   ],
   "erstmals": "2026-12-07",
-  "zuletzt": "2026-12-07",
-  "laeufe": 1,
+  "zuletzt": "2026-12-08",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1064,22 +1070,30 @@
   "zuletzt": "2026-12-07",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 2,
+  "erwaehnungen": 33,
   "website": "http://www.emerson.com"
  },
  "rockwellautomation": {
   "name": "Rockwell Automation",
-  "art": "partner",
+  "art": "wettbewerber",
   "region": "USA",
-  "gefahr": 3,
-  "produkt": "Agentic AI for Industrial Automation",
-  "begruendung": "Rockwell Automation is developing agentic AI for industrial automation, often in conjunction with NVIDIA, which could lead to integration with 3D visualization tools for digital twins and factory simulation.",
+  "gefahr": 4,
+  "produkt": "Emulate3D with NVIDIA Omniverse for factory digital twins",
+  "begruendung": "Rockwell Automation is integrating NVIDIA Omniverse into its Emulate3D platform for virtual factory commissioning and is advancing secure, offline agentic AI in industrial automation. This directly overlaps with Threedy’s core offering of web-based 3D visualization and digital twin execution in manufacturing environments.",
   "schlagwoerter": [
-   "agentic AI",
-   "offline",
-   "industrial automation"
+   "Emulate3D",
+   "NVIDIA Omniverse",
+   "factory digital twin",
+   "virtual commissioning",
+   "agentic AI"
   ],
   "quellen": [
+   {
+    "titel": "Rockwell Automation Advances Secure Agentic AI With NVIDIA",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxXenhhd19OQTlxLUVmZDY1Ry1yUGNvTU1pLTU3c3poV2VfWU9nekFlVHAxUTFVSVhybDlXWUt4LXhiWkZMNFRhbjI2UVFzSVA1V0I5RGl2dUpjNVFMZlppY195RWxudTRXaUZHNzNSdnRET2ctN2tqWWVTV3ZscmluZF8xblhOc3NHdndHc096Z1RHSHNYM0YzNVRXeEYyUk1xQjRiUWp5NFltNUJvS2RFMA?oc=5",
+    "datum": "2026-12-07",
+    "quelle": "TradingView"
+   },
    {
     "titel": "Rockwell Automation and NVIDIA Demonstrate Offline Agentic AI for Industrial Automation",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa05pSm4tdVdEUmRDc09yZzlZZ1FPY2xZanJFRE1jQU9sOHNENDVyQUZpTmlJZEZEakJ0SGt5M2VxcUN3dFhJWlpyaVViZUVTc3FtVHVKOU9SRFI1eWZ6Qlpqa3Y2TTVTVG1ZbjJ6cTJyTlVZbUdxRlRXay1wM2dQbkstMlJ3RzVidHhYY1EzYndzM000V3VVYUcyLXQ5Wmg5Q3h6Rk9NV3dqSjQ?oc=5",
@@ -1088,22 +1102,35 @@
    },
    {
     "titel": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmNYU3dNcXpKNEdDSm4zdl9yWFdLaVpIS2JMQmVRWXBkYkpESms5STZmSktQbXNESkZJWjZZVHVXVnNkYnJiV2tjLS1aeVlvc2VNU09mMjBha1ZleEU0WklmZkI0YWt5WHJXVjJHekc3ZDFtSy1zbGpYLTVJRGVPZGtSZHZ4RkFVRDA1U2FiQjYtUXlPZFBiTU1IMjQtdUVYUW1haDZyNFhYY2xIbEhEQ2ctLUhYY25qRm51a0x3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQczBqNHlaeTA4Qk5kWDc2Wnkzb3NnWl9rSHdfWnhhTjNETldNWGstNWRVMkZ6Y09ObnE5eWdLbl9oMlBGMVpYWFlOdDlOeDNuU1JxYWE0MjFxb2dSaS1CYWFJSENvakxTR29saWt3REpfWkZHY1pxeWJEc2I0SXhtSWptTzMtWUNobFFmRGphc3ZqajR4RkZCYUY5QkxCMzJWcUM1VndwdlJRWmQzQkFTc3BkTjgzWXp2RlpoSFhKM1dMT0dVV0JGYUprMFliWThRbmlaTDJUdlpmMTEwOTBTOTJ6TGFxb2ppcHlyM0xlQmFTLTNmdmc?oc=5",
     "datum": "2026-12-03",
-    "quelle": "TMCnet"
+    "quelle": "TradingView"
    },
    {
     "titel": "An AI agent can write code for factory machines offline. Rockwell and NVIDIA demonstrated it.",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUloeTVJckNWS2FwakozblpWWkhlcHNpZXVMbjhSWGRFMHZKbWpESFRFMVZMd0EyNGdhQTBRSWwxTjJLMG5tU3FUeGQ5UmtOVXBmR0ktX0R1Ui1rY2dpYjBJaS1Ia085NHB0WHVKV3c0Z0ZJQjM4TkdraEV5Qm83alhzODhJWEJ6d0VnaF9ON3VnLW5LMWFSRzFjRTZXcC1jaU4tTUdxSW9NTnptWkE0eG9iTG1zeXVSWGo1MDRTcw?oc=5",
     "datum": "2026-12-03",
     "quelle": "Stock Titan"
+   },
+   {
+    "titel": "Rockwell Integrates Emulate3D Virtual Twin Software with NVIDIA Omniverse",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2I2UTlfZFhpUHFQUjhJMjFEbUZxSnc0aWdYSVBRRXRnV2FkTlRrX0p6Vlctbmlvbmxjb2FUbkVPOUlXSy1GRXVCUTNjQUxhWk1xRXZhSUhJX2ZSV0pDdV9xM3hwYWlhQ0Qzc3lXZk5Sd3RfcHBtX2tpMlBrMFNQX2JsZHhWdjFteG5qQzFBOGdEeUxyWlBEdk5razJGMmJzWjZOSTdKZlhHdjNSbmJTTklPeXVPY1AwdnB5RUlCQlIzQUpQUnFWc3RkdnQzZDJWZTRSQ0U5UkFDRzFSVS0tRElFY1FRT2I1R0E?oc=5",
+    "datum": "2026-11-19",
+    "quelle": "Machine Design"
+   },
+   {
+    "titel": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmNYU3dNcXpKNEdDSm4zdl9yWFdLaVpIS2JMQmVRWXBkYkpESms5STZmSktQbXNESkZJWjZZVHVXVnNkYnJiV2tjLS1aeVlvc2VNU09mMjBha1ZleEU0WklmZkI0YWt5WHJXVjJHekc3ZDFtSy1zbGpYLTVJRGVPZGtSZHZ4RkFVRDA1U2FiQjYtUXlPZFBiTU1IMjQtdUVYUW1haDZyNFhYY2xIbEhEQ2ctLUhYY25qRm51a0x3?oc=5",
+    "datum": "2026-12-03",
+    "quelle": "TMCnet"
    }
   ],
   "erstmals": "2026-12-07",
-  "zuletzt": "2026-12-07",
-  "laeufe": 1,
-  "status": "beobachtet",
-  "erwaehnungen": 3
+  "zuletzt": "2026-12-08",
+  "laeufe": 2,
+  "status": "aufgenommen",
+  "erwaehnungen": 6,
+  "website": "http://www.rockwellautomation.com"
  },
  "deltaelectronics": {
   "name": "Delta Electronics",
@@ -1203,6 +1230,189 @@
   ],
   "erstmals": "2026-12-07",
   "zuletzt": "2026-12-07",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "emersonelectric": {
+  "name": "Emerson Electric",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "Agentic AI platform with industrial 3D visualization",
+  "begruendung": "Emerson is actively developing an agentic AI platform for industrial automation and decision-making, integrating with data systems like Databricks and expanding its software capabilities. This aligns closely with Threedy's use cases in industrial digital twins and AI-driven 3D visualization, making it a strong competitive threat in the industrial AI and digital twin space.",
+  "schlagwoerter": [
+   "agentic AI",
+   "industrial AI platform",
+   "3D visualization",
+   "digital twin",
+   "industrial decision-making"
+  ],
+  "quellen": [
+   {
+    "titel": "Emerson Electric-Aktie: Wolfe Research stuft Titel auf Peerperform herab",
+    "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/emerson-electric-aktie-wolfe-research-stuft-titel-auf-peerperform-herab/70657293",
+    "datum": "2026-12-08",
+    "quelle": "AD HOC NEWS"
+   },
+   {
+    "titel": "Emerson Electric Co. : Wolfe Research revidiert seine Meinung und wendet sich an Neutral",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcS1ZT0dlMzl6Y3Vsd3dQU2haZjdMTEtPNjRGR25xS19YNjFIR3lScW1fMjY2Y3lZdk1MMXA0UVAwM2pScVF5cmdoVnQwNzdZZjFuN25XbzNhTi1xRUZpNXFQOTFtSWZOWW1jRzhDdWNzckNZSUN1UTlZQjE3dDlhekJnSjlJMUhJaWtCVzRicks5WUpSN084ekFwTXhKMjhSNWNjbTliU2tQVmtlRl9jNk9PM1R0T3NGX0ZPTzR5S2gxZUMxNDd6OXowVXk0YzBSQklaWUNrVWV6NmhLMXppMURMcGgxZw?oc=5",
+    "datum": "2026-12-08",
+    "quelle": "MarketScreener Schweiz"
+   },
+   {
+    "titel": "Emerson adds liquids automation to DeltaV FB3000 RTU",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdnpGdVlXekhSTVVNaVlPdXhwOGc4WDF5RnZZWVFCSmk0TjE1Y1ZCZm1TVFVSTm5GZnQwNjFUM29jZHZlV0padVEzRGdRNktKNy1OaDB3dEFTckNycnBJa28yR0ZEU3Znc1VyQkxJdjNGQi1IRVYxWXNFM0JMMVFpUEtsalQ1VG02Z0I0?oc=5",
+    "datum": "2026-12-08",
+    "quelle": "LP Gas Magazine"
+   },
+   {
+    "titel": "Emerson Electric (NYSE:EMR) Stock Moved Down to Peer Perform by Wolfe Research",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjNQUVl1dEJGb05yQUVSSEVScXhuMmdSc24zcGQwbmhKYi01TnVHaTAwZHBFT0RiOVdSYmkzRHlWTE14VlBmSnVaZ3hoVTBxT2UyWVJoTm42dTRlbHE1NDcySTZwa0h3c2tSNnRCMlVFeWFrbzd4cDl5RUw5Y0JsVThXQzJoUmZTLUQ0SGJjMTlEeU9vUUdIQkJQMkEybUhNRnFtcy1ja1k3SUNweEVKNmxSZVZoYXN6ZV8zRWdnYzE1Vm00Q1kyejZXdk1pMXdHUmlGRQ?oc=5",
+    "datum": "2026-12-08",
+    "quelle": "MarketBeat"
+   },
+   {
+    "titel": "Erik Lindhjem: Back to Chart the Future for Emerson Asia Pacific",
+    "link": "https://www.arcweb.com/blog/erik-lindhjem-back-chart-future-emerson-asia-pacific",
+    "datum": "2026-12-07",
+    "quelle": "ARC Advisory Group"
+   }
+  ],
+  "erstmals": "2026-12-08",
+  "zuletzt": "2026-12-08",
+  "laeufe": 1,
+  "status": "aufgenommen",
+  "erwaehnungen": 17,
+  "website": "http://www.emerson.com"
+ },
+ "siemens": {
+  "name": "Siemens",
+  "art": "wettbewerber",
+  "region": "andere",
+  "gefahr": 4,
+  "produkt": "Agentic AI in additive manufacturing and digital twin",
+  "begruendung": "Siemens is integrating agentic AI into additive manufacturing workflows and using digital twins for adaptive production, directly overlapping with Threedy’s focus on AI agents working on 3D data and industrial digital twins. This positions Siemens as a strong competitor in the industrial AI and 3D visualization space.",
+  "schlagwoerter": [
+   "Agentic AI",
+   "additive manufacturing",
+   "digital twin",
+   "adaptive production",
+   "industrial AI"
+  ],
+  "quellen": [
+   {
+    "titel": "Siemens uses Agentic AI to automate additive manufacturing workflows",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qa242SDRoRUt2WFVSVFZKSFBEWGFTQXlPMkQ3cXJ4VkxoX3RKYktmVG5oaDJULW12WkM3Z3R0cDM1TEozeEsyZW5lcEhiTEpNNFM2U0xMNGZkSUhGVk9xYnlBUmpRa250dGo5Q2VoNmhJdFk?oc=5",
+    "datum": "2026-11-19",
+    "quelle": "3d adept"
+   },
+   {
+    "titel": "Siemens & AGIBOT: Agentic AI for Additive Manufacturing",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaTUtSTZZT0RkTEVQdzZsRDhEWUJzUklSVXQ3RDdmcThxSHp4MWVCYWllWGdRT1VaeEJ4Z1Y4Mklpa2Y3VU9jVDd6UFlkcXh0cVYzSjlrQkRwWHpqOHpnQ2F2N1lSN0xhdEwzZ09Sc1dnM2JXMXFXbDVWdlk5S2J4SVd2TVFJVWRlcFdVX01xcEtMemha?oc=5",
+    "datum": "2026-11-18",
+    "quelle": "Manufacturing Digital"
+   },
+   {
+    "titel": "Siemens Integrates Agentic AI Into Additive Manufacturing To Enable Adaptive Production",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxObF9xb1pYajhBM3U3QnQtSEZYa2thOXB0Y2dTYjNwZlR6WGcxTkJZVkJ0SkZ1MzBMUUNoWF94NWgyWlpGSzVpVHljdDNWN19nX1hjaU5uVlo5c1AzQjJoRW5kTVI3VlA3aEVhYzItMEJDTExDWjJ5S1NNcFpqNkZTczV5ZVdWTXVVUjViQ2hYQ3ljblJ0TTBaYzdSNnBtT0RxZmlacmFybk9wNG12YnppZEhFcllIMTV5Z0pDUUpiM3o1QXJDYjFlN2JDcTRGY2RvUjZfS2FOSnc3ckxHZGNMWC1rTl9HQ0M0V0ROZ3J6UUI2NnItT3pzdGtJR1pVV2NyMGViMjluMXpxZFNsaVNWUWJnZzlyME8tOEUxdlFR?oc=5",
+    "datum": "2026-11-18",
+    "quelle": "Automation World"
+   }
+  ],
+  "erstmals": "2026-12-08",
+  "zuletzt": "2026-12-08",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 5
+ },
+ "databricks": {
+  "name": "Databricks",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Industrial data integration for AI platforms",
+  "begruendung": "Databricks is collaborating with Emerson to integrate OT data for industrial AI, serving as an enabler rather than a direct competitor. It supports AI platforms but does not offer 3D visualization or digital twin execution.",
+  "schlagwoerter": [
+   "data integration",
+   "industrial AI",
+   "operational technology data"
+  ],
+  "quellen": [
+   {
+    "titel": "Emerson Collaborates With Databricks On Industrial AI, Data Integration",
+    "link": "https://www.rttnews.com/3716464/emerson-collaborates-with-databricks-on-industrial-ai-data-integration.aspx",
+    "datum": "2026-11-19",
+    "quelle": "RTTNews"
+   }
+  ],
+  "erstmals": "2026-12-08",
+  "zuletzt": "2026-12-08",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "birlasoft": {
+  "name": "Birlasoft",
+  "art": "partner",
+  "region": "andere",
+  "gefahr": 2,
+  "produkt": "Product lifecycle transformation with PTC",
+  "begruendung": "Birlasoft is a strategic partner of PTC in accelerating intelligent product lifecycle transformation. It acts as an integrator rather than a direct competitor, with no indication of 3D visualization or AI agent capabilities.",
+  "schlagwoerter": [
+   "product lifecycle transformation",
+   "PTC",
+   "intelligent product lifecycle"
+  ],
+  "quellen": [
+   {
+    "titel": "Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation",
+    "link": "https://www.equitybulls.com/news/379903/birlasoft-ptc-enter-new-strategic-phase-accelerate",
+    "datum": "2026-12-01",
+    "quelle": "EquityBulls"
+   },
+   {
+    "titel": "Birlasoft Partners With PTC To Accelerate Smart Product Lifecycle Transformation",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlVIWGtxOEZLYVNrdWpyYTFIcGticUsxY0tfZUFvb2p5RDV1dFp0SzZPZmNrVFNtdVVOSGRobTFoSEZ4Xy1SVThTSG1UT25zQlN4OS1mOXZmZDJQaFBMVWtpejhlTENBUWZMaUFxNEpIaHFmSmJiTEdiZlEzRTg2NnZEOUgyUEhFVTFNd3ZWdEZFcGNHcEhqNjdEUlYtTi1kMGE2ZjZlVnNCZw?oc=5",
+    "datum": "2026-12-01",
+    "quelle": "Sahi"
+   },
+   {
+    "titel": "Birlasoft Limited And PTC Enter a New Strategic Phase To Accelerate Intelligent Product Lifecycle Transformation",
+    "link": "https://www.marketscreener.com/news/birlasoft-limited-and-ptc-enter-a-new-strategic-phase-to-accelerate-intelligent-product-lifecycle-tr-ce7851dcd98af522",
+    "datum": "2026-11-30",
+    "quelle": "MarketScreener"
+   }
+  ],
+  "erstmals": "2026-12-08",
+  "zuletzt": "2026-12-08",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 3
+ },
+ "visium": {
+  "name": "Visium",
+  "art": "investor",
+  "region": "USA",
+  "gefahr": 1,
+  "produkt": "Agentic AI in life sciences and specialty chemicals",
+  "begruendung": "Visium is an investor in agentic AI startups focused on life sciences and chemicals. It is not a provider of 3D visualization or industrial AI platforms, and thus does not pose a competitive threat to Threedy.",
+  "schlagwoerter": [
+   "agentic AI",
+   "life sciences",
+   "specialty chemicals"
+  ],
+  "quellen": [
+   {
+    "titel": "Visium raises $9 million to scale agentic AI across life sciences and specialty chemicals",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkY0TnlSOGxrS1R4U3R3UGo2Rm9pYUtTaHNjXzdZQnpMbF9LendCblZiN2RMcWxuTmlOSlVNOVRCTkZhUXZZZmFDbVVRbVNKbm1QSXRLNTlsajRpNTNMV3I2aVRrT2ZIQkEwbURlQXhsSW45TWNtS2YtQl9rRjRnNlhkZlIzZWstcmxfaWI4U01HU3NYbnU0YkVQbWhWNHJ6T0dWUXo5OXBDaE53RzhkZDNJNnpLZnU2UGRjSy10OEptVUU?oc=5",
+    "datum": "2026-12-01",
+    "quelle": "Startupticker.ch"
+   }
+  ],
+  "erstmals": "2026-12-08",
+  "zuletzt": "2026-12-08",
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 1

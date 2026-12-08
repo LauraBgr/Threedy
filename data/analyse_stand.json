@@ -1851,13 +1851,641 @@
   ],
   "hauptbotschaft": "製造・エネルギー・建設などの現場課題を解決。運用効率化とサステナビリティを両立する、AVEVAの産業向けDXソリューション一覧。"
  },
- "http://www.schneider-electric-dms.com": {
-  "themen": [],
-  "wertversprechen": [],
-  "branchen": [],
+ "https://www.synera.io/": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "precise deterministic workflows",
+   "no stack changes required",
+   "cut cost and dev time",
+   "on your infrastructure",
+   "90 days to production",
+   "inspectable results"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial",
+   "engineering"
+  ],
   "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "download",
+   "event",
+   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": ""
+  "hauptbotschaft": "Deploy specialized AI agents across 76+ CAx and PLM tools. Precise, deterministic workflows that cut cost and dev time without changing your stack."
+ },
+ "https://www.synera.ai/pricing": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "maximum flexibility",
+   "resource utilization",
+   "cost-effectiveness",
+   "seamless operations",
+   "instant token returns",
+   "efficient cross-team collaboration"
+  ],
+  "branchen": [
+   "automotive",
+   "engineering",
+   "industrial"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Find all about the pricing of Synera and the advantages of the token-based licensing system. It gives engineers the full flexibility they need."
+ },
+ "https://www.synera.ai/platform": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "no programming required",
+   "speed up design iterations",
+   "automate everything",
+   "integrated 3d viewer",
+   "connect 90+ tools",
+   "customizable nodes"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial",
+   "manufacturing",
+   "energy",
+   "consumer goods"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "preise",
+   "sonstiges",
+   "sonstiges",
+   "preise"
+  ],
+  "hauptbotschaft": "Model your product development steps in a simple visual editor and integrate the CAE tools you know and rely on."
+ },
+ "https://www.synera.ai/de/plattform": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "keine programmierung erforderlich",
+   "speed up of design iterations",
+   "integrierter 3d-viewer",
+   "über 1000 integrierte nodes",
+   "fernsteuerung von cad-tools",
+   "skriptunterstützung über python"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrie",
+   "fertigung",
+   "energie",
+   "maschinenbau"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "video",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Automatisieren Sie Ihre Ingenieursprozesse, verknüpfen Sie Ihre vorhanden Tools und steigern Sie die Leistung mit unserer Node-basierten Sprache."
+ },
+ "https://www.synera.ai/de/solution-partner": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "prozessautomatisierung",
+   "beschleunigte produktentwicklung",
+   "maßgeschneiderte lösungen",
+   "langfristige kundenbeziehungen",
+   "qualitätsgarantie",
+   "erstklassige dienstleistungen"
+  ],
+  "branchen": [
+   "automotive",
+   "engineering",
+   "industrie"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Wir bringen Ihr Unternehmen mit den wichtigsten Partnern aus unserem umfangreichen Netzwerk zusammen, damit Sie außergewöhnliche Erfolge erzielen."
+ },
+ "https://www.synera.ai/analyst-study/gartner-ai-use-cases-manufacturing": {
+  "themen": [
+   "ki_und_agenten",
+   "design_review",
+   "digitaler_zwilling",
+   "plm_integration",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "zusammenarbeit"
+  ],
+  "wertversprechen": [
+   "practical assessment framework",
+   "actionable insights",
+   "faster stakeholder alignment",
+   "tailored scoring tool",
+   "ready-to-use presentation deck",
+   "reduced ai risk"
+  ],
+  "branchen": [
+   "manufacturing"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Discover 20 Gartner®-evaluated AI use cases for design and engineering in manufacturing and prioritize AI investments with a practical assessment framework."
+ },
+ "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality": {
+  "themen": [
+   "ki_und_agenten",
+   "design_review",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "reduce errors",
+   "improve product quality",
+   "free engineers for strategic work",
+   "automate repetitive tasks",
+   "ai-ready platform",
+   "unified software ecosystem"
+  ],
+  "branchen": [
+   "rail",
+   "commercial vehicle",
+   "automotive",
+   "transport"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "AI-powered workflow automates crankshaft FEM analysis, reducing errors, improving product quality, and freeing engineers for strategic work."
+ },
+ "https://www.synera.ai/focused-case-study/design-automation-for-production-equipment": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "digitaler_zwilling",
+   "plm_integration",
+   "ki_und_agenten",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "80% time savings",
+   "60% lighter",
+   "enhanced ergonomics",
+   "faster design iterations",
+   "automation of tool design",
+   "innovation enablement"
+  ],
+  "branchen": [
+   "automotive",
+   "mechatronics",
+   "e-bike"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "demo",
+   "video",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Synera automates automotive production tool design, reducing costs and enhancing performance with additive manufacturing."
+ },
+ "https://www.visualcomponents.com/": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "faster design reviews",
+   "error-free robot programs",
+   "virtual commissioning",
+   "collaborative planning",
+   "ready-made cad components",
+   "digital twin simulation"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial automation",
+   "manufacturing",
+   "logistics",
+   "energy",
+   "heavy industry"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Fastest way from concept to reality."
+ },
+ "https://www.visualcomponents.com/products/": {
+  "themen": [
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "browserbasiert",
+   "streaming_grosser_daten"
+  ],
+  "wertversprechen": [
+   "simple visual powerful",
+   "fast easy compatible",
+   "error-free robot programs",
+   "find bottlenecks before factory floor",
+   "reduce risk boost efficiency",
+   "accelerate production"
+  ],
+  "branchen": [
+   "industrial automation",
+   "manufacturing",
+   "machine builders",
+   "system integrators"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Visual Components' manufacturing simulation and robot offline programming software enhances your production process at every step."
+ },
+ "https://www.visualcomponents.com/solutions/": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "easy production management",
+   "powerful simulation tools",
+   "offline programming",
+   "collaborative design",
+   "virtual commissioning",
+   "faster proposal turnaround"
+  ],
+  "branchen": [
+   "industrial automation",
+   "manufacturing",
+   "system integration",
+   "robotics",
+   "packaging"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "video",
+   "download",
+   "sonstiges",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Design and manage your production systems with ease, no matter where you are."
+ },
+ "https://www.visualcomponents.com/use-cases/": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "cloud_und_saas",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "collaborate with ease",
+   "execute with confidence",
+   "speed up design-to-deployment",
+   "minimize risks",
+   "faster investment payback",
+   "optimize production efficiency"
+  ],
+  "branchen": [
+   "industrial automation",
+   "manufacturing",
+   "engineering"
+  ],
+  "cta_typen": [
+   "video",
+   "kontakt_vertrieb",
+   "download",
+   "newsletter"
+  ],
+  "hauptbotschaft": "Planning your next automation project or looking to improve production efficiency? Discover how our solutions can help you collaborate with ease and execute with confidence."
+ },
+ "https://www.visualcomponents.com/industries/": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "fertigung_und_produktion",
+   "zusammenarbeit",
+   "plm_integration",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "single platform",
+   "realistic simulations",
+   "free-to-use models",
+   "accelerate design",
+   "reduce time to market",
+   "improve efficiency"
+  ],
+  "branchen": [
+   "automotive",
+   "electronics",
+   "food and beverage",
+   "heavy machinery",
+   "industrial automation",
+   "intralogistics and warehousing",
+   "life sciences and pharmaceuticals",
+   "packaging and palletizing",
+   "white goods"
+  ],
+  "cta_typen": [
+   "video",
+   "kontakt_vertrieb",
+   "download",
+   "newsletter"
+  ],
+  "hauptbotschaft": "Check out how other companies are using our solutions to solve the challenges and simulate their next automation projects."
+ },
+ "https://www.visualcomponents.com/expertise-in-manufacturing-production-design-since-1999/": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "25 years innovation",
+   "global impact",
+   "shared passion",
+   "clear vision",
+   "hard work",
+   "international success"
+  ],
+  "branchen": [
+   "industrial automation",
+   "manufacturing",
+   "engineering",
+   "software development"
+  ],
+  "cta_typen": [
+   "video",
+   "kontakt_vertrieb",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "For 25 years, we’ve been at the forefront of innovation in manufacturing production design, helping businesses around the world bring their ideas to life."
+ },
+ "https://www.visualcomponents.com/jp/products/": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "simple and visual",
+   "powerful simulation",
+   "fast and easy",
+   "error-free programming",
+   "multi-device access",
+   "web-based access"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "industrial equipment",
+   "electronics",
+   "heavy machinery"
+  ],
+  "cta_typen": [
+   "download",
+   "kontakt_vertrieb",
+   "event",
+   "newsletter",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Visual Components' manufacturing simulation and robot offline programming software enhances your production process at every step."
+ },
+ "https://www.visualcomponents.com/de/produkte/": {
+  "themen": [
+   "fertigung_und_produktion",
+   "design_review",
+   "digitaler_zwilling",
+   "ar_vr",
+   "plm_integration",
+   "streaming_grosser_daten"
+  ],
+  "wertversprechen": [
+   "einfach visuell leistungsstark",
+   "schnell einfach universell",
+   "erlebe wie nie zuvor",
+   "mühelos entwerfen validieren",
+   "optimiere roboterarbeiten",
+   "minimiere risiken"
+  ],
+  "branchen": [
+   "automotive",
+   "industrie",
+   "fertigung",
+   "automatisierung"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "download",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Mach dir die digitale Transformation zu Nutze. Unsere Produkte helfen dir, jeden Schritt deines Produktionsprozesses zu verbessern."
+ },
+ "http://www.emerson.com": {
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "nachhaltigkeit",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "service_und_wartung"
+  ],
+  "wertversprechen": [
+   "optimize performance",
+   "connected operations",
+   "long-term operational excellence",
+   "minimize business disruption",
+   "real-time reliable data",
+   "data-driven ai era"
+  ],
+  "branchen": [
+   "power",
+   "liquefied natural gas",
+   "life sciences",
+   "chemical",
+   "mining"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "dokumentation",
+   "video",
+   "sonstiges",
+   "event",
+   "download",
+   "newsletter",
+   "demo",
+   "preise"
+  ],
+  "hauptbotschaft": "Emerson delivers leading automation solutions and technology to help industries innovate for a safer, smarter and more sustainable world."
  }
 }

@@ -1,7 +1,29 @@
 {
  "firma": "_markt",
- "abgerufen": "2026-12-07",
+ "abgerufen": "2026-12-08",
  "artikel": [
+  {
+   "titel": "Agentic AI Accelerates Test And Data Analytics",
+   "link": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
+   "quelle": "Semiconductor Engineering",
+   "datum": "2026-12-08",
+   "auszug": "Agentic AI is rapidly evolving as EDA, data analytics and ATE vendors enable capabilities for their own engineers and their customers. No longer does an engineer need to be an expert on a DFT or ATPG ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Agentic AI to transform pharma manufacturing, quality, clinical trials and R&D",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1hib3E0SUF0REI0MkhpMzVSRzRMWF9zNVNKRS1XOGdYR1BDc3pNclZhVUtGLXN1UWtUOVExaWUtRUEwU2haODVJZWliLXVSdVEwSDlIQVdFY2VwRmpmdlJPWFhOSGVYU1FUNjNkZ1J4bFFMODdUM1dqR0k1NVFYeE9TQUFYYTFSMXpmSFAtMDRaSmowZFVpazdxWDN2aXRPbEpvb3c3UG9LOGVmUWpqMGRZaEhwMExUWHZYWEhB?oc=5",
+   "quelle": "www.lupin.com",
+   "datum": "2026-12-08",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
+  },
   {
    "titel": "CoreTechnologie: Version 4.9 des \"3D_Evolution Simplifier\" automatisiert Geometrievereinfachung für Digital Twins",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeXVnbzEyYVViNi1rTVl4Vk1QcEY1SXkxM01hRERmUVMzdmZ1RUdqNHg2bVVsdUJ2UUs5YzcxcHBKWVFCaUFjOXVha2w2TkFzR0xuWFZ0WUZJazgxbnpTRjRrUjVkb19vbU4wNkI0M05hYTNWbHFIVG8tdHF3NVdDc3JSYXZfSUZFVmxEZ0dIdzlISENPNGNHQVU1Y2tZRlZ2SVNzZU4zNFo0dF9Wblh0cld1RmtHMGJvaUwzeldLTVcyamFKaUhxcVQyMndRVGw3T1lIMENCNlZINk9oeTU5eUpxUFVXUUFtaFdFSFpMQVl4QWFyZ18wQXBEOFk0Sk1FamltelZkNWhTNlgwLVZZUWxyOVZlUQ?oc=5",
@@ -34,6 +56,28 @@
    "herkunft": "Google News",
    "suche": "\"3D-Visualisierung\" Industrie",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Transforming Manufacturing with Claude and 3D Digital Twins: Moving from 'Visualization' to 'Operational Execution' in Facility Management",
+   "link": "https://note.com/tk_ax/n/n6f3ac3663fbb?hl=en",
+   "quelle": "note",
+   "datum": "2026-12-07",
+   "auszug": "Even if you can reproduce factory equipment with 3D models and check operating status or inspection results on a screen, the work of the person who finds an abnormality does not end there. The series ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"digital twin\" manufacturing 3D",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Rockwell Automation Advances Secure Agentic AI With NVIDIA",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxXenhhd19OQTlxLUVmZDY1Ry1yUGNvTU1pLTU3c3poV2VfWU9nekFlVHAxUTFVSVhybDlXWUt4LXhiWkZMNFRhbjI2UVFzSVA1V0I5RGl2dUpjNVFMZlppY195RWxudTRXaUZHNzNSdnRET2ctN2tqWWVTV3ZscmluZF8xblhOc3NHdndHc096Z1RHSHNYM0YzNVRXeEYyUk1xQjRiUWp5NFltNUJvS2RFMA?oc=5",
+   "quelle": "TradingView",
+   "datum": "2026-12-07",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "7. Agentic AI Supporting the Procure-to-Pay Phase in Procurement",
@@ -103,8 +147,8 @@
   },
   {
    "titel": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMmNYU3dNcXpKNEdDSm4zdl9yWFdLaVpIS2JMQmVRWXBkYkpESms5STZmSktQbXNESkZJWjZZVHVXVnNkYnJiV2tjLS1aeVlvc2VNU09mMjBha1ZleEU0WklmZkI0YWt5WHJXVjJHekc3ZDFtSy1zbGpYLTVJRGVPZGtSZHZ4RkFVRDA1U2FiQjYtUXlPZFBiTU1IMjQtdUVYUW1haDZyNFhYY2xIbEhEQ2ctLUhYY25qRm51a0x3?oc=5",
-   "quelle": "TMCnet",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQczBqNHlaeTA4Qk5kWDc2Wnkzb3NnWl9rSHdfWnhhTjNETldNWGstNWRVMkZ6Y09ObnE5eWdLbl9oMlBGMVpYWFlOdDlOeDNuU1JxYWE0MjFxb2dSaS1CYWFJSENvakxTR29saWt3REpfWkZHY1pxeWJEc2I0SXhtSWptTzMtWUNobFFmRGphc3ZqajR4RkZCYUY5QkxCMzJWcUM1VndwdlJRWmQzQkFTc3BkTjgzWXp2RlpoSFhKM1dMT0dVV0JGYUprMFliWThRbmlaTDJUdlpmMTEwOTBTOTJ6TGFxb2ppcHlyM0xlQmFTLTNmdmc?oc=5",
+   "quelle": "TradingView",
    "datum": "2026-12-03",
    "auszug": "",
    "region": "USA",
@@ -177,6 +221,17 @@
    "herkunft": "Google News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Visium raises $9 million to scale agentic AI across life sciences and specialty chemicals",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkY0TnlSOGxrS1R4U3R3UGo2Rm9pYUtTaHNjXzdZQnpMbF9LendCblZiN2RMcWxuTmlOSlVNOVRCTkZhUXZZZmFDbVVRbVNKbm1QSXRLNTlsajRpNTNMV3I2aVRrT2ZIQkEwbURlQXhsSW45TWNtS2YtQl9rRjRnNlhkZlIzZWstcmxfaWI4U01HU3NYbnU0YkVQbWhWNHJ6T0dWUXo5OXBDaE53RzhkZDNJNnpLZnU2UGRjSy10OEptVUU?oc=5",
+   "quelle": "Startupticker.ch",
+   "datum": "2026-12-01",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain",
@@ -256,6 +311,17 @@
    "erstmals": "2026-11-30"
   },
   {
+   "titel": "A*STAR, Microsoft partner on AI for manufacturing solutions",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEc5dEE5TW5Ca1JreGJjS3IxZUh3U0xXSGg4aTZRenhiZ3hibHRkM1ZSSVBmMXRmRnIxWGVVRENWY3U5OXctTDRVckJ0cnFOMnlGYXhKSFZ1bGEwOGZFQWxhV3RzSEJnTDdfN1VMNzhUTGZJOTc4bDh0NGZwdDJwN2c2ZFhMM3NDcUJ2QkRDd3B3RHBGdkpEME9MR0xnZ2M?oc=5",
+   "quelle": "Singapore Economic Development Board (EDB)",
+   "datum": "2026-11-26",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
+  },
+  {
    "titel": "Digital Twin Market Size to Grow from USD 33.97 Billion to USD 384.79 Billion by 2034, at 35.40% CAGR | Fortune Business Insights™",
    "link": "https://finance.yahoo.com/technology/articles/digital-twin-market-size-grow-100000857.html",
    "quelle": "Yahoo Finance",
@@ -276,6 +342,17 @@
    "herkunft": "Bing News",
    "suche": "\"digital twin\" manufacturing 3D",
    "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Agentic AI im Maschinenbau: Wie autonome KI-Agenten die Produktion verändern",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2Z1OTlZaTBrT255OVdsX0FlLVY2YjluRU5HOEJsdEVSSDFwWUVHQV9qdUl4ZVB6V3V1VzBvOGtUNnczaFlzZGh6dU9YQ0U0YzRpYndTaHp5aV9iQVNOdVo0bTdyZGV3c3hfbzl2cHBna0FYb1dYRjZETjJZWURGRnZmdC05Z1JiZDVPemUwQm1POW83TktqOG1uLVBzTDZTS19fSFJfWTVFM0VUZDJwRXZzZTNad0JWN1huc013?oc=5",
+   "quelle": "produktion.de",
+   "datum": "2026-11-25",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "5 Things Manufacturers Need to Know Before Deploying Agentic AI",
@@ -803,83 +880,6 @@
    "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "AWS Agentic AI Innovation Forum München mit",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUVfZk1NMGk5RmJ5eGpfSHJldnpTcXNUSG1fNjg0T1VINzlUeVN4NWF6VjdzbGFoVUZ5U0EzZU4yYURGSXZMN19VMi1HbWZDc09DUF9Vek4zQjctUGZRaG9SOGVzYXBWbmZDa0JlZ1NPa192akNNS0RqbTNMMl9NSQ?oc=5",
-   "quelle": "NTT Data",
-   "datum": "2026-10-28",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "3D Architektur Visualisierung – Thomas Malyska",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtNUFmVGMtV3lJaUtGQTRZMDBKTXJ0UVRtVXg2dzRiQnpMZkZtNjFWbGxObWZ2T2VHbEI0UnB3LXVpeGFGckRZYVh1UUt2T3A4NmNaZktBVDRsWkZweGNtQS1FVU4yWlhRSnd3WDdTTkFEdw?oc=5",
-   "quelle": "dasauge",
-   "datum": "2026-10-26",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "[Digital Twin] Digital Models, Digital Shadows, and the Challenge of Digital Twins",
-   "link": "https://note.com/pacificspatial/n/n367d310d968c?hl=en",
-   "quelle": "note",
-   "datum": "2026-10-24",
-   "auszug": "Recently, I had the opportunity to discuss the current state of digital twins with my team at work. The movement toward digital twins, which began in earnest around 2020, is something I hope we can co ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Allsides 3D Digital Twin Factory gets underway, in partnership with Nvidia for Physical AI on an industrial scale",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWM5Z1JCM1AyZUVMN1FPdXpvcDdSRHctLVhTRzlnMUZqTUhRWDVsa1U3Sk4ybVFaYmczXzVzTTR5b29HbHJjd2V1YUljUlhqMnNLQmRxeW5uMUoya3NSNFFXNnQ5YXQzN3pRTHlCbTdhc2pCaExITkhuem8tclozTkZydU56bUxqUFZyMy1oUGF6amdyV0hpTTBrc0NZenhaNWo4R29fT3p4ZXZHT192UDVYRkhkZw?oc=5",
-   "quelle": "Il Sole 24 ORE",
-   "datum": "2026-10-24",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "From manufacturing challenge to SAP-recognized AI innovation: How Varun Kumar Reddy Gaddam helped shape MyPSAAI",
-   "link": "https://www.msn.com/en-in/news/other/from-manufacturing-challenge-to-sap-recognized-ai-innovation-how-varun-kumar-reddy-gaddam-helped-shape-mypsaai/ar-AA2fU8j8",
-   "quelle": "Zee News via MSN",
-   "datum": "2026-10-23",
-   "auszug": "An SAP supply chain architect’s work on production material assurance helped shape an AI solution selected among five finalists in SAP’s Supply Chain Partner AI-Agent Showdown.",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "What Does a Digital Twin Reflect? From Machines to Organizations, and Then to Customers",
-   "link": "https://note.com/moral_violet264/n/nd7165595e537?hl=en",
-   "quelle": "note",
-   "datum": "2026-10-22",
-   "auszug": "When hearing the term \"digital twin,\" many people likely imagine 3D images that precisely reproduce factories or cityscapes. On the screen, production lines move, and the shadows of buildings lengthen ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "The case of JWW and DWG files received from business partners that couldn't be opened on a PC without Jw_cad or AutoCAD",
-   "link": "https://note.com/ezpzfile/n/nab0e91dc9e2d?hl=en",
-   "quelle": "note",
-   "datum": "2026-10-22",
-   "auszug": "I received an email from a business partner, and when I tried to open the attachment, the extension was \".jww\". On a PC without Jw_cad installed, double-clicking it does nothing.What arrived on ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"CAD viewer\" browser",
    "erstmals": "2026-11-04"
   }
  ]

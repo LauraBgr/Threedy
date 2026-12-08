@@ -1,7 +1,18 @@
 {
  "firma": "AVEVA",
- "abgerufen": "2026-12-07",
+ "abgerufen": "2026-12-08",
  "artikel": [
+  {
+   "titel": "Digital infrastructure - The foundation for building Vietnam's industrial competitiveness.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW5iNkFhWWtFVFhvV3NSZTU1dWZKVlhZZ1Fjc00zMjloTDYxUzV2Y25weDBqZ1MydG5nN3BuRGNJamVFMDZJd001bm5vaXd5VUdvYmpKcWpaTDRjbDJnSzlfVzZfNm4zUVZVTWhCMVoyT1BsTHlEaUxCcmNib20xQ1JpNmxRZmUtRmFBVjUxbXVLQVJlXzdNamctZw?oc=5",
+   "quelle": "Vietnam.vn",
+   "datum": "2026-12-08",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-08"
+  },
   {
    "titel": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXFERkFiXzFtRFNyUGFtODE2dmp3R2RoQTg4aU5FQjQtbjEyVWNtNTBnRzdhLVAtc0hSLUMwODBJWm1TZ0VHMUJFcHE2cnQ0aTR0RHMwMGRIVlF2c2lIYjdra05GbmZ1aGlYNHhObHcxOGZKanVaUFJEYzJOQk5odWtyckV5WDBZM2I3UnVCSnhOU0VTOWp5TzRmUlR4Zw?oc=5",
@@ -22,6 +33,16 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Industrial intelligence and industrial AI: What do they mean and how do they work together?",
+   "link": "https://www.aveva.com/en/perspectives/blog/industrial-intelligence-and-industrial-ai-what-do-they-mean-and-how-do-they-work-together/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-07",
+   "auszug": "What is industrial intelligence, and how does it differ from industrial AI? Learn how connected data, analytics and AI help improve industrial operations.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "A digital thread: What it is and why you need it",
@@ -72,6 +93,17 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "OSIsoft - Industrial Data Historian Software",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9rRlJXbmg1b0J2S2VJbnZ3cHdvQ2did05ubkx2cS1VeUtWWjNOTGFBMlNLYUhUWDVoNFFpaEw2Y1M?oc=5",
+   "quelle": "yespress.io",
+   "datum": "2026-12-04",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "Digital technologies support Africa's aging offshore assets and FPSO developments",
@@ -205,12 +237,12 @@
   },
   {
    "titel": "AVEVA brings AI deeper into shipyard design workflows",
-   "link": "https://splash247.com/aveva-brings-ai-deeper-into-shipyard-design-workflows/",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObG5XWXMzQ1FjeDI4YW1iODBVSnJYVG1ZM1NDR3diMVdPR2FOaU1EaHVtNk9sRDV0TnRIRWF6SWVUanBBSGRlTy1RSmljZG8xSlNCX3FrR0Z3S3VfaHpWbzNCWTllX3pQbzdhVUdJSVdaMC13Z0lGZnE5aDVsbTZVT2NB?oc=5",
    "quelle": "Splash247",
    "datum": "2026-11-19",
-   "auszug": "AVEVA has unveiled its next-generation Marine Design to Build solution in Malmö, combining multidisciplinary engineering, lifecycle information and AI tools for shipyards. The offering brings together ...",
-   "region": "EU",
-   "herkunft": "Bing News",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-23"
   },
@@ -340,6 +372,17 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "AVEVA, PETROJET Partner On Digital Twin EPC Projects Dailynewsegypt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazFlal9sdzIxcUFVdndJYUstZUIxT200cHR6TFVkV09mWjVkbEJEaWVsSTFURnhvblhrd0VXekI5Y2I3WW43QjEzQ3Y1UG5UX1c2a0F6VWZ0dmV0c1UtNnlHV3p0WjB4M3paYXI0VXZmb3VlTnpqMXN6Sm1UQXZON1JuaHA5Z2wwak1mYkNpQ0ZMQXBEWW5Pc2ZDODg?oc=5",
+   "quelle": "menafn",
+   "datum": "2026-11-19",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "AVEVA and PROSTEP Sign a New Technology Partnership Agreement",
@@ -510,6 +553,17 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Morocco Needs to Scale Industrial AI Beyond Pilot Projects, AVEVA Executive Says",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3lWSEk3WDJiUmphV1hXYkZJOVRPZ3VNOWZ6d09mc0VMenFSZFp3Z2ZrTFlSM0N0eXdsU0xLVzZ1bHBaUGJONUVfRXoxdXJqQ2cyTFBobl8yN0xkSFZIQWltSU9FZF9DRG54Sm5PTHNIZTBfcUtSYktVeVRNOUdZZEI0MExJcXgycWdkX01sc014ZkxHOUlBU0VJOXJFQmVYT1JmbXF6cTlpOV9ZZC1mMXZSNWdja0hRMUgxekFhcEVxLTYxZUtJ?oc=5",
+   "quelle": "Morocco World News",
+   "datum": "2026-11-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "AVEVA、デジタルツインとAIが電力危機を救う--既存インフラを最大化する「グリッドDX」",
@@ -738,12 +792,12 @@
   },
   {
    "titel": "Aveva Appoints Brock Ballard as CRO effective 1st October 2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0JtNmx6dkJ5MlplMndoZDVFeV9td3kzN05MdWNCdHM4NGlRWjlBMWlzUkZMLXk4Z2haMEN2cnhHaFJCOUJDM3g3aVNlMGdWaF9zUnlVbWVPd1lTcE5vcHNSQlVPTVhHUG50Uy11UXdMcGJHUFpzTVhVNzFVUnhzdTE2aUFueEllN2tnTlBwWkpjTmlqUmRsMg?oc=5",
+   "link": "https://intlbm.com/2026/08/28/aveva-appoints-brock-ballard-as-cro-effective-1st-october-2026/",
    "quelle": "intlbm",
    "datum": "2026-08-28",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
+   "auszug": "AVEVA, a global leader in industrial software, recently announced the appointment of Brock Ballard as Chief Revenue Officer ...",
+   "region": "EU",
+   "herkunft": "Bing News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
   },
@@ -757,6 +811,17 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "AVEVA announces appointment of new Chief Revenue Officer, Brock Ballard from 1 October 2026",
+   "link": "https://www.zawya.com/en/press-release/people-in-the-news/aveva-announces-appointment-of-new-chief-revenue-officer-brock-ballard-from-1-october-2026-469047",
+   "quelle": "Zawya",
+   "datum": "2026-08-26",
+   "auszug": "Brock joins the team from Bentley Systems following an extensive recruitment process led by AVEVA; he will succeed Sue Quense in ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-08"
   },
   {
    "titel": "aveva-historian-mcpserver",
@@ -788,72 +853,6 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Meet the 2026 finalists of AVEVA’s Sustainable Impact Award",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2lyVTQ2RmM4cjZFcmhEd2hDV0J2eUhNVTgxUF9JUW92YkxrcW4xTW9ycXQ4SkUyTXMxUXNXQnhyekR3ZXlEVm1QMWltWURUdTFna1lRcE1TQ0JvX2Z2NjdIVVVzejU5aTJfVzd4aUoxOTBLY3ptMEpJZnNvc3FpcmdNTld4VEZweVRKU3BaM1Q1SlMyTy1QY285dWxNUDdDZ204bQ?oc=5",
-   "quelle": "AVEVA",
-   "datum": "2026-06-29",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA Expands CONNECT in India with New AI Capabilities to Accelerate Industrial Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzVPWUJ6S0E4NWZSTE1RbXVJUVhvMTdmc2pnRnFXakhBSWVnTW5IcDM3NGRLY1Z6cHZNTU1kUWhtZWN5SHNQVzl6ZUpzVjNtZENVVllLTWdKVHhXb1NrYVk1REhlSmZMZnp3cTlnVDlBeUsxWlRROWx2bFlsWWtJREZZek1zdDhOZjh5QzBvYk9IRWdNNkdJWmhIQmJJeGJVbEpKRENETkpFejFkY2xDNG1fOHExMllZV1lNWU12Qk9NWEZTV3dpcUtDcExSdEVOS0s4OUhYOXhFZUxKT3l1aVdPc1I?oc=5",
-   "quelle": "AVEVA",
-   "datum": "2026-06-18",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Digitale Ökosysteme stoßen an Datengrenzen",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkJIRksyc1pGWjBpR0dIR29GeHloTjZLX0NIUmk5eWoyZVI3bE5qVDRhVDF0V196MVMzR21SNTRSeFN3UHoyT2VvMTlBVGZ0dkRzZ01vbnhpZk1sV2gzdHlkR05Mal9sMmpxQkVkYUpkUUp1bERtQll1Xzl2YW1lbzF0eTlvcTM5UUxQTnlrOA?oc=5",
-   "quelle": "produktion.de",
-   "datum": "2026-06-03",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA announces new capabilities to embed AI across industrial organisations and data infrastructure at AVEVA World 2026",
-   "link": "https://itwire.com/business-it-news/security/aveva-announces-new-capabilities-to-embed-ai-across-industrial-organisations-and-data-infrastructure-at-aveva-world-2026",
-   "quelle": "ITWire",
-   "datum": "2026-05-20",
-   "auszug": "AVEVA’s annual flagship software conference is unveiling new portfolio developments to more than 3,500 delegates Innovations include expanded capabilities for AVEVA Unified Engineering, AVEVA ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA launches the first ever Industrial Intelligence Report with IMD Business School on Digital Ecosystems and the Future of Connected Industries",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOU1I0bFdHb184b20xcUFQTExSVnlnU1VBZy1tSDNoT29ORTUtWDRQZWhHbVczbHp6TUE0TDhGUWZDQVJQQWt6bjNmU2ZSLV9kYUZfV2ZhbVBZZWdaVnF1OWNkbWdKOThTQmZ1ekV3dG5qU2lBeWFfU1VXNVBsRUotOXVKU0xON0Fta3AwNXlMUzJ4YzZsNzlfdG41N3JUa3UxdHBkbVN5MUdlSl9ZNVN5NkdVMXpQNkpkaDd1anFLWGpoLUo3WlNJSnViVW92ejNhRkhpR3dNRUNXS1NtclZ1N196cHZOV3ZVNDlTVmwyWGMwNGhwTXhqWU5wQTFENjlhUW4wcXIwc1JxeVJHdng1X1JXeWFSLVM3WEV5VFhYOTRJZG5aV0lrbG5Law?oc=5",
-   "quelle": "AVEVA",
-   "datum": "2026-05-19",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA Announces Collaboration with Snowflake to Accelerate Industrial AI and Unify IT/OT Data Ecosystems",
-   "link": "https://www.prnewswire.com/news-releases/aveva-announces-collaboration-with-snowflake-to-accelerate-industrial-ai-and-unify-itot-data-ecosystems-302775604.html",
-   "quelle": "irblog.prnewswire.com",
-   "datum": "2026-05-19",
-   "auszug": "The collaboration will enable direct, zero-copy integration between CONNECT and Snowflake, removing data silos and accelerating ...",
-   "region": "EU",
-   "herkunft": "Bing News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-09"
   }

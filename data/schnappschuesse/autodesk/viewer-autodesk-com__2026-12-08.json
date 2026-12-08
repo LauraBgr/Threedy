@@ -1,0 +1,13 @@
+{
+ "firma": "Autodesk",
+ "region": "USA",
+ "url": "https://viewer.autodesk.com/",
+ "datum": "2026-12-08",
+ "fingerabdruck": "71d9bcb6722c812d",
+ "titel": "Autodesk Viewer | Free Online File Viewer",
+ "beschreibung": "Autodesk Viewer is a free online viewer for 2D and 3D designs including AutoCAD DWG, DXF, Revit RVT and Inventor IPT, as well as STEP, SolidWorks, CATIA and others.",
+ "sprache": "",
+ "ueberschriften": [],
+ "cta_kandidaten": [],
+ "text": "Your browser is unsupported Our viewer requires a browser that supports WebGL. You will find below links to the latest supported browsers. Download one of these browsers to view your 3D design. Google Chrome Version 56+ Mozilla Firefox Version 51+ Microsoft Edge Version 14+ In the case that your browser version matches the requirements, please verify that WebGL is enabled."
+}
