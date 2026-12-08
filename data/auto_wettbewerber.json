@@ -1,7 +1,7 @@
 [
  {
   "name": "AVEVA",
-  "region": "USA",
+  "region": "EU",
   "start": "http://www.aveva.com/",
   "sitemap": true,
   "news": [
@@ -12,22 +12,10 @@
   "grund": "Gefahr 4/5, 6 Erwähnungen: AVEVA’s collaboration with NVIDIA to build lifecycle digital twin architectures for large-scale AI factories indicates a strong focus on industrial 3D visualization and data integration, directly competing with Threedy’s digital twin and industrial AI use cases."
  },
  {
-  "name": "Schneider Electric",
-  "region": "USA",
-  "start": "http://www.schneider-electric-dms.com",
-  "sitemap": true,
-  "news": [
-   "\"Schneider Electric\""
-  ],
-  "automatisch": true,
-  "aufgenommen": "2026-11-04",
-  "grund": "Gefahr 4/5, 6 Erwähnungen: Schneider Electric’s use of NVIDIA Omniverse DSX to build AI-powered digital twins in industrial environments directly competes with Threedy’s digital twin and AI-driven 3D visualization applications."
- },
- {
   "name": "Synera",
-  "region": "USA",
-  "start": "",
-  "sitemap": false,
+  "region": "EU",
+  "start": "https://www.synera.io/",
+  "sitemap": true,
   "news": [
    "\"Synera\""
   ],
@@ -37,9 +25,9 @@
  },
  {
   "name": "Visual Components",
-  "region": "USA",
-  "start": "",
-  "sitemap": false,
+  "region": "EU",
+  "start": "https://www.visualcomponents.com/",
+  "sitemap": true,
   "news": [
    "\"Visual Components\""
   ],

@@ -45,7 +45,7 @@ wettbewerber:
     seiten:
       - {url: https://www.techsoft3d.com/enterprise/spinfire-insight/}
       - {url: https://www.techsoft3d.com/de/enterprise/, region: EU, sprache: de}
-    aliase: [HOOPS, Tech Soft, Techsoft, SpinFire, Actify, Theorem Solutions, Tetra4D, Tetra 4D]
+    aliase: [HOOPS, Tech Soft, Techsoft, SpinFire, Actify, Theorem Solutions, Tetra4D, Tetra 4D, HOOPS AI]
     news: ['"Tech Soft 3D"', '"HOOPS Exchange" OR "HOOPS Communicator" OR "HOOPS Visualize"', '"SpinFire" OR "Theorem Solutions"']
 
   - name: KISTERS 3DViewStation
@@ -68,13 +68,13 @@ wettbewerber:
   - name: Siemens Teamcenter Visualization
     region: EU
     start: https://plm.sw.siemens.com/en-US/teamcenter/
-    aliase: [Teamcenter, Siemens NX, NX, Parasolid]
+    aliase: [Teamcenter, Siemens NX, NX, Parasolid, Parasolids, I-DEAS, I.DEAS]
     news: ['"Teamcenter" visualization', '"Teamcenter" Siemens 3D']
 
   - name: Dassault 3DEXPERIENCE
     region: EU
     start: https://www.3ds.com/3dexperience
-    aliase: [3DEXPERIENCE, 3D Experience, 3DX, Dassault Systèmes, Dassault Systemes, CATIA, SOLIDWORKS, ICEM Surf]
+    aliase: [3DEXPERIENCE, 3D Experience, 3DX, Dassault Systèmes, Dassault Systemes, CATIA, SOLIDWORKS, ICEM Surf, 3DCATIA]
     news: ['"3DEXPERIENCE" Dassault', '"Dassault Systèmes" "virtual twin"']
 
   - name: NVIDIA Omniverse
@@ -90,7 +90,7 @@ wettbewerber:
     sitemap: true
     seiten:
       - {url: https://www.colabsoftware.com/product/overview}
-    aliase: [CoLab, Colab Software, AutoReview]
+    aliase: [CoLab, Colab Software, AutoReview, AutoReviewer, Co-Lab, CoLabs, colabweb, CoLab Design]
     news: ['"CoLab Software"', '"CoLab" "design review"']
 
   - name: Autodesk
@@ -101,7 +101,7 @@ wettbewerber:
       - {url: https://www.autodesk.com/products/fusion-360/overview}
       - {url: https://www.autodesk.com/products/fusion-360/fusion-manage}
       - {url: https://www.autodesk.com/de/products/fusion-360/overview, region: EU, sprache: de}
-    aliase: [Autodesk Viewer, Autodesk Platform Services, Fusion 360, Autodesk Fusion, Tinkercad, Autodesk Inventor, Inventor, AutoCAD]
+    aliase: [Autodesk Viewer, Autodesk Platform Services, Fusion 360, Autodesk Fusion, Tinkercad, Autodesk Inventor, Inventor, AutoCAD, RealDWG]
     news: ['"Autodesk Platform Services"', '"Autodesk" viewer 3D', '"Autodesk Fusion" manufacturing']
 
 # Markt-News: Branchenbegriffe ohne Firmenbezug, für Trends und neue Wettbewerber
@@ -127,7 +127,7 @@ radar:
   min_gefahr: 4                    # 5 = direkter Wettbewerber, 4 = starke Überschneidung
   min_erwaehnungen: 2              # in so vielen Artikeln muss die Firma vorkommen
   max_automatisch: 6               # höchstens so viele automatisch aufgenommene Firmen
-  ausschliessen: []                # z. B. [Siemens Energy] – wird nie aufgenommen, auch nachträglich entfernt
+  ausschliessen: [Schneider Electric]  # z. B. [Siemens Energy] – wird nie aufgenommen, auch nachträglich entfernt
   # Märkte, die Threedy laut Negativ-Keywords nicht verfolgt; die KI bewertet Firmen dort niedrig
   nicht_zielmarkt: [gaming and video games, architecture and BIM, interior and real-estate visualization, 3D printing, medical imaging and anatomy,
                     animation and VFX, consumer and hobby 3D tools, generative AI for 3D assets and mockups, scientific and data visualization libraries]
@@ -168,3 +168,4 @@ ki_sichtbarkeit:
     - How can I create 3D technical documentation directly from CAD data?
     - Which tools visualize 3D point clouds together with CAD models in the browser?
     - Which 3D visualization solutions integrate with SAP?
+    - Which platforms let AI agents access live 3D CAD and PLM data, for example via MCP?
