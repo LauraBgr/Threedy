@@ -34,6 +34,18 @@ Datei `config/wettbewerber.yaml` öffnen und einen Block ergänzen:
 
 Entfernen: Block löschen. Die alten Daten bleiben im Verlauf erhalten.
 
+### EU- und US-Version derselben Seite (für den Regionalvergleich)
+
+Ob ein Wettbewerber sich in Europa anders darstellt als in den USA, zeigt das Dashboard unter **EU vs. USA → Same company, EU site vs. US site**. Verglichen wird nur **dieselbe Seite in zwei Länderversionen**, damit ungleich viele Seiten keine Schein-Unterschiede erzeugen. Das Programm erkennt Paare automatisch am Pfad ohne Länderteil, z. B.:
+
+```yaml
+    seiten:
+      - {url: https://www.siemens.com/en-gb/products/teamcenter/, region: EU, sprache: en}
+      - {url: https://www.siemens.com/en-us/products/teamcenter/, region: USA, sprache: en}
+```
+
+`/en-gb/…` und `/en-us/…` (oder `/de/…` und `/en/…`) gelten als Paar. Am aussagekräftigsten ist Englisch (EU) gegen Englisch (USA), weil dann keine Übersetzung mitspielt. Hat eine Firma keine getrennten Länderseiten, vergleicht das Programm die deutsche mit der englischen Version. Die Unterschiede zählen in den KPI „Regional differences“ und in die Scorecard-Spalte „Regional variation“.
+
 ## Wettbewerber-Radar (automatisch neue Wettbewerber)
 
 Die KI liest jede Woche alle Markt- und Wettbewerber-Artikel und nennt Firmen, die noch nicht beobachtet werden, mit Gefahr 1–5, Schlagwörtern und Begründung. Eine Firma wird **automatisch aufgenommen**, wenn sie ein Wettbewerber ist, die Gefahr mindestens `min_gefahr` beträgt und sie in mindestens `min_erwaehnungen` Artikeln vorkommt. Die Website kommt aus Wikidata. Wird keine gefunden, beobachtet das Programm nur die Nachrichten.
@@ -121,6 +133,7 @@ Kleine Textänderungen im Fließtext lösen bewusst keinen Alarm aus.
 | Dashboard an neue Marktprioritäten anpassen | Themenliste (siehe oben), Käuferfragen, Markt-Suchbegriffe, Radar-Regeln |
 | Google-Ads-Keywords aktualisieren | `python -m ci keywords <Berichte.xlsx>` (siehe „Threedys eigene Keywords“) |
 | ältere Schnappschüsse | werden automatisch gelöscht, es bleiben die letzten 8 je Seite |
+| Daten in Excel, Power BI oder Google Sheets weiterverarbeiten | Dashboard → Sources → „Download the data“, oder direkt `https://<konto>.github.io/<repo>/findings_pages.csv` (auch `findings_news.csv`, `changes.csv`). Trenner ist das Semikolon, mehrere Werte in einer Zelle sind mit ` \| ` getrennt |
 
 ## Wenn etwas nicht funktioniert
 

@@ -304,7 +304,7 @@ function zeige(name) {
 function overview(m) {
   if ((D.kpis || []).length) {
     const box = el("div", { class: "kacheln" }, D.kpis.map((k) => tip(el("div", { class: "kachel" }, el("div", { class: "wert" }, String(k.wert)), el("div", { class: "name" }, k.name), el("div", { class: "hinw" }, k.detail)),
-      k.name, [k.definition, ...(k.liste && k.liste.length ? ["→ " + k.liste.map(THEMA).join(", ")] : [])])));
+      k.name, [k.definition, ...(k.liste && k.liste.length ? ["→ " + k.liste.slice(0, 8).map(THEMA).join(" · ") + (k.liste.length > 8 ? ` … (+${k.liste.length - 8}, see EU vs. USA)` : "")] : [])])));
     m.append(el("div", { class: "klein", style: "margin:-4px 0 6px" }, "Project KPIs (hover for the definition)"), box);
   }
   const letzte30 = presseArtikel.filter((a) => (a.datum || "") >= tageZurueck(30)).length;
@@ -482,9 +482,25 @@ function euUsa(m) {
   if (tone.length || proofs.length) m.append(el("div", { class: "raster r2 abschnitt" },
     el("div", { class: "karte" }, el("h3", {}, "Tone"), el("p", { class: "unter" }, "Share of competitors whose pages use each tone."), tone.length ? hantel(tone, { a: { name: "EU", farbe: "var(--eu)" }, b: { name: "USA", farbe: "var(--usa)" } }) : el("p", { class: "leer" }, "no data")),
     el("div", { class: "karte" }, el("h3", {}, "Proof point types"), el("p", { class: "unter" }, "Share of competitors using each kind of evidence."), proofs.length ? hantel(proofs, { a: { name: "EU", farbe: "var(--eu)" }, b: { name: "USA", farbe: "var(--usa)" } }) : el("p", { class: "leer" }, "no data"))));
-  const mehr = firmen.filter((f) => new Set(f.seiten.map((p) => p.sprache)).size > 1);
-  if (mehr.length) m.append(el("div", { class: "abschnitt" }, el("h2", {}, "Same company, different language")),
-    ...mehr.map((f) => el("div", { class: "karte", style: "margin-bottom:10px" }, el("h3", {}, f.name), f.seiten.map((p) => el("div", { style: "font-size:13px;margin:3px 0" }, el("strong", {}, `${(p.sprache || "?").toUpperCase()}: `), p.hauptbotschaft || p.titel)))));
+  // Dieselbe Firma: EU-Version gegen US-Version (sonst Sprache gegen Sprache)
+  const mehr = firmen.filter((f) => f.regional_vergleich && f.regional_vergleich.paare).sort((a, b) => (b.regional_vergleich.art === "region") - (a.regional_vergleich.art === "region") || b.regional_vergleich.klar - a.regional_vergleich.klar);
+  const wert = (feld, x) => feld === "themen" ? THEMA(x) : feld === "cta_typen" ? (CTAS[x] || x) : feld === "beleg_arten" ? (PROOFS[x] || x) : x;
+  const spalte = (name, g, farbe) => el("div", {}, el("div", { class: "klein", style: `margin-bottom:4px;font-weight:600;color:${farbe}` }, `${name} · ${g.seiten} ${g.seiten === 1 ? "page" : "pages"}`),
+    g.botschaften.map((b) => el("div", { style: "font-size:13px;margin:3px 0" }, "„", b, "“")),
+    g.ctas.length ? el("div", { class: "tags", style: "margin-top:6px" }, g.ctas.map((c) => el("span", { class: "tag" }, c))) : null,
+    g.toene.length ? el("div", { class: "klein", style: "margin-top:4px" }, "Tone: ", g.toene.map((x) => TONES[x] || x).join(", ")) : null);
+  if (mehr.length) m.append(el("div", { class: "abschnitt" }, el("h2", {}, "Same company, EU site vs. US site"),
+    el("p", { class: "unter" }, "The same page in two country versions (e.g. /en-us/… and /de-de/…), compared side by side. Rows list what appears on only one side. To add a pair, list both URLs with their region in config/wettbewerber.yaml.")),
+    ...mehr.map((f) => { const v = f.regional_vergleich; const fa = v.art === "region" ? "var(--eu)" : "var(--accent)", fb = v.art === "region" ? "var(--usa)" : "var(--ink-2)";
+      return el("div", { class: "karte", style: "margin-bottom:10px" },
+        el("div", { style: "display:flex;justify-content:space-between;gap:8px;align-items:baseline" }, el("h3", { style: "margin:0" }, f.name),
+          el("span", { class: "klein" }, v.art === "region" ? `${v.paare} page ${v.paare === 1 ? "pair" : "pairs"} · ${v.klar} clear differences (themes, CTA and proof types)` : `German vs. English version · ${v.klar} clear differences`)),
+        el("div", { class: "raster r2", style: "margin-top:8px" }, spalte(v.a, v.gruppe_a, fa), spalte(v.b, v.gruppe_b, fb)),
+        v.unterschiede.length ? el("div", { class: "tabwrap", style: "margin-top:10px" }, el("table", {},
+          el("tr", {}, el("th", {}, ""), el("th", {}, `Only ${v.a}`), el("th", {}, `Only ${v.b}`)),
+          v.unterschiede.map((u) => el("tr", {}, el("td", {}, u.label), el("td", {}, u.nur_a.map((x) => wert(u.feld, x)).join(", ") || "–"), el("td", {}, u.nur_b.map((x) => wert(u.feld, x)).join(", ") || "–")))))
+          : el("p", { class: "klein" }, "No differences in themes, CTAs, proof types or value claims."));
+    }));
 }
 
 function keywords(m) {
@@ -682,6 +698,10 @@ function questions(m) {
 
 function sources(m) {
   m.append(el("h2", {}, "Captured sources"), el("p", { class: "unter" }, "Public pages only; robots.txt is respected."));
+  m.append(el("div", { class: "karte", style: "margin-bottom:14px" }, el("h3", {}, "Download the data"),
+    el("p", { class: "unter" }, "All findings as tables for Excel, Power BI or Google Sheets (semicolon-separated, UTF-8). Refreshed with every run."),
+    el("div", { class: "tags" }, [["findings_pages.csv", "Pages: headlines, keywords, claims, CTAs, proof points"], ["findings_news.csv", "News and press items"], ["changes.csv", "Change log"]]
+      .map(([d, t]) => el("a", { class: "tag", href: d, download: d, title: t }, "⬇ " + d)))));
   if (D.fehler.length) m.append(el("div", { class: "hinweis" }, el("strong", {}, `${D.fehler.length} ${D.fehler.length === 1 ? "item" : "items"} could not be captured: `), D.fehler.map((x) => el("div", {}, `${x.firma}: ${x.url} · ${FEHLER(x.fehler)}`))));
   m.append(el("div", { class: "tabwrap" }, el("table", {}, el("tr", {}, el("th", {}, "Company"), el("th", {}, "Region"), el("th", {}, "Page"), el("th", {}, "Type"), el("th", {}, "Language"), el("th", {}, "Captured")),
     firmen.flatMap((f) => f.seiten.map((p) => el("tr", {}, el("td", {}, f.name), el("td", {}, region(p.region)), el("td", {}, el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.titel || p.url)), el("td", {}, PAGETYPES[p.seitentyp] || p.seitentyp), el("td", {}, p.sprache), el("td", {}, p.datum)))))));

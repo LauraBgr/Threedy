@@ -44,6 +44,7 @@ wettbewerber:
     # SpinFire (Actify) und Theorem Solutions gehören zu Tech Soft 3D: actify.com und theorem.com leiten hierher weiter
     seiten:
       - {url: https://www.techsoft3d.com/enterprise/spinfire-insight/}
+      - {url: https://www.techsoft3d.com/enterprise/}
       - {url: https://www.techsoft3d.com/de/enterprise/, region: EU, sprache: de}
     aliase: [HOOPS, Tech Soft, Techsoft, SpinFire, Actify, Theorem Solutions, Tetra4D, Tetra 4D, HOOPS AI]
     news: ['"Tech Soft 3D"', '"HOOPS Exchange" OR "HOOPS Communicator" OR "HOOPS Visualize"', '"SpinFire" OR "Theorem Solutions"']
@@ -53,7 +54,8 @@ wettbewerber:
     start: https://viewer.kisters.de/en/
     seiten:
       - {url: https://viewer.kisters.de/en/products/3dviewstation-product-family.html}
-      - {url: https://viewer.kisters.de/de/produkte/3dviewstation-produktfamilie.html, region: EU, sprache: de}
+      - {url: https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html}
+      # die deutschen Seiten (/de/) sperrt KISTERS per robots.txt, deshalb nur Englisch
     aliase: [3DViewStation, KISTERS]
     news: ['"3DViewStation"', '"KISTERS" 3D viewer']
 
@@ -62,24 +64,39 @@ wettbewerber:
     start: https://www.ptc.com/en/products/creo/creo-view
     seiten:
       - {url: https://www.ptc.com/de/products/creo/creo-view, region: EU, sprache: de}
+      - {url: https://www.ptc.com/en/products/creo}
+      - {url: https://www.ptc.com/de/products/creo, region: EU, sprache: de}
     aliase: [Creo View, PTC, Creo, Windchill]
     news: ['"Creo View"', '"PTC" visualization 3D', '"PTC" "digital thread"']
 
   - name: Siemens Teamcenter Visualization
     region: EU
-    start: https://plm.sw.siemens.com/en-US/teamcenter/
+    start: https://www.siemens.com/de-de/products/teamcenter/     # Teamcenter ist 2026 nach siemens.com umgezogen
+    # gleiche Seite in drei Ländern: en-gb (EU, Englisch) gegen en-us (USA) zeigt regionale Unterschiede ohne Übersetzungseffekt
+    seiten:
+      - {url: https://www.siemens.com/en-gb/products/teamcenter/, region: EU, sprache: en}
+      - {url: https://www.siemens.com/en-us/products/teamcenter/, region: USA, sprache: en}
+      - {url: https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/, region: USA, sprache: en}
     aliase: [Teamcenter, Siemens NX, NX, Parasolid, Parasolids, I-DEAS, I.DEAS]
     news: ['"Teamcenter" visualization', '"Teamcenter" Siemens 3D']
 
   - name: Dassault 3DEXPERIENCE
     region: EU
     start: https://www.3ds.com/3dexperience
+    seiten:
+      - {url: https://www.3ds.com/de/3dexperience, region: EU, sprache: de}
+      - {url: https://www.3ds.com/3dexperience-platform}
+      - {url: https://www.3ds.com/virtual-twin}
+      - {url: https://www.3ds.com/de/virtual-twin, region: EU, sprache: de}
     aliase: [3DEXPERIENCE, 3D Experience, 3DX, Dassault Systèmes, Dassault Systemes, CATIA, SOLIDWORKS, ICEM Surf, 3DCATIA]
     news: ['"3DEXPERIENCE" Dassault', '"Dassault Systèmes" "virtual twin"']
 
   - name: NVIDIA Omniverse
     region: USA
     start: https://www.nvidia.com/en-us/omniverse/
+    seiten:
+      - {url: https://www.nvidia.com/de-de/omniverse/, region: EU, sprache: de}
+      - {url: https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/, region: EU, sprache: de}
     aliase: [Omniverse, NVIDIA]
     news: ['"Omniverse" industrial digital twin', '"Omniverse" manufacturing']
 

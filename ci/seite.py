@@ -13,4 +13,6 @@ def bauen():
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(vorlage.replace("/*DATEN*/null", roh), encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+    from . import export   # Tabellen zum Herunterladen, verlinkt im Reiter "Sources"
+    export.schreiben({**daten, "aenderungen_alle": lies_json(DATEN / "aenderungen.json", [])}, DOCS)
     return DOCS / "index.html"

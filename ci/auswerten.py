@@ -189,6 +189,7 @@ def auswerten(cfg, protokoll=print):
                  toene=dict(Counter(p["ton"] for p in f["seiten"] if p.get("ton"))),
                  klarheit=round(sum(k) / len(k), 1) if (k := [p["klarheit"] for p in f["seiten"] if p.get("klarheit")]) else None,
                  seiten_links=[{"url": p["url"], "titel": p["titel"], "seitentyp": p["seitentyp"], "datum": p["datum"]} for p in f["seiten"]][:8])
+        f["regional_vergleich"] = bewertung.regionalvergleich(f)
     nachrichten = news.auswerten(cfg, cache, THEMEN, THEMEN_MUSTER, mit_ki, protokoll)
     for f in firmen.values():
         n = nachrichten.get(f["name"], {"artikel": [], "analyse": {}})
