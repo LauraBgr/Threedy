@@ -23198,5 +23198,1732 @@
     "grund": "Threedy already has strong content and keyword usage here; no gap to close, and it’s already a strength."
    }
   ]
+ },
+ "4fe1fe24e1c15886|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert – intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats.",
+  "ueberschriften": [
+   "Software Applications for Converting, Viewing & Experiencing CAD Data",
+   "Designed to Fit Into Any Engineering Environment",
+   "SpinFire Convert",
+   "SpinFire Insight",
+   "SpinFire XR"
+  ],
+  "keywords": [
+   "3d viewer",
+   "cad conversion",
+   "cad visualization",
+   "spinfire convert",
+   "spinfire insight",
+   "spinfire xr",
+   "3d data exchange",
+   "multi cad formats",
+   "plm integration",
+   "sdk for developers",
+   "enterprise applications",
+   "cad data publishing",
+   "extended reality",
+   "design collaboration",
+   "cloud based 3d"
+  ],
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "ctas": [
+   "Talk to an Expert",
+   "Contact",
+   "Support",
+   "Read More"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb"
+  ],
+  "belege": [
+   "Trusted by Global Manufacturers",
+   "Leading manufacturers across the globe"
+  ],
+  "kunden": [],
+  "branchen": [
+   "manufacturing",
+   "engineering",
+   "plm",
+   "aerospace",
+   "automotive"
+  ],
+  "zielgruppe": "Engineering, IT, Developers, Enterprise",
+  "differenzierung": "Tech Soft 3D differentiates itself by offering a comprehensive, interoperable suite of 3D visualization and CAD conversion tools that integrate seamlessly into existing engineering and PLM environments, enabling faster collaboration and data reuse across teams and systems.",
+  "wertversprechen": [
+   "intuitive tools",
+   "seamless integration",
+   "fast dependable conversion",
+   "high-impact downstream use",
+   "reliable access to files",
+   "improved collaboration"
+  ],
+  "anwendungsfaelle": [
+   "cad translation",
+   "lightweight publishing",
+   "cad viewing",
+   "markups and collaboration",
+   "ar vr xr",
+   "plm integration"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "cad conversion",
+    "cad visualization",
+    "multi cad formats",
+    "plm integration",
+    "sdk for developers",
+    "enterprise applications",
+    "3d data exchange",
+    "extended reality",
+    "design collaboration"
+   ],
+   "produkt": [
+    "spinfire convert",
+    "spinfire insight",
+    "spinfire xr"
+   ],
+   "problem": [
+    "replace legacy cad viewer",
+    "share large cad files",
+    "integrate with plm",
+    "collaborate without native cad"
+   ]
+  },
+  "beleg_arten": [
+   "enterprise",
+   "kundenlogos"
+  ],
+  "ton": "technisch",
+  "klarheit": 4
+ },
+ "b6e0e0f54cb0b6f6|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Creo is the industry’s leading 3D CAD software. Try Creo Parametric for free today and start advancing your design capabilities.",
+  "ueberschriften": [
+   "Creo: Engineered to Save You Time",
+   "What is Creo?",
+   "PTC recognized as a leader in QKS Group MCAD review",
+   "What is Creo used for?",
+   "Design"
+  ],
+  "keywords": [
+   "creo",
+   "3d cad software",
+   "parametric 3d cad",
+   "mcad platform",
+   "design engineering",
+   "manufacturing integration",
+   "simulation tools",
+   "generative design",
+   "additive manufacturing",
+   "composite design",
+   "model-based definition",
+   "cam tools",
+   "digital thread",
+   "product development",
+   "design collaboration"
+  ],
+  "themen": [
+   "design_review",
+   "fertigung_und_produktion",
+   "ki_und_agenten",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Request a Spot",
+   "Buying Options",
+   "Contact Us",
+   "Creo trial page",
+   "Get the Creo Trial",
+   "Request a Spot",
+   "Get the Report",
+   "Explore Generative Design",
+   "Explore CAM Tools",
+   "Explore Additive Manufacturing"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "PTC recognized as a leader in QKS Group MCAD review",
+   "2026 SPARK Matrix™ for MCAD Platforms",
+   "300+ solution providers and system integrators"
+  ],
+  "kunden": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "consumer products",
+   "energy",
+   "medical devices"
+  ],
+  "zielgruppe": "Engineering, IT, Manufacturing & Production Engineers, CAD Managers & IT Leaders, Engineering & Business Leadership",
+  "differenzierung": "Creo integrates design, simulation, manufacturing, and model-based definition in a single, fully associative digital model, enabling end-to-end product development with reduced errors, faster cycles, and higher first-pass success rates.",
+  "wertversprechen": [
+   "faster design cycles",
+   "lower cost",
+   "better performance",
+   "fewer physical prototypes",
+   "improved reuse across product families",
+   "higher first-pass manufacturing success"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "manufacturing workflows",
+   "simulation and analysis",
+   "additive manufacturing",
+   "composite design",
+   "model-based definition"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d cad software",
+    "mcad platform",
+    "simulation tools",
+    "model-based definition",
+    "digital thread",
+    "product development",
+    "design collaboration"
+   ],
+   "produkt": [
+    "creo",
+    "creo parametric",
+    "creo simulate",
+    "creo ansys simulation",
+    "creo simulation live"
+   ],
+   "problem": [
+    "reduce physical prototypes",
+    "improve design collaboration",
+    "streamline manufacturing workflows",
+    "integrate simulation and design",
+    "optimize product development",
+    "avoid design handoffs"
+   ]
+  },
+  "beleg_arten": [
+   "auszeichnung",
+   "enterprise",
+   "partner"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "2348a3a61e86420c|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "de",
+  "hauptbotschaft": "Creo ist die branchenführende 3D-CAD-Software, die Produktdesign, Konstruktion und Fertigung in einer integrierten Umgebung vereint.",
+  "ueberschriften": [
+   "Creo: Entwickelt, um Ihnen Zeit zu sparen",
+   "Was ist Creo?",
+   "PTC im QKS-Group-MCAD-Report als Marktführer ausgezeichnet",
+   "Wofür wird Creo verwendet?",
+   "Design"
+  ],
+  "keywords": [
+   "3d cad software",
+   "parametrisches cad",
+   "product development",
+   "integrierte cad plattform",
+   "digitaler zwilling",
+   "creo parametric",
+   "mcad software",
+   "design optimization",
+   "fertigungsreife konstruktion",
+   "generatives design",
+   "cam integration",
+   "simulation tools",
+   "verbundwerkstoffe",
+   "time to market",
+   "digital thread"
+  ],
+  "themen": [
+   "design_review",
+   "fertigung_und_produktion",
+   "plm_integration",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Kontaktieren Sie uns",
+   "Creo jetzt testen",
+   "Creo-Testversionseite",
+   "Creo Testversion anfordern",
+   "Starten Sie unten",
+   "Sprechen Sie mit einem Creo-Experten",
+   "Partner suchen",
+   "Funktionen von Creo kennenlernen"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "demo",
+   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "PTC im QKS-Group-MCAD-Report als Marktführer ausgezeichnet",
+   "SPARK Matrix™ 2026 für MCAD-Plattformen",
+   "Über 300 Lösungsanbieter und Systemintegratoren direkt verfügbar"
+  ],
+  "kunden": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrie",
+   "maschinenbau"
+  ],
+  "zielgruppe": "Konstruktionsingenieure, Fertigungsingenieure, Simulationsexperten, CAD-Manager, IT-Führungskräfte, Engineering- und Unt",
+  "differenzierung": "Creo vereint Konstruktion, Simulation, Fertigung und modellbasierte Definition in einer einzigen, voll assoziativen CAD-Plattform mit integriertem Digital Thread.",
+  "wertversprechen": [
+   "niedrigere kosten",
+   "schnellere entwicklungszyklen",
+   "höhere leistungsfähigkeit",
+   "weniger physische prototypen",
+   "verbesserte wiederverwendung",
+   "höherer fertigungserfolg"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "fertigung_und_produktion",
+   "simulation_und_analyse",
+   "additive_fertigung",
+   "cam_workflow",
+   "modellbasierte_definition"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d cad software",
+    "mcad software",
+    "digitaler zwilling",
+    "design review",
+    "fertigung_und_produktion",
+    "simulation_und_analyse",
+    "generatives design",
+    "cam integration",
+    "modellbasierte_definition",
+    "digital thread"
+   ],
+   "produkt": [
+    "creo",
+    "creo parametric",
+    "ptc creo"
+   ],
+   "problem": [
+    "niedrigere kosten",
+    "schnellere entwicklung",
+    "weniger prototypen",
+    "fertigungsreife konstruktion",
+    "time to market",
+    "fehler bei übergaben"
+   ]
+  },
+  "beleg_arten": [
+   "auszeichnung",
+   "technische_tiefe",
+   "partner"
+  ],
+  "ton": "technisch",
+  "klarheit": 4
+ },
+ "a123382ba432a6b1|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "de",
+  "hauptbotschaft": "Verbinden Sie Mitarbeiter und Prozesse während Ihres gesamten Produktlebenszyklus durch eine zentrale Datenquelle mithilfe der Product Lifecycle Management (PLM)-Software von Siemens Teamcenter.",
+  "ueberschriften": [
+   "Teamcenter – PLM-Software | What's the state of AI in PLM?",
+   "Warum Teamcenter?",
+   "Nutzen Sie den digitalen Zwilling",
+   "Arbeiten Sie innovativ im Team",
+   "Setzen Sie auf den Marktführer"
+  ],
+  "keywords": [
+   "teamcenter plm",
+   "product lifecycle management",
+   "digitaler zwilling",
+   "plm software",
+   "cloud plm",
+   "saas plm",
+   "ai in plm",
+   "generative ai",
+   "konstruktionstiefe",
+   "geschäftliche bandbreite",
+   "kostenloses whitepaper",
+   "roi rechner",
+   "analystenberichte",
+   "movu robotics",
+   "realize live"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "cloud_und_saas",
+   "ki_und_agenten",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz"
+  ],
+  "ctas": [
+   "Pläne und Preise",
+   "Contact us",
+   "Read the eBook",
+   "Mehr erfahren",
+   "Lösen Sie die Lösungen erkunden",
+   "Jetzt testen",
+   "Mehr Informationen",
+   "Teamcenter X",
+   "Learn more",
+   "View more customer experiences"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "testversion",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "Gartner 2026 Magic Quadrant for PLM",
+   "ABI Research: Product Lifecycle Management for large discrete manufacturers",
+   "Forrester Wave: Product Lifecycle Management for Discrete Manufacturers, Q3 2025",
+   "Siemens Teamcenter accelerates product engineering from concept to prototype in months, not years",
+   "2026 Gartner AI Vendor Race: Siemens is the company to beat in manufacturing AI",
+   "Forrester Consulting: The Total Economic Impact™ of Siemens Teamcenter X",
+   "Case study: Movu Robotics – Digital backbone for global growth"
+  ],
+  "kunden": [
+   "Movu Robotics"
+  ],
+  "branchen": [
+   "industriemaschinen",
+   "schwermaschinen"
+  ],
+  "zielgruppe": "Engineering, IT, Management",
+  "differenzierung": "Teamcenter setzt sich durch eine einzigartige Kombination aus eingebetteter KI, umfassender GenAI-Integration, cloud-basiertem SaaS-Modell und umfassender PLM-Breite sowie Tiefe im Markt ab.",
+  "wertversprechen": [
+   "zweite quelle von wahrheit",
+   "schnelle wertschöpfung",
+   "skalierbar für wachstum",
+   "eingebettete ki",
+   "cloud-basiertes saas",
+   "integrierte genai"
+  ],
+  "anwendungsfaelle": [
+   "digitaler zwilling",
+   "design review",
+   "zusammenarbeit",
+   "service und wartung",
+   "fertigung und produktion",
+   "vertrieb und marketing"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "plm software",
+    "digitaler zwilling",
+    "cloud plm",
+    "saas plm",
+    "product lifecycle management",
+    "ai in plm",
+    "generative ai",
+    "konstruktionstiefe",
+    "geschäftliche bandbreite"
+   ],
+   "produkt": [
+    "teamcenter",
+    "teamcenter x",
+    "siemens teamcenter",
+    "movu robotics"
+   ],
+   "problem": [
+    "kostenloses whitepaper",
+    "roi rechner",
+    "analystenberichte",
+    "realize live",
+    "plm ganz nach ihrenwünschen"
+   ]
+  },
+  "beleg_arten": [
+   "fallstudie",
+   "zahlen",
+   "kundenlogos",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 4
+ },
+ "e6c9911bfa3b9b05|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software.",
+  "ueberschriften": [
+   "Teamcenter PLM software | Siemens recognized as a Leader in PLM software",
+   "Why Teamcenter?",
+   "Leverage the digital twin",
+   "Collaborate and innovate",
+   "Rely on the leader"
+  ],
+  "keywords": [
+   "teamcenter plm",
+   "product lifecycle management",
+   "digital twin",
+   "collaborative review",
+   "ai in plm",
+   "generative ai",
+   "cloud plm",
+   "saas plm",
+   "on premises plm",
+   "plm software",
+   "engineering software",
+   "product data management",
+   "multi cad integration",
+   "digital thread",
+   "plm integration"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "zusammenarbeit",
+   "plm_integration",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "design_review",
+   "fertigung_und_produktion"
+  ],
+  "ctas": [
+   "Plans and pricing",
+   "Contact us",
+   "Access the report",
+   "Find out more",
+   "Explore solutions",
+   "Read more",
+   "Calculate your ROI",
+   "Explore",
+   "Teamcenter X",
+   "View more customer experiences"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "Siemens recognized as a Leader in PLM software in the 2026 Gartner® Magic Quadrant™ for Product Lifecycle Management (PLM) software",
+   "2026 Gartner® AI Vendor Race, Siemens Is the Company to Beat in Manufacturing AI",
+   "ABI Research Product Lifecycle Management (PLM), for large discrete manufacturers",
+   "Forrester Research The Forrester Wave™: Product Lifecycle Management for Discrete Manufacturers, Q3 2025",
+   "Forrester Consulting study - The Total Economic Impact™ of Siemens Teamcenter X",
+   "Siemens Software : Teamcenter X",
+   "Movu Robotics"
+  ],
+  "kunden": [
+   "Movu Robotics"
+  ],
+  "branchen": [
+   "industrial machinery",
+   "automotive",
+   "aerospace",
+   "energy",
+   "discrete manufacturing"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Product Development",
+  "differenzierung": "Siemens Teamcenter steht durch integrierte KI, umfassende GenAI-Funktionen und eine skalierbare SaaS-Plattform mit Cloud-Integration im Markt hervor, unterstützt durch unabhängige Analystenbewertungen und Nachweis von ROI.",
+  "wertversprechen": [
+   "single source of truth",
+   "faster time to value",
+   "ai built for plm",
+   "cloud saas plm",
+   "scalable for growth",
+   "digital thread"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaborative engineering",
+   "digital twin management",
+   "product development",
+   "supply chain integration",
+   "service documentation"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "plm software",
+    "digital twin",
+    "product lifecycle management",
+    "cloud plm",
+    "saas plm",
+    "digital thread",
+    "product data management",
+    "multi cad integration"
+   ],
+   "produkt": [
+    "teamcenter",
+    "teamcenter x",
+    "teamcenter copilot",
+    "siemens teamcenter"
+   ],
+   "problem": [
+    "share large cad files",
+    "reduce prototypes",
+    "manage product data",
+    "collaborate across teams",
+    "track manufacturing regulations",
+    "accelerate product development"
+   ]
+  },
+  "beleg_arten": [
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "fallstudie",
+   "kundenlogos",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 4
+ },
+ "430c67787fd96c85|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Experience cloud PLM software as a service (SaaS) with Teamcenter X. Try the most trusted product lifecycle management (PLM) software for free!",
+  "ueberschriften": [
+   "Teamcenter | Teamcenter X",
+   "Calculate the value of cloud PLM",
+   "Why Teamcenter X?",
+   "Fast SaaS PLM",
+   "Scalable to your needs"
+  ],
+  "keywords": [
+   "teamcenter x",
+   "cloud plm",
+   "saas plm",
+   "product lifecycle management",
+   "plm software",
+   "digital twin",
+   "collaborative review",
+   "multi cad formats",
+   "ai in plm",
+   "generative ai",
+   "streaming larger data",
+   "browser based",
+   "plm for machine builders",
+   "plm for medical devices",
+   "semiconductor lifecycle management"
+  ],
+  "themen": [
+   "cloud_und_saas",
+   "digitaler_zwilling",
+   "design_review",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "ki_und_agenten",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing"
+  ],
+  "ctas": [
+   "Plans and pricing",
+   "Try now",
+   "Calculate your ROI",
+   "Read more",
+   "Explore solutions",
+   "Read this fact sheet",
+   "Read Teamcenter X eBook",
+   "Read Teamcenter X infographic",
+   "Learn more",
+   "Teamcenter X"
+  ],
+  "cta_typen": [
+   "preise",
+   "demo",
+   "testversion",
+   "dokumentation",
+   "download",
+   "event",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "Gartner 2026 Gartner® Magic Quadrant™ for Product Lifecycle Management (PLM) software",
+   "ABI Research Product Lifecycle Management (PLM) for large discrete manufacturers",
+   "Forrester Research The Forrester Wave™: Product Lifecycle Management for Discrete Manufacturers, Q3 2025",
+   "2026 Gartner® AI Vendor Race, Siemens Is the Company to Beat in Manufacturing AI",
+   "EnerVenue case study"
+  ],
+  "kunden": [
+   "EnerVenue"
+  ],
+  "branchen": [
+   "battery",
+   "machine builders",
+   "medical devices",
+   "semiconductor"
+  ],
+  "zielgruppe": "Engineering, IT, Management",
+  "differenzierung": "Teamcenter X combines the full Teamcenter PLM portfolio with the advantages of SaaS, including preconfigured best practices, fast time-to-value, and managed operations, all delivered securely in the cloud.",
+  "wertversprechen": [
+   "fast saas plm",
+   "scalable to your needs",
+   "secure cloud plm",
+   "reduce cost of ownership",
+   "get started quickly",
+   "all operations managed by siemens"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "digital twin",
+   "plm integration",
+   "service and maintenance",
+   "manufacturing and production",
+   "sales and marketing"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "cloud plm",
+    "saas plm",
+    "product lifecycle management",
+    "plm software",
+    "digital twin",
+    "multi cad formats",
+    "streaming larger data",
+    "browser based",
+    "plm integration"
+   ],
+   "produkt": [
+    "teamcenter x",
+    "teamcenter",
+    "designcenter",
+    "simcenter"
+   ],
+   "problem": [
+    "reduce cost of ownership",
+    "get started quickly",
+    "secure access to data",
+    "manage large cad files",
+    "streamline product development"
+   ]
+  },
+  "beleg_arten": [
+   "fallstudie",
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "enterprise",
+   "technische_tiefe"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "429ebadf98735eae|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "startseite",
+  "sprache": "de",
+  "hauptbotschaft": "Die 3DEXPERIENCE Plattform führt alle Facetten Ihres Unternehmens in einer zentralen Plattform zusammen, um die Zusammenarbeit zu fördern, die Ausführung zu optimieren und Innovationen voranzutreiben.",
+  "ueberschriften": [
+   "Die 3DEXPERIENCE Plattform",
+   "Eine Plattform, endlose Möglichkeiten",
+   "Entdecken Sie, welche Unterschiede die 3DEXPERIENCE Plattform einzigartig machen",
+   "A Unified Environment",
+   "Bereitstellung der Virtual Twin Experience"
+  ],
+  "keywords": [
+   "3dexperience platform",
+   "industrielle 3d visualisierung",
+   "digitaler zwilling",
+   "plm software",
+   "cloud basierte platform",
+   "collaborative design",
+   "virtual twin experience",
+   "kosten und roi",
+   "multi cad formate",
+   "streaming grosser daten",
+   "sicherheit und datenschutz",
+   "skalierbarkeit enterprise",
+   "ki und agenten",
+   "ar vr",
+   "service und wartung"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Mehr erfahren",
+   "Beitreten",
+   "Online kaufen",
+   "Vertrieb kontaktieren",
+   "Referenzberichte",
+   "Starten Sie noch heute"
+  ],
+  "cta_typen": [
+   "sonstiges",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "belege": [
+   "Valeo",
+   "Hyliko",
+   "Jamco",
+   "Airbus Helicopters",
+   "Referenzberichte"
+  ],
+  "kunden": [
+   "Valeo",
+   "Hyliko",
+   "Jamco",
+   "Airbus Helicopters"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "manufacturing"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Produktentwicklung, Vertrieb",
+  "differenzierung": "Die 3DEXPERIENCE Plattform verbindet Menschen, Ideen, Daten und Lösungen in einer einzigen kollaborativen Umgebung und fungiert als zentrale Informationsquelle für ganzheitliche Innovation und nachhaltige Entwicklung.",
+  "wertversprechen": [
+   "eine zentrale einheitliche umgebung",
+   "browserbasiert",
+   "sichere zusammenarbeit",
+   "cloud-basierte plattform",
+   "echtzeit-kollaboration",
+   "einheitliches datenmodell"
+  ],
+  "anwendungsfaelle": [
+   "nachhaltige innovation",
+   "virtueller zwilling",
+   "produktentwicklung",
+   "fertigungsbranche",
+   "kundenzusammenarbeit",
+   "datenmanagement"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3dexperience platform",
+    "digitaler zwilling",
+    "plm software",
+    "cloud basierte platform",
+    "collaborative design",
+    "virtual twin experience",
+    "multi cad formate",
+    "streaming grosser daten",
+    "sicherheit und datenschutz",
+    "skalierbarkeit enterprise"
+   ],
+   "produkt": [
+    "3dexperience platform",
+    "3dexperience works",
+    "3dexperience marketplace"
+   ],
+   "problem": [
+    "kosten und roi",
+    "share large cad files",
+    "reduce prototypes",
+    "collaborate across locations",
+    "manage complex data"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 4
+ },
+ "ee3e19b1b768a6c6|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "startseite",
+  "sprache": "en",
+  "hauptbotschaft": "The 3DEXPERIENCE platform brings together all aspects of your business in a single platform to increase collaboration, improve execution and accelerate innovation",
+  "ueberschriften": [
+   "The 3DEXPERIENCE platform",
+   "One platform, endless possibilities",
+   "Explore the differences making the 3DEXPERIENCE platform unique",
+   "A Unified Environment",
+   "Powering Virtual Twin Experience"
+  ],
+  "keywords": [
+   "3dexperience platform",
+   "industrial 3d visualization",
+   "cad integration",
+   "plm software",
+   "digital twin",
+   "cloud-based platform",
+   "collaborative design",
+   "virtual twin",
+   "sustainable innovation",
+   "role-based platform",
+   "marketplace",
+   "data science",
+   "ai agents",
+   "ar vr",
+   "enterprise collaboration"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Buy online",
+   "Contact Sales",
+   "Join the 3DEXPERIENCE platform user community",
+   "Discover what's new",
+   "View All Customer Stories"
+  ],
+  "cta_typen": [
+   "download",
+   "kontakt_vertrieb",
+   "event",
+   "video"
+  ],
+  "belege": [
+   "Nimbus Aerospace",
+   "CSADI",
+   "ETRIA",
+   "CAF",
+   "Ville de Meudon",
+   "Asahi Building-Wall",
+   "Valeo",
+   "Maxxis International by Cheng Shin Tire",
+   "GxP Readiness",
+   "Agentic Process Orchestration"
+  ],
+  "kunden": [
+   "Nimbus Aerospace",
+   "CSADI",
+   "ETRIA",
+   "Construcciones y Auxiliar de Ferrocarriles CAF",
+   "Ville de Meudon",
+   "Asahi Building-Wall",
+   "Valeo",
+   "Maxxis International by Cheng Shin Tire"
+  ],
+  "branchen": [
+   "aerospace",
+   "architecture",
+   "automotive",
+   "energy",
+   "construction",
+   "manufacturing",
+   "urban planning"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Design, Product Development",
+  "differenzierung": "The 3DEXPERIENCE platform unifies people, data, processes, and solutions in a single collaborative, cloud-based environment with a focus on virtual twin experience, sustainable innovation, and enterprise-wide scalability.",
+  "wertversprechen": [
+   "single version of truth",
+   "real-time collaboration",
+   "cloud-based platform",
+   "secure environment",
+   "unified data model",
+   "accelerate innovation"
+  ],
+  "anwendungsfaelle": [
+   "virtual twin experience",
+   "sustainable innovation",
+   "design and test products",
+   "collaborative innovation",
+   "digitalization of processes",
+   "industrial service marketplace"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3dexperience platform",
+    "digital twin",
+    "plm software",
+    "cloud-based platform",
+    "collaborative design",
+    "virtual twin",
+    "data science",
+    "ar vr",
+    "enterprise collaboration",
+    "industrial 3d visualization"
+   ],
+   "produkt": [
+    "3dexperience platform",
+    "3dexperience works",
+    "catia",
+    "modsim",
+    "gxp readiness",
+    "agentic process orchestration"
+   ],
+   "problem": [
+    "break free of it constraints",
+    "connect people and data",
+    "reduce physical prototyping",
+    "improve collaboration across teams",
+    "enable sustainable innovation",
+    "streamline product development"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "technische_tiefe",
+   "enterprise",
+   "sicherheit",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 5
+ },
+ "2ffeab635ba08a52|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "en",
+  "hauptbotschaft": "Virtual Twin Experiences drive the transition to a sustainable, generative economy with science-based virtual twins.",
+  "ueberschriften": [
+   "Virtual Twin Experiences",
+   "How Virtual Twins are Transforming the Future of Digital Twins?",
+   "Virtual Worlds for Real Life",
+   "Almost everything around you is enabled in some way by Dassault Systèmes.",
+   "Manufacturing Industries"
+  ],
+  "keywords": [
+   "virtual twin",
+   "digital twin",
+   "3d experience platform",
+   "virtual twin experience",
+   "virtual twin as a service",
+   "sustainable innovation",
+   "real-time simulation",
+   "product lifecycle",
+   "collaborative design",
+   "cloud-based simulation",
+   "biomechanical data",
+   "airflow optimization",
+   "circular economy",
+   "precision medicine",
+   "evtol development"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi",
+   "nachhaltigkeit"
+  ],
+  "ctas": [
+   "Start now",
+   "Buy online",
+   "Contact sales",
+   "Learn more about sustainable innovation",
+   "Learn more about ASICS",
+   "Learn more about Saint-Louis Hospital",
+   "Learn more about Bouygues Construction",
+   "Learn more about Hallberg-Rassy",
+   "Learn more about Peugeot Sport",
+   "Discover more customer stories"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "ASICS",
+   "Saint-Louis Hospital",
+   "Bouygues Construction",
+   "Hallberg-Rassy",
+   "Peugeot Sport",
+   "The Positive Home Project",
+   "Eco-Friendly Product Development",
+   "Circularity In Action",
+   "Energy Management Systems",
+   "Accelerated Battery Innovation"
+  ],
+  "kunden": [
+   "ASICS",
+   "Saint-Louis Hospital",
+   "Bouygues Construction",
+   "Hallberg-Rassy",
+   "Peugeot Sport"
+  ],
+  "branchen": [
+   "manufacturing industries",
+   "life sciences & healthcare",
+   "infrastructure & cities",
+   "marine & offshore",
+   "transportation & mobility"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Service, Research",
+  "differenzierung": "Ein Virtual Twin geht über einen Digital Twin hinaus, indem er nicht nur die physische Realität abbildet, sondern deren Verhalten und Evolution in Echtzeit simuliert und optimiert.",
+  "wertversprechen": [
+   "real-time simulation",
+   "sustainable innovation",
+   "predictive insights",
+   "end-to-end lifecycle",
+   "collaborative environment",
+   "fast insights, smarter decisions"
+  ],
+  "anwendungsfaelle": [
+   "performance optimization",
+   "sustainable innovation",
+   "informed decision-making",
+   "airflow simulation",
+   "product lifecycle management",
+   "virtual maintenance"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "virtual twin",
+    "digital twin",
+    "3d experience platform",
+    "sustainable innovation",
+    "real-time simulation",
+    "product lifecycle",
+    "collaborative design",
+    "cloud-based simulation",
+    "circular economy",
+    "precision medicine"
+   ],
+   "produkt": [
+    "3dexperience platform",
+    "virtual twin as a service",
+    "vtaas"
+   ],
+   "problem": [
+    "reduce infection risks",
+    "optimize ventilation",
+    "lower environmental footprint",
+    "accelerate evtol development",
+    "improve air quality",
+    "enhance aircraft maintenance"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 5
+ },
+ "88b6cfd94efec684|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "de",
+  "hauptbotschaft": "Betreten Sie die Welt der Virtual Twin Experiences jenseits der Digital Twins und optimieren Sie Produktivität und Nachhaltigkeit in verschiedenen Branchen.",
+  "ueberschriften": [
+   "Virtual Twin Experiences",
+   "Wie Virtual Twins die Zukunft der Digital Twins verändern?",
+   "Virtual Worlds for Real Life",
+   "Fast alles um Sie herum wird in irgendeiner Weise von Dassault Systèmes ermöglicht.",
+   "Virtual Twins für eine nachhaltige Zukunft"
+  ],
+  "keywords": [
+   "virtual twin",
+   "digital twin",
+   "3d experince platform",
+   "virtual twin experience",
+   "virtual twin as a service",
+   "cloudbasierte virtual twin experience",
+   "leistungsoptimierung",
+   "nachhaltige innovation",
+   "fundierte entscheidungsfindung",
+   "fertigungsbranche",
+   "life sciences",
+   "gesundheitswesen",
+   "infrastruktur und stadtplanung",
+   "simulation",
+   "lebenszyklus"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit"
+  ],
+  "ctas": [
+   "Starten Sie jetzt",
+   "Online kaufen",
+   "Vertrieb kontaktieren",
+   "Mehr über ASICS erfahren",
+   "Learn more about Saint-Louis Hospital",
+   "Mehr über Bouygues Construction erfahren",
+   "Mehr über Hallberg-Rassy erfahren",
+   "Mehr über Peugeot Sport erfahren",
+   "Unsere Branchen entdecken",
+   "Was ist der Virtual Twin eines Menschen?"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "ASICS",
+   "Saint-Louis Hospital",
+   "Bouygues Construction",
+   "Hallberg-Rassy",
+   "Peugeot Sport",
+   "Michel Tellier, Vice President of Experience as a Service bei Dassault Systèmes",
+   "Bernard Charlès, Mitbegründer von Dassault Systèmes"
+  ],
+  "kunden": [
+   "ASICS",
+   "Saint-Louis Hospital",
+   "Bouygues Construction",
+   "Hallberg-Rassy",
+   "Peugeot Sport"
+  ],
+  "branchen": [
+   "fertigung",
+   "life sciences",
+   "gesundheitswesen",
+   "infrastruktur",
+   "stadtplanung",
+   "schiffbau",
+   "fahrzeugbau",
+   "mobilität"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Forschung, Gesundheitswesen, Architektur",
+  "differenzierung": "Virtual Twins gehen über herkömmliche Digital Twins hinaus, indem sie physische Objekte, deren Verhalten und Entwicklung in Echtzeit simulieren und kontinuierlich mit Betriebsdaten weiterentwickeln.",
+  "wertversprechen": [
+   "cloudbasierte virtual twin experience",
+   "echtzeitsimulation",
+   "nachhaltige innovation",
+   "fundierte entscheidungsfindung",
+   "leistungsoptimierung",
+   "virtual twin as a service"
+  ],
+  "anwendungsfaelle": [
+   "optimierung von rechenzentren",
+   "verbesserung der flugzeugwartung",
+   "personalisierte gesundheitsversorgung",
+   "klimaschonendes bauen",
+   "hybrid-hyperautoentwicklung",
+   "airflow-simulation in kliniken"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "virtual twin",
+    "digital twin",
+    "3d experince platform",
+    "cloudbasierte virtual twin experience",
+    "simulation",
+    "lebenszyklus"
+   ],
+   "produkt": [
+    "3dexperience plattform",
+    "virtual twin as a service",
+    "vtaas"
+   ],
+   "problem": [
+    "optimierung von rechenzentren",
+    "verbesserung der flugzeugwartung",
+    "personalisierte gesundheitsversorgung",
+    "klimaschonendes bauen",
+    "hybrid-hyperautoentwicklung",
+    "airflow-simulation in kliniken"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 4
+ },
+ "baca807cbc3ff702|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "de",
+  "hauptbotschaft": "Entwickeln Sie industrielle digitale Zwillinge und Robotik-Simulationsanwendungen mit NVIDIA Omniverse, einer Sammlung von Bibliotheken und Microservices.",
+  "ueberschriften": [
+   "NVIDIA Omniverse | Was ist NVIDIA Omniverse?",
+   "NVIDIA Omniverse-Bibliotheken bieten KI-Agenten Tools für die Entwicklung physischer KI-Anwendungen",
+   "Kernbibliotheken und Dienste von Omniverse",
+   "Verbinden und strukturieren Sie 3D-Daten",
+   "Simulationsinhalte vorbereiten und verwalten"
+  ],
+  "keywords": [
+   "nvidia omniverse",
+   "physische ki",
+   "digitale zwillinge",
+   "robotersimulation",
+   "synthetische daten",
+   "openusd",
+   "rtx rendering",
+   "physiksimulation",
+   "sensorsimulation",
+   "industrielle digitalisierung",
+   "ki-agenten",
+   "simulation",
+   "3d-simulation",
+   "digital twin",
+   "softwareintegration"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Starten Sie die Entwicklung",
+   "Testen Sie OpenUSD-Samples",
+   "Ausführen eines ovrtx-Beispiels",
+   "Beginnen Sie mit ovphysx Quickstart",
+   "Bibliotheken erkunden",
+   "Blueprints anzeigen",
+   "Entdecken Sie Omniverse Labs",
+   "Digital-Twin-Workflows entdecken",
+   "Robotersimulation entdecken",
+   "Roboterlernen entdecken"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "download",
+   "video",
+   "dokumentation",
+   "event",
+   "sonstiges"
+  ],
+  "belege": [
+   "aveva",
+   "Rockwell Automation",
+   "Siemens",
+   "OpenAI GPT-6 Astra"
+  ],
+  "kunden": [
+   "aveva",
+   "Rockwell Automation",
+   "Siemens"
+  ],
+  "branchen": [
+   "automotive",
+   "industrie",
+   "fertigung",
+   "robotik",
+   "energie",
+   "logistik"
+  ],
+  "zielgruppe": "Entwickler, Softwarehersteller, Ingenieure, IT-Entscheider",
+  "differenzierung": "NVIDIA Omniverse unterscheidet sich durch modulare, agentenfähige Bibliotheken, die GPU-beschleunigte Physik, RTX-Rendering und Sensorsimulation in bestehende Anwendungen integrieren, um simulationsfähige Welten für physische KI zu schaffen.",
+  "wertversprechen": [
+   "gpu-beschleunigte physik",
+   "nvidia rtx rendering",
+   "sensorsimulation",
+   "openusd-interoperabilität",
+   "simulationsfähige assets",
+   "agentenfähige workflows"
+  ],
+  "anwendungsfaelle": [
+   "digitale zwillinge für ki-fabriken",
+   "industrielle digitale zwillinge",
+   "robotersimulation und lernen",
+   "generierung synthetischer daten",
+   "simulation autonomer fahrzeuge",
+   "simulationsfähige 3d-daten"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "digitaler_zwilling",
+    "robotersimulation",
+    "synthetische_datensätze",
+    "3d_simulation",
+    "openusd",
+    "physiksimulation",
+    "sensorsimulation",
+    "digital_twin",
+    "ki_agenten",
+    "softwareintegration"
+   ],
+   "produkt": [
+    "nvidia omniverse",
+    "ovrtx",
+    "ovphysx",
+    "openusd",
+    "nvidia rtx",
+    "gpt-6 astra"
+   ],
+   "problem": [
+    "integrieren von 3d-daten",
+    "simulationsfähige assets",
+    "physische genaue simulation",
+    "datengenerierung",
+    "roboterlernen",
+    "testen von autonomen fahrzeugen"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "partner",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "technisch",
+  "klarheit": 4
+ },
+ "9dae11400c39efd9|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "de",
+  "hauptbotschaft": "Erstellen Sie physikalisch genaue, KI-fähige digitale Zwillinge mit OpenUSD und NVIDIA Omniverse.",
+  "ueberschriften": [
+   "Digital Twins",
+   "Die Ära der KI-fähigen digitalen Zwillinge ist gekommen",
+   "Partner im Spotlight",
+   "Ökosystem",
+   "Entdecken Sie digitale Zwillinge, beschleunigt von NVIDIA Omniverse"
+  ],
+  "keywords": [
+   "digitaler zwilling",
+   "industrielle 3d-visualisierung",
+   "cad integration",
+   "plm integration",
+   "openusd",
+   "nvidia omniverse",
+   "ki und agenten",
+   "streaming grosser daten",
+   "multi cad formate",
+   "design review",
+   "zusammenarbeit",
+   "fertigung und produktion",
+   "service und wartung",
+   "vertrieb und marketing",
+   "cloud und saas"
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "nachhaltigkeit"
+  ],
+  "ctas": [
+   "Kontakt aufnehmen",
+   "Kontaktieren Sie uns",
+   "Starten Sie mit einem kostenlosen E-Book",
+   "Demo ansehen",
+   "Video ansehen",
+   "Interaktive Demo testen",
+   "Testen Sie Omniverse Blueprint jetzt",
+   "Pressemitteilung lesen",
+   "Interaktive Demo ausprobieren",
+   "Abonnieren"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "newsletter",
+   "demo",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "sonstiges"
+  ],
+  "belege": [
+   "Siemens und NVIDIA arbeiten zusammen",
+   "BMW Group",
+   "Continental und SoftServe",
+   "Siemens Energy",
+   "Siemens Gamesa",
+   "Britische Atomenergiebehörde (UKAEA)",
+   "Foxconn",
+   "Microsoft Azure",
+   "Wistron",
+   "Amazon Robotics"
+  ],
+  "kunden": [
+   "Siemens",
+   "BMW Group",
+   "Continental",
+   "SoftServe",
+   "Siemens Energy",
+   "Siemens Gamesa",
+   "UK Atomic Energy Authority",
+   "Foxconn",
+   "Microsoft Azure",
+   "Wistron",
+   "Amazon Robotics",
+   "Lowe’s",
+   "PepsiCo",
+   "WPP",
+   "The Coca-Cola Company"
+  ],
+  "branchen": [
+   "automotive",
+   "data_center",
+   "energy",
+   "manufacturing",
+   "retail",
+   "consumer_goods",
+   "science_and_research",
+   "telecommunications"
+  ],
+  "zielgruppe": "Engineering, IT, Produktentwicklung, Operations, Management, Forschung",
+  "differenzierung": "NVIDIA Omniverse kombiniert OpenUSD, physische Simulation und KI, um industrielle digitale Zwillinge in Echtzeit zu erstellen und zu betreiben, mit einer umfassenden Plattform für Zusammenarbeit und Innovation.",
+  "wertversprechen": [
+   "ki-fähige digitale zwillinge",
+   "physikalisch genaue simulation",
+   "beschleunigte entwicklung",
+   "echtzeit-rendering",
+   "integration mit openusd",
+   "physische ki-testfelder"
+  ],
+  "anwendungsfaelle": [
+   "optimierung von layouts",
+   "robotik und logistik",
+   "wartungsoptimierung",
+   "windparkdesign",
+   "fertigungsprozesse",
+   "ki-training für roboter"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "digitaler zwilling",
+    "industrielle 3d-visualisierung",
+    "plm integration",
+    "design review",
+    "zusammenarbeit",
+    "fertigung und produktion",
+    "service und wartung",
+    "vertrieb und marketing",
+    "cloud und saas",
+    "streaming grosser daten"
+   ],
+   "produkt": [
+    "nvidia omniverse",
+    "openusd",
+    "omniverse blueprints",
+    "ovx",
+    "nvidia ai enterprise"
+   ],
+   "problem": [
+    "beschleunigte entwicklungsprozesse",
+    "reduzierung von prototypen",
+    "optimierung von wartungsabläufen",
+    "training autonomer systeme",
+    "integration großer cad daten",
+    "remote monitoring"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "visionaer",
+  "klarheit": 4
+ },
+ "news|8969e19d9f46a398|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights PTC Creo View's strategic positioning within PTC's broader ecosystem, particularly in the context of the pending acquisition by Schneider Electric. Recent announcements emphasize AI integration, digital thread capabilities, and enterprise scalability, reinforcing PTC's focus on intelligent product lifecycle transformation and industrial digitalization.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-07",
+    "art": "produkt",
+    "beschreibung": "PTC introduced expanded AI capabilities in Creo and Onshape, including model-aware design assistance, predictive modeling, AI agents, and workflow automation.",
+    "quelle": "ARC Advisory Group"
+   },
+   {
+    "datum": "2026-12-01",
+    "art": "partnerschaft",
+    "beschreibung": "Birlasoft and PTC expanded their strategic relationship to accelerate intelligent product lifecycle transformation.",
+    "quelle": "EquityBulls"
+   },
+   {
+    "datum": "2026-11-09",
+    "art": "kunde",
+    "beschreibung": "GE Appliances shared success stories using Creo and Creo View for MBD development with 3DA models.",
+    "quelle": "note"
+   },
+   {
+    "datum": "2026-11-03",
+    "art": "personal",
+    "beschreibung": "Jon Stevenson was appointed Chief Product Officer at PTC, taking over product strategy.",
+    "quelle": "med-eng.de"
+   },
+   {
+    "datum": "2026-10-05",
+    "art": "uebernahme",
+    "beschreibung": "Schneider Electric agreed to acquire PTC for $22.6 billion in a cash transaction.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-08-06",
+    "art": "produkt",
+    "beschreibung": "Creo received 'Triple A' AI enhancements as part of PTC's roadmap advancement.",
+    "quelle": "develop3d"
+   },
+   {
+    "datum": "2026-08-11",
+    "art": "sonstiges",
+    "beschreibung": "PTC expressed ambition to become the 'memory inside every machine'.",
+    "quelle": "yespress.io"
+   },
+   {
+    "datum": "2026-10-05",
+    "art": "uebernahme",
+    "beschreibung": "Schneider Electric announced its $22.6 billion acquisition of PTC, aiming to strengthen its automation software offering.",
+    "quelle": "Design News"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "plm_integration",
+   "design_review",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "fertigung_und_produktion",
+   "service_und_wartung"
+  ],
+  "botschaften": [
+   "PTC wants to become the memory inside every machine",
+   "Schneider Electric pays $22.6 billion for PTC to bolster automation software offering",
+   "PTC has introduced expanded artificial intelligence capabilities in Creo and Onshape",
+   "Birlasoft and PTC enter a new strategic phase to accelerate intelligent product lifecycle transformation",
+   "GE Appliances, a home appliance manufacturer under Haier, has used Creo and Creo View for years"
+  ],
+  "keywords": [
+   "ptc",
+   "creo",
+   "ai",
+   "digital thread",
+   "product lifecycle",
+   "schneider electric",
+   "acquisition",
+   "3da",
+   "mbd",
+   "enterprise"
+  ]
  }
 }

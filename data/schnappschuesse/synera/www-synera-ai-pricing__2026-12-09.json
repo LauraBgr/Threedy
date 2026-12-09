@@ -1,0 +1,25 @@
+{
+ "firma": "Synera",
+ "region": "EU",
+ "url": "https://www.synera.ai/pricing",
+ "datum": "2026-12-09",
+ "fingerabdruck": "31f70b717c99a695",
+ "titel": "Pricing & the advantages of the token-based licensing system",
+ "beschreibung": "Find all about the pricing of Synera and the advantagesof the token-based licensing system. It gives engineers the full flexibility they need.",
+ "sprache": "en",
+ "ueberschriften": [
+  "Pricing that gives you maximum flexibility",
+  "The token system as a digital currency",
+  "Want to know more?"
+ ],
+ "cta_kandidaten": [
+  "Pricing Model",
+  "Contact",
+  "Demo",
+  "Watch a demo",
+  "Get in contact with us",
+  "Contact us",
+  "Pricing"
+ ],
+ "text": "Unparalleled flexibility Multiple users can use different software simultaneously, as long as there are enough tokens available. This allows large organizations or teams with diverse software needs to operate seamlessly without conflict over resources. Resource utilization With the token-based licensing system, tokens are only consumed when a software is in use and are immediately returned to the pool once the software is closed. This means you're never wasting resources - your tokens are always either actively in use or available for use. Cost-Effectiveness Rather than purchasing separate licenses for each software, you have a pool of tokens that can be used across the whole Synera platform. This can be especially beneficial for organizations that only occasionally use certain functionality, as it eliminates the need for costly individual licenses that are only used sporadically. The Synera token system allows licenses to be ordered more precisely. This avoids the purchase of unnecessary licenses and enables a more efficient use of our resources. Impressive solution! Heinrich Schmidt Consultant Digitalization, ARRK Engineering GmbH The token system as a digital currency Want to know more? This token based licensing system is particularly valuable for larger organizations, where different teams may need to use different software at different times. With Synera you can always ensure you're making the most out of your resources. Remember, the specifics may vary depending on your specific agreement with Synera. For the most accurate and up-to-date information, please contact Synera directly. Contact us Does the licensing system align with the requirements of my enterprise IT infrastructure? Certainly, our services employ the industry-standard RLM licensing server technology for seamless operations. In the majority of instances, organizations already have an RLM license server in place. Therefore, integrating Synera into your current system can be accomplished with minimal effort, ensuring smooth, uninterrupted operation. What is the necessary number of tokens for my specific usage? The allocation of tokens will be tailored according to your unique use case and the number of users within your organization. During the onboarding process, we will monitor utilization trends closely. This will enable us to optimally calibrate your token pool to suit your specific needs, thus ensuring a seamless operation and maximum efficiency for your team. Is it necessary to repurchase tokens after they have been utilized? The tokens, within our system, aren't depleted upon usage. Instead, they are re-deposited into the available pool for reuse by other users. This is an integral part of what is termed as a \"floating token system\". How can I see the token utilization for my users? Synera itself will not offer this functionality, but we have decided to use the industry-wide established RLM licence manager from Reprise. This already has a user interface that allows, among other things, to view the current token utilisation. The Reprise software also writes out log data that can be analysed and visualised in tools such as OpenLM. Our clients highly appreciate the adaptability of the new token system. They especially value the ability to use multiple features and add-ins simultaneously, with instant token returns, resulting in a very efficient cross-team & cross-department collaboration. David Leidenfrost Customer Success Lead, Synera"
+}

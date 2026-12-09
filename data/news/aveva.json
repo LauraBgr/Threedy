@@ -1,7 +1,40 @@
 {
  "firma": "AVEVA",
- "abgerufen": "2026-12-08",
+ "abgerufen": "2026-12-09",
  "artikel": [
+  {
+   "titel": "TDengine Showcases AI-Powered PI System Alternative at SPS 2026",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tdengine-showcases-ai-powered-pi-140000612.html",
+   "quelle": "Yahoo Finance",
+   "datum": "2026-12-09",
+   "auszug": "TDengine showcased its AI-powered alternative to the AVEVA PI System at SPS 2026, held November 24–26 in Nuremberg, Germany. Together with its European partner Quindoo, TDengine demonstrated how ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "South32 selects AVEVA as partner for tech-forward Hermosa mine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGUwaUhZSzRjdGFuOXhPLThibnBTX29mUkd1Si1KbEd3MlVVUFdYM2RhOWRMNXB3b1hTd2FnbThLd2FBVWdVSV9XYzBBMlRuTHVCTUdJUm15MHdqRjhKTnNGZkU3ZGFFZVRnckt6UTJIRy13aHFOcG5Zb1o2NmdaS3F6VVhqQzhibWxuMDZiQlVqaWFOVk04SFRpVFFjeDNPWlZRUGM2N0M3T051b3dV?oc=5",
+   "quelle": "Mining Weekly",
+   "datum": "2026-12-09",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "South32 picks AVEVA for digital Hermosa mine in Arizona",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQW5nSXh1bmo4NlRsNlBqdzlNVnB3NVZ4VTNLTkVxSmp4NlJ5NFlDZTYxd3hNcGQzT2VVNUVBZGhUclVtTE5hbGNQLUhpOHhiYUZjbkdBOG1CZDVNYXkxTW5uSUU0b0tUX3ZuMXR0OEFTb18xN0hiQ3FiTGg5NnpRdGRUT194LVRTTTk4NQ?oc=5",
+   "quelle": "IT Brief Australia",
+   "datum": "2026-12-09",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
+  },
   {
    "titel": "Digital infrastructure - The foundation for building Vietnam's industrial competitiveness.",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW5iNkFhWWtFVFhvV3NSZTU1dWZKVlhZZ1Fjc00zMjloTDYxUzV2Y25weDBqZ1MydG5nN3BuRGNJamVFMDZJd001bm5vaXd5VUdvYmpKcWpaTDRjbDJnSzlfVzZfNm4zUVZVTWhCMVoyT1BsTHlEaUxCcmNib20xQ1JpNmxRZmUtRmFBVjUxbXVLQVJlXzdNamctZw?oc=5",
@@ -12,6 +45,66 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Mundo Conectado: el plan de AVEVA para la transformación de la industria",
+   "link": "https://www.aveva.com/es-es/perspectives/blog/connected-world-aveva-s-blueprint-for-industry-transformation/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Descubra cómo la inteligencia industrial como servicio (IIaaS) constituye la clave para abrir un mundo de posibilidades para la industria en la hoja de ruta de productos de AVEVA.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Saque el máximo partido al Advanced Work Packaging como EPC",
+   "link": "https://www.aveva.com/es-es/perspectives/blog/make-the-most-of-advanced-work-packaging-as-an-epc/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Los expertos de AVEVA explican cuáles son las mejores prácticas de AWP para lograr una reducción del 10 % de los costes, un aumento del 25 % de la productividad y una mejora de la seguridad.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "AVEVA to build a connected digital foundation for South32 Hermosa",
+   "link": "https://www.aveva.com/en/about/news/press-releases/2026/aveva-to-build-a-connected-digital-foundation-for-south32-hermosa/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "From day one, AVEVA’s CONNECT will bring together data across the mine-to-market value chain, enabling integrated decision-making at South32’s next-generation Hermosa project.\r\n\r\n",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Accelerating the energy transition through digital transformation",
+   "link": "https://www.aveva.com/en/perspectives/blog/accelerating-the-energy-transition-through-digital-transformation/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Power companies are under pressure to incorporate more renewable resources into the grid and deliver reliable, resilient power—all while ensuring safe, efficient operations. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "AVEVA PI Server boosts operational data management 10x",
+   "link": "https://www.aveva.com/en/perspectives/blog/boosting-operational-data-management-maturity-by-10x-to-drive-efficiency/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Boost operational data management maturity by 10x with hybrid data infrastructure. See how AVEVA helped Drax and Cargill improve productivity and scale quickly.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Chemical industry maximizes data management ROI with AVEVA",
+   "link": "https://www.aveva.com/en/perspectives/blog/chemical-operators-during-aveva-world-2023/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": " This blog presents key highlights shared through AVEVA World SF 2023 about what chemical companies are doing to improve the use of their data in both engineering and operations and expand the value of their digital investments. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
@@ -43,6 +136,17 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "L'agenzia canadese per la sicurezza informatica aveva avvertito Thomson Reuters di un possibile attacco hacker da parte della Cina nel 2024",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DZnBfMTh5LVVlWUluUWhJbkdHT0pQa0VhVldyZG5SQnREU2JFMTBYVHZvLUFHNkVvMnlfaWZueVdXYmZzVldMc29VWlB0Wng5Qi1Zc1doUWZFWEdOZWZKOGVLbGNRYXNYZDJ1S0R4NkJFdk54YXFn?oc=5",
+   "quelle": "TradingView",
+   "datum": "2026-12-07",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "A digital thread: What it is and why you need it",
@@ -234,6 +338,17 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "AVEVA’s AI-driven Marine Design to Build reaches shipyards in December",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmJ0X3lMUWxtQVFtMzRIb25LREFXbW1fNWw3TklaM2U5SUZ2RnMwcTVaMHhfNjZKVGFHck9ZbW4zdVNZNjU3UmdDOXByTDh0S0Nkd19ndHhLUGlVbnBxVzV4ZTB2UWhGRGctWndOOVFlMllaYUFzdmE1ZVEyMnk0ODZYQWg3ZndhYktObkJmYWs3UVRiM2V4dkJIS2EzdlU2RDhOYnFZV0FvQzJNVllFOGdwZmxURXJBcG9pSU9uVWhzZlE?oc=5",
+   "quelle": "Digital Ship",
+   "datum": "2026-11-20",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "AVEVA brings AI deeper into shipyard design workflows",
@@ -734,127 +849,6 @@
    "herkunft": "Google News",
    "suche": "\"AVEVA\"",
    "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "Schneider Electric to acquire the rest of industrial software company Aveva for $4.4bn",
-   "link": "https://www.datacenterdynamics.com/en/news/schneider-electric-to-acquire-the-rest-of-industrial-software-company-aveva-for-44bn/",
-   "quelle": "Datacenter Dynamics",
-   "datum": "2026-10-14",
-   "auszug": "French industrial group Schneider Electric will acquire all remaining shares of British industrial software company Aveva, in a deal that values the whole business at around $10.8 billion. Schneider ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-12-07"
-  },
-  {
-   "titel": "AVEVA、産業用AIビジョンと成長戦略を発表--データ基盤「CONNECT」で実現すること",
-   "link": "https://japan.zdnet.com/article/35253383/",
-   "quelle": "ZDNet",
-   "datum": "2026-10-09",
-   "auszug": "産業用ソフトウェアなどを手掛ける英AVEVAの日本法人は10月8日、「AVEVA 事業戦略および産業用AI ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "AVEVA Shapes Industrial AI: Humans in Control",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmtJeUhSUG9ncVhXSlRkb0FVaURhTUlnak8wOFp2a1QyYmlmX05iV3dEN1FYaDZneEdacVIzbFI3M0NZSTF5cGdGbjhuMWFaQzVLSlZfNWZJQlRHRnpjZ2tQX2plWXdBenFWcDZHTnc0SzlVRnAtSUZ6cVA0ZjNaVU1KTEo?oc=5",
-   "quelle": "Brief IA",
-   "datum": "2026-10-08",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-12-07"
-  },
-  {
-   "titel": "Wie der PTC-Deal Schneider im Wettbewerb mit Siemens stärkt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSFJNSDRyYmVsWTNXUm9iS01UM1hDank2b3l4S05BaV9HT21xcVktSzdwczk3aXlzSnhDcnJDNkdFU1VhYi1GNnJ3dDVEdnQzWVNIaGQtS29zNlZMMXR0SjVNNGlRTHo2MmNoYWpzZTVEaUJ2aktrQW1PbVJvUXZfQkhlb003RWdEczc1WncxMkVYeG9NUnRnTnljYkpKR0NrY3lUOWdjVjJmUUlCUUhYdjFNUXluZw?oc=5",
-   "quelle": "all-electronics.de",
-   "datum": "2026-10-06",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA Pipeline Integrity Monitor",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-253-01",
-   "quelle": "cisa",
-   "datum": "2026-09-10",
-   "auszug": "v3 8.4 AVEVA AVEVA Pipeline Integrity Monitor Use of Hard-coded Cryptographic Key, Use of a Broken or Risky Cryptographic ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "Aveva Appoints Brock Ballard as CRO effective 1st October 2026",
-   "link": "https://intlbm.com/2026/08/28/aveva-appoints-brock-ballard-as-cro-effective-1st-october-2026/",
-   "quelle": "intlbm",
-   "datum": "2026-08-28",
-   "auszug": "AVEVA, a global leader in industrial software, recently announced the appointment of Brock Ballard as Chief Revenue Officer ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Brock Ballard wird Chief Revenue Officer bei Aveva",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOU1JNXVoWFhIWi1sTm9aX0d3bVlhN2l3VWk0WUltRUw5dXh2TFZWSl9yWG1sWVNVcFY3SzJ3T1JPZExLWUs4d2htMFZmTW0xV1BieW80RGVQMWdtSWc1QWRCRjVEZld5ejRHTWM0WTFMY1h0SlhRNnJXVjFuRXdRNUZaUFJEalBYdGthbFB1YmhOdGlkM1dvRGk1VkV3VzUxN3I5anBqc1JMS2ZqU3ZOY094V3NyZ3dtTWJCQ3NZNA?oc=5",
-   "quelle": "Industrieanzeiger",
-   "datum": "2026-08-26",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "AVEVA announces appointment of new Chief Revenue Officer, Brock Ballard from 1 October 2026",
-   "link": "https://www.zawya.com/en/press-release/people-in-the-news/aveva-announces-appointment-of-new-chief-revenue-officer-brock-ballard-from-1-october-2026-469047",
-   "quelle": "Zawya",
-   "datum": "2026-08-26",
-   "auszug": "Brock joins the team from Bentley Systems following an extensive recruitment process led by AVEVA; he will succeed Sue Quense in ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-12-08"
-  },
-  {
-   "titel": "aveva-historian-mcpserver",
-   "link": "https://github.com/chewcw/aveva-historian-mcpserver",
-   "quelle": "GitHub",
-   "datum": "2026-07-31",
-   "auszug": "Historian datasets can be far larger than a chat model's context window. This server uses a dual-response pattern: ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-12-07"
-  },
-  {
-   "titel": "Spezialisierte KI-Assistenten beschleunigen Industrie-Entscheidungen",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2F5dWxGYlc5Z215U3lwa3pfak5aVmhSUWlHemx5TXg5RDhrNzJZVkFOOXFDdjY0eUE3SHBEWDRMVlZlSjgxVVpTMndpX2Y1OU14MUJtYTNGb3dzTzY0bzNSc1Q4Zl91b2YzUV8xWlpyeWNZZEVwWUpRNnI5NXFSdTBzMk90YV9SbHlLd3RfVG1yaHFTdmVmMW5KaVdNQ21wMlBmcjc1LVJnTjFwTl9GLWRQVkF4RzZFRkkxRGxpUUg3UQ?oc=5",
-   "quelle": "BigData-Insider",
-   "datum": "2026-07-29",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Schneider buys Cognite for $3.1bn to strengthen its Aveva business",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDRZcGJac2FKUkVZaHRnb25PUXZwT3ZIRTV4V3JjU1l2TXNyOWFhd09TVk9CMmhiMU9fM2NVbS1Fd2l2R0kxSHNfM1ByN2J3UmNLQ01vQ1JtVzNpNHRXZWJMX0JGOTdGVXh0WkY4QWpaNl9tOGVtejVyellnRU1aS2xzZXVrYVBOWG53S1NodzJEcWh2MmZ3MFZR?oc=5",
-   "quelle": "drivesncontrols.com",
-   "datum": "2026-07-01",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
   }
  ]
 }

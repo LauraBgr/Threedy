@@ -1006,6 +1006,38 @@
   ],
   "hauptbotschaft": "Konvertieren, anzeigen und erleben Sie CAD-Daten mit SpinFire Convert, SpinFire Insight und SpinFire XR — intuitive Werkzeuge für den Datenaustausch, die Zusammenarbeit und immersive 3D-Visualisierung."
  },
+ "https://www.techsoft3d.com/enterprise/": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "intuitive tools",
+   "seamless integration",
+   "fast dependable conversion",
+   "high-impact downstream use",
+   "reliable access to files",
+   "improved collaboration"
+  ],
+  "branchen": [
+   "manufacturing",
+   "engineering",
+   "plm",
+   "aerospace",
+   "automotive"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert – intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats."
+ },
  "https://viewer.kisters.de/en/": {
   "themen": [
    "browserbasiert",
@@ -1049,6 +1081,44 @@
   "hauptbotschaft": "Use 3D CAD data for everyone – through a fast, intuitive and easy-to-use viewer."
  },
  "https://viewer.kisters.de/en/products/3dviewstation-product-family.html": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "fast 3d cad viewer",
+   "multi cad capable",
+   "no software installation",
+   "cost efficient",
+   "easy integration",
+   "secure visualization"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "testversion",
+   "download",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Cost-Efficient & MultiCAD-Capable Viewer | 3DViewStation"
+ },
+ "https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html": {
   "themen": [
    "browserbasiert",
    "multi_cad_formate",
@@ -1166,6 +1236,83 @@
   ],
   "hauptbotschaft": "PTC Product View ist eine einfache und zugleich leistungsfähige Visualisierungstechnologie, die eine nahezu mühelose Zusammenarbeit zwischen mehreren lokalen und globalen Entwicklungs-Teams ermöglicht."
  },
+ "https://www.ptc.com/en/products/creo": {
+  "themen": [
+   "design_review",
+   "fertigung_und_produktion",
+   "ki_und_agenten",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "faster design cycles",
+   "lower cost",
+   "better performance",
+   "fewer physical prototypes",
+   "improved reuse across product families",
+   "higher first-pass manufacturing success"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "consumer products",
+   "energy",
+   "medical devices"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Creo is the industry’s leading 3D CAD software. Try Creo Parametric for free today and start advancing your design capabilities."
+ },
+ "https://www.ptc.com/de/products/creo": {
+  "themen": [
+   "design_review",
+   "fertigung_und_produktion",
+   "plm_integration",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "niedrigere kosten",
+   "schnellere entwicklungszyklen",
+   "höhere leistungsfähigkeit",
+   "weniger physische prototypen",
+   "verbesserte wiederverwendung",
+   "höherer fertigungserfolg"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrie",
+   "maschinenbau"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "demo",
+   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Creo ist die branchenführende 3D-CAD-Software, die Produktdesign, Konstruktion und Fertigung in einer integrierten Umgebung vereint."
+ },
  "https://plm.sw.siemens.com/en-US/teamcenter/": {
   "themen": [
    "digitaler_zwilling",
@@ -1208,6 +1355,171 @@
    "sonstiges"
   ],
   "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software."
+ },
+ "https://www.siemens.com/de-de/products/teamcenter/": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "cloud_und_saas",
+   "ki_und_agenten",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz"
+  ],
+  "wertversprechen": [
+   "zweite quelle von wahrheit",
+   "schnelle wertschöpfung",
+   "skalierbar für wachstum",
+   "eingebettete ki",
+   "cloud-basiertes saas",
+   "integrierte genai"
+  ],
+  "branchen": [
+   "industriemaschinen",
+   "schwermaschinen"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "testversion",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Verbinden Sie Mitarbeiter und Prozesse während Ihres gesamten Produktlebenszyklus durch eine zentrale Datenquelle mithilfe der Product Lifecycle Management (PLM)-Software von Siemens Teamcenter."
+ },
+ "https://www.siemens.com/en-gb/products/teamcenter/": {
+  "themen": [
+   "digitaler_zwilling",
+   "zusammenarbeit",
+   "plm_integration",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "design_review",
+   "fertigung_und_produktion"
+  ],
+  "wertversprechen": [
+   "single source of truth",
+   "faster time to value",
+   "ai built for plm",
+   "cloud saas plm",
+   "scalable for growth",
+   "digital thread"
+  ],
+  "branchen": [
+   "industrial machinery",
+   "automotive",
+   "aerospace",
+   "energy",
+   "discrete manufacturing"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software."
+ },
+ "https://www.siemens.com/en-us/products/teamcenter/": {
+  "themen": [
+   "digitaler_zwilling",
+   "zusammenarbeit",
+   "plm_integration",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "design_review",
+   "fertigung_und_produktion"
+  ],
+  "wertversprechen": [
+   "single source of truth",
+   "faster decisions with ai",
+   "cloud saas plm",
+   "digital thread",
+   "embedded ai",
+   "scalable for growth"
+  ],
+  "branchen": [
+   "industrial machinery",
+   "discrete manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "electronics"
+  ],
+  "cta_typen": [
+   "preise",
+   "kontakt_vertrieb",
+   "video",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "preise",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software."
+ },
+ "https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/": {
+  "themen": [
+   "cloud_und_saas",
+   "digitaler_zwilling",
+   "design_review",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "ki_und_agenten",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing"
+  ],
+  "wertversprechen": [
+   "fast saas plm",
+   "scalable to your needs",
+   "secure cloud plm",
+   "reduce cost of ownership",
+   "get started quickly",
+   "all operations managed by siemens"
+  ],
+  "branchen": [
+   "battery",
+   "machine builders",
+   "medical devices",
+   "semiconductor"
+  ],
+  "cta_typen": [
+   "preise",
+   "demo",
+   "testversion",
+   "dokumentation",
+   "download",
+   "event",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Experience cloud PLM software as a service (SaaS) with Teamcenter X. Try the most trusted product lifecycle management (PLM) software for free!"
  },
  "https://www.3ds.com/3dexperience": {
   "themen": [
@@ -1255,6 +1567,173 @@
   ],
   "hauptbotschaft": "3DEXPERIENCE brings together virtual companions, collective intelligence and science-grade AI in one unified environment, supporting faster product development."
  },
+ "https://www.3ds.com/de/3dexperience": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "eine zentrale einheitliche umgebung",
+   "browserbasiert",
+   "sichere zusammenarbeit",
+   "cloud-basierte plattform",
+   "echtzeit-kollaboration",
+   "einheitliches datenmodell"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "manufacturing"
+  ],
+  "cta_typen": [
+   "sonstiges",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Die 3DEXPERIENCE Plattform führt alle Facetten Ihres Unternehmens in einer zentralen Plattform zusammen, um die Zusammenarbeit zu fördern, die Ausführung zu optimieren und Innovationen voranzutreiben."
+ },
+ "https://www.3ds.com/3dexperience-platform": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "single version of truth",
+   "real-time collaboration",
+   "cloud-based platform",
+   "secure environment",
+   "unified data model",
+   "accelerate innovation"
+  ],
+  "branchen": [
+   "aerospace",
+   "architecture",
+   "automotive",
+   "energy",
+   "construction",
+   "manufacturing",
+   "urban planning"
+  ],
+  "cta_typen": [
+   "download",
+   "kontakt_vertrieb",
+   "event",
+   "video"
+  ],
+  "hauptbotschaft": "The 3DEXPERIENCE platform brings together all aspects of your business in a single platform to increase collaboration, improve execution and accelerate innovation"
+ },
+ "https://www.3ds.com/virtual-twin": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi",
+   "nachhaltigkeit"
+  ],
+  "wertversprechen": [
+   "real-time simulation",
+   "sustainable innovation",
+   "predictive insights",
+   "end-to-end lifecycle",
+   "collaborative environment",
+   "fast insights, smarter decisions"
+  ],
+  "branchen": [
+   "manufacturing industries",
+   "life sciences & healthcare",
+   "infrastructure & cities",
+   "marine & offshore",
+   "transportation & mobility"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Virtual Twin Experiences drive the transition to a sustainable, generative economy with science-based virtual twins."
+ },
+ "https://www.3ds.com/de/virtual-twin": {
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit"
+  ],
+  "wertversprechen": [
+   "cloudbasierte virtual twin experience",
+   "echtzeitsimulation",
+   "nachhaltige innovation",
+   "fundierte entscheidungsfindung",
+   "leistungsoptimierung",
+   "virtual twin as a service"
+  ],
+  "branchen": [
+   "fertigung",
+   "life sciences",
+   "gesundheitswesen",
+   "infrastruktur",
+   "stadtplanung",
+   "schiffbau",
+   "fahrzeugbau",
+   "mobilität"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Betreten Sie die Welt der Virtual Twin Experiences jenseits der Digital Twins und optimieren Sie Produktivität und Nachhaltigkeit in verschiedenen Branchen."
+ },
  "https://www.nvidia.com/en-us/omniverse/": {
   "themen": [
    "digitaler_zwilling",
@@ -1292,6 +1771,95 @@
    "sonstiges"
   ],
   "hauptbotschaft": "Build industrial digital twins and robotics simulation applications using NVIDIA Omniverse, a collection of libraries and microservices."
+ },
+ "https://www.nvidia.com/de-de/omniverse/": {
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "gpu-beschleunigte physik",
+   "nvidia rtx rendering",
+   "sensorsimulation",
+   "openusd-interoperabilität",
+   "simulationsfähige assets",
+   "agentenfähige workflows"
+  ],
+  "branchen": [
+   "automotive",
+   "industrie",
+   "fertigung",
+   "robotik",
+   "energie",
+   "logistik"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "download",
+   "video",
+   "dokumentation",
+   "event",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Entwickeln Sie industrielle digitale Zwillinge und Robotik-Simulationsanwendungen mit NVIDIA Omniverse, einer Sammlung von Bibliotheken und Microservices."
+ },
+ "https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/": {
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "nachhaltigkeit"
+  ],
+  "wertversprechen": [
+   "ki-fähige digitale zwillinge",
+   "physikalisch genaue simulation",
+   "beschleunigte entwicklung",
+   "echtzeit-rendering",
+   "integration mit openusd",
+   "physische ki-testfelder"
+  ],
+  "branchen": [
+   "automotive",
+   "data_center",
+   "energy",
+   "manufacturing",
+   "retail",
+   "consumer_goods",
+   "science_and_research",
+   "telecommunications"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "newsletter",
+   "demo",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Erstellen Sie physikalisch genaue, KI-fähige digitale Zwillinge mit OpenUSD und NVIDIA Omniverse."
  },
  "https://www.colabsoftware.com/": {
   "themen": [

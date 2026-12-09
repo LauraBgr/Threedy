@@ -1,7 +1,18 @@
 {
  "firma": "PTC Creo View",
- "abgerufen": "2026-12-08",
+ "abgerufen": "2026-12-09",
  "artikel": [
+  {
+   "titel": "PTC-Übernahme: Schneider Electric verspricht Offenheit",
+   "link": "https://www.vdi-nachrichten.com/technik/automation/ptc-uebernahme-schneider-electric-verspricht-offenheit/",
+   "quelle": "VDI nachrichten",
+   "datum": "2026-12-08",
+   "auszug": "Schneider Electric verspricht PTC-Kunden offene Systeme. PTC-Chef Neil Barua äußert sich zur Rockwell-Partnerschaft, zur Produktstrategie und zum Zeitplan der Übernahme.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-12-09"
+  },
   {
    "titel": "PTC Expands AI-Driven Product Design Capabilities in Creo and Onshape",
    "link": "https://www.arcweb.com/blog/ptc-expands-ai-driven-product-design-capabilities-creo-onshape",
@@ -351,7 +362,7 @@
   {
    "titel": "Creo gets ‘Triple A’ AI as PTC advances its roadmap",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuUFBjekVYRS1STmcyVVJ6VFdqcng5dWtOUWQzeUpUd1ludHBJcUo5YlVScFVQOUVYUkMtd2hKcmcyZnI5QzNVbGNURF8ybEVvbFNGbVFrZ0VaVEFYYjRyNmlNQmF3WnlzZC1F?oc=5",
-   "quelle": "Develop3D",
+   "quelle": "develop3d",
    "datum": "2026-08-06",
    "auszug": "",
    "region": "USA",
@@ -392,7 +403,7 @@
   {
    "titel": "PTC Orbit launched as AI-powered asset intelligence solution for Manufacturers",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnhTbFJHd0RsYkdUY3kzT3hfSW1HZ29yeDllLTZ4amxtdEEwVjV2ak95NE5US1B1MjZWMU1OV25xdWlaLVE4bHFXQ1FSTzFGaHFmX2ZvN2ZJcC1rZjdlYUlxUXd4elJaazEzWnFzN1lXMWJWTGRCYkRPeTJHVDJrV0FhYTFBMGg3bnJrdl8teGx5NEFUSzl6OVlNMU0wa2NhdkVzSnNQajNhWE5YRU5paUttSVhSSW9hZWZNbmVOVQ?oc=5",
-   "quelle": "Develop3D",
+   "quelle": "develop3d",
    "datum": "2026-06-30",
    "auszug": "",
    "region": "USA",
@@ -414,7 +425,7 @@
   {
    "titel": "PTC brings AI into play at its PTC Next event",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aQlpDWUJvSFhSRm1oaFZvdXFsRURFdzhmcXRkaUtRUXdXYU1xMVBwWjBTV2hLbDhVcVYxWjAydFpWdVktVS1HZy1YSzRhcWJiN2pZTDQ0Sm0xSDFXUEEwTTVFUUhBWkw4blZUaXh2NEtzSXdSWFM4M2NBT1Y?oc=5",
-   "quelle": "Develop3D",
+   "quelle": "develop3d",
    "datum": "2026-06-10",
    "auszug": "",
    "region": "USA",
@@ -455,7 +466,7 @@
   {
    "titel": "Digital backbone, sovereign edge",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IVmRWME9QdVZuNmoxd2hjRTlqOTgtNzBXZURGX3BXb0JZcXdkSTVxZE1HcV9oZ2NxUDRIdDZWWE5HYVpKMk9nU3M0QVFSZFl3WHozZUhCLVl6QkEwUEF2Tl9xWEJYbm8?oc=5",
-   "quelle": "Aerospace Manufacturing",
+   "quelle": "Aerospace Manufacturing magazine",
    "datum": "2026-02-04",
    "auszug": "",
    "region": "USA",
@@ -517,12 +528,12 @@
   },
   {
    "titel": "PTC’s IoT dream ends with sale of ThingWorx and Kepware",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMkhwd0hHa1dYYng2dkZTLWJyOTRiUlhieEpGYTZuekNtVUJkVFhRclBaaHlpU1BneWZoVTRVQU1RbEFpLU84My1OS2dxY1R1WXVZa2ZRQmZKS1FUaFRSUVVhTk5DNVFoLXJjSXJtUFhVTjlyc0JiZUJ3UWh5WmR0TDBJOEd2U0Q4YzhN?oc=5",
-   "quelle": "Engineering.com",
+   "link": "https://www.engineering.com/ptcs-iot-dream-ends-with-sale-of-thingworx-and-kepware/",
+   "quelle": "Engineering",
    "datum": "2025-11-11",
-   "auszug": "",
+   "auszug": "They gave it their best shot, but now it’s time to focus on another tech trend. You’re reading Engineering Paper, and here’s the latest design and simulation software news. PTC has announced that it’s ...",
    "region": "USA",
-   "herkunft": "Google News",
+   "herkunft": "Bing News",
    "suche": "\"PTC\" visualization 3D",
    "erstmals": "2026-11-04"
   },

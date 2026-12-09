@@ -1,12 +1,7 @@
 {
- "datum": "2026-12-08",
- "seiten": 65,
+ "datum": "2026-12-09",
+ "seiten": 78,
  "fehler": [
-  {
-   "firma": "KISTERS 3DViewStation",
-   "url": "https://viewer.kisters.de/de/produkte/3dviewstation-produktfamilie.html",
-   "fehler": "robots.txt verbietet den Abruf"
-  },
   {
    "firma": "CoLab Software",
    "url": "https://www.colabsoftware.com/portals-product-tour-guest-user",
@@ -26,92 +21,92 @@
    "firma": "Autodesk",
    "url": "https://www.autodesk.com/de/products/fusion-360/overview",
    "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/de/products/fusion-360/overview"
+  },
+  {
+   "firma": "Rockwell Automation",
+   "url": "http://www.rockwellautomation.com",
+   "fehler": "403 Client Error: Forbidden for url: https://www.rockwellautomation.com/"
+  },
+  {
+   "firma": "Tech Soft 3D",
+   "url": "News",
+   "fehler": "Google News USA '\"HOOPS Exchange\" OR \"HOOPS Communicator\" OR \"HOOPS Visualize\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "News",
+   "fehler": "Google News USA '\"Autodesk Platform Services\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   }
  ],
  "aenderungen": [
   {
-   "firma": "Synera",
-   "url": "https://www.synera.io/",
+   "firma": "Tech Soft 3D",
+   "url": "https://www.techsoft3d.com/enterprise/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/pricing",
+   "firma": "KISTERS 3DViewStation",
+   "url": "https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/platform",
+   "firma": "PTC Creo View",
+   "url": "https://www.ptc.com/en/products/creo",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/de/plattform",
+   "firma": "PTC Creo View",
+   "url": "https://www.ptc.com/de/products/creo",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/de/solution-partner",
+   "firma": "Siemens Teamcenter Visualization",
+   "url": "https://www.siemens.com/de-de/products/teamcenter/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/analyst-study/gartner-ai-use-cases-manufacturing",
+   "firma": "Siemens Teamcenter Visualization",
+   "url": "https://www.siemens.com/en-gb/products/teamcenter/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality",
+   "firma": "Siemens Teamcenter Visualization",
+   "url": "https://www.siemens.com/en-us/products/teamcenter/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Synera",
-   "url": "https://www.synera.ai/focused-case-study/design-automation-for-production-equipment",
+   "firma": "Siemens Teamcenter Visualization",
+   "url": "https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/",
+   "firma": "Dassault 3DEXPERIENCE",
+   "url": "https://www.3ds.com/de/3dexperience",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/products/",
+   "firma": "Dassault 3DEXPERIENCE",
+   "url": "https://www.3ds.com/3dexperience-platform",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/solutions/",
+   "firma": "Dassault 3DEXPERIENCE",
+   "url": "https://www.3ds.com/virtual-twin",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/use-cases/",
+   "firma": "Dassault 3DEXPERIENCE",
+   "url": "https://www.3ds.com/de/virtual-twin",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/industries/",
+   "firma": "NVIDIA Omniverse",
+   "url": "https://www.nvidia.com/de-de/omniverse/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/expertise-in-manufacturing-production-design-since-1999/",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/jp/products/",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Visual Components",
-   "url": "https://www.visualcomponents.com/de/produkte/",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Emerson",
-   "url": "http://www.emerson.com",
+   "firma": "NVIDIA Omniverse",
+   "url": "https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/",
    "art": "neu erfasst"
   }
  ]

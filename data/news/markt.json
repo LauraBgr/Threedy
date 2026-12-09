@@ -1,7 +1,84 @@
 {
  "firma": "_markt",
- "abgerufen": "2026-12-08",
+ "abgerufen": "2026-12-09",
  "artikel": [
+  {
+   "titel": "Agentic AI Market to Reach USD 114.89 Billion by 2033, Growing at 42.0% CAGR | Coherent Market Insights",
+   "link": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-market-reach-usd-142000565.html",
+   "quelle": "Yahoo Finance",
+   "datum": "2026-12-09",
+   "auszug": "Rising Demand for Autonomous AI Agents, Multi-Agent Systems, and Intelligent Enterprise Automation Accelerates Global Market Growth.Burlingame, CA, Dec. 09, 2026 (GLOBE NEWSWIRE) -- According to ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems",
+   "link": "https://www.unite.ai/tech-mahindra-and-hpe-plan-industry-specific-agentic-ai-systems/",
+   "quelle": "Unite.AI",
+   "datum": "2026-12-09",
+   "auszug": "Tech Mahindra and HPE will develop industry-specific agentic AI systems for enterprises, starting with a planned manufacturing reference offering and potential telecommunications applications. Tech ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Anoop Mohan on the Future of Industrial AI: Building an Agentic AI Workforce and Transforming Manufacturing",
+   "link": "https://www.analyticsinsight.net/interview/anoop-mohan-on-the-future-of-industrial-ai-building-an-agentic-ai-workforce-and-transforming-manufacturing",
+   "quelle": "Analytics Insight",
+   "datum": "2026-12-09",
+   "auszug": "Anoop Mohan is Chief Product & Technology Officer at Augury, pioneering the Industrial AI Workforce for frontline manufacturing teams. He previously led age ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "QAD | Redzone Expands ChampionAI into Five Frontline Champions",
+   "link": "https://finance.yahoo.com/technology/ai/articles/qad-redzone-expands-championai-five-130000175.html",
+   "quelle": "Yahoo Finance",
+   "datum": "2026-12-09",
+   "auszug": "QAD | Redzone, the Connected Workforce Solution for manufacturers, has expanded ChampionAI, its agentic AI capability, into a full roster of five purpose-built Champions built for specific frontline ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Global Technology Leaders to Explore Agentic AI, Cybersecurity and the Future of Enterprise Leadership at HMG Strategy’s New York Summit",
+   "link": "https://finance.yahoo.com/technology/ai/articles/global-technology-leaders-explore-agentic-133000551.html",
+   "quelle": "Yahoo Finance",
+   "datum": "2026-12-09",
+   "auszug": "Senior executives will examine how organizations are moving AI from experimentation to enterprise execution at the December 16 gatheringNEW YORK, Dec. 09, 2026 (GLOBE NEWSWIRE) -- HMG Strategy will ...",
+   "region": "USA",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "Tech Mahindra signs deal with HPE to deploy agentic AI in manufacturing and telecom",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXJ6UW15aG85TVFBYzdKeHRrZDdlanBRREtUNHVQODVXMUNjVHJ0cTJKWlR1by1SZ1BybThLMGFBaUhxRVd3LXp2R2VzUkxySjY0Zk1MbVduZVRqSnF3M1ZNVHFRbUNFdXRJWU5hWVMxUHJRX0VnbnpjRkpNYWluaEpXdnN4OFE0OHZXdmFwOEpOcW9UbWZ4TzFuU0M1QkF2WTJuZUR6MWplcFU2UGlQNkdDdU5nbUJlX2tpNjVUdzE5d1k?oc=5",
+   "quelle": "scanx.trade",
+   "datum": "2026-12-09",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "High-Resolution 3D Sensors for Robotics and Inspection Applications",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXRsMzkxZ05kamUwNkc0T0NOYzY4Q0NveWo0OXpYMV80UTcxblBCREoyblZEYndhSUVxNnltNGNBLVVTLU1Eb1M4ZTg0NmhNeFZvNzIydUdMTUFTbjNVaGNncTQtYXptY1RVc3RBR1lneUlGckZCRnBQUnpWMEdVd1lLMUsxa2hpQUl2NzN0ZVdVUDYtNVE?oc=5",
+   "quelle": "Metrology and Quality News",
+   "datum": "2026-12-09",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"point cloud\" visualization industrial",
+   "erstmals": "2026-12-09"
+  },
   {
    "titel": "Agentic AI Accelerates Test And Data Analytics",
    "link": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
@@ -16,7 +93,7 @@
   {
    "titel": "Agentic AI to transform pharma manufacturing, quality, clinical trials and R&D",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1hib3E0SUF0REI0MkhpMzVSRzRMWF9zNVNKRS1XOGdYR1BDc3pNclZhVUtGLXN1UWtUOVExaWUtRUEwU2haODVJZWliLXVSdVEwSDlIQVdFY2VwRmpmdlJPWFhOSGVYU1FUNjNkZ1J4bFFMODdUM1dqR0k1NVFYeE9TQUFYYTFSMXpmSFAtMDRaSmowZFVpazdxWDN2aXRPbEpvb3c3UG9LOGVmUWpqMGRZaEhwMExUWHZYWEhB?oc=5",
-   "quelle": "www.lupin.com",
+   "quelle": "lupin.com",
    "datum": "2026-12-08",
    "auszug": "",
    "region": "USA",
@@ -28,12 +105,23 @@
    "titel": "CoreTechnologie: Version 4.9 des \"3D_Evolution Simplifier\" automatisiert Geometrievereinfachung für Digital Twins",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeXVnbzEyYVViNi1rTVl4Vk1QcEY1SXkxM01hRERmUVMzdmZ1RUdqNHg2bVVsdUJ2UUs5YzcxcHBKWVFCaUFjOXVha2w2TkFzR0xuWFZ0WUZJazgxbnpTRjRrUjVkb19vbU4wNkI0M05hYTNWbHFIVG8tdHF3NVdDc3JSYXZfSUZFVmxEZ0dIdzlISENPNGNHQVU1Y2tZRlZ2SVNzZU4zNFo0dF9Wblh0cld1RmtHMGJvaUwzeldLTVcyamFKaUhxcVQyMndRVGw3T1lIMENCNlZINk9oeTU5eUpxUFVXUUFtaFdFSFpMQVl4QWFyZ18wQXBEOFk0Sk1FamltelZkNWhTNlgwLVZZUWxyOVZlUQ?oc=5",
    "quelle": "Plasticker",
-   "datum": "2026-12-07",
+   "datum": "2026-12-08",
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
    "suche": "\"digital twin\" manufacturing 3D",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+   "link": "https://cxotoday.com/media-coverage/tech-mahindra-partners-with-hpe-to-take-agentic-ai-from-pilot-to-production-across-industries/",
+   "quelle": "CXOtoday",
+   "datum": "2026-12-08",
+   "auszug": "Tech Mahindra announced a collaboration with HPE to develop industry-specific agentic AI solutions that help enterprises translate AI investments into measurable operational improvements. Tech ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"agentic AI\" manufacturing",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "CES 2027 Focuses on \"AI in Real-World Settings\"... Agentic AI and Robots Put to the Test",
@@ -78,6 +166,17 @@
    "herkunft": "Google News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "hyperMILL Virtual Machine macht NC-Simulation zur Fertigungsstrategie",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkNtUndtRDRkcDFqblAzQk93VEItb25vblhkSDBNZVhULU15ZjIxTUFCY3NldHdxYkhmNGRHdEJnWXVoUi12dGhaUS1jZ1pQb0ZQVDR5d2VCNlVvWk9UZGtHUjRCZ3JYVXd1cEE3dlZZY0hZSlVNVVV6OE83NzgyLS1LWWJReDNqbmdhaEFDX1hsRUh4d0c1T1Q4RE9LU1VRbGM0d0lBRVpHd1VESVBQQg?oc=5",
+   "quelle": "Foro3D",
+   "datum": "2026-12-07",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"digitaler Zwilling\" Fertigung",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "7. Agentic AI Supporting the Procure-to-Pay Phase in Procurement",
@@ -140,7 +239,7 @@
    "quelle": "CNBCTV18",
    "datum": "2026-12-03",
    "auszug": "From manufacturing fault detection to automated customer interactions, Indian companies are finding practical applications for agentic AI. AWS's Satinder Pal Singh outlines how Apollo Tyres and Zomato ...",
-   "region": "EU",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-12-07"
@@ -779,105 +878,6 @@
    "datum": "2026-11-02",
    "auszug": "Tripo AI has launched Tripo Agentic Canvas, an AI agent that helps users build and execute 3D workflows through a visual, node-based ...",
    "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Diskussionsrunde ´Agentic AI for Machine Vision´",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUtscVVycjA1M1ZKc2pkUU96TFBFNU5lMzBRN2c4RGloT0JsSHZwLXBZa1NBMk9uS3NvOHZtT3lmYVBLZmxUWnMxcEUyMEFyeFl0WWJfWTdsZ1pBUTg1QWN6YnZNaXpveUNnV1NwTUw1U0I4UlJPSm9EN09OLWx6TlgzUi1obkIxZWlWb1B5QkN3Tk0?oc=5",
-   "quelle": "inVISION | Bildverarbeitung",
-   "datum": "2026-11-02",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Agentic AI im Kundenservice: Was der Mittelstand braucht",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxYm12b1NyWHpJM1QtdUJSczRseUZua0w1eTU4TkdiQVJfUERrZ1hSQ1JEbUp0YjRzcFpNTjk1b3R1T2N0TEdwMUM4akxXRGZMRVRzLTNxRjRfNWI5aEhveTdldzY2ZjJMTmFiUHpxLWY?oc=5",
-   "quelle": "Salesforce",
-   "datum": "2026-11-02",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Marktgröße, Marktanteil und Wachstumsbericht für digitale Zwillinge [2026-2034]",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFJWWHBRakdqcmE2d2sySjhEVlZZTnZYcWxoenJtdlljc1NxZXpmNTI3ak90LWpoZTJGUVNwMDduUGVWWC1vZmU1QjdvLTFfQVNlVlpGQnl4Qi1YWVE4QjlZSk1Pb0JtLXREeGo1RmNrb2FSaGF4b2lOY1B4MFNDY0dXaEY?oc=5",
-   "quelle": "Fortune Business Insights",
-   "datum": "2026-11-02",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "[Field Report] Toyota Industry Festa 2026: The Future of Construction Shown Through VR and the Next-Generation Possibilities Opened by 3D Technology",
-   "link": "https://note.com/mikadukiplanning/n/n52de5d78a9d7?hl=en",
-   "quelle": "note",
-   "datum": "2026-11-01",
-   "auszug": "At the \"Toyota Industry Festa 2026\" held until today, we participated in the Toyota Construction Industry Cooperative booth and delivered a \"VR site inspection experience\" to many of the children, ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Rockwell Automation’s Three 3D Printing Plays",
-   "link": "https://www.fabbaloo.com/news/rockwell-automations-three-3d-printing-plays",
-   "quelle": "Fabbaloo",
-   "datum": "2026-10-31",
-   "auszug": "Charles Goulding and Ari Willick discuss three ways Rockwell Automation is applying its industrial automation expertise to the 3D printing industry.",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "What is Agentic AI? How to Start Using 'Task-Executing AI' in SMEs and Manufacturing",
-   "link": "https://note.com/chic_rail2301/n/n9f131a279de3?hl=en",
-   "quelle": "note",
-   "datum": "2026-10-29",
-   "auszug": "I can now create text with generative AI. But the work of searching for documents, checking numbers, and entering them into systems is still done by people.”When you start using generative AI in your ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"agentic AI\" manufacturing",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Messestand 3D Visualisierung und Animation – Aleksandar Kovacevic",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbFVJaTdCbXA2UTRydzZsbTV6NTRuZFNRcVVET3JHamlySjJOUTdiYllILTV4VzROcExSNUE5TjVUUnUzNF9vNmhmaVdtd3FfeGh1d0ZLb2NVMjdpVTNvLWZ3RlA0N1FsWFVuQU1QVUQxQV9lZFZ1aHVIRzF3dGl3R0I5N3lHN0lrLUYzeQ?oc=5",
-   "quelle": "dasauge",
-   "datum": "2026-10-29",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"3D-Visualisierung\" Industrie",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "Visualization tool delivers realistic 3D manufacturing simulations",
-   "link": "https://www.thefabricator.com/thefabricator/product/cadcamsoftware/visualization-tool-delivers-realistic-3d-manufacturing-simulations",
-   "quelle": "The Fabricator",
-   "datum": "2026-10-28",
-   "auszug": "Visual Components has introduced FactoryLens, a visualization tool that brings greater realism to 3D manufacturing simulations. Built directly into the simulation platform and powered by NVIDIA ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"digital twin\" manufacturing 3D",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Genpact: Can Agentic AI Usher in a New Era of Manufacturing?",
-   "link": "https://technologymagazine.com/interviews/genpact-can-agentic-ai-usher-in-a-new-era-of-manufacturing",
-   "quelle": "Technology Magazine",
-   "datum": "2026-10-28",
-   "auszug": "Genpact’s Diwakar Singhal explains how agentic AI, advanced technology and deep industry expertise are helping manufacturers build factories of the future ...",
-   "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"agentic AI\" manufacturing",
    "erstmals": "2026-11-04"

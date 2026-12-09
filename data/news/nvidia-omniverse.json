@@ -1,6 +1,6 @@
 {
  "firma": "NVIDIA Omniverse",
- "abgerufen": "2026-12-08",
+ "abgerufen": "2026-12-09",
  "artikel": [
   {
    "titel": "Fine Lady Bakeries Selects Rockwell Automation and Cumulus Consulting to Support Digital Transformation of Manufacturing Operations",
@@ -25,6 +25,17 @@
    "erstmals": "2026-12-08"
   },
   {
+   "titel": "Rockwell adds NVIDIA Omniverse to Emulate3D for factory-scale virtual commissioning",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3ZmWFAtT2o3cnR0R2p1d1BWenQtazhwbFNmbkJ5cmRjOU9BUE1MR1N3a09pSDgtZVZOcWdsNkp2LUt5X1JjUkdhVEhfRFA2eEdBcjluUWM4MmU3anJrZGVNUmVQQXoxTlZsT3JrOGJsT0lhMTE0eDBPTHdPN1ZjTTJ2OWxJX1FqNWVGUHlrUUp3NlhnTXZycXhKT1BIYmtxZ1J0LTRaMEFPSTlwMVptQlhYU015djlNY2pxa3RBbV90N2JkNnYtbmhITWptcU0?oc=5",
+   "quelle": "MarketScale",
+   "datum": "2026-11-20",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-12-07"
+  },
+  {
    "titel": "Rockwell Integrates Emulate3D Virtual Twin Software with NVIDIA Omniverse",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2I2UTlfZFhpUHFQUjhJMjFEbUZxSnc0aWdYSVBRRXRnV2FkTlRrX0p6Vlctbmlvbmxjb2FUbkVPOUlXSy1GRXVCUTNjQUxhWk1xRXZhSUhJX2ZSV0pDdV9xM3hwYWlhQ0Qzc3lXZk5Sd3RfcHBtX2tpMlBrMFNQX2JsZHhWdjFteG5qQzFBOGdEeUxyWlBEdk5razJGMmJzWjZOSTdKZlhHdjNSbmJTTklPeXVPY1AwdnB5RUlCQlIzQUpQUnFWc3RkdnQzZDJWZTRSQ0U5UkFDRzFSVS0tRElFY1FRT2I1R0E?oc=5",
    "quelle": "Machine Design",
@@ -45,17 +56,6 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Rockwell adds NVIDIA Omniverse to Emulate3D for factory-scale virtual commissioning",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3ZmWFAtT2o3cnR0R2p1d1BWenQtazhwbFNmbkJ5cmRjOU9BUE1MR1N3a09pSDgtZVZOcWdsNkp2LUt5X1JjUkdhVEhfRFA2eEdBcjluUWM4MmU3anJrZGVNUmVQQXoxTlZsT3JrOGJsT0lhMTE0eDBPTHdPN1ZjTTJ2OWxJX1FqNWVGUHlrUUp3NlhnTXZycXhKT1BIYmtxZ1J0LTRaMEFPSTlwMVptQlhYU015djlNY2pxa3RBbV90N2JkNnYtbmhITWptcU0?oc=5",
-   "quelle": "MarketScale",
-   "datum": "2026-11-18",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-12-07"
   },
   {
    "titel": "Rockwell Emulate3D Adds NVIDIA Omniverse to Factory Digital Twin but Cites No Accuracy Data",
@@ -144,6 +144,17 @@
    "herkunft": "Google News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "Rockwell Adds NVIDIA Omniverse to Emulate3D for Factory-Scale Simulation",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ3BYamRDVnR4di1McTVKNU9TdzRvNWhjdFRvck5DNk9WYi03Mjd1dVQ1RE94bkNqWVgySGJtQ0VjV2NwWWFmeXpCYnJ2YkdkREZUSlFSR1psOFRJVEFxQUFZbzhXQXp4bWt6Ymo2ZS1jMXgwYnRmc0FUR1Zfa0dLMEhn?oc=5",
+   "quelle": "Unite.AI",
+   "datum": "2026-11-16",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "TCS and Volvo explore Physical AI for adaptive industrial robotics with NVIDIA Omniverse Libraries",
@@ -427,6 +438,17 @@
    "herkunft": "Google News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Vertiv unveils first SmartRun digital twin for AI factories",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDJ3M1lyTUJaajRuVmNSN3NDNFJEZThSYWpSMEtHcmhjX25WaVJDM2hVVmlGVkNMTEJndmVIblZwR05fWWF6WkNqT3ZsRU0xN29icUozVlFrYkRJNzllMW5BQUhRMHBkN2JPVTA4S0VGREV3RjBSNkdkN245OWlIRXh2alBKRmhLVEg0X1JyaU9jMGlGV3pnT0UwZXR5aDBN?oc=5",
+   "quelle": "Manufacturing Today India",
+   "datum": "2026-06-02",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Omniverse\" manufacturing",
+   "erstmals": "2026-12-09"
   },
   {
    "titel": "Commonwealth Fusion Systems Accelerates Commercial Fusion With Siemens and NVIDIA, Leveraging AI-Powered Digital Twins",
@@ -844,28 +866,6 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes und NVIDIA schließen Partnerschaft zum Aufbau einer industriellen KI-Plattform für virtuelle Zwillinge",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWpWMDI2SUg2SU5hZzdReWhIYVBfYTZRcUMycnFIWVB6bDk1RjVmNE9fRXp6Rk8tTVl2aU1mOTlxN0loOWVoY0hocTJiRGpEaGVlbVI4c1BtZDd4NWJQZ3FSZ2pZaS1wRDBEX3JCMVJtVFpZbVBJSlg0cTUyVlhnSFhOMnJfLWtTcXFsc2ZjWVlEcHFtNGVFTWZpTmpHUEJWdnFJYnk3MkZ2b1pESzhEOWxpek1wMzB1am5CaEttLVZWWU53TFU0Vm9zajB6WW5a?oc=5",
-   "quelle": "Dassault Systèmes",
-   "datum": "2026-02-11",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "Dassault Systèmes und Nvidia bauen Industrial-AI-Plattform",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclppUzluaXZrTmpSc21XeGJrVFNxRkJnZ3JEeUEzQ0tOY1FSZUp2VWdTMzRVdEZhMHE1THZUaDRodUc4U0NGRHVQZUJVM1lQUGV2dmRXQ25Ua3hBVXFRVXYzN1dUNlQxVnQ1NFBZak80Y3R1WEJJZGxSU3BQQTVnbUFhNnFvWU02UUVjb1J0OGFjSExwWjFuTl9KSHpuMXEza3Ew?oc=5",
-   "quelle": "produktion.de",
-   "datum": "2026-02-04",
-   "auszug": "",
-   "region": "EU",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-23"
   }
  ]
 }
