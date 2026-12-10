@@ -1,6 +1,6 @@
 {
  "firma": "PTC Creo View",
- "abgerufen": "2026-12-09",
+ "abgerufen": "2026-12-10",
  "artikel": [
   {
    "titel": "PTC-Übernahme: Schneider Electric verspricht Offenheit",
@@ -36,6 +36,17 @@
    "erstmals": "2026-12-08"
   },
   {
+   "titel": "Weekly Recap: Orion AI and 2027 launches and Servigistics AI agents",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaTgwdXlkV0tEMjlVcW80d1ZLWW9Qa1ZWRmtiWTNCeWZ5UGFnVExGUE9RMjRSZDM4dFVGZ3RTZld2TmhoTTVnVWF4UmxYRUJSVm5HZ0wyb3VkZ3QyTkREZmp6XzVKQ3A5XzJ5a2dJb0lWY19NXzVERVp5U2hXTWpKTmc3X25JdE5BcU9XanJQY0NVVVcwLVlhc3BwcEw0Ny10MHIzS3paNVhWS0VjQU1HRkE4djVrZHZkamhQZ3pyV0lTTEo0d1E?oc=5",
+   "quelle": "TradingView",
+   "datum": "2026-12-07",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
    "titel": "INNEO Solutions GmbH",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SMnBYRlQ0cDNGd2hLTnlIdTBPR1VBNE11WUpDWlBDbzlTMlRZQk05LUZjU25haTVhS05zcnNiMzNUYTBwZ2xET0NSQkE5SXh0Ync?oc=5",
    "quelle": "yespress.io",
@@ -47,12 +58,23 @@
    "erstmals": "2026-12-07"
   },
   {
+   "titel": "PTC adds AI capabilities to ServiceMax and Servigistics",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQzZiVWZXSDl6SUFUWkY5UU1Dajl1OHh2UjZQVkFJRlE5bVd5THgySEktcTZndEl2V1dkN3NrV05aa2F1S3BRWlQzb0d4a0dtMHNJS2FUcDdQMkFDZkpUbGRlVWxiRzRDSXIxLURTUFJlX1AtTG1IbVlreXdTOWVJSnpCbDZXbWZ4Y2xCSA?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-12-02",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
    "titel": "Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation",
    "link": "https://www.equitybulls.com/news/379903/birlasoft-ptc-enter-new-strategic-phase-accelerate",
    "quelle": "EquityBulls",
    "datum": "2026-12-01",
    "auszug": "Birlasoft Ltd , part of the multibillion-dollar CKA Birla Group, and PTC today announced the expansion of their long-standing relationship into a more strategic phase, marking a new growth chapter in ...",
-   "region": "EU",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-12-07"
@@ -70,14 +92,58 @@
   },
   {
    "titel": "PTC Delivers New Wave of Products and AI Capabilities to Transform How Products Are Designed, Built, and Maintained at PTC NEXT",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ptc-delivers-wave-products-ai-160000065.html",
-   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZjBwREt3NzVKX21FQ1N0SkcwZzZzS2haVjVhSzNPWmNEQzNHSnE3dEJuVF9wY0NVZVpEVmdoeFFqZEIwY28yZnZVMDdabkhMY01FVEV0MW81aVZxZVBHRkwtcV9LZkJBMXoyR3FVZElkSWlRUlJPd3plUXhCakZ2RTkwUGZ4T29uTFVzc0pxZVFLaFdIbkVZcmNNWGZnUlhqT3pURDJudFloTTRUOWQyaEJrVnVfZjFEZTgtTm5USndoeWlwTURjRTh3WDUzZWRMSmd3Q3BOV2MzZ0swU0FJRnlURGt3czR4LXlrZTRTdmtMbmQtUWdEdWxnRDdYNFhzOTNhS1lpcW9lRFpOWFQwaU9iaEI?oc=5",
+   "quelle": "TradingView",
    "datum": "2026-12-01",
-   "auszug": "PTC (NASDAQ: PTC) today introduced a new wave of products, product versions, and embedded artificial intelligence (AI) capabilities at its PTC NEXT™ flagship innovation event. The announcements ...",
+   "auszug": "",
    "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"PTC\" \"digital thread\"",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
    "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "PTC Redefines PLM with Embedded AI Across Product Development and Product Intelligence at PTC NEXT",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEhNRHpqTC1sTGVpWl8yRmVzdV9LNTNiWHM2Uk5fUjlzU3RLVG10Vlk2d3JNck9UaFBOSzZVb0wwdzhrNGN2TDFtYXRWUGVuRlhhd1VJdVZuRTZ6cU94VkJjUUhmYXZtRFRqbVVvSURhVDE4YV9WZHVhRjN2ajIxX19EYTJDSmx1d29IMXJleHk1OHlfQ3JlaXY2RDhGSkV1UDE1MDJFZWxfWElyYVBFQ2xXN2NCazFjTEhDX3FUZw?oc=5",
+   "quelle": "Nasdaq",
+   "datum": "2026-12-01",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "PTC Introduces Orion as Common AI Layer for Product Data",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTdMYlU0czFVYU8wT25nUml6LTZtTkUycTlyb1dzZW9XSmh5bDJQWUhfb0ZkSlAtRmFGYWJuNXl0dEdNajBUNEZBVGloem52V1JUazVodXFMRzhlMV85X3lTSXFNZzdabjc5VmxSVURRNnZnZnBGZlA0SHZSNVZEclNKVm4?oc=5",
+   "quelle": "Unite.AI",
+   "datum": "2026-12-01",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "PTC Expands AI Across Service Execution and Parts Planning at PTC NEXT",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVM2cmF3ZlFOVlVydWY0VnJmU1BoYXVfNk1FMERvS2d5eWc3aG1Gc2Q3RW41eGc0U2MzVXAxQ1IwaFY1TzFkNmtYUHpScEFNUm1FMmFMeFZWbmYzWTUyX05CWHZ1S1M1bF9GblNEVDZJY2xxV3pvMG1rR19VYXhXdExfaEFNSngxa0VhejUxRmZpR2ZHRXFHWDFKT3EzbDBTTzJCclAxSlZOQnJGbFBSV3ppaVJUUQ?oc=5",
+   "quelle": "Nasdaq",
+   "datum": "2026-12-01",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "PTC Advances the Future of CAD and AI-Driven Product Design at PTC NEXT",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHViNFp0UUIzQi1xTWw1WWVvbkt2QW1DUkNkcnFraG9XTlA3V0VPY2RSUElFbE13a0tDbjh5bkZxeFVxUXdrRFV5enVINU1DRjFuSEFlNjZxWGZlZmRfZHczYjg3WHUycnF2RHZ3OENhMklld1hhc1JCc0RyNlFaQWxpaTlROXZCMEFUYkhySm9VcHpVaEhpMUlMeGhLaFBmXzNNTDJUXzU0NXU0cG5KSUNXeTgtYTUwVlVYbG9Kal9YTjA3MlN2bzNrUHc?oc=5",
+   "quelle": "TradingView",
+   "datum": "2026-12-01",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
   },
   {
    "titel": "Birlasoft Limited And PTC Enter a New Strategic Phase To Accelerate Intelligent Product Lifecycle Transformation",
@@ -100,6 +166,17 @@
    "herkunft": "Google News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Schneider Electric: Bulgarien genehmigt Shelly-Kauf – PTC-Finanzierung auf Kurs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3hLUVRwMkVYQ0lBWDdwU2Z6cXh4VFRoV1VsQVVuME1IMnNWRWlOQzBhZV9DRHpPQ2dsa0lzWEUweTFVTVpGX3B6bXR0SGFodmF6bDI3eDZoNksyR0JuNTBtWVVoVHVqV0VxN2x2TkR4N0wzSTVlWnBjQUNZSE1USUhnSEliMFlyZDV4bkh0RTJoelljbDJLNEptSlIyZ2llZDFQMTJldWZYbWNL?oc=5",
+   "quelle": "it boltwise",
+   "datum": "2026-11-19",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
   },
   {
    "titel": "Success Stories of MBD Development Utilizing 3DA Models with Creo",
@@ -157,6 +234,17 @@
    "erstmals": "2026-11-30"
   },
   {
+   "titel": "Explore What’s Next for the Connected World at PTC’27",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlV6SVp1c1J4VG5YM1NtY2VnSDA0VVBSV09fallMaWRyQnZmOXJ5azNvUmVmOVlUbjhqU1p4ajhlRVpJdks2Zy1DSVlzR2Mya0ppaVJtVFFBcERwalYyRU5kczVzUF9aTHJtYlZpS1NrV2x6SjZkRThzdTNhenhPOWI3dnlrMDJvLS1MZ2NaaVpRSGdzSE5YaXhxdlpHNzVZUWxHWFkzQ3dWQUg3ZDBXMg?oc=5",
+   "quelle": "Telecom Review Asia",
+   "datum": "2026-11-02",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
    "titel": "PTC Solutions for Realizing a 'Digital Thread' in the Medical Device Industry",
    "link": "https://note.com/ptcjapan/n/ne25e5f063dbd?hl=en",
    "quelle": "note",
@@ -188,6 +276,17 @@
    "herkunft": "Google News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Schneider Electric Buys PTC for $23 Billion, Plus 9 More M&A Deals",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPajJ0QU5tYm5IUTVURE5ZMFlkUnBUbmQzYjZSb25jdm1QblgxMEFtUlhxM1ZhV2JaSllXajhTMDBGU1NTN0xnR2J2UnoyTTl3VGswVWs5YmhQaXVOLU4ySEl2eExNR05sNDlYZFpCZVk5R0JCNDJRejZJcnVVY2VxV3BnX1d0UQ?oc=5",
+   "quelle": "www.trendingtopics.eu",
+   "datum": "2026-10-09",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
   },
   {
    "titel": "PTC acquisition positions Schneider Electric to challenge Siemens",
@@ -240,6 +339,17 @@
    "herkunft": "Google News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Schneider Electric to acquire PTC in $22.6B deal",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjFZNWNjYm01OFdudWg1MnJuYWVWWkNzdXhRMUpUV0xCaVI0QXRBaEpvM3NiV0NMS1Y2RldwU0phaDMyZmQwdEhBYVg2SWNTVlQ3NEc2UFM3T0MtWlNPckI2THlCSmhMT3Rkc0tLWWlIOWtxd3h5d1R2MW10M2lyWmxR?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-10-06",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"PTC\" \"digital thread\"",
+   "erstmals": "2026-12-10"
   },
   {
    "region": "EU",
@@ -296,7 +406,7 @@
   {
    "titel": "Schneider Electric to buy PTC",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEUVdDTTZ3Q3RYTERhMEdRbXQweU5Qd1dDcXAzWUxWU3hPTWJzVk14aGVTWEdXc0I4UWV2MjFaMnpZdDY5SnZHaHlaU2FLWUVjQTBlSUM1Vi1neFJkQVJ3bVBlbER5bms?oc=5",
-   "quelle": "Develop3D",
+   "quelle": "develop3d",
    "datum": "2026-10-05",
    "auszug": "",
    "region": "USA",
@@ -325,6 +435,72 @@
    "herkunft": "Google News",
    "suche": "\"PTC\" \"digital thread\"",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Schneider Electric shells out $22 billion for PTC's industrial AI software",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNHVPOWdTUFhCX0hwa0I1TnlsS3ZOanFQbkdCNUltOVRNUFhyVzVSYzBhcllrZTgwYzZORm83emluQnlVb0RFOEp3d05JNktvVlVsM1VydVRMUmRaQlhCZEg4Q2x2YnZRSlRaS2pWV0N1cFpDNVc0aUlXNlJfVDliTGhrWGdpR2lMZU9DX1FVTklMZERpc3pOZjR1RHZhV0ZhbHc5aXQtQnU?oc=5",
+   "quelle": "www.thestack.technology",
+   "datum": "2026-10-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "Schneider Expands in AI With Record $23 Billion Acquisition",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2h1OWdkSG4zRGsxUFFYWmhHZ2Uwc3ZzOS0tekJJSGcxYllCODc3TFJneVU3YmFRMnZ3eFlfeHYwWmdVZnhZRDduRjVKR0ZybDN4UHRUdjBuczVkd1lub21HYmdzNzlUc3V2eUYtVlNBYkRZRU5LWGxoNUg0b3ZnSjFieXl0RkdJTnlFQWpMdjl0aTlSRk5QaDZxTjJEYl8xN19DWmNBbk5qNnVhMXc?oc=5",
+   "quelle": "Bloomberg.com",
+   "datum": "2026-10-05",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "DeepSeek Harness Desktop-Version im Praxistest: Der viel mehr als ein KI-Chatbot ist, als persönlicher Assistent agiert und Ihnen sogar Geld schenkt – Alle Funktionen, Vorteile und Praxiserfahrungen im Überblick",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQdU1NU3NYcTg2UTZLMVZib3JWRjJpbXFqbXZNM09BMEVPNHdRNTRrem5LbVRPbVVHOUw0R3pKcmVvUHd4OEg1WldNUnpkZklFY0Rv?oc=5",
+   "quelle": "eu.36kr.com",
+   "datum": "2026-09-29",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "SimScale Engineering AI Agent opens up physics simulation accessibility",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXpVUlVXYzJxTGV0OTJLbmpyaGIybWVjNGE4WEVZZTBBcGZHeFlBYTVjXzBoOXNjdW5MeVhkU3JHdFJ0QzB6LWFSX0ZZeTBCeXY5UjV5VnkxUVlISi1jY0EtMy0zSlFnRV9RWDBralNCTlpoMDNVV1BGTHdOMDdGY1dqTmNrWU9WTmFNQ2VoNWdtaVBPY3ZRZ0F0b09qUQ?oc=5",
+   "quelle": "Engineer Live",
+   "datum": "2026-09-17",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "SimScale launches Engineering AI Agent within Onshape",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWXlObUt2WUVSTll6bDhMUHA1djV4TzluLVdfMllMX0lBTV84UkVESVJSOEJ6eXZPaEtCRlFyWmJZNElzUjloQVBCOUZvQzN3YjFlbjdPdU5JblZUeGw3dURhLUE1c0hkRG9xT0tyemV0RHVndXUzQXUwdXNERW55aWNQcUltWnN3RHc?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-09-16",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "PTC India Financial Services Ltd Share Price Today NSE/BSE Charts",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGlKVlowOGoweVVNZnJnMGlHUkMwTDZVdVBHNVZEYmV0Z2l0Q244UkdMaGl2UjRJdFE4Y3lZTjJYaEZRZy1tVUhycV9xdnZGX3ZRdXFmR2dTSVdYWllXYXItTTFXTnVaYVRWN1pWMlV3RGxSQzFWNmFPSVlPbnpJUEV4eWM?oc=5",
+   "quelle": "Alice Blue",
+   "datum": "2026-09-14",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Windchill AI\" OR \"PTC\" agent",
+   "erstmals": "2026-12-10"
   },
   {
    "titel": "Velotic Appoints Former PTC President and COO Mike DiTullio to Board of Directors",
@@ -605,8 +781,8 @@
    "link": "https://www.arcweb.com/blog/ptc-expands-nvidia-collaboration-enable-real-time-design-simulation-ai-infrastructure",
    "quelle": "arcweb",
    "datum": "2025-08-01",
-   "auszug": "PTC integrates Omniverse libraries into Creo and Windchill to streamline complex product development and joins the Alliance for ...",
-   "region": "EU",
+   "auszug": "PTC integrates Omniverse libraries into Creo and Windchill to streamline complex product development and joins the Alliance for OpenUSD to advance 3D data interoperability. PTC announced an expanded ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"PTC\" visualization 3D",
    "erstmals": "2026-11-23"
@@ -683,65 +859,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMTVaUVBkcUYxdmVxUUw2dzNoTTZZb3ZCSjZ6bW9hS1dTMUpQYWN6cnNoQmw5a243NXRNWVJCS2ttYkRJNzVzR3QzTk5XWVB0bTFyUFRmek8wcEdhaTlZLUtvb3hsVFF0T1pRdXB1MzRPYzhJNlE?oc=5",
    "quelle": "Wiley & Sons",
    "datum": "2025-02-02",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "PTC Appoints Robert Dahdah as Executive Vice President, Chief Revenue Officer",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTRnYkR0bEY4Z251cVVrNlRsQUhoNjVTRFVOeWFsb0lPWVZTeVZ0Vk1SZ1RkdkNCYXlpMmliWGxrQVc1ZDh2Y1RkWDl0WTJkd0FFU05RTy04QlJPbm5zUUZCYy1EQ3plUDBzLW9PdWlyTDNhU0N1ajNpa01oenBJeHJfNWttN2Y2MGJKR1RKN0pEcktwU0JSdFpXTHBSU0ZKZXBnUGZSOEZ2cmxnWks3ZmREMXpfdw?oc=5",
-   "quelle": "citybiz",
-   "datum": "2024-12-09",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"PTC\" \"digital thread\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "EU",
-   "titel": "Azure IoT’s industrial transformation strategy on display at Hannover Messe 2024 - Microsoft Azure",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkhtclJFYngwbkNZSWwyM3ZSOU9RNVlNSUlZMkhJeTlmbGVoZURwODQ1Q3dsVkxzS0dtVWI4ZHE2SFVCMXBlbFZxVy1jXzQyWE9MM01EbWVrX2tSekdqWmhsdEViTUpJOE5SUUZuMW5MUUdVeU5sMkQ2eXhTaXJjYmRoVTZoR25kN2xIb3FLeDVzbkVNWThROXVrcGEwNUlYVVV1cDNzS2tJazV2enlseEhhVDUtMkFWdTZZ?oc=5",
-   "quelle": "Microsoft Azure",
-   "datum": "2024-04-17",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "USA",
-   "titel": "A patient with a rare co‐occurrence of papillary and follicular thyroid carcinomas - Wiley Online Library",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mV0dIa002M0c4aF96M2xDOWlRWXFId1VmeGZJZGhZVm80eGc3cm5URFVsLTJsZ0oxclI3a1pXa3A0OUlRMjJXNmFpZzRsNTZXa0RyQ2NTOVRvczVBeTlsdUJQWlF4a0hkTUE?oc=5",
-   "quelle": "Wiley Online Library",
-   "datum": "2024-04-05",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "USA",
-   "titel": "New Software Helps Users Get the Most Out of 3D Data - Engineering.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkJvYWQybjdpbW91ZGo5cDNYMGpSUm5wSVJLdnpNeEFyQmdnMDNHUjlIdzBCakVDVjQtNUJ2U1Jod2dvclU4VUkySVVRYkVQUGVZaTh5QXFDcTZyN1k5TXBGelpvTjVxYVhkUExpc2taZ1VuVmdLRHN1S0NOQ1U0bXRoc2dsUmNZ?oc=5",
-   "quelle": "Engineering.com",
-   "datum": "2021-06-17",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "USA",
-   "titel": "HIROTEC Selects ThingWorx Platform from PTC for Remote Monitoring and Real-Time Insight into its World-Wide Production Systems - IoT Business News",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd19BdUQ1ZGtmN0NGU1ZsQWl1NUNlcFlLa0tKeHFTQWl2QU92UXJ0cGtsdjktRnlFd2dfSVJMWmN1LXpwT3c3Rk0yUWhpWnJBemhhYXlnaVRBLWgyTndLRGlCM2VOdzVGR0l2aWd4Wk9nVjEwa0ttSXFERGVtUHBEQTl4MllmR2FmUkZqUlVOVmR5RXhJV2ZGTmdzTXBZX3Y2bUw3MjNLM29qQUZNRmZPbXB2SW1jOTRrQlEwMTZUdk1vZUl6YVRWZE1wZHpUUzRMNnY2d0NhSXJpM2l5aWNwTUhTX0Q?oc=5",
-   "quelle": "IoT Business News",
-   "datum": "2017-06-07",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "EU",
-   "titel": "PTC Inc. (PTC) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo Finanzen Deutschland",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82TGtKd0VhbkxMMjc1cktFOGplNTVPdUgtZGExOFEwZ2kzbEJLZFhoT3NTMFFXYjZjQXlHOGQwS3llMnBuMVhkS3lYR3dUWkFW?oc=5",
-   "quelle": "Yahoo Finanzen Deutschland",
-   "datum": "2017-05-03",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "region": "USA",
-   "titel": "Visualize 3D-CATIA V5 to Creo View Adapter: Overview and Features - Engineering.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmd5TmZWcGI1clBPT2RaSEdxZnVnd0VLLXc3a192a0VRSGVRYTNwVzl4RnpKX1IxMGVKS0FVVGxsb3Q5SzZGckdCa2czRWVXekJ4R2Q0UkhZQ0tLcXFCRS1acWhjRnV3Ql9hLXVzczNPdlc3bnZudW1lVXFLbU1rNFBNTXpCOWM0NGsycXBxTGwySlk1a3pjSA?oc=5",
-   "quelle": "Engineering.com",
-   "datum": "2016-09-30",
    "erstmals": "2026-11-04"
   }
  ]

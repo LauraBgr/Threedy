@@ -1,7 +1,18 @@
 {
  "firma": "NVIDIA Omniverse",
- "abgerufen": "2026-12-09",
+ "abgerufen": "2026-12-10",
  "artikel": [
+  {
+   "titel": "Rapidus teams with Nvidia on digital twin push to challenge TSMC on speed",
+   "link": "https://cryptobriefing.com/rapidus-nvidia-digital-twin-challenge-tsmc/",
+   "quelle": "Crypto Briefing",
+   "datum": "2026-12-10",
+   "auszug": "Rapidus unveiled Rapidus DREAM with Nvidia Omniverse, building a digital twin of its Hokkaido fab to cut chip time to market and rival TSMC.",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Omniverse\" industrial digital twin",
+   "erstmals": "2026-12-10"
+  },
   {
    "titel": "Fine Lady Bakeries Selects Rockwell Automation and Cumulus Consulting to Support Digital Transformation of Manufacturing Operations",
    "link": "https://www.marketscreener.com/news/fine-lady-bakeries-selects-rockwell-automation-and-cumulus-consulting-to-support-digital-transformat-ce7851d3d881f625",
@@ -855,17 +866,6 @@
    "herkunft": "Google News",
    "suche": "\"Omniverse\" industrial digital twin",
    "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Tata Consulting Engineers Launches Cognitive Digital Twin and Industrial AI Platform Built on NVIDIA Technology",
-   "link": "https://cxotoday.com/media-coverage/tata-consulting-engineers-launches-cognitive-digital-twin-and-industrial-ai-platform-built-on-nvidia-technology/",
-   "quelle": "CXO Today",
-   "datum": "2026-02-19",
-   "auszug": "Tata Consulting Engineers (TCE) today announced the launch of its Cognitive Digital Twin and Industrial AI platform. Built on ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-04"
   }
  ]
 }

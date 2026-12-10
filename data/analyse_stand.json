@@ -978,13 +978,13 @@
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
+   "digitaler_zwilling",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "digitaler_zwilling",
-   "ar_vr"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "nahtlose cad-übersetzung",
@@ -997,9 +997,9 @@
   "branchen": [
    "automotive",
    "aerospace",
-   "manufacturing",
-   "industrial equipment",
-   "energy"
+   "industrie",
+   "energy",
+   "manufacturing"
   ],
   "cta_typen": [
    "kontakt_vertrieb"
@@ -1008,15 +1008,12 @@
  },
  "https://www.techsoft3d.com/enterprise/": {
   "themen": [
-   "browserbasiert",
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "plm_integration",
    "sdk_und_api",
-   "ar_vr",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "cloud_und_saas"
   ],
   "wertversprechen": [
    "intuitive tools",
@@ -1024,19 +1021,15 @@
    "fast dependable conversion",
    "high-impact downstream use",
    "reliable access to files",
-   "improved collaboration"
+   "collaborate with confidence"
   ],
   "branchen": [
-   "manufacturing",
-   "engineering",
-   "plm",
-   "aerospace",
-   "automotive"
+   "manufacturing"
   ],
   "cta_typen": [
    "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert – intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats."
+  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert — intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats."
  },
  "https://viewer.kisters.de/en/": {
   "themen": [
@@ -2133,6 +2126,315 @@
    "download"
   ],
   "hauptbotschaft": "Autodesk Viewer is a free online viewer for 2D and 3D designs including AutoCAD DWG, DXF, Revit RVT and Inventor IPT, as well as STEP, SolidWorks, CATIA and others."
+ },
+ "https://hololight.com/": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "scalable strategy",
+   "unmatched performance",
+   "uncompromised data security",
+   "zero friction rollout",
+   "device independence",
+   "central orchestration"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial manufacturing",
+   "engineering services"
+  ],
+  "cta_typen": [
+   "download",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "event",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Radically decoupling software from hardware makes Hololight's XR streaming technology the strategic decision for global XR scalability."
+ },
+ "https://hololight.com/industries/defense-aerospace": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "plm_integration",
+   "digitaler_zwilling",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "data sovereignty by architecture",
+   "air-gapped deployment",
+   "on-premise deployment",
+   "device-agnostic access",
+   "no data on devices",
+   "centralized control"
+  ],
+  "branchen": [
+   "defense",
+   "aerospace"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Hololight is the only complete, independent enterprise XR streaming infrastructure on the market, designed for defense and aerospace organizations where classified data cannot leave the network."
+ },
+ "https://hololight.com/bilfinger-redefining-industrial-planning-with-ar-solutions": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "1:1 scale on-site validation",
+   "eliminate spatial deception",
+   "high-precision reviews",
+   "immediate feedback loop",
+   "spatial certainty",
+   "technical transparency"
+  ],
+  "branchen": [
+   "industrial",
+   "manufacturing",
+   "energy",
+   "engineering"
+  ],
+  "cta_typen": [
+   "video",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "dokumentation",
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Bilfinger uses Hololight’s 3D viewer to optimize industrial plant design, brownfield overlays, and collaborative 3D reviews."
+ },
+ "https://hololight.com/industries/automotive": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "high-fidelity xr streaming",
+   "no physical prototypes",
+   "cross-location collaboration",
+   "secure data protection",
+   "real-time design validation",
+   "scalable xr infrastructure"
+  ],
+  "branchen": [
+   "automotive"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "event",
+   "download"
+  ],
+  "hauptbotschaft": "Hololight brings high-fidelity XR automotive development to your team: review full-scale models, validate concepts early, and collaborate across locations."
+ },
+ "https://hololight.com/industries/manufacturing": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "faster design cycles",
+   "fewer physical prototypes",
+   "seamless scaling across sites",
+   "no hardware limitations",
+   "centralized management",
+   "secure data handling"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "engineering",
+   "industrial",
+   "energy"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Hololight's XR streaming for manufacturing enables full-complexity CAD review in AR and VR, fewer physical prototypes, and seamless scaling across sites."
+ },
+ "https://hololight.com/products/hololight-stream": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "pixel-streaming technology",
+   "no data on devices",
+   "high-end visual effects",
+   "device-agnostic deployment",
+   "centralized management",
+   "secure data handling"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "manufacturing",
+   "defense"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Hololight's proprietary XR streaming technology pixel-streams VR and AR applications from cloud or on-premise servers to any major headset."
+ },
+ "https://hololight.com/features/3d-viewer-for-ar-and-vr": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ar_vr",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "full-scale visualization",
+   "no polygon reduction",
+   "real-time collaboration",
+   "streaming large data",
+   "multi-cad formats",
+   "zero model preparation"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "energy",
+   "manufacturing",
+   "engineering"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "download",
+   "video",
+   "dokumentation"
+  ],
+  "hauptbotschaft": "View full-scale, high-complexity CAD models in AR and VR with Hololight’s 3D CAD viewer."
+ },
+ "https://hololight.com/use-cases/sustainment-maintenance": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "service_und_wartung",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "secure data handling",
+   "no data on headsets",
+   "full model complexity",
+   "centralized updates",
+   "air-gapped deployment",
+   "multi-vendor headset support"
+  ],
+  "branchen": [
+   "aerospace",
+   "defense",
+   "aviation"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "sonstiges",
+   "preise"
+  ],
+  "hauptbotschaft": "XR for aerospace sustainment starts with the streaming layer, enabling secure, high-fidelity 3D visualization on enterprise headsets without data leaving your infrastructure."
  },
  "http://www.aveva.com/": {
   "themen": [

@@ -1017,16 +1017,22 @@
  "coretechnologie": {
   "name": "CoreTechnologie",
   "art": "wettbewerber",
-  "region": "andere",
-  "gefahr": 3,
-  "produkt": "3D_Evolution Simplifier for digital twin geometry",
-  "begruendung": "CoreTechnologie offers a tool for automated geometry simplification in digital twins, which is a key preprocessing step for efficient 3D visualization. While not a full visualization platform, it supports workflows that could integrate with or compete with Threedy’s data preparation pipeline.",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "3D_Evolution Simplifier for digital twins",
+  "begruendung": "CoreTechnologie’s 3D_Evolution Simplifier automates geometry simplification for digital twins, a key preprocessing step for efficient 3D visualization. This positions them as a direct competitor in the industrial digital twin pipeline, especially for CAD data optimization.",
   "schlagwoerter": [
    "3D_Evolution Simplifier",
-   "geometry simplification",
-   "digital twin"
+   "geometrievereinfachung",
+   "digital twins"
   ],
   "quellen": [
+   {
+    "titel": "CoreTechnologie: Version 4.9 des \"3D_Evolution Simplifier\" automatisiert Geometrievereinfachung für Digital Twins",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeXVnbzEyYVViNi1rTVl4Vk1QcEY1SXkxM01hRERmUVMzdmZ1RUdqNHg2bVVsdUJ2UUs5YzcxcHBKWVFCaUFjOXVha2w2TkFzR0xuWFZ0WUZJazgxbnpTRjRrUjVkb19vbU4wNkI0M05hYTNWbHFIVG8tdHF3NVdDc3JSYXZfSUZFVmxEZ0dIdzlISENPNGNHQVU1Y2tZRlZ2SVNzZU4zNFo0dF9Wblh0cld1RmtHMGJvaUwzeldLTVcyamFKaUhxcVQyMndRVGw3T1lIMENCNlZINk9oeTU5eUpxUFVXUUFtaFdFSFpMQVl4QWFyZ18wQXBEOFk0Sk1FamltelZkNWhTNlgwLVZZUWxyOVZlUQ?oc=5",
+    "datum": "2026-12-08",
+    "quelle": "Plasticker"
+   },
    {
     "titel": "CoreTechnologie: Version 4.9 des \"3D_Evolution Simplifier\" automatisiert Geometrievereinfachung für Digital Twins",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeXVnbzEyYVViNi1rTVl4Vk1QcEY1SXkxM01hRERmUVMzdmZ1RUdqNHg2bVVsdUJ2UUs5YzcxcHBKWVFCaUFjOXVha2w2TkFzR0xuWFZ0WUZJazgxbnpTRjRrUjVkb19vbU4wNkI0M05hYTNWbHFIVG8tdHF3NVdDc3JSYXZfSUZFVmxEZ0dIdzlISENPNGNHQVU1Y2tZRlZ2SVNzZU4zNFo0dF9Wblh0cld1RmtHMGJvaUwzeldLTVcyamFKaUhxcVQyMndRVGw3T1lIMENCNlZINk9oeTU5eUpxUFVXUUFtaFdFSFpMQVl4QWFyZ18wQXBEOFk0Sk1FamltelZkNWhTNlgwLVZZUWxyOVZlUQ?oc=5",
@@ -1035,8 +1041,8 @@
    }
   ],
   "erstmals": "2026-12-07",
-  "zuletzt": "2026-12-08",
-  "laeufe": 2,
+  "zuletzt": "2026-12-10",
+  "laeufe": 3,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1069,7 +1075,7 @@
   "erstmals": "2026-12-07",
   "zuletzt": "2026-12-07",
   "laeufe": 1,
-  "status": "aufgenommen",
+  "status": "ausgeschlossen",
   "erwaehnungen": 62,
   "website": "http://www.emerson.com"
  },
@@ -1129,7 +1135,7 @@
   "zuletzt": "2026-12-08",
   "laeufe": 2,
   "status": "aufgenommen",
-  "erwaehnungen": 34,
+  "erwaehnungen": 53,
   "website": "http://www.rockwellautomation.com"
  },
  "deltaelectronics": {
@@ -1213,12 +1219,11 @@
   "name": "INNEO Solutions GmbH",
   "art": "kunde",
   "region": "USA",
-  "gefahr": 1,
-  "produkt": "Industrial Automation Solutions",
-  "begruendung": "INNEO Solutions is mentioned as a company without further context, and no indication of 3D visualization or CAD streaming capabilities—likely a customer or partner in automation, not a threat.",
+  "gefahr": 2,
+  "produkt": "industrial automation and digital transformation",
+  "begruendung": "INNEO Solutions GmbH is mentioned in a news item but lacks context on its product or use case. Without further details, it is likely a customer or partner in industrial automation, but not a direct threat to Threedy.",
   "schlagwoerter": [
-   "industrial automation",
-   "solutions"
+   "INNEO Solutions GmbH"
   ],
   "quellen": [
    {
@@ -1229,8 +1234,8 @@
    }
   ],
   "erstmals": "2026-12-07",
-  "zuletzt": "2026-12-07",
-  "laeufe": 1,
+  "zuletzt": "2026-12-10",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1324,8 +1329,9 @@
   "erstmals": "2026-12-08",
   "zuletzt": "2026-12-08",
   "laeufe": 1,
-  "status": "beobachtet",
-  "erwaehnungen": 5
+  "status": "aufgenommen",
+  "erwaehnungen": 5,
+  "website": "https://www.siemens.com/"
  },
  "databricks": {
   "name": "Databricks",
@@ -1413,6 +1419,344 @@
   ],
   "erstmals": "2026-12-08",
   "zuletzt": "2026-12-08",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "rapidus": {
+  "name": "Rapidus",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "Rapidus DREAM with Nvidia Omniverse",
+  "begruendung": "Rapidus is building a digital twin of its semiconductor fab using NVIDIA Omniverse, which aligns with Threedy's focus on industrial digital twins and 3D visualization for manufacturing. While not a direct viewer competitor, its use of Omniverse for large-scale industrial simulation introduces potential future competition in agentic 3D workflows.",
+  "schlagwoerter": [
+   "digital twin",
+   "Nvidia Omniverse",
+   "chip time to market"
+  ],
+  "quellen": [
+   {
+    "titel": "Rapidus teams with Nvidia on digital twin push to challenge TSMC on speed",
+    "link": "https://cryptobriefing.com/rapidus-nvidia-digital-twin-challenge-tsmc/",
+    "datum": "2026-12-10",
+    "quelle": "Crypto Briefing"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "techmahindra": {
+  "name": "Tech Mahindra",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 3,
+  "produkt": "agentic AI systems for manufacturing",
+  "begruendung": "Tech Mahindra is partnering with HPE to scale agentic AI from pilots to production, targeting manufacturing. This positions them as an adjacent player in industrial AI platforms that could integrate 3D visualization capabilities, potentially extending into Threedy’s use cases.",
+  "schlagwoerter": [
+   "agentic AI",
+   "industry-specific",
+   "manufacturing",
+   "HPE"
+  ],
+  "quellen": [
+   {
+    "titel": "Tech Mahindra HPE Partnership: 2 Major AI Opportunities",
+    "link": "https://techgenyz.com/artificial-intelligence/tech-mahindra-partnership/",
+    "datum": "2026-12-10",
+    "quelle": "Techgenyz"
+   },
+   {
+    "titel": "Tech Mahindra, HPE Collaborate to Develop Industry-Specific Agentic AI Solutions for Enterprises",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVNDSEV2djBmdmVwLWw4YmV1MlpRSzdha3JHdHRIblg2LS1oNm44TUt2bW9IYmhBckNfQnZNdnlRdG16em1FdUxvU0xadFBCV2YwN3Bsd0dwRDlpMHhRV19JS3d0d0EzQ3NoOGFsLXJCR2VqV0ZIRksxLVJSZVNacjBvcV8wVDZzTHpSaGFBdHJ3T25yTE9xTFo1UXNQMGFMUE8yaHVmSWU3My1vTEY2N1Vsd3ZvbEprREVrM0doeEJZS2xCRXk1U09hSHZHamNHaWhCLVFuSjlSY3ZQRlY1OV9EOTc?oc=5",
+    "datum": "2026-12-10",
+    "quelle": "The Fast Mode"
+   },
+   {
+    "titel": "Rockwell Automation: Führungskraft veräußert Aktien im Wert von 1,24 Millionen US-Dollar",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR2ZyemJiTlV6NGJRRUI3VVVCcjRmZ19lV0l5ODN6MkhZandWRHZaRi1PNWFLSnlMeFE2ODlrUGpnNjRjc0lqTHJsd0g5Mm4yVW5UckxUTWJyM3JSUE1mQlZ1TlJKeEU2cFgxTXFIdFQxdHR1OEIxMmlYS3VCUWNKRWh5UV9ZeUphSFhKYnlMalN6RlhzOFN2YjRxRXVPemFNb3kzRWJ2RHduRnJBeWtBQi12bjduZUgwU0hBZ2hNM0dSZEFmTjcxQkRBS2FuTjJPVXBGYTF1SWpLUzNWbXZ6UlVBVQ?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "Investing.com"
+   },
+   {
+    "titel": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+    "link": "https://www.mahindra.com/news-room/press-release/en/tech-mahindra-partners-with-hpe-to-take-agentic-ai-from-pilot-to-production-across-industries",
+    "datum": "2026-12-09",
+    "quelle": "Mahindra Group"
+   },
+   {
+    "titel": "Tech Mahindra (TECHM) Partners With HPE on Industry-Specific Agentic AI",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEdOQVRHSlFSN0VlNnIwdkdDVjQ4OWZTY0pfOEZwV193b0QzdE1zN3djcGJKVmlzTlRRVjg0ZHNlMDBCUEtBQXZvWHRaSFMwVld0QjJLU0xDcUxvQWxxNnI2d2l0ZXJTeWFmRUp6VExoa1hENVBDWlE3R21jeFhDYzVKYnE0VkNmYmUxeDlMc1JIZkxlc1dJTG5YTXJGWlhTb2FBUlh0Ums3ZVlfZmI0dnhTdGNramFVbjBmcGl2MU9zN3ZSSlpyQ19R?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "TradingView"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 5
+ },
+ "ase": {
+  "name": "ASE",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "agentic AI intelligent operations hub",
+  "begruendung": "ASE is implementing an agentic AI hub using SAS Viya, indicating a move toward AI-driven operations. While not a 3D visualization player, such enterprise AI deployments could eventually integrate 3D data visualization, making ASE a potential future user of Threedy’s platform.",
+  "schlagwoerter": [
+   "agentic AI",
+   "intelligent operations hub",
+   "SAS Viya"
+  ],
+  "quellen": [
+   {
+    "titel": "ASE Implements SAS Viya to Build an Agentic AI Intelligent Operations Hub",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ase-implements-sas-viya-build-154300966.html",
+    "datum": "2026-12-09",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 11
+ },
+ "qad": {
+  "name": "QAD",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "ChampionAI agentic AI capability",
+  "begruendung": "QAD is expanding its agentic AI system, ChampionAI, for frontline manufacturing use. While focused on AI agents, this suggests a growing ecosystem of industrial AI tools that may eventually require 3D visualization for operational execution, making QAD a potential future customer.",
+  "schlagwoerter": [
+   "agentic AI",
+   "ChampionAI",
+   "frontline champions"
+  ],
+  "quellen": [
+   {
+    "titel": "QAD | Redzone Expands ChampionAI into Five Frontline Champions",
+    "link": "https://finance.yahoo.com/technology/ai/articles/qad-redzone-expands-championai-five-130000175.html",
+    "datum": "2026-12-09",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "osisoft": {
+  "name": "OSIsoft",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "industrial data historian software",
+  "begruendung": "OSIsoft provides industrial data historian software, which is foundational for digital twins and operational analytics. While not a 3D visualization tool, it may integrate with 3D platforms, making it a potential downstream user of Threedy’s technology.",
+  "schlagwoerter": [
+   "OSIsoft",
+   "industrial data historian"
+  ],
+  "quellen": [
+   {
+    "titel": "OSIsoft - Industrial Data Historian Software",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9rRlJXbmg1b0J2S2VJbnZ3cHdvQ2did05ubkx2cS1VeUtWWjNOTGFBMlNLYUhUWDVoNFFpaEw2Y1M?oc=5",
+    "datum": "2026-12-04",
+    "quelle": "yespress.io"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "technia": {
+  "name": "TECHNIA",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "product lifecycle management",
+  "begruendung": "TECHNIA is listed as a provider of PLM solutions. While not directly involved in 3D visualization, PLM systems often integrate 3D viewers, making TECHNIA a potential future customer or integrator of Threedy’s technology.",
+  "schlagwoerter": [
+   "TECHNIA",
+   "product lifecycle management"
+  ],
+  "quellen": [
+   {
+    "titel": "TECHNIA - Product Lifecycle Management",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ETE5nREdlLVgwVnE3dHZDeTMzSzRsdjRseF9GbjVJRExjMWpld01yRW9oZW1Lc0NTcjZsNUhPd0U?oc=5",
+    "datum": "2026-12-04",
+    "quelle": "yespress.io"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "south32": {
+  "name": "South32",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "digital Hermosa mine project",
+  "begruendung": "South32 is using AVEVA CONNECT for its digital Hermosa mine project, indicating a large-scale industrial digital twin initiative. While AVEVA is already monitored, South32 itself is a major industrial customer that could adopt Threedy for 3D visualization needs.",
+  "schlagwoerter": [
+   "South32",
+   "digital Hermosa mine",
+   "AVEVA CONNECT"
+  ],
+  "quellen": [
+   {
+    "titel": "South32 selects AVEVA as partner for tech-forward Hermosa mine",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGUwaUhZSzRjdGFuOXhPLThibnBTX29mUkd1Si1KbEd3MlVVUFdYM2RhOWRMNXB3b1hTd2FnbThLd2FBVWdVSV9XYzBBMlRuTHVCTUdJUm15MHdqRjhKTnNGZkU3ZGFFZVRnckt6UTJIRy13aHFOcG5Zb1o2NmdaS3F6VVhqQzhibWxuMDZiQlVqaWFOVk04SFRpVFFjeDNPWlZRUGM2N0M3T051b3dV?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "Mining Weekly"
+   },
+   {
+    "titel": "South32 picks AVEVA for digital Hermosa mine in Arizona",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQW5nSXh1bmo4NlRsNlBqdzlNVnB3NVZ4VTNLTkVxSmp4NlJ5NFlDZTYxd3hNcGQzT2VVNUVBZGhUclVtTE5hbGNQLUhpOHhiYUZjbkdBOG1CZDVNYXkxTW5uSUU0b0tUX3ZuMXR0OEFTb18xN0hiQ3FiTGg5NnpRdGRUT194LVRTTTk4NQ?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "IT Brief Australia"
+   },
+   {
+    "titel": "South32 wählt AVEVA als Partner für digitale Hermosa-Mine",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWJBa1RoZjJubXRqdFV3aGRXY3Bub2x3RFdVRTd3RkRPZlBPWnJGX2FYUFFzay1NVmw0NE1EQ0RzUnphMEp3MEZVblg0MWthZ1dzajI1UVZvdnBfcDY3NGp1WXgxR05VQUJMOWV0d0d5SmZaYUdLd09MNC12bllqOGhKUG1EODJB?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "aktien.news"
+   },
+   {
+    "titel": "South32 setzt für digitales Hermosa-Minenprojekt auf AVEVA CONNECT - Nachrichten und Statistiken",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkJfbU53WXgzQjV5aFphbUpRcW05YThIdndLa1hQY0xPTzY4Q0k3NF9DMnNLYnhnNHVrVHc5MGtvX1AycVI5bnZNUlZuQzl0Q19Pa0V5RlpjR1poQ0VId2FONnRlZGtLRjhnUVl0c095ZzkzWHh6blRMeU14RWd4bnNlYmJMenlEd1MxZlFFNEFZTkdZVExvdFpR?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "IndexBox"
+   },
+   {
+    "titel": "South32 selects AVEVA to support integrated operations Hermosa project",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW8tOVBxTThxNXJUalZ1U2tjUEtnaThUZENZY2NSR1JYbkpvLXlSUHdQNmdxVlNqS3lBV2lTVVQyZi15U0Z6cWJJdkpMT3paaGhxU0FmUW9EemlYMlZFV0J6cWtMQUROTXEzN1lPaHQ2cmM3LUZnZmNET0FnRnFIZXpGdTQzMmZEX3loYTJNTUVsc0loTmdMV1BJS3A5UFBmWW1lRGxXOA?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "International Mining"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 6
+ },
+ "curtinuniversity": {
+  "name": "Curtin University",
+  "art": "partner",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "mining automation research",
+  "begruendung": "Curtin University is collaborating with Rockwell Automation on mining automation research. While not a technology provider, such academic partnerships may lead to future industrial deployments that could involve 3D visualization for digital twins.",
+  "schlagwoerter": [
+   "Curtin University",
+   "Rockwell Automation",
+   "mining automation"
+  ],
+  "quellen": [
+   {
+    "titel": "Curtin, Rockwell Automation Partner on Mining Automation",
+    "link": "https://www.miragenews.com/curtin-rockwell-automation-partner-on-mining-1791903/",
+    "datum": "2026-12-10",
+    "quelle": "Mirage News"
+   },
+   {
+    "titel": "Curtin and Rockwell Automation join forces to advance mining automation | News at Curtin",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSi1EemY3MlUxVlNBMDBVbEx6Q1BBbC1zYlBnRFVkWkhIT3VrMnl5M0RnaXVubkhtdm1qc1NHV1J0dW9fVk5Ya2Z5YlotMVh0YXFnVTRQRFZoLXFKbnlLd00zTGRQTzhrMlYwOHhMSVh4anhKWjdybmU3X01VVEp1SWsxSGNCTEdmOGw0N2duUXBhNmk3VXVnc243dzZvci1xdGVCdGRqSExsQ0xGVXNMdkFDYTlZMmxj?oc=5",
+    "datum": "2026-12-10",
+    "quelle": "Curtin University"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "ausgeschlossen",
+  "erwaehnungen": 1,
+  "negativ": "university"
+ },
+ "fineladybakeries": {
+  "name": "Fine Lady Bakeries",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "digital transformation of manufacturing operations",
+  "begruendung": "Fine Lady Bakeries is modernizing its manufacturing with Rockwell Automation and Plex. This indicates a real-world industrial digital transformation project that could benefit from 3D visualization for design review, service, or training.",
+  "schlagwoerter": [
+   "Fine Lady Bakeries",
+   "Rockwell Automation",
+   "Plex Smart Manufacturing Platform"
+  ],
+  "quellen": [
+   {
+    "titel": "Fine Lady Bakeries partners with Rockwell Automation to modernise operations",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVJaVlBpSVVnRmEyeVhqMnNTeDVWdHQtaE5HTWV1YXI2cnJMSXNNc0VGZlBnQlQwN2s4OE9YV0hEV1k2Wl9jZWNhN2tfMG5CVGJubDh3azM5OElNdnVuUU56bjdvcndNc2dKS0piYm1YcWN3S0xfX2RBZ2RVOXpUUHRDTmliX2xmYnhHZ21fRi1fTFNfcEtfZG16Z3hFeEJVWmRLYTJsTzNNVnBPVFpqTFFUMTZlR3ZCaE0wY2dMaklUVnlX?oc=5",
+    "datum": "2026-12-10",
+    "quelle": "British Baker"
+   },
+   {
+    "titel": "Fine Lady Bakeries Selects Rockwell Automation and Cumulus Consulting to Support Digital Transformation of Manufacturing Operations",
+    "link": "https://www.marketscreener.com/news/fine-lady-bakeries-selects-rockwell-automation-and-cumulus-consulting-to-support-digital-transformat-ce7851d3d881f625",
+    "datum": "2026-12-07",
+    "quelle": "MarketScreener"
+   },
+   {
+    "titel": "Fine Lady Bakeries wählt Rockwell Automation und Cumulus Consulting zur Unterstützung der digitalen Transformation seiner Produktionsabläufe",
+    "link": "https://ch.marketscreener.com/boerse-nachrichten/fine-lady-bakeries-waehlt-rockwell-automation-und-cumulus-consulting-zur-unterstuetzung-der-digitalen-ce7851d3d881f625",
+    "datum": "2026-12-07",
+    "quelle": "MarketScreener"
+   },
+   {
+    "titel": "Rockwell Automation Announces Collaboration with Fine Lady Bakeries to Modernize Manufacturing Operations",
+    "link": "https://markets.ft.com/data/announce/detail?dockey=600-202612070400PR_NEWS_EURO_ND__EN10473-1",
+    "datum": "2026-12-07",
+    "quelle": "FT Markets"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 4
+ },
+ "synerarenewableenergy": {
+  "name": "Synera Renewable Energy",
+  "art": "kunde",
+  "region": "USA",
+  "gefahr": 2,
+  "produkt": "Formosa 4 offshore wind project",
+  "begruendung": "Synera Renewable Energy completed drilling for its Formosa 4 offshore wind project. As a major infrastructure project, it likely involves complex 3D modeling and visualization for engineering and operations, making Synera a potential future customer for Threedy.",
+  "schlagwoerter": [
+   "Synera Renewable Energy",
+   "Formosa 4",
+   "offshore wind project"
+  ],
+  "quellen": [
+   {
+    "titel": "Synera Renewable Energy completes the horizontal directional drilling work for wind project",
+    "link": "https://www.energyglobal.com/wind/09122026/synera-renewable-energy-completes-the-horizontal-directional-drilling-work-for-wind-project/",
+    "datum": "2026-12-09",
+    "quelle": "Energy Global"
+   },
+   {
+    "titel": "Synera completes Formosa 4 landfall drilling",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMG5fRS1pSWl6Q3lnemlUclR1Zkc2WlU1bUR6VG9lV3YxMnB5ZHp0aVpBMlVIc3RFQlpBU1pfYTlmZ1B4bHBCUGRfcklQVEN1a0hjT0RWYTY2Z1RlQm1EWHJqdHlUWlo1V0swNHItYWVfMzFNSVhpNFQ2OVFQejVFWXpXRXJEY2NlMEE?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "reNEWS"
+   }
+  ],
+  "erstmals": "2026-12-10",
+  "zuletzt": "2026-12-10",
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 1

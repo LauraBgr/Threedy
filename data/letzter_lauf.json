@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-09",
- "seiten": 78,
+ "datum": "2026-12-10",
+ "seiten": 85,
  "fehler": [
   {
    "firma": "CoLab Software",
@@ -28,85 +28,62 @@
    "fehler": "403 Client Error: Forbidden for url: https://www.rockwellautomation.com/"
   },
   {
-   "firma": "Tech Soft 3D",
+   "firma": "Threedy",
    "url": "News",
-   "fehler": "Google News USA '\"HOOPS Exchange\" OR \"HOOPS Communicator\" OR \"HOOPS Visualize\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
-  },
-  {
-   "firma": "Autodesk",
-   "url": "News",
-   "fehler": "Google News USA '\"Autodesk Platform Services\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "fehler": "Google News USA '\"instant3Dhub\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   }
  ],
  "aenderungen": [
   {
    "firma": "Tech Soft 3D",
    "url": "https://www.techsoft3d.com/enterprise/",
+   "art": "geändert",
+   "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-enterprise__2026-12-09.json"
+  },
+  {
+   "firma": "Tech Soft 3D",
+   "url": "https://www.techsoft3d.com/de/enterprise/",
+   "art": "geändert",
+   "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-de-enterprise__2026-12-09.json"
+  },
+  {
+   "firma": "Hololight",
+   "url": "https://hololight.com/",
    "art": "neu erfasst"
   },
   {
-   "firma": "KISTERS 3DViewStation",
-   "url": "https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html",
+   "firma": "Hololight",
+   "url": "https://hololight.com/industries/defense-aerospace",
    "art": "neu erfasst"
   },
   {
-   "firma": "PTC Creo View",
-   "url": "https://www.ptc.com/en/products/creo",
+   "firma": "Hololight",
+   "url": "https://hololight.com/bilfinger-redefining-industrial-planning-with-ar-solutions",
    "art": "neu erfasst"
   },
   {
-   "firma": "PTC Creo View",
-   "url": "https://www.ptc.com/de/products/creo",
+   "firma": "Hololight",
+   "url": "https://hololight.com/industries/automotive",
    "art": "neu erfasst"
   },
   {
-   "firma": "Siemens Teamcenter Visualization",
-   "url": "https://www.siemens.com/de-de/products/teamcenter/",
+   "firma": "Hololight",
+   "url": "https://hololight.com/industries/manufacturing",
    "art": "neu erfasst"
   },
   {
-   "firma": "Siemens Teamcenter Visualization",
-   "url": "https://www.siemens.com/en-gb/products/teamcenter/",
+   "firma": "Hololight",
+   "url": "https://hololight.com/products/hololight-stream",
    "art": "neu erfasst"
   },
   {
-   "firma": "Siemens Teamcenter Visualization",
-   "url": "https://www.siemens.com/en-us/products/teamcenter/",
+   "firma": "Hololight",
+   "url": "https://hololight.com/features/3d-viewer-for-ar-and-vr",
    "art": "neu erfasst"
   },
   {
-   "firma": "Siemens Teamcenter Visualization",
-   "url": "https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Dassault 3DEXPERIENCE",
-   "url": "https://www.3ds.com/de/3dexperience",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Dassault 3DEXPERIENCE",
-   "url": "https://www.3ds.com/3dexperience-platform",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Dassault 3DEXPERIENCE",
-   "url": "https://www.3ds.com/virtual-twin",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "Dassault 3DEXPERIENCE",
-   "url": "https://www.3ds.com/de/virtual-twin",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "NVIDIA Omniverse",
-   "url": "https://www.nvidia.com/de-de/omniverse/",
-   "art": "neu erfasst"
-  },
-  {
-   "firma": "NVIDIA Omniverse",
-   "url": "https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/",
+   "firma": "Hololight",
+   "url": "https://hololight.com/use-cases/sustainment-maintenance",
    "art": "neu erfasst"
   }
  ]

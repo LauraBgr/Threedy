@@ -1,6 +1,6 @@
 {
  "firma": "Visual Components",
- "abgerufen": "2026-12-09",
+ "abgerufen": "2026-12-10",
  "artikel": [
   {
    "titel": "Why manufacturing simulation is becoming a strategic business capability - Visual Components",
@@ -712,6 +712,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Introducing Visual Components 4.2",
+   "link": "https://www.automate.org/robotics/videos/introducing-visual-components-4-2",
+   "quelle": "automate",
+   "datum": "2025-05-18",
+   "auszug": "With this major release, we’ve added some exciting new features and made significant improvements to our software ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-10"
+  },
+  {
    "titel": "Automatica: Mosaixx zeigt Cloud-Plattform mit Partnern",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjlkSGRNUjJKaVJlMmhUVUhySlRJZm12eXA4b1JWWnF2TFpuNnJLMnpZTGhraWJsSFpzM1BNS3FqT1pJRlZoTGdxRk1ZRW5zR2MteE9DYTF3bGk4UEltTTcxNEZ3dTBlOEJxNmtKSHI2bVphU3JPNE51NDF4Y1pzLUZzV3JmWjZnMmRrSmhDWUpSamtueUxhX1VnMm9fclU?oc=5",
    "quelle": "Automationspraxis",
@@ -721,6 +732,17 @@
    "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Wie Kuka mit Software und KI die Robotik vereinfachen will",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXVaN1ZtaUtKU0JMSlhpcnZRWEhBTzBDalpBSXoxSzg1YUxZWnUtZHJOVXBibHNQTWZvS2g3dEhob2dzcVVxeUFjNThhdUNEOFVzZjZ6MkhVRGw2NnZfRGpraUZlVzdVenRNdWVjeVdKQkdxaHlibG9HSmxRaV9RNnpGc2sySTc2YXhNY2pxVERDY2lpQWdtdDlPMWRqTGNFMEVF?oc=5",
+   "quelle": "Automationspraxis",
+   "datum": "2025-05-15",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-10"
   },
   {
    "titel": "Visual Components’ immersive simulation experience at Automate 2025",

@@ -1,7 +1,57 @@
 {
  "firma": "Tech Soft 3D",
- "abgerufen": "2026-12-09",
+ "abgerufen": "2026-12-10",
  "artikel": [
+  {
+   "titel": "Wie (und wann) ein veralteter CAD-Viewer mit SpinFire Insight ersetzt werden kann",
+   "link": "https://www.techsoft3d.com/de/resources/blog/how-to-share-more-than-geometry-from-catia-v5-to-product-view/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-09",
+   "auszug": "Erfahren Sie, wann es Zeit ist, Ihren CAD-Viewer zu ersetzen, was bei einem Ersatz wichtig ist und wie SpinFire Insight helfen kann.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "How to Share More Than Geometry from CATIA V5 to Product View ",
+   "link": "https://www.techsoft3d.com/resources/blog/how-to-share-more-than-geometry-from-catia-v5-to-product-view/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-09",
+   "auszug": "Discover our CATIA V5 to Product View (Creo View) add-ons for SpinFire Convert, including STEP,  JT,  composites, PMI, CGR, and 3D PDF, and find the right bundle for your team.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "Comment (et quand) remplacer un visualiseur CAD de génération ancienne par SpinFire Insight ",
+   "link": "https://www.techsoft3d.com/fr/resources/blog/how-to-share-more-than-geometry-from-catia-v5-to-product-view/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-09",
+   "auszug": "Découvrez les signes qu'il est temps de remplacer votre visualiseur CAD, ce qu'il faut rechercher dans un remplacement, et comment SpinFire Insight peut vous aider.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "Cómo (y cuándo) Reemplazar un Visor CAD Antiguo con SpinFire Insight",
+   "link": "https://www.techsoft3d.com/es/resources/blog/how-to-share-more-than-geometry-from-catia-v5-to-product-view/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-09",
+   "auszug": "Aprende a identificar las señales de que es momento de reemplazar tu visor CAD, qué buscar en un reemplazo, y cómo SpinFire Insight puede ayudar.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "レガシーCADビューアを SpinFire Insight に置き換える方法 (およびタイミング)",
+   "link": "https://www.techsoft3d.com/ja-jp/resources/blog/how-to-share-more-than-geometry-from-catia-v5-to-product-view/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-09",
+   "auszug": "CADビューアを取り替える時のサイン、代替品を選ぶ際のポイント、そして SpinFire Insight がどのように役立つかを学びましょう。",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-10"
+  },
   {
    "titel": "3 Wege, wie Ihre CAD-Daten wertvoller sind, als Sie dachten",
    "link": "https://www.techsoft3d.com/de/resources/blog/unlocking-the-power-of-cad-data-in-ai/",
@@ -173,16 +223,6 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Wie (und wann) ein veralteter CAD-Viewer mit SpinFire Insight ersetzt werden kann",
-   "link": "https://www.techsoft3d.com/de/resources/blog/how-to-replace-a-legacy-cad-viewer-with-spinfire-insight/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-04",
-   "auszug": "Erfahren Sie, wann es Zeit ist, Ihren CAD-Viewer zu ersetzen, was bei einem Ersatz wichtig ist und wie SpinFire Insight helfen kann.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-04"
-  },
-  {
    "titel": "Welche Analysen können direkt in SpinFire Insight durchgeführt werden?",
    "link": "https://www.techsoft3d.com/de/resources/blog/what-analysis-can-be-done-directly-in-spinfire-insight-/",
    "quelle": "eigene Website",
@@ -347,6 +387,17 @@
    "herkunft": "Google News",
    "suche": "\"SpinFire\" OR \"Theorem Solutions\"",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Thales and Arquus sign a MoU to integrate the SpinFire mortar range on tactical vehicles",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3ZnQ21JZ1VIZWdWSHhpTlBSY1c1RnkwZWhIc3JGa3JEcGVTMnZiVTZ0X0ZfdjZwaXlGd3N3LVV6NGxnSHBnYnJYbURyLWQ5SS1oXzgzNTNnQWRYR203bHZXQXNLa3JQaGJaMjJVS0dKN0YyRmgxNGZMVjdyYlQ2OXVJbTNWeUJIQ0dEZWg4VmZKOE9CZE5FbzdvTE1LVUNNRm40Q3VzUl9QSVQwQUlOdGRHb3dnemlES00wc0laejk1TnFzY0dtUEtlanRfUQ?oc=5",
+   "quelle": "European Security & Defence",
+   "datum": "2026-06-19",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"SpinFire\" OR \"Theorem Solutions\"",
+   "erstmals": "2026-12-10"
   },
   {
    "region": "USA",

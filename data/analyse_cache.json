@@ -24925,5 +24925,2637 @@
    "mbd",
    "enterprise"
   ]
+ },
+ "a884d1d5203333e7|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "de",
+  "hauptbotschaft": "Konvertieren, anzeigen und erleben Sie CAD-Daten mit SpinFire Convert, SpinFire Insight und SpinFire XR — intuitive Werkzeuge für den Datenaustausch, die Zusammenarbeit und immersive 3D-Visualisierung.",
+  "ueberschriften": [
+   "Softwareanwendungen zum Konvertieren, Anzeigen und Erleben von CAD-Daten",
+   "Entwickelt, um in jede Ingenieursumgebung zu passen",
+   "SpinFire Convert",
+   "SpinFire Insight",
+   "SpinFire XR"
+  ],
+  "keywords": [
+   "cad konvertierung",
+   "cad visualisierung",
+   "spinfire convert",
+   "spinfire insight",
+   "spinfire xr",
+   "3d viewer",
+   "plm integration",
+   "multi cad formate",
+   "streaming grosser daten",
+   "sdk und api",
+   "cloud und saas",
+   "sicherheit und datenschutz",
+   "enterprise software",
+   "engineering collaboration",
+   "ar vr"
+  ],
+  "themen": [
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Mit einem Experten sprechen",
+   "Kontakt",
+   "Support",
+   "Weiterlesen"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb"
+  ],
+  "belege": [
+   "führende Hersteller weltweit",
+   "Siemens Teamcenter",
+   "PTC Windchill",
+   "Dassault Systèmes 3DEXPERIENCE"
+  ],
+  "kunden": [
+   "führende Hersteller weltweit"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrie",
+   "energy",
+   "manufacturing"
+  ],
+  "zielgruppe": "Engineering, IT, Service, Management",
+  "differenzierung": "Tech Soft 3D bietet eine integrierte Lösung für CAD-Konvertierung, -Visualisierung und -Interaktion mit Unterstützung für mehrere CAD-Formate und PLM-Systeme, kombiniert mit SDKs für Entwickler und immersive AR/VR-Integration.",
+  "wertversprechen": [
+   "nahtlose cad-übersetzung",
+   "intuitive cad-anzeige",
+   "impressive 3d-visualisierung",
+   "plm-integration",
+   "mobile unterstützung",
+   "automatisierte stapelverarbeitung"
+  ],
+  "anwendungsfaelle": [
+   "cad-datenaustausch",
+   "design review",
+   "zusammenarbeit",
+   "service documentation",
+   "vertrieb_und_marketing",
+   "digitaler_zwilling"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "plm integration",
+    "multi cad formate",
+    "streaming grosser daten",
+    "sdk und api",
+    "cloud und saas",
+    "sicherheit und datenschutz",
+    "enterprise software",
+    "engineering collaboration"
+   ],
+   "produkt": [
+    "spinfire convert",
+    "spinfire insight",
+    "spinfire xr"
+   ],
+   "problem": [
+    "cad konvertierung",
+    "cad visualisierung",
+    "plm integration",
+    "multi cad formate",
+    "streaming grosser daten"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "partner",
+   "enterprise",
+   "technische_tiefe"
+  ],
+  "ton": "technisch",
+  "klarheit": 4
+ },
+ "ebe555e564e351c0|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert — intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats.",
+  "ueberschriften": [
+   "Software Applications for Converting, Viewing & Experiencing CAD Data",
+   "Designed to Fit Into Any Engineering Environment",
+   "SpinFire Convert",
+   "SpinFire Insight",
+   "SpinFire XR"
+  ],
+  "keywords": [
+   "3d viewer",
+   "cad conversion",
+   "cad visualization",
+   "spinfire convert",
+   "spinfire insight",
+   "spinfire xr",
+   "3d pdf",
+   "jt format",
+   "3d visualization",
+   "cad data",
+   "multi cad formats",
+   "plm integration",
+   "sdk for developers",
+   "enterprise software",
+   "cloud based"
+  ],
+  "themen": [
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas"
+  ],
+  "ctas": [
+   "Talk to an Expert",
+   "Contact",
+   "Support",
+   "Read More"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb"
+  ],
+  "belege": [
+   "Trusted by Global Manufacturers",
+   "Leading manufacturers across the globe"
+  ],
+  "kunden": [],
+  "branchen": [
+   "manufacturing"
+  ],
+  "zielgruppe": "Engineering, IT, Developers",
+  "differenzierung": "Tech Soft 3D differentiates itself by offering a comprehensive, interoperable suite of 3D visualization and CAD conversion tools that integrate seamlessly into existing engineering and PLM environments, enabling faster collaboration and data reuse across teams and systems.",
+  "wertversprechen": [
+   "intuitive tools",
+   "seamless integration",
+   "fast dependable conversion",
+   "high-impact downstream use",
+   "reliable access to files",
+   "collaborate with confidence"
+  ],
+  "anwendungsfaelle": [
+   "data exchange",
+   "collaboration",
+   "immersive 3d visualization",
+   "plm integration",
+   "legacy viewer replacement",
+   "cad translation"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "cad conversion",
+    "cad visualization",
+    "3d visualization",
+    "plm integration",
+    "sdk for developers",
+    "multi cad formats"
+   ],
+   "produkt": [
+    "spinfire convert",
+    "spinfire insight",
+    "spinfire xr"
+   ],
+   "problem": [
+    "replace legacy cad viewer",
+    "share cad data",
+    "convert cad files",
+    "integrate with plm"
+   ]
+  },
+  "beleg_arten": [
+   "enterprise",
+   "kundenlogos"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 4
+ },
+ "6ba490547bc203b3|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Radically decoupling software from hardware makes Hololight's XR streaming technology the strategic decision for global XR scalability.",
+  "ueberschriften": [
+   "Hololight streams enterprise XR applications to AR and VR headsets",
+   "OUR PROMISE We Bridge Your Software and Headsets",
+   "YOUR POSSIBILITIES Manage, Host and Stream Apps to AR and VR Devices",
+   "CUSTOMERS Leading Companies Trust Hololight",
+   "OUR MISSION Enterprise XR Infrastructure Built to Last"
+  ],
+  "keywords": [
+   "xr streaming",
+   "enterprise ar",
+   "enterprise vr",
+   "3d viewer",
+   "hololight hub",
+   "streaming technology",
+   "ar vr headsets",
+   "cloud based xr",
+   "secure xr deployment",
+   "multi cad formats",
+   "large 3d models",
+   "digital twin",
+   "plm integration",
+   "sdk api",
+   "remote collaboration"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Expert Talks",
+   "Downloads",
+   "Contact",
+   "View Success Stories",
+   "Contact us today",
+   "Go to success story",
+   "Read the Complete Guide"
+  ],
+  "cta_typen": [
+   "download",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "event",
+   "sonstiges"
+  ],
+  "belege": [
+   "Jamie Towers | Chief Technical Officer, LNS",
+   "Tobias Bauchrowitz | Head of Engineering, Bilfinger",
+   "Armin Brucic | Head of Software Development & Application Engineering, Felder Group",
+   "Jörn Stiegelmeier | Head of Technology & Development, ENGIE Refrigeration",
+   "Alexander Makush | Project Lead, Genesis Design Studios",
+   "Hololight & NVIDIA",
+   "Live Event Recordings"
+  ],
+  "kunden": [
+   "LNS",
+   "Bilfinger",
+   "Felder Group",
+   "ENGIE Refrigeration",
+   "Genesis Design Studios"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial manufacturing",
+   "engineering services"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Product Development",
+  "differenzierung": "Hololight's XR streaming technology decouples software from hardware, enabling device-agnostic, secure, and scalable enterprise XR deployments with centralized control and no data exposure on headsets.",
+  "wertversprechen": [
+   "scalable strategy",
+   "unmatched performance",
+   "uncompromised data security",
+   "zero friction rollout",
+   "device independence",
+   "central orchestration"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaborative review",
+   "service and maintenance",
+   "training and simulation",
+   "sales configurator",
+   "digital twin visualization"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr streaming",
+    "3d viewer",
+    "cloud based xr",
+    "digital twin",
+    "plm integration",
+    "remote collaboration",
+    "multi cad formats"
+   ],
+   "produkt": [
+    "hololight hub",
+    "hololight stream runtime",
+    "xr streaming platform"
+   ],
+   "problem": [
+    "secure xr deployment",
+    "large 3d models",
+    "device dependency",
+    "data security in vr",
+    "complex model rendering"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "partner",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "technisch",
+  "klarheit": 5
+ },
+ "42516fab2bc8165e|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "branche",
+  "sprache": "en",
+  "hauptbotschaft": "Hololight is the only complete, independent enterprise XR streaming infrastructure on the market, designed for defense and aerospace organizations where classified data cannot leave the network.",
+  "ueberschriften": [
+   "XR for Defense and Aerospace: Pixel Streaming Infrastructure for Classified and Sensitive Environments",
+   "WHAT YOU GET A Secure XR Streaming Foundation for Defense & Aerospace",
+   "HOW IT WORKS How Pixel Streaming Maintains Data Sovereignty in Defense Environments",
+   "REAL SOLUTIONS Solving XR Security Challenges in Defense & Aerospace",
+   "IN USE ACROSS DEFENSE Defense Organizations Are Using Hololight"
+  ],
+  "keywords": [
+   "xr for defense",
+   "xr for aerospace",
+   "pixel streaming",
+   "classified data",
+   "data sovereignty",
+   "air-gapped deployment",
+   "on-premise deployment",
+   "secure xr",
+   "hololight hub",
+   "openxr support",
+   "xr streaming",
+   "defense sustainment",
+   "5g pixel streaming",
+   "enterprise xr",
+   "secure visualization"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "plm_integration",
+   "digitaler_zwilling",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Discuss your Use Case",
+   "Explore the Technology",
+   "See the technology in action",
+   "Request a Demo",
+   "More about Hololight & NVIDIA",
+   "View Customer Success Stories",
+   "Contact"
+  ],
+  "cta_typen": [
+   "demo",
+   "testversion",
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "belege": [
+   "Lockheed Martin Skunk Works' 5G Pixel Streaming Kit",
+   "ACOP Hensoldt",
+   "Taqtile's Manifest",
+   "Dynepic’s MOTAR®",
+   "NVIDIA Project Aurora",
+   "HTC 5G Reigns Kit",
+   "Europe and US defense organizations",
+   "Proven in active DoD operations"
+  ],
+  "kunden": [
+   "Lockheed Martin Skunk Works",
+   "ACOP Hensoldt",
+   "Taqtile",
+   "Dynepic",
+   "NVIDIA",
+   "HTC",
+   "United States defense organizations",
+   "Germany and European defense organizations"
+  ],
+  "branchen": [
+   "defense",
+   "aerospace"
+  ],
+  "zielgruppe": "Engineering, IT, Defense Operations, Mission Planning, Security Teams",
+  "differenzierung": "Hololight bietet eine architektonisch integrierte Datenhoheit durch Pixel-Streaming, die es ermöglicht, klassifizierte Daten innerhalb der eigenen Infrastruktur zu halten, ohne Abstriche bei Leistung oder Geräteunabhängigkeit zu machen.",
+  "wertversprechen": [
+   "data sovereignty by architecture",
+   "air-gapped deployment",
+   "on-premise deployment",
+   "device-agnostic access",
+   "no data on devices",
+   "centralized control"
+  ],
+  "anwendungsfaelle": [
+   "training",
+   "maintenance",
+   "operational planning",
+   "field operations",
+   "simulation",
+   "mission briefing"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr streaming",
+    "pixel streaming",
+    "data sovereignty",
+    "secure visualization",
+    "enterprise xr",
+    "on-premise deployment",
+    "air-gapped deployment",
+    "openxr support"
+   ],
+   "produkt": [
+    "hololight hub",
+    "5g pixel streaming kit",
+    "nvidia project aurora",
+    "taqtile manifest",
+    "dynepic motar",
+    "acop hensoldt",
+    "htc 5g reigns kit",
+    "oversightar"
+   ],
+   "problem": [
+    "classified data",
+    "data exposure",
+    "device security",
+    "cloud restrictions",
+    "air-gapped environments",
+    "xr complexity"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "zertifikat",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "vertrauen_und_sicherheit",
+  "klarheit": 5
+ },
+ "f1deb8f971e95ffc|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "en",
+  "hauptbotschaft": "Bilfinger uses Hololight’s 3D viewer to optimize industrial plant design, brownfield overlays, and collaborative 3D reviews.",
+  "ueberschriften": [
+   "Precision AR for Industrial Plant Design and Brownfield Projects",
+   "Bilfinger Success Story",
+   "Industrial Planning in Augmented Reality: Bilfinger’s High-Precision Plant Design with Hololight",
+   "The Evolution of Precision: Beyond Traditional 2D Reviews",
+   "Brownfield Engineering: Overlaying the Future on the Present"
+  ],
+  "keywords": [
+   "industrial plant design",
+   "brownfield projects",
+   "augmented reality",
+   "3d viewer",
+   "hololight space",
+   "collaborative 3d reviews",
+   "xr solutions",
+   "digital twin",
+   "factory planning",
+   "engineering review",
+   "spatial understanding",
+   "virtual reality",
+   "ar for execution",
+   "industrial planning",
+   "plant engineering"
+  ],
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ar_vr",
+   "fertigung_und_produktion",
+   "service_und_wartung",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Watch here",
+   "Contact our XR experts",
+   "Industrial AR Adoption Guide",
+   "Contact us today",
+   "Explore the Strategy: Read our Industrial AR Adoption Guide",
+   "See the Context: Learn more about our solutions for the Manufacturing Industry",
+   "Ready to start? Contact us and talk about your Use Cases with our XR experts!"
+  ],
+  "cta_typen": [
+   "video",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "dokumentation",
+   "kontakt_vertrieb"
+  ],
+  "belege": [
+   "Bilfinger",
+   "Tobias Bauchrowitz, Head of Engineering, Bilfinger",
+   "bauma trade fair",
+   "since 2019"
+  ],
+  "kunden": [
+   "Bilfinger"
+  ],
+  "branchen": [
+   "industrial",
+   "manufacturing",
+   "energy",
+   "engineering"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Operations",
+  "differenzierung": "Hololight ermöglicht durch AR-basierte 1:1-Skalen-Validierung und Integration in den gesamten Planungszyklus eine präzise, transparente und fehlerfreie industrielle Planung, die sich von traditionellen 2D-Tools deutlich abhebt.",
+  "wertversprechen": [
+   "1:1 scale on-site validation",
+   "eliminate spatial deception",
+   "high-precision reviews",
+   "immediate feedback loop",
+   "spatial certainty",
+   "technical transparency"
+  ],
+  "anwendungsfaelle": [
+   "brownfield modernization",
+   "plant design validation",
+   "maintenance accessibility check",
+   "conflict identification",
+   "on-site decision-making",
+   "cross-functional alignment"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d viewer",
+    "digital twin",
+    "industrial planning",
+    "plant engineering",
+    "collaborative 3d reviews",
+    "xr solutions"
+   ],
+   "produkt": [
+    "hololight space",
+    "hololight"
+   ],
+   "problem": [
+    "spatial deception",
+    "limited planning precision",
+    "hidden obstacles",
+    "outdated documentation",
+    "costly delays",
+    "maintenance accessibility"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "88b1c7225a286ee5|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "en",
+  "hauptbotschaft": "Hololight brings high-fidelity XR automotive development to your team: review full-scale models, validate concepts early, and collaborate across locations.",
+  "ueberschriften": [
+   "XR Automotive Development Powered by High-Fidelity XR Streaming",
+   "WHAT YOU GET One Integrated XR Streaming Foundation for the Automotive Industry",
+   "REAL SOLUTIONS Designed Around Real Automotive Development Challenges",
+   "Design Review",
+   "Collaboration & Alignment"
+  ],
+  "keywords": [
+   "xr automotive development",
+   "high-fidelity xr streaming",
+   "cad visualization",
+   "ar vr automotive",
+   "design review",
+   "collaboration across locations",
+   "streaming large cad files",
+   "digital twin automotive",
+   "plm integration",
+   "enterprise xr",
+   "cloud based xr",
+   "on premise deployment",
+   "concurrent licensing",
+   "xr headsets automotive",
+   "secure xr streaming"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Contact us today",
+   "View Success Stories",
+   "Tell us about your Use Case",
+   "Go to success story",
+   "Read the Complete Guide",
+   "Expert Talks",
+   "Downloads"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "event",
+   "download"
+  ],
+  "belege": [
+   "Danny Tierney, Senior Automotive Design Solution Specialist (VRED), Autodesk",
+   "Alexander Makush | Project Lead, Genesis Design Studios",
+   "Michael Schneider | Head of Complete Vehicle at the BMW Pilot Plant Munich",
+   "25% Faster Concept Design Phase",
+   "50% Fewer Business Trips"
+  ],
+  "kunden": [
+   "Autodesk",
+   "Genesis Design Studios",
+   "BMW Pilot Plant Munich"
+  ],
+  "branchen": [
+   "automotive"
+  ],
+  "zielgruppe": "Engineering, Design, Management, IT",
+  "differenzierung": "Hololight bietet eine integrierte, hochfidelitätsbasierte XR-Streaming-Infrastruktur für die Automobilindustrie, die komplexe CAD-Modelle in Echtzeit in AR/VR streamt, ohne physische Prototypen zu benötigen und gleichzeitig sensible Daten sicher hält.",
+  "wertversprechen": [
+   "high-fidelity xr streaming",
+   "no physical prototypes",
+   "cross-location collaboration",
+   "secure data protection",
+   "real-time design validation",
+   "scalable xr infrastructure"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaboration & alignment",
+   "presentation & decision support",
+   "early concept validation",
+   "remote stakeholder reviews",
+   "digital prototyping"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr automotive development",
+    "high-fidelity xr streaming",
+    "cad visualization",
+    "ar vr automotive",
+    "design review",
+    "collaboration across locations",
+    "streaming large cad files",
+    "digital twin automotive",
+    "plm integration",
+    "enterprise xr"
+   ],
+   "produkt": [
+    "hololight stream runtime",
+    "hololight hub",
+    "apple vision pro",
+    "microsoft hololens 2",
+    "pico 4 ultra",
+    "htc vive",
+    "meta quest",
+    "snap spectacles",
+    "ipad pro"
+   ],
+   "problem": [
+    "streaming large cad files",
+    "reduce physical prototypes",
+    "collaborate across locations",
+    "secure design data",
+    "early concept validation",
+    "reduce business trips"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "kundenlogos",
+   "zahlen"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "ec99d1558c10574d|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "en",
+  "hauptbotschaft": "Hololight's XR streaming for manufacturing enables full-complexity CAD review in AR and VR, fewer physical prototypes, and seamless scaling across sites.",
+  "ueberschriften": [
+   "High-Fidelity XR Streaming for Manufacturing Workflows",
+   "WHAT YOU GET",
+   "One Integrated XR Streaming Foundation for Manufacturing",
+   "REAL SOLUTIONS",
+   "Solving Real Challenges in Manufacturing Workflows"
+  ],
+  "keywords": [
+   "xr streaming",
+   "manufacturing workflows",
+   "ar vr streaming",
+   "cad review",
+   "3d visualization",
+   "design review",
+   "prototype reduction",
+   "collaborative engineering",
+   "enterprise ar",
+   "cloud based xr",
+   "multi cad formats",
+   "streaming large data",
+   "plm integration",
+   "digital twin",
+   "remote collaboration"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "ctas": [
+   "Tell us about your Use Case",
+   "View Success Stories",
+   "Contact us today",
+   "Go to success story",
+   "How to start with AR today"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "belege": [
+   "Jamie Towers | Chief Technical Officer, LNS",
+   "Tobias Bauchrowitz | Head of Engineering, Bilfinger",
+   "Armin Brucic | Head of Software Development & Application Engineering, Felder Group",
+   "Jörn Stiegelmeier | Head of Technology & Development, ENGIE Refrigeration",
+   "25% Faster Design Cycles",
+   "50% Fewer production related expenses",
+   "90% Fewer errors"
+  ],
+  "kunden": [
+   "LNS",
+   "Bilfinger",
+   "Felder Group",
+   "ENGIE Refrigeration"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "engineering",
+   "industrial",
+   "energy"
+  ],
+  "zielgruppe": "Engineering, IT, Management, Service",
+  "differenzierung": "Hololight enables high-fidelity, scalable XR streaming for complex CAD data without hardware limitations, allowing seamless integration into existing workflows while reducing physical prototypes and improving collaboration.",
+  "wertversprechen": [
+   "faster design cycles",
+   "fewer physical prototypes",
+   "seamless scaling across sites",
+   "no hardware limitations",
+   "centralized management",
+   "secure data handling"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaborative reviews",
+   "qa and error reduction",
+   "presentation and decision support",
+   "maintenance mode",
+   "process planning"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr streaming",
+    "3d visualization",
+    "plm integration",
+    "digital twin",
+    "streaming large data",
+    "multi cad formats"
+   ],
+   "produkt": [
+    "hololight",
+    "hololight hub",
+    "hololight space"
+   ],
+   "problem": [
+    "fewer physical prototypes",
+    "slow iteration cycles",
+    "hardware limitations",
+    "data barriers",
+    "workflow integration",
+    "scaling xr"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "fallstudie",
+   "zahlen",
+   "partner",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "7411b9442f412f2e|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "Hololight's proprietary XR streaming technology pixel-streams VR and AR applications from cloud or on-premise servers to any major headset.",
+  "ueberschriften": [
+   "XR Streaming Technology for AR and VR",
+   "CENTRALIZED PLATFORM Manage and Deliver AR and VR Apps to Your Workforce",
+   "HOW WE DO IT Hololight Streams Pixels, Not Content",
+   "REAL SOLUTIONS Hololight Makes AR and VR Work for Enterprises",
+   "PERFORMANCE Use High-Detail 3D Content with XR Streaming"
+  ],
+  "keywords": [
+   "xr streaming",
+   "ar vr streaming",
+   "pixel streaming",
+   "hololight stream",
+   "cloud xr",
+   "industrial 3d visualization",
+   "nvidia rtx streaming",
+   "openxr streaming",
+   "remote 3d visualization",
+   "secure xr",
+   "digital twin streaming",
+   "large cad files",
+   "realtime rendering",
+   "enterprise ar vr",
+   "streaming technology"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Discuss your Use Case with us today",
+   "View Success Stories",
+   "Contact us today",
+   "Go to success story",
+   "Download Section",
+   "Learn how to integrate XR Streaming",
+   "Learn more about XR Streaming for Enterprises"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "belege": [
+   "Alexander Makush | Project Lead, Genesis Design Studios",
+   "Armin Brucic | Head of Software Development & Application Engineering, Felder Group",
+   "Khronos Conformance Process",
+   "NVIDIA RTX GPUs",
+   "Apple Vision Pro compatibility"
+  ],
+  "kunden": [
+   "Genesis Design Studios",
+   "Felder Group"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "manufacturing",
+   "defense"
+  ],
+  "zielgruppe": "Engineering, IT, Product Development, Digital Transformation",
+  "differenzierung": "Hololight streams only pixels, not data, enabling secure, high-fidelity AR/VR visualization of large industrial models on any headset without performance or security trade-offs.",
+  "wertversprechen": [
+   "pixel-streaming technology",
+   "no data on devices",
+   "high-end visual effects",
+   "device-agnostic deployment",
+   "centralized management",
+   "secure data handling"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "digital twin visualization",
+   "service and maintenance",
+   "sales configurator",
+   "training and simulation",
+   "enterprise xr scaling"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr streaming",
+    "pixel streaming",
+    "cloud xr",
+    "industrial 3d visualization",
+    "remote 3d visualization",
+    "secure xr",
+    "digital twin streaming",
+    "large cad files",
+    "realtime rendering",
+    "enterprise ar vr"
+   ],
+   "produkt": [
+    "hololight stream",
+    "hololight hub",
+    "nvidia rtx",
+    "openxr",
+    "khronos specification"
+   ],
+   "problem": [
+    "large cad files",
+    "device limitations",
+    "data security",
+    "scaling xr",
+    "complex models",
+    "data preparation"
+   ]
+  },
+  "beleg_arten": [
+   "kundenlogos",
+   "kundenlogos",
+   "technische_tiefe",
+   "technische_tiefe",
+   "technische_tiefe"
+  ],
+  "ton": "technisch",
+  "klarheit": 5
+ },
+ "a16f74069d0ef0a4|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "produkt",
+  "sprache": "en",
+  "hauptbotschaft": "View full-scale, high-complexity CAD models in AR and VR with Hololight’s 3D CAD viewer.",
+  "ueberschriften": [
+   "3D CAD Viewer for Enterprise AR & VR | FEATURES",
+   "Your 3D Models at Full Scale and Complexity in AR and VR",
+   "Import CAD Files",
+   "Extensive Tools Menu",
+   "XR Streaming"
+  ],
+  "keywords": [
+   "3d cad viewer",
+   "ar vr",
+   "industrial xr",
+   "hololight space",
+   "cad visualization",
+   "xr streaming",
+   "pixel streaming",
+   "large cad files",
+   "collaborative review",
+   "digital twin",
+   "design evaluation",
+   "model inspection",
+   "multi cad formats",
+   "enterprise ar vr",
+   "cloud based 3d viewer"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ar_vr",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Request a demo",
+   "Tell us about your use case",
+   "Contact",
+   "Explore more functionalities",
+   "Download",
+   "Learn more about the VR and AR 3D viewer"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "download",
+   "video",
+   "dokumentation"
+  ],
+  "belege": [
+   "25 % Faster Design Evaluations",
+   "50 % Lower Prototyping Costs",
+   "25 % Less Travel",
+   "90 % Fewer Design Errors",
+   "more than a decade of experience in enterprise XR"
+  ],
+  "kunden": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "energy",
+   "manufacturing",
+   "engineering"
+  ],
+  "zielgruppe": "Engineering, IT, Design, Manufacturing, Service",
+  "differenzierung": "Hololight ermöglicht die immersive, pixelgestreamte Visualisierung komplexer CAD-Modelle in AR und VR ohne Polygonreduzierung oder vorherige Datenoptimierung, direkt über eine Cloud-basierte Plattform.",
+  "wertversprechen": [
+   "full-scale visualization",
+   "no polygon reduction",
+   "real-time collaboration",
+   "streaming large data",
+   "multi-cad formats",
+   "zero model preparation"
+  ],
+  "anwendungsfaelle": [
+   "design review",
+   "collaborative meetings",
+   "service and maintenance",
+   "digital twin visualization",
+   "prototype reduction",
+   "engineering collaboration"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "3d cad viewer",
+    "ar vr",
+    "xr streaming",
+    "digital twin",
+    "design review",
+    "collaborative review",
+    "multi cad formats",
+    "cloud based 3d viewer",
+    "model inspection",
+    "large cad files"
+   ],
+   "produkt": [
+    "hololight space",
+    "hololight hub",
+    "hololight stream",
+    "nvidia omniverse"
+   ],
+   "problem": [
+    "stream large cad files",
+    "reduce prototypes",
+    "avoid polygon reduction",
+    "collaborate across locations",
+    "visualize digital twins",
+    "eliminate model preparation"
+   ]
+  },
+  "beleg_arten": [
+   "fallstudie",
+   "zahlen",
+   "enterprise",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "nutzen_und_roi",
+  "klarheit": 5
+ },
+ "9c7571e00be2c3b7|ki:qwen3-30b-a3b-instruct-2507|3fe92e4e": {
+  "seitentyp": "loesung",
+  "sprache": "en",
+  "hauptbotschaft": "XR for aerospace sustainment starts with the streaming layer, enabling secure, high-fidelity 3D visualization on enterprise headsets without data leaving your infrastructure.",
+  "ueberschriften": [
+   "XR for Aerospace Sustainment Starts With the Streaming Layer",
+   "INDUSTRY CHALLENGE Aerospace Maintenance Needs More Than a Headset",
+   "THE MECHANISM How Pixel Streaming Works for Aerospace Maintenance Data",
+   "USE CASES Where XR Fits in Aerospace Sustainment and Maintenance",
+   "PROOF Proven in Defense Sustainment"
+  ],
+  "keywords": [
+   "xr for aerospace",
+   "aerospace sustainment",
+   "maintenance xr",
+   "pixel streaming",
+   "enterprise xr",
+   "3d visualization",
+   "hololight",
+   "on premise xr",
+   "air gapped deployment",
+   "5g edge streaming",
+   "holographic maintenance",
+   "cad visualization",
+   "secure xr",
+   "multi headset support",
+   "streaming large cad files"
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "service_und_wartung",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "ctas": [
+   "Discuss Your Sustainment Deployment",
+   "Explore Enterprise XR Streaming",
+   "Review architecture and deployment",
+   "Explore Hololight Hub",
+   "Contact",
+   "Make Aerospace Sustainment XR Practical at Enterprise Scale"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "video",
+   "dokumentation",
+   "download",
+   "sonstiges",
+   "preise"
+  ],
+  "belege": [
+   "December 2023 demonstration",
+   "Lockheed Martin Skunk Works",
+   "Verizon",
+   "5G Pixel Streaming Kit",
+   "HoloLens as the display",
+   "multi-user augmented reality experience",
+   "real-time 3D CAD engine streaming"
+  ],
+  "kunden": [
+   "Lockheed Martin Skunk Works",
+   "Verizon"
+  ],
+  "branchen": [
+   "aerospace",
+   "defense",
+   "aviation"
+  ],
+  "zielgruppe": "Engineering, IT, Maintenance, Sustainment Teams, Defense Operations",
+  "differenzierung": "Hololight ist die einzige proprietäre, vollständige Enterprise-XR-Streaming-Infrastruktur mit native Unterstützung für on-premise, cloud und air-gapped Umgebungen, ohne Abhängigkeit von Drittanbieter-Streaming-Engines.",
+  "wertversprechen": [
+   "secure data handling",
+   "no data on headsets",
+   "full model complexity",
+   "centralized updates",
+   "air-gapped deployment",
+   "multi-vendor headset support"
+  ],
+  "anwendungsfaelle": [
+   "maintenance support",
+   "engineering review",
+   "3d work instructions",
+   "remote assistance",
+   "real-time collaboration",
+   "sustainment operations"
+  ],
+  "keyword_arten": {
+   "kategorie": [
+    "xr for aerospace",
+    "aerospace sustainment",
+    "3d visualization",
+    "pixel streaming",
+    "enterprise xr",
+    "secure xr",
+    "streaming grosser daten",
+    "multi_cad_formate",
+    "digitaler_zwilling",
+    "sicherheit_und_datenschutz"
+   ],
+   "produkt": [
+    "hololight",
+    "hololight stream",
+    "hololight hub",
+    "5g pixel streaming kit"
+   ],
+   "problem": [
+    "stream large cad files",
+    "secure data on headsets",
+    "limited headset compute",
+    "multi device management",
+    "data sovereignty",
+    "air gapped deployment"
+   ]
+  },
+  "beleg_arten": [
+   "fallstudie",
+   "kundenlogos",
+   "zahlen",
+   "auszeichnung",
+   "partner",
+   "enterprise",
+   "sicherheit",
+   "technische_tiefe",
+   "roi"
+  ],
+  "ton": "technisch",
+  "klarheit": 5
+ },
+ "news|52c5c20e1c4a83bd|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Tech Soft 3D's strategic focus on enhancing CAD data value through advanced visualization, AI integration, and seamless collaboration tools. The company is positioning itself as a key enabler for digital transformation in engineering, emphasizing interoperability, cloud-based workflows, and enterprise scalability. Recent activities center on product enhancements, strategic partnerships (e.g., with Synera), and thought leadership via research and guides.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-25",
+    "art": "produkt",
+    "beschreibung": "Synera launches an advanced AI add-in powered by Tech Soft 3D's HOOPS AI, alongside the release of HOOPS AI 1.1.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-11-04",
+    "art": "produkt",
+    "beschreibung": "SpinFire Insight now enables conversion of CAD files to HTML with preserved PMI and browser-based access.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-10-29",
+    "art": "kunde",
+    "beschreibung": "Tech Soft 3D highlights collaboration with US Farathane to simplify CAD access for plastic part design and manufacturing.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-10-29",
+    "art": "studie",
+    "beschreibung": "Tech Soft 3D publishes original research on whether companies should build or buy 3D data solutions.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-09-29",
+    "art": "event",
+    "beschreibung": "Tech Soft 3D releases a guide on using extended reality to close communication gaps and accelerate design validation in shipbuilding.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-09-22",
+    "art": "event",
+    "beschreibung": "Tech Soft 3D publishes a guide to choosing between CAD viewers, CAD translation, and 3D-PDF for technical data exchange.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2026-07-14",
+    "art": "produkt",
+    "beschreibung": "Synera releases an advanced AI add-in powered by Tech Soft 3D’s HOOPS AI.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-07-14",
+    "art": "kunde",
+    "beschreibung": "Tech Soft 3D announces a partnership with Synera to deliver AI-powered CAD tools.",
+    "quelle": "Business Wire"
+   }
+  ],
+  "themen": [
+   "browserbasiert",
+   "ki_und_agenten",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "botschaften": [
+   "Engineering data is only getting more valuable",
+   "How to Share More Than Geometry from CATIA V5 to Product View",
+   "Unlocking the Power of CAD Data in AI",
+   "Switching To Hoops Exchange When To Do It How To Do It And What To Expect for Resources",
+   "3 Ways Your CAD Data Is More Valuable Than You Thought"
+  ],
+  "keywords": [
+   "cad",
+   "data",
+   "ai",
+   "visualization",
+   "conversion",
+   "html",
+   "3d",
+   "viewer",
+   "collaboration",
+   "enterprise"
+  ]
+ },
+ "news|2ee2736b77da0d7e|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights PTC Creo View's strategic positioning within PTC's broader ecosystem, particularly in the context of its acquisition by Schneider Electric. Recent announcements emphasize AI integration across the product portfolio, including Creo and Onshape, reinforcing PTC's focus on intelligent product lifecycle transformation, digital twin capabilities, and PLM integration. The acquisition signals a major shift in strategy, aligning PTC with Schneider Electric’s industrial automation ambitions.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-01",
+    "art": "event",
+    "beschreibung": "PTC announced new AI capabilities across Creo, Onshape, and its service platforms at PTC NEXT.",
+    "quelle": "Nasdaq"
+   },
+   {
+    "datum": "2026-12-01",
+    "art": "partnerschaft",
+    "beschreibung": "Birlasoft and PTC expanded their strategic relationship to accelerate intelligent product lifecycle transformation.",
+    "quelle": "EquityBulls"
+   },
+   {
+    "datum": "2026-11-09",
+    "art": "kunde",
+    "beschreibung": "GE Appliances shared success stories using Creo and Creo View for MBD development with 3DA models.",
+    "quelle": "note"
+   },
+   {
+    "datum": "2026-11-03",
+    "art": "personal",
+    "beschreibung": "Jon Stevenson became Chief Product Officer at PTC, taking over product strategy.",
+    "quelle": "med-eng.de"
+   },
+   {
+    "datum": "2026-10-05",
+    "art": "uebernahme",
+    "beschreibung": "Schneider Electric finalized its $22.6 billion acquisition of PTC.",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "plm_integration",
+   "design_review",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing"
+  ],
+  "botschaften": [
+   "PTC Redefines PLM with Embedded AI Across Product Development and Product Intelligence",
+   "PTC Expands AI Across Service Execution and Parts Planning",
+   "Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation",
+   "PTC Introduces Orion as Common AI Layer for Product Data",
+   "GE Appliances, a home appliance manufacturer under GE Appliances, a home appliance manufacturer under..."
+  ],
+  "keywords": [
+   "ai",
+   "creo",
+   "ptc",
+   "schneider",
+   "digital",
+   "twin",
+   "plm",
+   "integration",
+   "product",
+   "lifecycle"
+  ]
+ },
+ "news|e9d7bc280647163d|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Siemens Teamcenter Visualization's strategic focus on expanding digital twin capabilities, cloud-based PLM access, and integration with AI and visualization technologies. Key activities center on product launches, partnerships with NVIDIA and KISTERS, and customer wins in automotive, aerospace, and manufacturing, reinforcing its positioning as a scalable, enterprise-ready solution for industrial 3D visualization and digital transformation.",
+  "ereignisse": [
+   {
+    "datum": "2026-03-26",
+    "art": "produkt",
+    "beschreibung": "Siemens launches Teamcenter Digital Reality Viewer and Digital Twin Composer in India as part of its Industrial AI Operating System.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2026-08-14",
+    "art": "partnerschaft",
+    "beschreibung": "Siemens teams up with AWS to accelerate HPC simulations using Teamcenter and AWS ParallelCluster.",
+    "quelle": "aws.amazon"
+   },
+   {
+    "datum": "2026-05-12",
+    "art": "partnerschaft",
+    "beschreibung": "KISTERS announces 3DViewStation integrations for Siemens Teamcenter and Active Workspace.",
+    "quelle": "PresseBox"
+   },
+   {
+    "datum": "2025-08-27",
+    "art": "produkt",
+    "beschreibung": "Siemens launches Teamcenter X Essential to make PLM more accessible for smaller organizations.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2025-04-22",
+    "art": "produkt",
+    "beschreibung": "Siemens expands Teamcenter X with new Standard and Advanced offerings for broader PLM access.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2025-08-26",
+    "art": "partnerschaft",
+    "beschreibung": "Siemens collaborates with NVIDIA to deliver photorealistic digital twins using Teamcenter Digital Reality Viewer.",
+    "quelle": "Siemens Newsroom"
+   },
+   {
+    "datum": "2025-06-11",
+    "art": "studie",
+    "beschreibung": "NVIDIA publishes a technical blog on building photorealistic digital twins with Siemens Teamcenter Digital Reality Viewer.",
+    "quelle": "NVIDIA Developer"
+   },
+   {
+    "datum": "2026-12-10",
+    "art": "kunde",
+    "beschreibung": "Fischer Sports reduces development time for ski variants by up to 80% using Siemens Xcelerator.",
+    "quelle": "Siemens Newsroom"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "cloud_und_saas",
+   "plm_integration",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "ki_und_agenten",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "3D-CAD-Visualisierung in Siemens Teamcenter",
+   "Digital Reality Viewer & Digital Twin Composer - India",
+   "making PLM more accessible",
+   "accelerating digital transformation",
+   "bridging the gap between product development and production"
+  ],
+  "keywords": [
+   "teamcenter",
+   "digital twin",
+   "visualization",
+   "cloud",
+   "plm",
+   "3d",
+   "simulation",
+   "nvidia",
+   "aws",
+   "kisters"
+  ]
+ },
+ "news|331f056b69ca9da7|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Dassault 3DEXPERIENCE's strategic focus on expanding its industrial AI and digital twin capabilities, particularly in the ASEAN region through new labs and partnerships. The company is emphasizing AI-driven design, cloud-based collaboration, and ecosystem integrations to strengthen its position in smart manufacturing and product lifecycle management across Europe, Asia, and North America.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-15",
+    "art": "event",
+    "beschreibung": "Dassault Systèmes signs an MOU with Singapore's EDB to establish the ASEAN Industrial AI Virtual Twin Lab.",
+    "quelle": "MSN"
+   },
+   {
+    "datum": "2026-11-12",
+    "art": "event",
+    "beschreibung": "Dassault Systèmes announces plans to set up a new AI virtual twin lab in Singapore to strengthen its ASEAN presence.",
+    "quelle": "AD HOC NEWS"
+   },
+   {
+    "datum": "2026-11-16",
+    "art": "personal",
+    "beschreibung": "Dassault Systèmes plans to hire over 30 AI professionals for its new ASEAN hub in Singapore.",
+    "quelle": "Human Resources Online"
+   },
+   {
+    "datum": "2026-11-26",
+    "art": "partnerschaft",
+    "beschreibung": "Dassault Systèmes and NAICO launch the 3DEXPERIENCE Industry Training Centre in Malaysia with 3,000 cloud licenses.",
+    "quelle": "Tech Critter"
+   },
+   {
+    "datum": "2026-11-04",
+    "art": "partnerschaft",
+    "beschreibung": "Dassault Systèmes partners with Systra to advance virtual twins in transportation infrastructure planning.",
+    "quelle": "Produktion Online"
+   },
+   {
+    "datum": "2026-10-30",
+    "art": "partnerschaft",
+    "beschreibung": "BMW Group partners with Dassault Systèmes to integrate the 3DEXPERIENCE platform into its future engineering platform.",
+    "quelle": "BMW Group"
+   },
+   {
+    "datum": "2026-10-28",
+    "art": "kunde",
+    "beschreibung": "Dassault Systèmes reports strong Q3 performance with 25% growth in 3DEXPERIENCE and 14% growth in cloud revenue.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-10-28",
+    "art": "finanzierung",
+    "beschreibung": "Dassault Systèmes raises full-year guidance following strong Q3 results and a 31.6% operating margin.",
+    "quelle": "Yahoo Finance"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "cloud_und_saas",
+   "plm_integration",
+   "design_review",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "nachhaltigkeit"
+  ],
+  "botschaften": [
+   "Almost Right Is Wrong",
+   "Industrial AI must be based on science",
+   "AI-led virtual twins can deliver 10x engineering gains",
+   "Designers shift from creators to approvers of AI proposals",
+   "3DEXPERIENCE surged 25%"
+  ],
+  "keywords": [
+   "industrial ai",
+   "digital twin",
+   "3dexperience",
+   "cloud",
+   "ai",
+   "virtual twin",
+   "asean",
+   "singapore",
+   "design",
+   "manufacturing"
+  ]
+ },
+ "news|3c039f0c69e7ec95|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights NVIDIA Omniverse's growing strategic positioning as a foundational platform for industrial digital twins, particularly in manufacturing, semiconductor, and robotics. Key activities center on deep integrations with major industrial software players like Rockwell Automation, ABB, and Toyota, emphasizing AI-powered simulation, virtual commissioning, and cross-platform collaboration. The consistent focus on scalability, real-time 3D visualization, and open standards like OpenUSD underscores a push toward enterprise-wide adoption and interoperability.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-10",
+    "art": "kunde",
+    "beschreibung": "Rapidus launches Rapidus DREAM using NVIDIA Omniverse to build a digital twin of its Hokkaido fab for faster chip development.",
+    "quelle": "Crypto Briefing"
+   },
+   {
+    "datum": "2026-11-16",
+    "art": "produkt",
+    "beschreibung": "Rockwell Automation integrates NVIDIA Omniverse into Emulate3D for factory-scale virtual commissioning and AI-powered factory design.",
+    "quelle": "Automation.com"
+   },
+   {
+    "datum": "2026-10-28",
+    "art": "partnerschaft",
+    "beschreibung": "TCS and Volvo explore adaptive industrial robotics using NVIDIA Omniverse Libraries and Physical AI.",
+    "quelle": "Tata Consultancy Services"
+   },
+   {
+    "datum": "2026-10-27",
+    "art": "kunde",
+    "beschreibung": "Schneider Electric, AVEVA, Nscale, and Start Campus pilot an AI-powered digital twin using the NVIDIA Omniverse DSX Blueprint.",
+    "quelle": "Markets Insider"
+   },
+   {
+    "datum": "2026-10-10",
+    "art": "kunde",
+    "beschreibung": "Toyota Material Handling develops a simulation environment for autonomous industrial trucks using NVIDIA Omniverse and Isaac Sim.",
+    "quelle": "LOGISTRA"
+   },
+   {
+    "datum": "2026-09-28",
+    "art": "produkt",
+    "beschreibung": "Visual Components launches FactoryLens, a Nvidia-powered tool for industrial digital twins.",
+    "quelle": "Robotics & Automation News"
+   },
+   {
+    "datum": "2026-07-16",
+    "art": "produkt",
+    "beschreibung": "NVIDIA Omniverse Cloud introduces scalable tools for industrial digital twins and collaborative 3D workflows.",
+    "quelle": "ad-hoc-news"
+   },
+   {
+    "datum": "2026-07-03",
+    "art": "produkt",
+    "beschreibung": "NVIDIA makes Omniverse free for production use, lowering barriers to enterprise adoption.",
+    "quelle": "StorageReview.com"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "fertigung_und_produktion",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "cloud_und_saas",
+   "sdk_und_api",
+   "skalierbarkeit_enterprise",
+   "streaming_grosser_daten"
+  ],
+  "botschaften": [
+   "NVIDIA Omniverse Cloud now offers manufacturers scalable tools for industrial digital twins and collaborative 3D workflows across",
+   "Manufacturers can simulate larger, more complex systems and accelerate AI-powered factory design before physical deployment",
+   "Built using the NVIDIA Omniverse DSX Blueprint, the Immersive Twin pilot connects Schneider Electric, AVEVA, and ETAP technology in one digital",
+   "NVIDIA makes Omniverse free for production use",
+   "NVIDIA Technical Blog"
+  ],
+  "keywords": [
+   "omniverse",
+   "digital twin",
+   "ai",
+   "manufacturing",
+   "simulation",
+   "rockwell automation",
+   "factory",
+   "openusd",
+   "scalable",
+   "production"
+  ]
+ },
+ "news|d6b7bd8cf08e5bda|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "CoLab Software is positioning itself as a leader in AI-powered engineering collaboration, emphasizing design review, digital twins, and enterprise scalability. The company is actively expanding its product suite with AI-driven features, securing major enterprise contracts, and raising significant funding to accelerate growth in the industrial 3D visualization and CAD space.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-03",
+    "art": "produkt",
+    "beschreibung": "CoLab launches a multi-release expansion of its engineering review platform to include BOMs, simulation, and ECAD.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-09-30",
+    "art": "produkt",
+    "beschreibung": "CoLab releases generative artifacts, with generative CAD planned for future release.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-09-15",
+    "art": "kunde",
+    "beschreibung": "CoLab announces a multi-year contract expansion with Schaeffler to accelerate design collaboration.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-08-08",
+    "art": "partnerschaft",
+    "beschreibung": "CoLab partners with Vestas to extend AI-powered design review capabilities.",
+    "quelle": "Design Engineering Magazine"
+   },
+   {
+    "datum": "2026-07-09",
+    "art": "produkt",
+    "beschreibung": "CoLab launches version 4.0, designed for human decision-makers in an AI-first world.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-06-10",
+    "art": "finanzierung",
+    "beschreibung": "CoLab achieves FedRAMP High authorization, enhancing its security credentials for government and enterprise clients.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2025-11-10",
+    "art": "finanzierung",
+    "beschreibung": "CoLab closes a $72 million Series C funding round to lead the AI transformation in engineering.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2025-07-30",
+    "art": "personal",
+    "beschreibung": "CoLab appoints Jake Kornreich as experienced growth-stage CFO.",
+    "quelle": "Business Wire"
+   }
+  ],
+  "themen": [
+   "design_review",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "plm_integration",
+   "browserbasiert",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi",
+   "vertrieb_und_marketing"
+  ],
+  "botschaften": [
+   "AI Is Changing Engineering. CoLab Just Raised $72M to Lead the Transformation.",
+   "Explore CoLab's design review platform with our interactive tour.",
+   "From Design Reviews to Decision Intelligence: CoLab Rewires Engineering Workflows",
+   "Built for Human Decision-Makers in an AI-First World",
+   "CoLab Achieves FedRAMP High Authorization"
+  ],
+  "keywords": [
+   "ai",
+   "design review",
+   "engineering",
+   "collaboration",
+   "digital twin",
+   "cad",
+   "cloud",
+   "funding",
+   "enterprise",
+   "productivity"
+  ]
+ },
+ "news|09839d7cbded11ae|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Autodesk's continued focus on expanding its AI-driven capabilities, particularly through strategic partnerships and product enhancements in digital twins, cloud-based collaboration, and manufacturing workflows. Recent activities emphasize enterprise scalability, integration with third-party systems, and improving user experience through AI-powered tools and simplified licensing, reinforcing its position as a leader in cloud-based design and engineering software.",
+  "ereignisse": [
+   {
+    "datum": "2026-11-19",
+    "art": "produkt",
+    "beschreibung": "Autodesk launches new Fusion plans with simplified access and enhanced AI features.",
+    "quelle": "Autodesk"
+   },
+   {
+    "datum": "2026-11-19",
+    "art": "partnerschaft",
+    "beschreibung": "Autodesk and Neilsoft establish a BIM and Digital Twin Centre of Excellence in Pune.",
+    "quelle": "Construction World"
+   },
+   {
+    "datum": "2026-11-18",
+    "art": "partnerschaft",
+    "beschreibung": "Autodesk and Neilsoft launch BIM and Digital Twin CoE in Pune.",
+    "quelle": "ET Datacenters"
+   },
+   {
+    "datum": "2026-11-12",
+    "art": "produkt",
+    "beschreibung": "Anthropic launches Claude for Manufacturing, a plugin integrating with Autodesk data.",
+    "quelle": "Manufacturing Dive"
+   },
+   {
+    "datum": "2026-10-28",
+    "art": "event",
+    "beschreibung": "Autodesk named a Leader in the IDC MarketScape: Worldwide Construction Management Software 2026 Vendor Assessment.",
+    "quelle": "Nasdaq"
+   },
+   {
+    "datum": "2026-11-20",
+    "art": "produkt",
+    "beschreibung": "Autodesk Fusion offers four seats for the price of three to boost team adoption.",
+    "quelle": "TechRadar"
+   },
+   {
+    "datum": "2026-11-22",
+    "art": "partnerschaft",
+    "beschreibung": "Mastrex and Autodesk collaborate to make metal 3D printing more accessible.",
+    "quelle": "StreetInsider"
+   },
+   {
+    "datum": "2026-11-16",
+    "art": "sonstiges",
+    "beschreibung": "CCTech launches a Data Exchange Connector for PTC Creo on Autodesk Platform Services.",
+    "quelle": "The National Law Review"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "plm_integration",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "skalierbarkeit_enterprise",
+   "sdk_und_api",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "Simpler Access to Capabilities and More AI",
+   "Four seats for the price of three",
+   "Make metal 3D printing more accessible",
+   "Establish BIM and Digital Twin Centre of Excellence",
+   "Closing manufacturing’s skills gap starts with the workforce you have"
+  ],
+  "keywords": [
+   "autodesk",
+   "fusion",
+   "digital twin",
+   "ai",
+   "cloud",
+   "manufacturing",
+   "partnership",
+   "plm",
+   "simpler access",
+   "enterprise"
+  ]
+ },
+ "news|dbcf5c6cb0930542|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Hololight's strategic focus on secure, air-gapped XR streaming for defense and aerospace, particularly through high-profile collaborations with Lockheed Martin and NVIDIA. The company is positioning itself as a leader in enterprise-grade, privacy-compliant 3D visualization with a strong emphasis on data sovereignty, AI integration, and on-premises deployment, while expanding its market presence through recent Series-B funding and product advancements.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-07",
+    "art": "produkt",
+    "beschreibung": "Hololight launches its air-gapped XR AI streaming platform for secure defense environments.",
+    "quelle": "Foro3D"
+   },
+   {
+    "datum": "2026-12-04",
+    "art": "partnerschaft",
+    "beschreibung": "Hololight demonstrates its air-gapped XR platform with Lockheed Martin at I/ITSEC 2026 using an X-59 model and HoloLens 2.",
+    "quelle": "vr"
+   },
+   {
+    "datum": "2026-12-01",
+    "art": "produkt",
+    "beschreibung": "Hololight debuts its air-gapped XR AI streaming platform at I/ITSEC 2026 in a joint demonstration with NVIDIA and Lockheed Martin.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-08-26",
+    "art": "finanzierung",
+    "beschreibung": "Hololight secures €11.4 million in Series-B funding.",
+    "quelle": "Munich Startup"
+   },
+   {
+    "datum": "2026-07-21",
+    "art": "produkt",
+    "beschreibung": "Hololight updates its core XR platforms with improved performance and speed.",
+    "quelle": "develop3d"
+   },
+   {
+    "datum": "2026-09-17",
+    "art": "partnerschaft",
+    "beschreibung": "Hololight enhances the visualization capabilities of Snap SPECS AR glasses.",
+    "quelle": "develop3d"
+   },
+   {
+    "datum": "2025-07-14",
+    "art": "finanzierung",
+    "beschreibung": "Hololight raises €10 million in a Series-C funding round.",
+    "quelle": "munich-startup"
+   },
+   {
+    "datum": "2025-07-08",
+    "art": "finanzierung",
+    "beschreibung": "Hololight completes a €10 million funding round to support global expansion.",
+    "quelle": "brutkasten"
+   }
+  ],
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "ki_und_agenten",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "skalierbarkeit_enterprise"
+  ],
+  "botschaften": [
+   "The AI agent it showed is not in the product.",
+   "Data sovereignty in defense: the frameworks that shape it, the CLOUD Act question, and the endpoint gap most XR programs miss.",
+   "Hololight’s XR AI Streaming Platform lets aerospace and defense teams use full-fidelity 3D models on XR headsets in secure facilities.",
+   "Hololight debuts its air-gapped XR AI streaming platform at I/ITSEC 2026, with a joint X-59 maintenance demonstration with NVIDIA and Lockheed Martin.",
+   "Hololight pushes the Viz abilities of new Snap SPECS"
+  ],
+  "keywords": [
+   "xr",
+   "air-gapped",
+   "streaming",
+   "3d",
+   "ai",
+   "defense",
+   "aerospace",
+   "secure",
+   "platform",
+   "hololight"
+  ]
+ },
+ "news|7f047d14e08e79b6|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights AVEVA's strategic focus on industrial AI, digital twins, and scalable data platforms, particularly through partnerships and customer wins in mining and energy. Key themes include operational data management, cloud-based solutions, and digital transformation for sustainability and efficiency, reinforcing AVEVA's positioning as a leader in industrial software for enterprise-scale digitalization.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "art": "kunde",
+    "beschreibung": "South32 selects AVEVA as partner for its digital Hermosa mine project in Arizona.",
+    "quelle": "Mining Weekly"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "kunde",
+    "beschreibung": "BPX Energy jumpstarts its digital transformation with AVEVA PI System, demonstrating rapid ROI.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "kunde",
+    "beschreibung": "AVEVA to build a connected digital foundation for South32’s Hermosa project using AVEVA CONNECT.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "partnerschaft",
+    "beschreibung": "AVEVA partners with Capgemini to operationalize industrial AI for dairy and CPG manufacturers.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-07",
+    "art": "produkt",
+    "beschreibung": "AVEVA targets semiconductor chemicals and decarbonization with simulation software.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-06",
+    "art": "produkt",
+    "beschreibung": "AVEVA PI Vision delivers real-time industrial data insights, highlighted at AVEVA World 2023.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-06",
+    "art": "produkt",
+    "beschreibung": "AVEVA releases CONNECT quarterly updates with new platform features and data services.",
+    "quelle": "eigene Website"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "produkt",
+    "beschreibung": "AVEVA launches a new digital thread concept to unify data across industrial ecosystems.",
+    "quelle": "eigene Website"
+   }
+  ],
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "cloud_und_saas",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi",
+   "streaming_grosser_daten",
+   "design_review"
+  ],
+  "botschaften": [
+   "From data to dollars",
+   "Operationalizing industrial AI",
+   "More secure operations data visualization",
+   "Accelerating the energy transition through digital transformation",
+   "Digital thread it’s one of the latest buzzwords you’ve seen floating around. But it’s not just some meaningless marketing jargon."
+  ],
+  "keywords": [
+   "digital",
+   "data",
+   "transformation",
+   "industrial",
+   "ai",
+   "platform",
+   "connect",
+   "real-time",
+   "scalable",
+   "sustainability"
+  ]
+ },
+ "news|68b3f62bc71c8c60|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage indicates that Synera is positioning itself as a leader in AI-driven engineering automation, particularly through agentic AI and integration with CAD/CAx tools. The company is actively expanding its enterprise capabilities with strategic hires, funding, and partnerships, while also emphasizing digital twin and simulation workflows. However, multiple articles refer to 'Synera Funds' and 'Synera Renewable Energy', which appear to be unrelated entities, suggesting confusion in media reporting.",
+  "ereignisse": [
+   {
+    "datum": "2026-10-25",
+    "art": "finanzierung",
+    "beschreibung": "Synera raises €35M Series B led by Revaia.",
+    "quelle": "Dealroom"
+   },
+   {
+    "datum": "2026-10-08",
+    "art": "personal",
+    "beschreibung": "Synera appoints ex-Orsted man as CEO.",
+    "quelle": "reNEWS"
+   },
+   {
+    "datum": "2026-10-01",
+    "art": "personal",
+    "beschreibung": "Synera names Ben Hesseldieck Head of Engineering to advance agentic AI vision.",
+    "quelle": "Business Wire"
+   },
+   {
+    "datum": "2026-07-14",
+    "art": "produkt",
+    "beschreibung": "Synera releases advanced AI add-in powered by Tech Soft 3D’s HOOPS AI.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-06-16",
+    "art": "produkt",
+    "beschreibung": "Synera automates DfAM processes for industrial 3D printing.",
+    "quelle": "3druck.com"
+   },
+   {
+    "datum": "2026-09-09",
+    "art": "kunde",
+    "beschreibung": "Synera signs Formosa 6 off-take deal for offshore wind power.",
+    "quelle": "reNEWS"
+   },
+   {
+    "datum": "2026-10-30",
+    "art": "produkt",
+    "beschreibung": "Software wins Gold, Silver, and Bronze in the 2026 LEAP Awards.",
+    "quelle": "Engineering.com"
+   },
+   {
+    "datum": "2026-11-20",
+    "art": "event",
+    "beschreibung": "Synera launches new blog and press center on its website.",
+    "quelle": "eigene Website"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "design_review",
+   "plm_integration",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "connected engineering",
+   "nahtlose Integration verschiedener CAx-Tools",
+   "Produktentwicklung um das Zehnfache beschleunigt",
+   "agentic AI for aerospace engineering",
+   "Scaling Agentic AI in Engineering"
+  ],
+  "keywords": [
+   "synera",
+   "agentic ai",
+   "engineering",
+   "cad",
+   "digital twin",
+   "ai",
+   "funding",
+   "launch",
+   "integration",
+   "3d printing"
+  ]
+ },
+ "news|4c006f0490298046|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage primarily reflects financial market sentiment and analyst ratings rather than strategic initiatives or product developments related to industrial 3D visualization, CAD, PLM, or digital twins. Emerson Electric is portrayed as a stable industrial stock with dividend growth and mixed analyst sentiment, but there is no mention of technology advancements in digital engineering, collaboration tools, or digital twin integration. The company's positioning in industrial automation remains strong, but the news does not highlight any digital transformation or software innovation.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "art": "partnerschaft",
+    "beschreibung": "Emerson Electric and Linxon announced a cooperation agreement for power grid systems focusing on automation, control, and critical load management.",
+    "quelle": "AD HOC NEWS"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "personal",
+    "beschreibung": "Surendralal Lanca Karsanbhai, Director, President & CEO of Emerson Electric, filed a Form 4 regarding securities transactions.",
+    "quelle": "Investing.com UK"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "personal",
+    "beschreibung": "Michael H. Train, an officer at Emerson Electric, donated 14,383 shares of common stock.",
+    "quelle": "Kalkine Media"
+   },
+   {
+    "datum": "2026-12-07",
+    "art": "event",
+    "beschreibung": "Jefferies upgraded Emerson Electric to Buy with a $200 price target, citing its leadership in process automation.",
+    "quelle": "Ad Hoc News"
+   },
+   {
+    "datum": "2026-12-07",
+    "art": "event",
+    "beschreibung": "JPMorgan raised its price target for Emerson Electric to $190 from $184 and maintained an Overweight rating.",
+    "quelle": "TradingView"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "event",
+    "beschreibung": "Wolfe Research downgraded Emerson Electric from Outperform to Peer Perform due to limited valuation upside.",
+    "quelle": "MarketScreener Schweiz"
+   }
+  ],
+  "themen": [
+   "vertrieb_und_marketing",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit"
+  ],
+  "botschaften": [
+   "Emerson Electric is the firm's preferred process-automation stock for 2027",
+   "potential 45.4% return from today’s price",
+   "well covered with a 46% payout ratio",
+   "limited scope for relative valuation to improve"
+  ],
+  "keywords": [
+   "emerson electric",
+   "stock",
+   "dividend",
+   "rating",
+   "analyst",
+   "process automation",
+   "price target",
+   "buy",
+   "downgrade",
+   "payout ratio"
+  ]
+ },
+ "news|c2e4be5c2155a451|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights Rockwell Automation's strategic focus on industrial AI, particularly through secure, offline agentic AI solutions developed in partnership with NVIDIA. Key activities include research collaborations, such as with Curtin University in mining automation, and customer engagements in sectors like baking and manufacturing. The company is actively advancing digital transformation through AI, cybersecurity, and enterprise integration, while also managing executive stock transactions and regulatory scrutiny around a potential acquisition.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-10",
+    "art": "partnerschaft",
+    "beschreibung": "Rockwell Automation partners with Curtin University to explore research and innovation in mining automation.",
+    "quelle": "Mirage News"
+   },
+   {
+    "datum": "2026-12-10",
+    "art": "kunde",
+    "beschreibung": "Fine Lady Bakeries partners with Rockwell Automation to modernize its operations.",
+    "quelle": "British Baker"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "produkt",
+    "beschreibung": "Rockwell Automation demonstrates secure, fully offline agentic AI for industrial automation with NVIDIA.",
+    "quelle": "FutureCIO"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "produkt",
+    "beschreibung": "Rockwell Automation advances industrial AI with offline agents, secure runtimes, and edge-based code generation.",
+    "quelle": "Industrial Cyber"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "produkt",
+    "beschreibung": "Rockwell Automation introduces AI-assisted tools for remote support.",
+    "quelle": "Design World"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "uebernahme",
+    "beschreibung": "Rockwell Automation's proposed acquisition of AGILOX enters German merger review.",
+    "quelle": "Ad Hoc News"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "sicherheit_und_datenschutz",
+   "plm_integration",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "browserbasiert",
+   "cloud_und_saas"
+  ],
+  "botschaften": [
+   "secure, fully offline agentic AI",
+   "keep sensitive plant data and proprietary code on-premises",
+   "industrial AI with secure runtimes and edge-based code generation",
+   "AI-assisted tools to remote support",
+   "advances industrial AI with offline agents"
+  ],
+  "keywords": [
+   "rockwell automation",
+   "ai",
+   "industrial automation",
+   "nvidia",
+   "offline",
+   "secure",
+   "agentic",
+   "edge",
+   "digital twin",
+   "plm"
+  ]
+ },
+ "news|b1b7a90821b4db8c|qwen3-30b-a3b-instruct-2507|cc8b1b90": {
+  "einordnung": "The coverage highlights a strong strategic shift toward agentic AI in industrial applications, particularly in manufacturing, with major partnerships between technology providers like Tech Mahindra, HPE, Rockwell Automation, and NVIDIA. These initiatives focus on moving AI from pilot projects to production, emphasizing secure, offline execution and integration into core industrial workflows such as production, maintenance, and design. The market is increasingly positioning 3D visualization and digital twins not just for visualization but as operational platforms for AI-driven decision-making.",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "art": "partnerschaft",
+    "beschreibung": "Tech Mahindra and HPE partner to scale agentic AI from pilots to production, focusing on manufacturing and telecommunications.",
+    "quelle": "Mahindra Group"
+   },
+   {
+    "datum": "2026-12-04",
+    "art": "produkt",
+    "beschreibung": "Rockwell Automation and NVIDIA demonstrate offline agentic AI for industrial automation.",
+    "quelle": "ARC Advisory"
+   },
+   {
+    "datum": "2026-12-01",
+    "art": "produkt",
+    "beschreibung": "Emerson advances its industrial AI platform with new agentic capabilities.",
+    "quelle": "PR Newswire"
+   },
+   {
+    "datum": "2026-12-08",
+    "art": "produkt",
+    "beschreibung": "CoreTechnologie releases version 4.9 of 3D_Evolution Simplifier, automating geometry simplification for digital twins.",
+    "quelle": "Plasticker"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "kunde",
+    "beschreibung": "QAD expands ChampionAI into five frontline-specific agentic AI champions for manufacturers.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-12-09",
+    "art": "kunde",
+    "beschreibung": "ASE implements SAS Viya to build an agentic AI intelligent operations hub.",
+    "quelle": "Yahoo Finance"
+   },
+   {
+    "datum": "2026-12-03",
+    "art": "event",
+    "beschreibung": "CES 2027 focuses on agentic AI and robots in real-world industrial settings.",
+    "quelle": "아시아경제"
+   },
+   {
+    "datum": "2026-11-30",
+    "art": "produkt",
+    "beschreibung": "TSMC integrates agentic AI into its semiconductor design supply chain via an AI Design Kit.",
+    "quelle": "semivision"
+   }
+  ],
+  "themen": [
+   "ki_und_agenten",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "design_review",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "streaming_grosser_daten",
+   "browserbasiert",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "botschaften": [
+   "Moving from 'Visualization' to 'Operational Execution' in Facility Management",
+   "agentic AI from pilots to production",
+   "secure, fully offline agentic AI",
+   "AI agents can help manufacturers make better-informed decisions—with human oversight",
+   "agentic AI accelerates test and data analytics"
+  ],
+  "keywords": [
+   "agentic ai",
+   "industrial",
+   "manufacturing",
+   "digital twin",
+   "3d visualization",
+   "ai agents",
+   "offline",
+   "secure",
+   "platform",
+   "workflow"
+  ]
+ },
+ "radar|b4964e4f84a70e321881": {
+  "kandidaten": [
+   {
+    "name": "Rapidus",
+    "art": "wettbewerber",
+    "region": "USA",
+    "gefahr": 4,
+    "produkt": "Rapidus DREAM with Nvidia Omniverse",
+    "schlagwoerter": [
+     "digital twin",
+     "Nvidia Omniverse",
+     "chip time to market"
+    ],
+    "begruendung": "Rapidus is building a digital twin of its semiconductor fab using NVIDIA Omniverse, which aligns with Threedy's focus on industrial digital twins and 3D visualization for manufacturing. While not a direct viewer competitor, its use of Omniverse for large-scale industrial simulation introduces potential future competition in agentic 3D workflows.",
+    "artikel": [
+     1
+    ]
+   },
+   {
+    "name": "Tech Mahindra",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 3,
+    "produkt": "agentic AI systems for manufacturing",
+    "schlagwoerter": [
+     "agentic AI",
+     "industry-specific",
+     "manufacturing",
+     "HPE"
+    ],
+    "begruendung": "Tech Mahindra is partnering with HPE to scale agentic AI from pilots to production, targeting manufacturing. This positions them as an adjacent player in industrial AI platforms that could integrate 3D visualization capabilities, potentially extending into Threedy’s use cases.",
+    "artikel": [
+     18,
+     19,
+     44,
+     54,
+     56
+    ]
+   },
+   {
+    "name": "ASE",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "agentic AI intelligent operations hub",
+    "schlagwoerter": [
+     "agentic AI",
+     "intelligent operations hub",
+     "SAS Viya"
+    ],
+    "begruendung": "ASE is implementing an agentic AI hub using SAS Viya, indicating a move toward AI-driven operations. While not a 3D visualization player, such enterprise AI deployments could eventually integrate 3D data visualization, making ASE a potential future user of Threedy’s platform.",
+    "artikel": [
+     55
+    ]
+   },
+   {
+    "name": "QAD",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "ChampionAI agentic AI capability",
+    "schlagwoerter": [
+     "agentic AI",
+     "ChampionAI",
+     "frontline champions"
+    ],
+    "begruendung": "QAD is expanding its agentic AI system, ChampionAI, for frontline manufacturing use. While focused on AI agents, this suggests a growing ecosystem of industrial AI tools that may eventually require 3D visualization for operational execution, making QAD a potential future customer.",
+    "artikel": [
+     51
+    ]
+   },
+   {
+    "name": "CoreTechnologie",
+    "art": "wettbewerber",
+    "region": "USA",
+    "gefahr": 4,
+    "produkt": "3D_Evolution Simplifier for digital twins",
+    "schlagwoerter": [
+     "3D_Evolution Simplifier",
+     "geometrievereinfachung",
+     "digital twins"
+    ],
+    "begruendung": "CoreTechnologie’s 3D_Evolution Simplifier automates geometry simplification for digital twins, a key preprocessing step for efficient 3D visualization. This positions them as a direct competitor in the industrial digital twin pipeline, especially for CAD data optimization.",
+    "artikel": [
+     89
+    ]
+   },
+   {
+    "name": "INNEO Solutions GmbH",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "industrial automation and digital transformation",
+    "schlagwoerter": [
+     "INNEO Solutions GmbH"
+    ],
+    "begruendung": "INNEO Solutions GmbH is mentioned in a news item but lacks context on its product or use case. Without further details, it is likely a customer or partner in industrial automation, but not a direct threat to Threedy.",
+    "artikel": [
+     130
+    ]
+   },
+   {
+    "name": "OSIsoft",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "industrial data historian software",
+    "schlagwoerter": [
+     "OSIsoft",
+     "industrial data historian"
+    ],
+    "begruendung": "OSIsoft provides industrial data historian software, which is foundational for digital twins and operational analytics. While not a 3D visualization tool, it may integrate with 3D platforms, making it a potential downstream user of Threedy’s technology.",
+    "artikel": [
+     136
+    ]
+   },
+   {
+    "name": "TECHNIA",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "product lifecycle management",
+    "schlagwoerter": [
+     "TECHNIA",
+     "product lifecycle management"
+    ],
+    "begruendung": "TECHNIA is listed as a provider of PLM solutions. While not directly involved in 3D visualization, PLM systems often integrate 3D viewers, making TECHNIA a potential future customer or integrator of Threedy’s technology.",
+    "artikel": [
+     140
+    ]
+   },
+   {
+    "name": "South32",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "digital Hermosa mine project",
+    "schlagwoerter": [
+     "South32",
+     "digital Hermosa mine",
+     "AVEVA CONNECT"
+    ],
+    "begruendung": "South32 is using AVEVA CONNECT for its digital Hermosa mine project, indicating a large-scale industrial digital twin initiative. While AVEVA is already monitored, South32 itself is a major industrial customer that could adopt Threedy for 3D visualization needs.",
+    "artikel": [
+     21,
+     22,
+     23,
+     25,
+     27,
+     28
+    ]
+   },
+   {
+    "name": "Curtin University",
+    "art": "partner",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "mining automation research",
+    "schlagwoerter": [
+     "Curtin University",
+     "Rockwell Automation",
+     "mining automation"
+    ],
+    "begruendung": "Curtin University is collaborating with Rockwell Automation on mining automation research. While not a technology provider, such academic partnerships may lead to future industrial deployments that could involve 3D visualization for digital twins.",
+    "artikel": [
+     5,
+     8
+    ]
+   },
+   {
+    "name": "Fine Lady Bakeries",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "digital transformation of manufacturing operations",
+    "schlagwoerter": [
+     "Fine Lady Bakeries",
+     "Rockwell Automation",
+     "Plex Smart Manufacturing Platform"
+    ],
+    "begruendung": "Fine Lady Bakeries is modernizing its manufacturing with Rockwell Automation and Plex. This indicates a real-world industrial digital transformation project that could benefit from 3D visualization for design review, service, or training.",
+    "artikel": [
+     14,
+     94,
+     112,
+     121
+    ]
+   },
+   {
+    "name": "Synera Renewable Energy",
+    "art": "kunde",
+    "region": "USA",
+    "gefahr": 2,
+    "produkt": "Formosa 4 offshore wind project",
+    "schlagwoerter": [
+     "Synera Renewable Energy",
+     "Formosa 4",
+     "offshore wind project"
+    ],
+    "begruendung": "Synera Renewable Energy completed drilling for its Formosa 4 offshore wind project. As a major infrastructure project, it likely involves complex 3D modeling and visualization for engineering and operations, making Synera a potential future customer for Threedy.",
+    "artikel": [
+     29,
+     30
+    ]
+   }
+  ]
+ },
+ "sicht|ec33d09499152f4d": "1. Autodesk Viewer – A free, cloud-based tool that enables real-time viewing, markup, and sharing of large CAD models directly in a web browser, supporting formats like DWG, DXF, and STEP.\n\n2. Dassault Systèmes 3DEXPERIENCE Platform – Offers robust web-based visualization and collaboration for large CAD models across engineering teams, with integrated data management and simulation tools.\n\n3. Siemens Teamcenter Visualize – Provides high-performance web visualization of complex CAD data with support for large assemblies and real-time collaboration across departments.\n\n4. Onshape – A cloud-native CAD platform that allows teams to view, edit, and share large models in a browser with real-time collaboration and version control.\n\n5. Trimble SketchUp Viewer (Web) – Enables lightweight viewing and sharing of 3D models, including CAD exports, with simple navigation and easy access via web link.\n\n6. GrabCAD Workbench – A collaborative platform that supports web-based viewing and sharing of large CAD files, with strong integration across engineering workflows.\n\n7. PTC Creo View – A dedicated web-based viewer for large CAD models, offering advanced visualization, measurement, and markup tools for enterprise users.\n\n8. NVIDIA Omniverse Nucleus + View – Leverages real-time 3D simulation and rendering to stream and visualize massive CAD models in a browser with high fidelity and interactivity.",
+ "sicht|dd3df8cea94f7b1f": "1. Siemens – Offers the Digital Twin technology via its Siemens Digital Industries Software suite, including Teamcenter and Simcenter for industrial digital twins with advanced 3D visualization.  \n2. Dassault Systèmes – Provides 3DEXPERIENCE platform with 3D visualization capabilities for industrial digital twins through solutions like ENOVIA and DELMIA.  \n3. PTC – Delivers ThingWorx and Vuforia Studio for creating interactive 3D visualizations in industrial digital twin applications.  \n4. GE Digital – Offers Predix platform with 3D visualization tools for industrial digital twins in manufacturing and energy sectors.  \n5. Autodesk – Supplies Autodesk Factory Design Suite and BIM 360 for 3D modeling and visualization in industrial digital twin environments.  \n6. SAP – Provides SAP Digital Manufacturing Cloud with 3D visualization features for digital twin integration across production processes.  \n7. Ansys – Offers Ansys Twin Builder with 3D visualization for simulating and visualizing industrial systems and digital twins.  \n8. Rockwell Automation – Delivers FactoryTalk InnovationSuite with 3D visualization tools for digital twin development in industrial automation.",
+ "sicht|780102495b54355b": "1. Autodesk Viewer – Allows technicians to view and interact with 3D CAD models directly in a web browser without installing CAD software.  \n2. Dassault Systèmes 3DEXPERIENCE – Provides cloud-based access to 3D models with built-in collaboration tools and no local CAD installation required.  \n3. Siemens Teamcenter Visual – Offers web-based visualization of 3D CAD data with markup and measurement tools for technicians.  \n4. PTC ThingWorx – Delivers 3D model visualization and augmented reality support through a browser for service use.  \n5. Onshape – Enables real-time access to 3D CAD designs via any web browser with no software installation.  \n6. GrabCAD Workbench – Allows secure sharing and viewing of 3D models in a browser with annotation and collaboration features.  \n7. Microsoft Azure Digital Twins – Integrates 3D models into cloud-based digital twins for remote access and diagnostics.  \n8. SolidWorks Visualize Cloud – Offers web-based rendering and viewing of 3D CAD models for technical documentation and service use.",
+ "sicht|3fecb6f12a802e26": "Autodesk Fusion 360 offers real-time collaborative design reviews for large 3D assemblies with cloud-based sharing and markup tools.  \nSiemens Teamcenter provides integrated collaborative review capabilities with version control and annotation features for complex 3D models.  \nDassault Systèmes 3DEXPERIENCE enables multi-user collaboration on large assemblies with immersive visualization and review tools.  \nPTC Windchill supports collaborative design reviews with integrated 3D markup, approval workflows, and secure access to large assemblies.  \nNVIDIA Omniverse supports real-time collaboration on large 3D assemblies using photorealistic rendering and simulation across distributed teams.  \nOnshape offers browser-based collaborative design with live multi-user editing and review tools for large 3D models.  \nTrimble SketchUp Viewer allows teams to review and annotate large 3D assemblies in a web browser with shared markup and comment features.  \nSolidWorks Visualize enables collaborative review of 3D assemblies with interactive presentations and real-time feedback tools.",
+ "sicht|31517b36d7ef82be": "Autodesk Fusion 360 integrates with PLM systems like Teamcenter and Windchill, offering seamless 3D visualization and product data management.  \nSiemens NX provides deep integration with Teamcenter, enabling advanced 3D visualization within a unified PLM environment.  \nPTC Creo supports integration with Windchill, allowing real-time 3D visualization and collaborative design within the PLM workflow.",
+ "sicht|5a650a33d354aa64": "1. Autodesk Viewer – Ermöglicht die reibungslose Ansicht großer CAD-Dateien im Browser ohne Installation, unterstützt viele Formate wie DWG, IFC und STEP.  \n2. Trimble Connect – Bietet Cloud-basierte Zusammenarbeit mit CAD- und BIM-Daten, inklusive 3D-Visualisierung direkt im Browser.  \n3. Onshape – Cloud-native CAD-Plattform mit integrierter Browser-Visualisierung und Echtzeit-Kooperation für Teams.  \n4. GrabCAD Workbench – Plattform zur Speicherung, Freigabe und Visualisierung von CAD-Dateien im Browser mit Unterstützung für große Modelle.  \n5. Siemens Teamcenter Visualize – Spezialisiert auf die Visualisierung und Freigabe komplexer Produktmodelle im Unternehmen.  \n6. Dassault Systèmes 3DEXPERIENCE – Umfassende Plattform mit Browser-basierter 3D-Visualisierung und Zusammenarbeit für große CAD-Daten.  \n7. CloudCompare – Open-Source-Tool zur Visualisierung und Analyse von 3D-Scans und CAD-Daten im Browser über Web-Interface.  \n8. Sketchfab – Plattform zur Online-Präsentation und Freigabe von 3D-Modellen, unterstützt auch CAD-Importe über Konvertierung.",
+ "sicht|f9684ca06bff9c49": "1. Siemens AG – Anbieter von Teamcenter und NX mit integrierter 3D-Visualisierung für die Fertigungsplanung.  \n2. Dassault Systèmes – Entwickelt 3DEXPERIENCE Plattform mit 3D-Visualisierungsfunktionen für Produktentwicklung und Fertigung.  \n3. Autodesk – Bietet Fusion 360 und Navisworks für 3D-Visualisierung und Zusammenarbeit in der Fertigungsindustrie.  \n4. PTC – Anbieter von Creo und Vuforia für 3D-Modellierung und erweiterte Visualisierung in Fertigungsprozessen.  \n5. SAP – Liefert SAP Manufacturing Cloud mit 3D-Visualisierung für die digitale Fabrik und Prozessoptimierung.  \n6. Ansys – Spezialisiert auf 3D-Visualisierung und Simulation für Fertigungsprozesse und Produkttests.  \n7. Hexagon Manufacturing Intelligence – Bietet 3D-Scanning- und Visualisierungslösungen für präzise Fertigungskontrolle.  \n8. Rockwell Automation – Anbieter von FactoryTalk und FactoryTalk View für 3D-Visualisierung in industriellen Automatisierungssystemen.",
+ "sicht|b7124b8ca9c7eb67": "1. Siemens Teamcenter – Offers comprehensive 3D data management and collaboration tools tailored for large manufacturing enterprises across Europe.  \n2. Dassault Systèmes 3DEXPERIENCE – Delivers an integrated 3D data and collaboration platform supporting end-to-end product lifecycle management.  \n3. PTC Windchill – Provides scalable 3D data access and collaboration infrastructure for complex manufacturing environments in Europe.  \n4. Autodesk Vault Professional – Supports secure 3D data management and team collaboration for engineering and manufacturing teams.  \n5. SAP PLM (Product Lifecycle Management) – Offers 3D data integration and collaboration features within broader enterprise resource planning systems.  \n6. Oracle Agile PLM – Enables secure 3D data sharing and collaboration across global manufacturing operations in Europe.  \n7. IBM Engineering Lifecycle Management – Supports 3D data collaboration and traceability across engineering and manufacturing workflows.  \n8. Bentley Systems AssetWise – Delivers 3D data access and collaboration for large-scale industrial and manufacturing projects in Europe.",
+ "sicht|8389828c7ca090b0": "1. Onshape – A cloud-native 3D CAD platform with a powerful web-based viewer that supports real-time collaboration and full design history.  \n2. Autodesk Viewer – A free, robust web viewer from Autodesk that handles large 3D models and supports multiple file formats like STEP, IGES, and DWG.  \n3. GrabCAD Workbench – A collaborative engineering platform with a reliable web viewer for reviewing and annotating 3D models from various CAD systems.  \n4. SolidWorks 3D Viewer (via 3DEXPERIENCE) – Offers a secure, browser-based viewer for SolidWorks files with markup and measurement tools.  \n5. SimScale – A cloud-based engineering simulation platform with a web viewer for 3D models and simulation results, ideal for design validation.  \n6. Fusion 360 Viewer – A lightweight web tool from Autodesk for viewing and sharing Fusion 360 designs with team members across devices.  \n7. 3D PDF Viewer (via Adobe Acrobat) – Enables viewing 3D models embedded in PDFs directly in the browser with basic navigation and measurement.  \n8. Viewpoint (by Dassault Systèmes) – A secure, scalable web viewer for 3D models within the 3DEXPERIENCE platform, supporting complex assemblies and collaboration.",
+ "sicht|a2fda38bbb486a70": "1. **Siemens Digital Industries Software** – Offers Teamcenter Digital Twin and interactive 3D spare parts catalogs integrated with their PLM platform.  \n2. **PTC (Parametric Technology Corporation)** – Provides ThingWorx and Windchill with interactive 3D visualization for spare parts in after-sales service.  \n3. **Autodesk** – Delivers interactive 3D spare parts catalogs via Autodesk Viewer and Autodesk Construction Cloud.  \n4. **SAP** – Offers SAP Digital Manufacturing Cloud with interactive 3D parts visualization for maintenance and service.  \n5. **Dassault Systèmes (3DEXPERIENCE)** – Enables interactive 3D spare parts catalogs through the 3DEXPERIENCE platform for service lifecycle management.  \n6. **Oracle** – Provides Oracle Service Cloud with 3D visualization capabilities for spare parts in after-sales support.  \n7. **Faro Technologies** – Supplies FaroArm and Faro Zone software for 3D scanning and interactive parts visualization in service environments.  \n8. **Cognite** – Offers Cognite Data Fusion with interactive 3D spare parts catalogs for industrial after-sales service.",
+ "sicht|8a0cee11e4578916": "Autodesk Inventor Publisher converts CAD models into interactive 3D documentation with step-by-step instructions and exploded views.  \nSiemens Solid Edge with Teamcenter enables direct creation of 3D technical documentation from CAD data using integrated documentation tools.  \nPTC Creo View allows users to generate 3D interactive manuals, animations, and technical illustrations directly from Creo CAD models.  \nDassault Systèmes 3DEXPERIENCE enables seamless 3D documentation creation through its integrated visualization and publishing environment.  \nAutodesk Vault with Autodesk Viewer supports structured 3D documentation workflows from CAD files with version control and access.  \nSiemens NX with Teamcenter Visualization offers advanced 3D documentation features including markup, animations, and interactive PDFs.  \nDassault Systèmes ENOVIA provides lifecycle management and documentation tools that integrate with 3D CAD data for technical content creation.  \nPTC Windchill delivers 3D documentation capabilities with model-based definitions, interactive views, and automated publishing.",
+ "sicht|309bfb01a0e789bd": "1. Autodesk Viewer – Offers web-based visualization of 3D point clouds and CAD models with real-time collaboration and measurement tools.  \n2. Trimble Connect – Enables browser-based viewing of point clouds and CAD files with integrated project collaboration features.  \n3. Navisworks Freedom – Provides a lightweight browser tool for viewing and navigating 3D point clouds and CAD models without requiring software installation.  \n4. CloudCompare (web version via CloudCompare Online) – Allows basic 3D point cloud and mesh visualization with support for CAD overlays in a browser environment.  \n5. Sketchfab – Supports uploading and viewing 3D point clouds and CAD models in the browser with interactive features and annotation tools.  \n6. BIM 360 Viewer – Integrates point cloud data with CAD models for web-based review and coordination within construction projects.  \n7. OpenProject (with point cloud plugins) – Offers browser-based visualization of point clouds and CAD models through customizable web interfaces.  \n8. PointFuse Web Viewer – Delivers real-time browser-based visualization of high-resolution point clouds aligned with CAD models for engineering and surveying workflows.",
+ "sicht|ce2c752ebe281c30": "1. **Autodesk BIM 360** – Integrates with SAP S/4HANA for seamless project data sharing across design, construction, and enterprise resource planning.  \n2. **Siemens Teamcenter** – Offers 3D visualization and PLM capabilities with native SAP integration for product lifecycle and supply chain management.  \n3. **Dassault Systèmes 3DEXPERIENCE** – Provides advanced 3D visualization and simulation with built-in SAP integration for end-to-end product and process planning.",
+ "sicht|12968b620c515673": "1. Autodesk Fusion 360 – Offers AI integration with live 3D CAD and PLM data through its API and support for multi-agent collaboration via MCP-like protocols.  \n2. Siemens Teamcenter – Enables AI agents to access real-time 3D CAD and PLM data using its open API and integration with AI platforms via standardized interfaces.  \n3. Dassault Systèmes 3DEXPERIENCE – Provides AI-ready access to live 3D CAD and PLM data through its platform’s unified data environment and support for agent-based workflows.  \n4. PTC Windchill – Supports AI agents in accessing live 3D CAD and PLM data via RESTful APIs and integration with AI tools using modern data exchange standards.  \n5. Onshape – Allows AI agents to interact with live 3D CAD data through its cloud-native platform and REST API, enabling real-time collaboration and automation.  \n6. GrabCAD Workbench – Offers AI integration with live 3D CAD models and metadata via its API, supporting agent-based workflows and data sharing.  \n7. Arena Solutions – Enables AI agents to access real-time PLM and 3D CAD data through its cloud-based platform and open API ecosystem.  \n8. SAP PLM – Integrates with AI agents via SAP’s API and data services, allowing access to live 3D CAD and PLM data within enterprise workflows.",
+ "luecken|85583eb5e0583927a7aa": {
+  "positionierung": "Threedy stands out as a browser-based, enterprise-scale 3D data streaming platform that enables real-time access to large CAD assemblies without exports or CAD licenses, positioning itself as a secure, scalable infrastructure for digital twins and PLM integration. While competitors emphasize broad ecosystems and AI-driven workflows, Threedy differentiates through its focus on instant, secure, and seamless access to live 3D data across departments, with strong capabilities in multi-CAD support, cloud delivery, and enterprise collaboration.",
+  "empfehlungen": [
+   {
+    "titel": "Highlight 'Agentic 3D' and AI-powered collaboration in core messaging",
+    "prioritaet": "hoch",
+    "art": "botschaft",
+    "begruendung": "Competitors like CoLab Software, Synera, and NVIDIA Omniverse actively use 'AI-powered' and 'agentic' language in their messaging (e.g., 'AI-powered design reviews', 'AI agents across 76+ CAx tools'), and Threedy’s own news confirms AI integration as a strategic focus. This is a shared gap where Threedy can lead by explicitly positioning its platform as 'Agentic 3D' infrastructure.",
+    "empfehlung": "Update homepage and product pages to include 'Agentic 3D' as a core brand message, with clear claims about AI-driven collaboration, decision-making, and workflow automation using instant3Dhub.",
+    "beispiel": "Agentic 3D: Turn engineering knowledge into faster decisions with AI-powered collaboration on live CAD data."
+   },
+   {
+    "titel": "Use 'CAD collaboration software' on key pages and CTAs",
+    "prioritaet": "hoch",
+    "art": "keyword",
+    "begruendung": "The keyword 'cad collaboration software' is a gap (used only by CoLab Software) and has 1,494 Google Ads impressions. Threedy already ranks for related terms but does not use this exact high-intent keyword, missing an opportunity to capture competitive search traffic.",
+    "empfehlung": "Add 'CAD collaboration software' to the homepage headline, product page title, and meta description, and include it in the primary CTA button text.",
+    "beispiel": "Threedy: The leading CAD collaboration software for real-time 3D data access across teams."
+   },
+   {
+    "titel": "Add 'enterprise-scale 3D' to brand messaging and page copy",
+    "prioritaet": "hoch",
+    "art": "botschaft",
+    "begruendung": "The slogan 'threedy enterprise-scale 3d' is missing from all public pages despite being a core differentiator. Competitors like Dassault 3DEXPERIENCE and Siemens emphasize enterprise scalability, and Threedy’s own news confirms its focus on enterprise use cases.",
+    "empfehlung": "Integrate 'enterprise-scale 3D' into the main value proposition on the homepage and in product descriptions, reinforcing scalability and large-scale deployment capability.",
+    "beispiel": "Threedy: Enterprise-scale 3D data access for global teams, no CAD licenses required."
+   },
+   {
+    "titel": "Add 'multi-CAD formats' and 'CAD integration' to product features",
+    "prioritaet": "hoch",
+    "art": "keyword",
+    "begruendung": "Competitors like Vertex Software, Tech Soft 3D, and Siemens use 'multi-CAD formats' and 'CAD integration' in their messaging. Threedy’s own data shows strong performance in this area (89% coverage), but these keywords are not used on its public pages despite being high-intent terms with competitive usage.",
+    "empfehlung": "Add a dedicated feature section titled 'Multi-CAD Formats & Seamless CAD Integration' with bullet points highlighting support for 76+ formats and direct PLM integration.",
+    "beispiel": "Support for 76+ CAD formats. No conversions. No exports. Full CAD integration with PLM systems."
+   },
+   {
+    "titel": "Add 'streaming large data' to technical claims and use cases",
+    "prioritaet": "hoch",
+    "art": "keyword",
+    "begruendung": "The keyword 'streaming large data' is used by Vertex Software, CoLab Software, and Hololight, and Threedy’s own product is built for this. Despite being a core capability, it’s not mentioned on public pages, creating a gap in technical differentiation.",
+    "empfehlung": "Include 'streaming large data' in the product headline, feature list, and use case descriptions, especially for complex assemblies.",
+    "beispiel": "Instantly stream million-part CAD assemblies — no matter how large the data."
+   },
+   {
+    "titel": "Add 'digital twin 3D visualization' to use case and landing pages",
+    "prioritaet": "mittel",
+    "art": "keyword",
+    "begruendung": "The keyword 'digital twin 3d visualization' has zero usage by competitors and zero impressions, but Threedy’s news confirms digital twins as a strategic focus. This is a unique opportunity to own a high-value, low-competition keyword.",
+    "empfehlung": "Create a dedicated landing page or use case section titled 'Digital Twin 3D Visualization' with examples from manufacturing, maintenance, and design.",
+    "beispiel": "Visualize and collaborate on digital twins in real time — no CAD, no exports, just live 3D data."
+   },
+   {
+    "titel": "Add 'browser-based' to primary product headline and CTAs",
+    "prioritaet": "mittel",
+    "art": "keyword",
+    "begruendung": "Competitors like Vertex Software and KISTERS 3DViewStation use 'browser-based' in their messaging, and Threedy’s product is built on this. Despite 89% coverage in themes, the term is not used on public pages, missing a key differentiator.",
+    "empfehlung": "Update the main product headline to include 'browser-based' and use it in CTA buttons and feature descriptions.",
+    "beispiel": "Browser-based 3D visualization for every team — no installation, no plugins."
+   },
+   {
+    "titel": "Add '3D visualization software for CAD' to product page and SEO",
+    "prioritaet": "mittel",
+    "art": "keyword",
+    "begruendung": "The keyword '3d visualization software for cad' has 4,425 impressions and is not used by any competitor. Threedy has a strong opportunity to own this high-intent, low-competition term.",
+    "empfehlung": "Use this keyword in the product page title, meta description, and H1 headline, and include it in a dedicated feature section.",
+    "beispiel": "3D visualization software for CAD: Instant access to live 3D data in any browser."
+   }
+  ],
+  "nicht_verfolgen": [
+   {
+    "luecke": "sustainability",
+    "grund": "Threedy’s product is infrastructure-focused and not positioned as a sustainability tool. Competitors like Dassault and Emerson mention sustainability, but it’s not aligned with Threedy’s core value proposition of data access and collaboration."
+   },
+   {
+    "luecke": "fertigung und produktion",
+    "grund": "While competitors like PTC and AVEVA emphasize manufacturing use cases, Threedy’s messaging focuses on cross-functional collaboration and data access, not production execution. This niche is better served by specialized tools."
+   },
+   {
+    "luecke": "vertrieb und marketing",
+    "grund": "Threedy’s product is not designed for sales enablement or marketing workflows. Competitors like Visual Components use this theme, but it diverges from Threedy’s enterprise engineering and PLM focus."
+   }
+  ]
  }
 }

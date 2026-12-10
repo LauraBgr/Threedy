@@ -1,5 +1,112 @@
 [
  {
+  "firma": "Hololight",
+  "url": "https://hololight.com/use-cases/sustainment-maintenance",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/features/3d-viewer-for-ar-and-vr",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/products/hololight-stream",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/industries/manufacturing",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/industries/automotive",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/bilfinger-redefining-industrial-planning-with-ar-solutions",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/industries/defense-aerospace",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Hololight",
+  "url": "https://hololight.com/",
+  "art": "neue Seite",
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Tech Soft 3D",
+  "url": "https://www.techsoft3d.com/de/enterprise/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-de-enterprise__2026-12-09.json",
+  "neue_ueberschriften": [],
+  "entfernte_ueberschriften": [
+   "Top 5 Erkenntnisse aus unserem Forschungsbericht zu Ingenieurdaten"
+  ],
+  "neue_themen": [
+   "kosten_und_roi"
+  ],
+  "entfernte_themen": [
+   "ar_vr"
+  ],
+  "neue_branchen": [
+   "industrie"
+  ],
+  "entfernte_branchen": [
+   "industrial equipment"
+  ],
+  "datum": "2026-12-10"
+ },
+ {
+  "firma": "Tech Soft 3D",
+  "url": "https://www.techsoft3d.com/enterprise/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-enterprise__2026-12-09.json",
+  "neue_ueberschriften": [
+   "How to Share More Than Geometry from CATIA V5 to Product View"
+  ],
+  "entfernte_ueberschriften": [
+   "Build OR Buy: Successful Manufacturers Told Us Why They Do Both"
+  ],
+  "neue_themen": [
+   "cloud_und_saas"
+  ],
+  "entfernte_themen": [
+   "browserbasiert",
+   "ar_vr",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
+  ],
+  "neue_aussagen": [
+   "collaborate with confidence"
+  ],
+  "entfernte_aussagen": [
+   "improved collaboration"
+  ],
+  "entfernte_branchen": [
+   "engineering",
+   "plm",
+   "aerospace",
+   "automotive"
+  ],
+  "botschaft_vorher": "Explore SpinFire Insight, XR, and Convert – intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats.",
+  "botschaft_jetzt": "Explore SpinFire Insight, XR, and Convert — intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats.",
+  "datum": "2026-12-10"
+ },
+ {
   "firma": "NVIDIA Omniverse",
   "url": "https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/",
   "art": "neue Seite",
