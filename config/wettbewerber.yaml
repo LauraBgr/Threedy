@@ -67,7 +67,7 @@ wettbewerber:
       - {url: https://www.ptc.com/en/products/creo}
       - {url: https://www.ptc.com/de/products/creo, region: EU, sprache: de}
     aliase: [Creo View, PTC, Creo, Windchill]
-    news: ['"Creo View"', '"PTC" visualization 3D', '"PTC" "digital thread"']
+    news: ['"Creo View"', '"PTC" visualization 3D', '"PTC" "digital thread"', '"Windchill AI" OR "PTC" agent']
 
   - name: Siemens Teamcenter Visualization
     region: EU
@@ -121,6 +121,16 @@ wettbewerber:
     aliase: [Autodesk Viewer, Autodesk Platform Services, Fusion 360, Autodesk Fusion, Tinkercad, Autodesk Inventor, Inventor, AutoCAD, RealDWG]
     news: ['"Autodesk Platform Services"', '"Autodesk" viewer 3D', '"Autodesk Fusion" manufacturing']
 
+  # Neu nach Threedy_Competitor_Landscape.xlsx (Dezember 2026)
+  - name: Hololight
+    region: EU                     # Sitz Innsbruck (AT), deutsche Gesellschaft in Ismaning bei München
+    start: https://hololight.com/
+    sitemap: true
+    seiten:
+      - {url: https://hololight.com/industries/defense-aerospace}
+    aliase: [Hololight Hub, Hololight Stream, Hololight Space, Holo-Light]
+    news: ['"Hololight"', '"Hololight Space" OR "Hololight Hub"']
+
 # Markt-News: Branchenbegriffe ohne Firmenbezug, für Trends und neue Wettbewerber
 markt:
   news:
@@ -144,7 +154,7 @@ radar:
   min_gefahr: 4                    # 5 = direkter Wettbewerber, 4 = starke Überschneidung
   min_erwaehnungen: 2              # in so vielen Artikeln muss die Firma vorkommen
   max_automatisch: 6               # höchstens so viele automatisch aufgenommene Firmen
-  ausschliessen: [Schneider Electric]  # z. B. [Siemens Energy] – wird nie aufgenommen, auch nachträglich entfernt
+  ausschliessen: [Schneider Electric, Emerson]  # z. B. [Siemens Energy] – wird nie aufgenommen, auch nachträglich entfernt
   # Märkte, die Threedy laut Negativ-Keywords nicht verfolgt; die KI bewertet Firmen dort niedrig
   nicht_zielmarkt: [gaming and video games, architecture and BIM, interior and real-estate visualization, 3D printing, medical imaging and anatomy,
                     animation and VFX, consumer and hobby 3D tools, generative AI for 3D assets and mockups, scientific and data visualization libraries]

@@ -36,18 +36,6 @@
   "grund": "Gefahr 4/5, 2 Erwähnungen: Visual Components' FactoryLens delivers realistic 3D manufacturing simulations with real-time visualization, directly overlapping with Threedy's industrial use cases in digital twins, production planning, and service visualization."
  },
  {
-  "name": "Emerson",
-  "region": "USA",
-  "start": "http://www.emerson.com",
-  "sitemap": true,
-  "news": [
-   "\"Emerson\""
-  ],
-  "automatisch": true,
-  "aufgenommen": "2026-12-07",
-  "grund": "Gefahr 4/5, 2 Erwähnungen: Emerson is expanding its industrial AI platform with agentic capabilities, which could integrate 3D visualization and digital twin workflows—potentially enabling AI agents to interact with 3D data, aligning with Threedy’s 'Agentic 3D' vision."
- },
- {
   "name": "Emerson Electric",
   "region": "USA",
   "start": "http://www.emerson.com",
