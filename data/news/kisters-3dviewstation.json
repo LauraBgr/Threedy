@@ -1,6 +1,6 @@
 {
  "firma": "KISTERS 3DViewStation",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
   {
    "titel": "KISTERS Integrates 3D CAD Visualization Into Aras PLM to Extend Digital Thread",
@@ -32,7 +32,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"3DViewStation\"",
+   "suche": "(\"3DViewStation\") OR (\"KISTERS\" 3D viewer)",
    "erstmals": "2026-12-07"
   },
   {
@@ -54,7 +54,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"3DViewStation\"",
+   "suche": "(\"3DViewStation\") OR (\"KISTERS\" 3D viewer)",
    "erstmals": "2026-11-23"
   },
   {
@@ -67,6 +67,17 @@
    "herkunft": "Bing News",
    "suche": "\"KISTERS\" 3D viewer",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "KISTERS 3DViewStation WebViewer-Integration für Mendix verfügbar",
+   "link": "https://www.pressebox.de/pressemitteilung/kisters-ag/kisters-3dviewstation-webviewer-integration-fr-mendix-verfgbar/boxid/1312317",
+   "quelle": "PresseBox",
+   "datum": "2026-09-15",
+   "auszug": "KISTERS erweitert die Anwendungsmöglichkeiten seiner 3DViewStation: Dank der neuen Integration des 3DViewStation WebViewers in ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"3DViewStation\"",
+   "erstmals": "2026-12-11"
   },
   {
    "region": "USA",
@@ -119,7 +130,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"3DViewStation\"",
+   "suche": "(\"3DViewStation\") OR (\"KISTERS\" 3D viewer)",
    "erstmals": "2026-11-04"
   },
   {
@@ -130,7 +141,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"3DViewStation\"",
+   "suche": "(\"3DViewStation\") OR (\"KISTERS\" 3D viewer)",
    "erstmals": "2026-11-04"
   },
   {

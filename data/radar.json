@@ -1017,14 +1017,14 @@
  "coretechnologie": {
   "name": "CoreTechnologie",
   "art": "wettbewerber",
-  "region": "USA",
-  "gefahr": 4,
-  "produkt": "3D_Evolution Simplifier for digital twins",
-  "begruendung": "CoreTechnologie’s 3D_Evolution Simplifier automates geometry simplification for digital twins, a key preprocessing step for efficient 3D visualization. This positions them as a direct competitor in the industrial digital twin pipeline, especially for CAD data optimization.",
+  "region": "EU",
+  "gefahr": 3,
+  "produkt": "3D geometry simplification for digital twins",
+  "begruendung": "CoreTechnologie offers tools for automating 3D geometry simplification, a key preprocessing step for digital twins and 3D visualization—making it a relevant adjacent player in the industrial 3D data pipeline.",
   "schlagwoerter": [
    "3D_Evolution Simplifier",
-   "geometrievereinfachung",
-   "digital twins"
+   "geometry simplification",
+   "digital twin"
   ],
   "quellen": [
    {
@@ -1041,8 +1041,8 @@
    }
   ],
   "erstmals": "2026-12-07",
-  "zuletzt": "2026-12-10",
-  "laeufe": 3,
+  "zuletzt": "2026-12-11",
+  "laeufe": 4,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1330,7 +1330,7 @@
   "zuletzt": "2026-12-08",
   "laeufe": 1,
   "status": "aufgenommen",
-  "erwaehnungen": 5,
+  "erwaehnungen": 35,
   "website": "https://www.siemens.com/"
  },
  "databricks": {
@@ -1428,12 +1428,13 @@
   "art": "wettbewerber",
   "region": "USA",
   "gefahr": 4,
-  "produkt": "Rapidus DREAM with Nvidia Omniverse",
-  "begruendung": "Rapidus is building a digital twin of its semiconductor fab using NVIDIA Omniverse, which aligns with Threedy's focus on industrial digital twins and 3D visualization for manufacturing. While not a direct viewer competitor, its use of Omniverse for large-scale industrial simulation introduces potential future competition in agentic 3D workflows.",
+  "produkt": "digital twin for semiconductor fabrication",
+  "begruendung": "Rapidus is building a digital twin of its semiconductor fab using NVIDIA Omniverse, which involves complex 3D data streaming and visualization for industrial use—directly overlapping with Threedy's core use cases in industrial digital twins and 3D visualization for manufacturing.",
   "schlagwoerter": [
    "digital twin",
-   "Nvidia Omniverse",
-   "chip time to market"
+   "chip fabrication",
+   "Rapidus DREAM",
+   "Nvidia Omniverse"
   ],
   "quellen": [
    {
@@ -1441,26 +1442,32 @@
     "link": "https://cryptobriefing.com/rapidus-nvidia-digital-twin-challenge-tsmc/",
     "datum": "2026-12-10",
     "quelle": "Crypto Briefing"
+   },
+   {
+    "titel": "Rapidus’ digitaler Zwilling DREAM für die Chipfabrik",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU082Z2JOalRjZEdENUgwbnRJQTRjWi10dEgwaWFoY3pmZ1VwT1cxOHlwSVFBYmYwVnl4NWRsTmJtM19oWFB1WmN2OXhOYTdBUGh6TjVSUWhxc1RDcXJYM2ZKdERudHJoQi02RW42V3ZxTHBQZkxKRHVBa1JDd3NTRWNJcDF3c2ZxSWpF?oc=5",
+    "datum": "2026-12-10",
+    "quelle": "NeoTeo"
    }
   ],
   "erstmals": "2026-12-10",
-  "zuletzt": "2026-12-10",
-  "laeufe": 1,
+  "zuletzt": "2026-12-11",
+  "laeufe": 2,
   "status": "beobachtet",
-  "erwaehnungen": 1
+  "erwaehnungen": 2
  },
  "techmahindra": {
   "name": "Tech Mahindra",
   "art": "partner",
   "region": "USA",
   "gefahr": 3,
-  "produkt": "agentic AI systems for manufacturing",
-  "begruendung": "Tech Mahindra is partnering with HPE to scale agentic AI from pilots to production, targeting manufacturing. This positions them as an adjacent player in industrial AI platforms that could integrate 3D visualization capabilities, potentially extending into Threedy’s use cases.",
+  "produkt": "agentic AI for manufacturing and telecom",
+  "begruendung": "Tech Mahindra is developing agentic AI solutions for manufacturing in partnership with HPE, which could eventually integrate 3D visualization and CAD data processing—making it a potential future competitor in industrial AI workflows involving 3D data.",
   "schlagwoerter": [
    "agentic AI",
-   "industry-specific",
+   "industry-specific AI",
    "manufacturing",
-   "HPE"
+   "HPE partnership"
   ],
   "quellen": [
    {
@@ -1476,10 +1483,10 @@
     "quelle": "The Fast Mode"
    },
    {
-    "titel": "Rockwell Automation: Führungskraft veräußert Aktien im Wert von 1,24 Millionen US-Dollar",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR2ZyemJiTlV6NGJRRUI3VVVCcjRmZ19lV0l5ODN6MkhZandWRHZaRi1PNWFLSnlMeFE2ODlrUGpnNjRjc0lqTHJsd0g5Mm4yVW5UckxUTWJyM3JSUE1mQlZ1TlJKeEU2cFgxTXFIdFQxdHR1OEIxMmlYS3VCUWNKRWh5UV9ZeUphSFhKYnlMalN6RlhzOFN2YjRxRXVPemFNb3kzRWJ2RHduRnJBeWtBQi12bjduZUgwU0hBZ2hNM0dSZEFmTjcxQkRBS2FuTjJPVXBGYTF1SWpLUzNWbXZ6UlVBVQ?oc=5",
+    "titel": "Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems",
+    "link": "https://www.unite.ai/tech-mahindra-and-hpe-plan-industry-specific-agentic-ai-systems/",
     "datum": "2026-12-09",
-    "quelle": "Investing.com"
+    "quelle": "Unite.AI"
    },
    {
     "titel": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
@@ -1492,25 +1499,31 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEdOQVRHSlFSN0VlNnIwdkdDVjQ4OWZTY0pfOEZwV193b0QzdE1zN3djcGJKVmlzTlRRVjg0ZHNlMDBCUEtBQXZvWHRaSFMwVld0QjJLU0xDcUxvQWxxNnI2d2l0ZXJTeWFmRUp6VExoa1hENVBDWlE3R21jeFhDYzVKYnE0VkNmYmUxeDlMc1JIZkxlc1dJTG5YTXJGWlhTb2FBUlh0Ums3ZVlfZmI0dnhTdGNramFVbjBmcGl2MU9zN3ZSSlpyQ19R?oc=5",
     "datum": "2026-12-09",
     "quelle": "TradingView"
+   },
+   {
+    "titel": "Rockwell Automation: Führungskraft veräußert Aktien im Wert von 1,24 Millionen US-Dollar",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR2ZyemJiTlV6NGJRRUI3VVVCcjRmZ19lV0l5ODN6MkhZandWRHZaRi1PNWFLSnlMeFE2ODlrUGpnNjRjc0lqTHJsd0g5Mm4yVW5UckxUTWJyM3JSUE1mQlZ1TlJKeEU2cFgxTXFIdFQxdHR1OEIxMmlYS3VCUWNKRWh5UV9ZeUphSFhKYnlMalN6RlhzOFN2YjRxRXVPemFNb3kzRWJ2RHduRnJBeWtBQi12bjduZUgwU0hBZ2hNM0dSZEFmTjcxQkRBS2FuTjJPVXBGYTF1SWpLUzNWbXZ6UlVBVQ?oc=5",
+    "datum": "2026-12-09",
+    "quelle": "Investing.com"
    }
   ],
   "erstmals": "2026-12-10",
-  "zuletzt": "2026-12-10",
-  "laeufe": 1,
+  "zuletzt": "2026-12-11",
+  "laeufe": 2,
   "status": "beobachtet",
-  "erwaehnungen": 5
+  "erwaehnungen": 6
  },
  "ase": {
   "name": "ASE",
-  "art": "kunde",
+  "art": "wettbewerber",
   "region": "USA",
-  "gefahr": 2,
+  "gefahr": 3,
   "produkt": "agentic AI intelligent operations hub",
-  "begruendung": "ASE is implementing an agentic AI hub using SAS Viya, indicating a move toward AI-driven operations. While not a 3D visualization player, such enterprise AI deployments could eventually integrate 3D data visualization, making ASE a potential future user of Threedy’s platform.",
+  "begruendung": "ASE is building an agentic AI hub for semiconductor manufacturing, which involves high-precision 3D data and process simulation—overlapping with Threedy’s industrial use cases in digital twins and 3D visualization for manufacturing.",
   "schlagwoerter": [
    "agentic AI",
    "intelligent operations hub",
-   "SAS Viya"
+   "semiconductor manufacturing"
   ],
   "quellen": [
    {
@@ -1521,22 +1534,23 @@
    }
   ],
   "erstmals": "2026-12-10",
-  "zuletzt": "2026-12-10",
-  "laeufe": 1,
+  "zuletzt": "2026-12-11",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 11
  },
  "qad": {
   "name": "QAD",
-  "art": "kunde",
+  "art": "wettbewerber",
   "region": "USA",
-  "gefahr": 2,
-  "produkt": "ChampionAI agentic AI capability",
-  "begruendung": "QAD is expanding its agentic AI system, ChampionAI, for frontline manufacturing use. While focused on AI agents, this suggests a growing ecosystem of industrial AI tools that may eventually require 3D visualization for operational execution, making QAD a potential future customer.",
+  "gefahr": 3,
+  "produkt": "agentic AI for frontline manufacturing",
+  "begruendung": "QAD is expanding its agentic AI platform for manufacturing with purpose-built AI agents, which may eventually require integration with 3D CAD data and visualization—making it a potential future competitor in industrial AI workflows involving 3D data.",
   "schlagwoerter": [
    "agentic AI",
    "ChampionAI",
-   "frontline champions"
+   "frontline champions",
+   "manufacturing"
   ],
   "quellen": [
    {
@@ -1547,8 +1561,8 @@
    }
   ],
   "erstmals": "2026-12-10",
-  "zuletzt": "2026-12-10",
-  "laeufe": 1,
+  "zuletzt": "2026-12-11",
+  "laeufe": 2,
   "status": "beobachtet",
   "erwaehnungen": 1
  },
@@ -1650,7 +1664,7 @@
   "zuletzt": "2026-12-10",
   "laeufe": 1,
   "status": "beobachtet",
-  "erwaehnungen": 6
+  "erwaehnungen": 7
  },
  "curtinuniversity": {
   "name": "Curtin University",
@@ -1757,6 +1771,33 @@
   ],
   "erstmals": "2026-12-10",
   "zuletzt": "2026-12-10",
+  "laeufe": 1,
+  "status": "beobachtet",
+  "erwaehnungen": 1
+ },
+ "synopsys": {
+  "name": "Synopsys",
+  "art": "wettbewerber",
+  "region": "USA",
+  "gefahr": 4,
+  "produkt": "agentic AI for chip manufacturing physics simulation",
+  "begruendung": "Synopsys is integrating AI agents into physics-based chip design simulations, which involves complex 3D data and high-fidelity modeling—overlapping with Threedy’s industrial 3D visualization and AI agent use cases in manufacturing and design.",
+  "schlagwoerter": [
+   "agentic AI",
+   "chip manufacturing",
+   "physics simulations",
+   "accelerate development cycles"
+  ],
+  "quellen": [
+   {
+    "titel": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
+    "link": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
+    "datum": "2026-12-10",
+    "quelle": "Forbes"
+   }
+  ],
+  "erstmals": "2026-12-11",
+  "zuletzt": "2026-12-11",
   "laeufe": 1,
   "status": "beobachtet",
   "erwaehnungen": 1

@@ -1,6 +1,6 @@
 {
  "firma": "NVIDIA Omniverse",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
   {
    "titel": "Rapidus teams with Nvidia on digital twin push to challenge TSMC on speed",
@@ -32,7 +32,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-12-08"
   },
   {
@@ -43,7 +43,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-12-07"
   },
   {
@@ -54,7 +54,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-12-07"
   },
   {
@@ -87,7 +87,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-12-07"
   },
   {
@@ -120,7 +120,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-23"
   },
   {
@@ -142,7 +142,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-23"
   },
   {
@@ -241,7 +241,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -300,15 +300,15 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "ABB Genix™ advances industrial digital twins through immersive 3D visualization with NVIDIA Omniverse and Microsoft Azure",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSFpPc2syUFNlRUZLdlZhMlN1YUppQkNLQVVVQnJtUnRIQzk4emZKZWxmOWVIcHA2LWZXODVIZjlWRXFiMjJCVXpJZVVCU2FBRnpUVWFyRTMwdTVwRjZsb3ZNTV8zeUtWVEZZYi1BNDZHampGSzA4Y09qcnFESW5TVFB6M09aLU1hU09NWi13T3ZfMnhYRnBTaHlIc1JsTGVwZGZ5TGNOOXc5R3pQLUdpcHoyTmR4S0pheGh1RzVZUE5mb2tBZjRHRHZBeXV3VThXVEdJcnA3VnV3dUdtTzhOM2N3WUx0dlc4RzZVcFNidzRHY0Fa?oc=5",
-   "quelle": "ABB",
-   "datum": "2026-09-15",
+   "titel": "Visual Components launcht FactoryLens und erweitert die Zusammenarbeit mit NVIDIA im Bereich industrieller digitaler Zwillinge",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVnoyTDhjY3ptd2daVEVuaFdNSDR1QjU3M05iYkRRQzkwV2pUTFktQk05WWNCSExCZGwzc01RSDMzOEwzc1FnTUM5ZmZTUUU2MFl2VEdrdFpSQnh1RW5NTzVoTWlkVGJlWVkwYTVFOVRRVUphcG5SXzhmRVVHOTA5OGp5X2dwb29odDBOdnJ0b1k2cE1oYTg2LWlzaE9KSHU2QW56ZUNNaFo0dGFPUkIyVVkzbHFtTkItdUMyWF9Ub0txSHo3UHNTRzk5cDl0bXJjZEV5Q1F2NTUwSzY2bXNnNjd3NEVYSkVpUWQ0?oc=5",
+   "quelle": "Cision News",
+   "datum": "2026-09-28",
    "auszug": "",
-   "region": "USA",
+   "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-04"
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Advancing Semiconductor Innovation Across Materials Engineering and Manufacturing | NVIDIA Technical Blog",
@@ -388,6 +388,17 @@
    "erstmals": "2026-12-08"
   },
   {
+   "titel": "Digital twins poised for huge growth to meet software-defined vehicle challenges",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96MDVWQW9JZFJ5TXBnR2E0VEVmQk9IUTFNOGpweGEwYnhoYTN3Rk90NHY1SWdsT0tmNmwxdkdQMzY0ZGxnT21Wd3lMVHA4dWZ5UndvbVRMTkhyeUx5NjBtMWVxM1Vlb3NrVkxLaDJJZnNEb1c3Mkt0QjVHcFk?oc=5",
+   "quelle": "Automotive News",
+   "datum": "2026-06-07",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Vertiv announces industry-first converged infrastructure digital twin for NVIDIA Omniverse DSX",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2VEalV4dF9Ga1N5RGhQQml3MFNUWmhNN0tXVEJNZU5KQUg3bm5vMmktZy1vOWxOc1FkelNYaWdOc1U0Rnp5RG1OcFNZX25kTHlYQ2NBWTQxQ2wwelYwLVQ5d3g2OGdXTnVrWmoyeGRiTm00aU0wUlNzNWlwLW11Yg?oc=5",
    "quelle": "Tech Critter",
@@ -395,7 +406,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -425,7 +436,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -447,7 +458,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-12-07"
   },
   {
@@ -480,7 +491,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -491,7 +502,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -510,7 +521,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -591,6 +602,17 @@
    "erstmals": "2026-12-07"
   },
   {
+   "titel": "Digital Twin Technology and Predictive Analytics in Manufacturing Supply Chains: Preventing Data-Driven Supply Chain Disputes",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZHZ0TE1FQW42Z2diOTVOUnlQQWRlMUhLRXJianhjWVJXYk11eS1FQ09ySHhpMm93Y3o2blVWczNGQlBHZEZGSXFDMVNVT0thMmdaMjhYb3dlREVVMjRCbER1a1plTTYyamxmelZxcV8wR2ZOYTc3YnRrUTZrTkJHUlA5NTZmc1l6QjkxaVl3MDBtV3kwNV9TQ0swOGlfVFdvOUNXanBCVzRPakNSUWpwUTR3aEVndGNtVFdVSndkSUdpbHhpeFEwX0tBNVdBMlNyRUVxMlJSMHNKV2hYb081NG56ZWR0TElpd0lrbmE0N0VhMGlVSWU1ellYT2djWnppazNVenJvX3g?oc=5",
+   "quelle": "Foley & Lardner LLP",
+   "datum": "2026-05-13",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Into the Omniverse: Manufacturing’s Simulation-First Era Has Arrived",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRGZsRFU1WjRrc25hT0pSTkJxel9lcHhiRV9KZFhpd3FRcm96c2taR0drd3pxV0ZzZlJMaXdvMlpMWEZ4enlWTldfbGhRNzA2R2JiZkNKRlJDbzB3WVBMeDh0aDlJS3hUQnFRbnBB?oc=5",
    "quelle": "NVIDIA Blog",
@@ -598,7 +620,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-09"
   },
   {
@@ -611,6 +633,28 @@
    "herkunft": "Bing News",
    "suche": "\"Omniverse\" manufacturing",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Die Automotive-Highlights der Hannover Messe",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3ZQcEowRk51RGdKWHVuckpHczZlMXplMlFCVzA2bWpzdGdUbHZaY1B3QW9tLV9fdUl5bXRBUzVqN2lJejFWU053bzZBbXdKN3ljbXVEQURLMGNYdDNpR3BXX0dnRFFhM2FpY0VyZGY3a0FIaWYzVUZXRzU2SGRwMnZJMWY0TVcza2NSZS1UOEVBQ1ZnVG84SWlR?oc=5",
+   "quelle": "AutomotiveIT",
+   "datum": "2026-04-22",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "ABB Genix™ advances industrial digital twins through immersive 3D visualization with NVIDIA Omniverse and Microsoft Azure",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX2RPRS1rVGdDd2g5Vk5BTXJ0SGhSWkFxVldqQVhoM2k2dVVGWGd0U3JDS1JieHNWUVhPWTZudnhBckJ1aDhiUkpqRkpOSlNHMldFaGNDb0dWeW55Z1BpSlVJVDNQN1JheFlBVVFNWlhfWU1vRFZJcFYxWEpocGxET0ZiTFp5N05JQTRsODBzSnJNRkM0X3hoQ0tsWDVmUURDVU5QYWVNVUVGdnZ0ekVrUXVXV0hmU1VuRXdOQUxER1JfdWZJSEhjNEd2TW5EWUJBbVFybXU5YjhxWEtqelBKcnpUS1Uxck9obmVrenZsaW0?oc=5",
+   "quelle": "ABB",
+   "datum": "2026-04-21",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-11-04"
   },
   {
    "titel": "Delta hebt KI-gestützte Smart-Factory- und Energieinfrastrukturlösungen als zentrale Treiber der industriellen Transformation auf der Hannover Messe 2026 hervor",
@@ -631,7 +675,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-23"
   },
   {
@@ -684,6 +728,17 @@
    "erstmals": "2026-11-04"
   },
   {
+   "titel": "Driving Factory Autonomy With Digital Twins: Hyundai’s Virtual Commissioning Journey",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yWkwwSHY3YTZJWFZBdnhCVk96bE5RSFJobXhOZVZJTExrSU9kc3ptdTdETDdFWlgtQkhSc1RYcV8yVzU2QVJUQ01mUy1jMnlBajdHd0ZLLWg1MHVJbmU5Yk4wT0xteFFwN0RBMg?oc=5",
+   "quelle": "NVIDIA",
+   "datum": "2026-04-08",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
+  },
+  {
    "region": "USA",
    "titel": "Accelerate Grid Modernization for AI Growth Using NVIDIA Omniverse - NVIDIA",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUE5mME9Rc2Z3SDNHdEFTZ0JOSnllQ2pXeDd4UVNVUEF0bVVMUjA5aGhTZzJsQVpuQkItYl9IZ0M2MUZqMERjODJsNU81SjNjX2ViNE1rRjR4X3pUZGJUY0NsSUxGcHVUMkZYag?oc=5",
@@ -699,18 +754,29 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-23"
   },
   {
-   "titel": "Korea's top conglomerates adopt Nvidia Omniverse to drive autonomous factories",
-   "link": "https://biz.chosun.com/en/en-it/2026/03/24/PO6MNOMC3ZHEVM335CIT4HQMBA/",
-   "quelle": "조선일보",
-   "datum": "2026-03-23",
-   "auszug": "As Nvidia's annual developer conference, GTC 2026, which drew the global tech industry's attention, wrapped up on the 19th local ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
+   "titel": "Digital Reality Viewer & Digital Twin Composer - India",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HZXlBYWRpc2VQQm90Rk9jN2g5M18tdGNrX1pzZU5iUFI0bnpvZ3pwOXNSQ1RybmNIRDNxbEFwY0gyM2JnLXlSclpBSVBMSjBLQUNOeVh6QVh0YUxDdTdFZWFUNE02U2U4djRyemtwTkRqSDRySk4w?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2026-03-25",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "Korea’s top conglomerates adopt Nvidia Omniverse to drive autonomous factories",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51YUxkNFppN2JVYWkyTjN1RVBaSjUtTkMtZWtBemVUOFJPUFlTcnI1Q3YtWHROc1dzdHpHTnZNMllpS0pPSmdZSm43NGZ5Q1I0WEp3UDBlZi03VXZOTFhtMHFPOW03dzdTaUxoMXNCWV9ncDdkWWZwV2ln0gGOAUFVX3lxTE9neXRfLTZNdldjbjFIUHdXT1pzTnBtalN1QkRuTGE5TEtJX2JJZ2dWMC1OQlFPUTlrZkZXR01WMlNveTVHZ2ZhLW5FclNDcWJHckw1bEtPNU5TNkg4QTZwRHBwTEhfNVljeWg4NGMyc3lKVHVINEczMF9XNWc3OExVUTFLSXo1WjcyLU1EeWc?oc=5",
+   "quelle": "Chosunbiz",
+   "datum": "2026-03-24",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-04"
   },
   {
@@ -776,7 +842,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-09"
   },
   {
@@ -798,74 +864,8 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
+   "suche": "(\"Omniverse\" industrial digital twin) OR (\"Omniverse\" manufacturing)",
    "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Roche Scales NVIDIA AI Factories Globally to Accelerate Drug Discovery, Diagnostic Solutions and Manufacturing Breakthroughs",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqbm1IOHBZSTlwLXhpZ2hrN3d2b3lHOTVqamlKQW9SRWFVRGFlMmVaU3VBMzlnMGdsUXVIN2NLcUNRRU5JODltczBiNkV5OEdkMUwwRHVTdjBUZ0tYeV9heXNYRzJmcDIxamJ3?oc=5",
-   "quelle": "NVIDIA Blog",
-   "datum": "2026-03-16",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Assembling Industrial Digital Twins with OpenUSD and NVIDIA Omniverse Libraries",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdnVzX29xOHFqSG90R3p1bjZIekxOZnVRaW5feUtTUTFnVmh2TE8xSVpGTS1CN0NQZ1NDdGlFb1pJT1BtRWlkZjhpMVZrUk83Ti0yaGNHWW0wMG5MUC1ZNmR1b2xDb2JmQ3hvdzZ0Y18?oc=5",
-   "quelle": "NVIDIA",
-   "datum": "2026-03-15",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Into the Omniverse: How Industrial AI and Digital Twins Accelerate Design",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HN21QWnFUeWNkMHhRVEoyd05hUmpIdklTQUtURmgwVWVKaFpiV3Q5U0R3VHhPUy0xZnBteXNMVXdYeGRLa05wNGJ6WjZnVnBRbHdPM1FwXzZna1BUTl9OVFlWZHh1aXBWd0EzcldFZjd3ZjZScDg0?oc=5",
-   "quelle": "NVIDIA Blog",
-   "datum": "2026-03-12",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Nvidia's Omniverse Brings Industrial AI to Manufacturing",
-   "link": "https://www.techbuzz.ai/articles/nvidia-s-omniverse-brings-industrial-ai-to-manufacturing",
-   "quelle": "techbuzz",
-   "datum": "2026-03-12",
-   "auszug": "Nvidia is pushing deeper into industrial markets with an expanded vision for its Omniverse platform, positioning digital twins ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-30"
-  },
-  {
-   "titel": "ABB Robotics Taps NVIDIA Omniverse to Deliver Industrial‑Grade Physical AI at Scale",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IZlVtUUF5QlBjR1J1dzM1TWtiZmdsQldIczRlT3ZENFNibXYzMDdHc29sX2lybWtIRHRiOGtseWwxd0l6Y2hPYW9DSUFhT1JGSHBWUjlLRmltd2tvQmFCczdOaw?oc=5",
-   "quelle": "NVIDIA Blog",
-   "datum": "2026-03-09",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" manufacturing",
-   "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "Deloitte unveils physical AI solutions built with NVIDIA Omniverse Libraries to help accelerate industrial transformation",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzl6NkNxczBnQjNEQ0pvUFYzeUZBbjdieDZOQUNlRjZxVHh3WWhId3RHR0kwSHNFYU8xX1lxR2llNm5TUy1JVE1DeEpWVnFWY0FEUHN2VjJNODM4NHI0c0NqS0pzWk05TWw4UGo0cjhTX0hGa1FhU3Q1RUozbmtCSjZNUDdLTUU5TWs5SWwwZWVESUkwdmJHeDFLN2N5TkFvcVlnYWFRQmhldVFtaTFmaA?oc=5",
-   "quelle": "Deloitte",
-   "datum": "2026-03-02",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Omniverse\" industrial digital twin",
-   "erstmals": "2026-11-23"
   }
  ]
 }

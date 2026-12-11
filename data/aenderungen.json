@@ -1,5 +1,165 @@
 [
  {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/products/nx-manufacturing/offerings/compare-features/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/products/polarion/polarion-x/plans-pricing/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/products/designcenter/solid-edge/pricing/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/products/fonds-invest/alternative-investments/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/content/automation-product-pricelist-poland/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/en-us/content/performance-measuring-comparison/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Siemens",
+  "url": "https://www.siemens.com/",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Rockwell Automation",
+  "url": "http://www.rockwellautomation.com",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Visual Components",
+  "url": "https://www.visualcomponents.com/jp/products/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/visual-components/www-visualcomponents-com-jp-products__2026-12-10.json",
+  "neue_ueberschriften": [
+   "ミスによるコスト増加を回避：製造現場に影響が出る前にボトルネックを特定"
+  ],
+  "entfernte_ueberschriften": [],
+  "entfernte_themen": [
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "neue_aussagen": [
+   "simpler design",
+   "visual verification",
+   "streaming large data",
+   "multi-cad formats",
+   "digital twin"
+  ],
+  "entfernte_aussagen": [
+   "simple and visual",
+   "powerful simulation",
+   "fast and easy",
+   "multi-device access",
+   "web-based access"
+  ],
+  "neue_branchen": [
+   "machinery",
+   "industrial automation"
+  ],
+  "entfernte_branchen": [
+   "industrial equipment",
+   "electronics",
+   "heavy machinery"
+  ],
+  "neue_ctas": [
+   "testversion",
+   "dokumentation"
+  ],
+  "entfernte_ctas": [
+   "event"
+  ],
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Visual Components",
+  "url": "https://www.visualcomponents.com/",
+  "art": "geändert",
+  "vorher": "schnappschuesse/visual-components/www-visualcomponents-com__2026-12-10.json",
+  "neue_ueberschriften": [
+   "Work smarter, not harder: How simulation helps optimize cobot applications"
+  ],
+  "entfernte_ueberschriften": [
+   "Avoid costly mistakes: Find the bottlenecks before they reach the factory floor"
+  ],
+  "neue_themen": [
+   "browserbasiert",
+   "multi_cad_formate"
+  ],
+  "entfernte_themen": [
+   "vertrieb_und_marketing",
+   "cloud_und_saas",
+   "kosten_und_roi"
+  ],
+  "neue_aussagen": [
+   "collaborative decision-making",
+   "digital twin"
+  ],
+  "entfernte_aussagen": [
+   "collaborative planning",
+   "digital twin simulation"
+  ],
+  "neue_branchen": [
+   "system integration"
+  ],
+  "entfernte_branchen": [
+   "energy",
+   "heavy industry"
+  ],
+  "entfernte_ctas": [
+   "event"
+  ],
+  "botschaft_vorher": "Fastest way from concept to reality.",
+  "botschaft_jetzt": "Fastest way from concept to reality. Designed for manufacturing professionals and built on a powerful, flexible and easy-to-use platform.",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Autodesk",
+  "url": "https://www.autodesk.com/de/products/fusion-360/overview",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Autodesk",
+  "url": "https://www.autodesk.com/products/fusion-360/fusion-manage",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "Autodesk",
+  "url": "https://www.autodesk.com/products/fusion-360/overview",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
+  "firma": "CoLab Software",
+  "url": "https://www.colabsoftware.com/product/onboarding",
+  "art": "neue Seite",
+  "datum": "2026-12-11"
+ },
+ {
   "firma": "Hololight",
   "url": "https://hololight.com/use-cases/sustainment-maintenance",
   "art": "neue Seite",

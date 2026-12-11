@@ -1,6 +1,6 @@
 {
  "firma": "Dassault 3DEXPERIENCE",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
   {
    "titel": "Dassault Systèmes’ “Almost Right Is Wrong” Campaign Shows Why Industrial AI Must Be Based on Science",
@@ -252,7 +252,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-12-07"
   },
   {
@@ -327,17 +327,6 @@
    "erstmals": "2026-11-30"
   },
   {
-   "titel": "Dassault Systèmes and Vertiv Team to Accelerate AI Factory Design and Deployment",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVB3LVpub3dhMnBFQ2Y2ODgzZHZ0b1BHdVluZUxlRlFraHMtUGxwU1RwbmJSYjV4SXFJYTZXQ0l2cmlmdjg2RHQxV3lBZWtHNTJQdkdGNy1sZ04yUEEyLVl2ZjBzMHoxaUtRNTdPX2o5cDhwUTM5TlA1OEdoSmtYVDNCZ1gtd2JSUUNaYlpJTEFQNWNUcXpfWW4zREdsUQ?oc=5",
-   "quelle": "ARC Advisory",
-   "datum": "2026-10-29",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
    "titel": "Strong Q3 Performance with Improved FY26 Objectives and a Step Change in Life Sciences",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdXFTUUxsZk5mREFyQndJU2kydllKdkxqcTd1X2hxUm45ZVF2cG1zcVJrb25Xd2JBajBHTEppU0xrQllXTTVvS3ZZZ0tPZFMtUWxiVGQ2cWplcTl1MUd2bkdSWlltSmNCSzJ5eHlIcXJ5S1pEVnhxQ1hnREhXdHJVRWJhOEpaUHhhRmFodnZTZWs4T09aQWR0OHduTncwcnhZNE5vS1lEUXJIUFB6NnF1Ql9fWnQzd2dDWmFXeEkxcnNia1UybE9JUEdadlpMMndMVU1ZVA?oc=5",
    "quelle": "Dassault Systèmes",
@@ -389,7 +378,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-12-07"
   },
   {
@@ -411,7 +400,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-12-07"
   },
   {
@@ -424,6 +413,17 @@
    "herkunft": "Google News",
    "suche": "\"Dassault Systèmes\" \"virtual twin\"",
    "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "Dassault Systèmes and Vertiv Team to Accelerate AI Factory Design and Deployment",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmRIZ0FIZzZvMlFaMk9TdzljdXczNmxWNnZ5UW1KZ1pvQklxOVNYUkFnWTh0Vm8waXRpWUdPcUl5b0liLThxOGdGcjAxTEZ5Ni1DZ1lscFBlMWpwdGRFSnp3MldpRV9TSFcxT2lyeDk5eGdFNkthMjNjc1JGTko3eVJtU0xuQ3RlRTVwRHJUZXRoRXltbEMxTS05NUFrWkpfTmQ5cm9YM21vYjFTTllaenFIczNJdnpiRDNKclhn?oc=5",
+   "quelle": "Dassault Systèmes",
+   "datum": "2026-10-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-11-04"
   },
   {
    "titel": "Dassault Systèmes expands Malaysia presence with new office",
@@ -477,7 +477,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-11-04"
   },
   {
@@ -499,7 +499,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-11-23"
   },
   {
@@ -554,7 +554,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-11-04"
   },
   {
@@ -598,7 +598,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-11-04"
   },
   {
@@ -745,6 +745,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Sarawak Moves Towards Aerospace Hub Goal With New Digital Engineering Partnership",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOazBCcU12b0dZb2pEMGtkRnUyRmpBZ1k2YTlPQ1VpLWZLZkRWNlV3WEhwYUREbk1HVW0zbXZaWmRxNWNUU1VJZUFtTkdMVmVsS013UUhGa0FoUjRZZmNXem1YRU9tZ1BuRGlOVHdtUFZtOW5hd0xLMVhONi1RSzJXX21DSXdxdkh2d2FXcGNESmFSSWg5OWt5SFp1Zmh1NVNvNU9VWFZrQmlxR0VWTTZvaXBxMTBHLUlhU3VOMjlod2tZOG1y?oc=5",
+   "quelle": "BusinessToday Malaysia",
+   "datum": "2026-07-30",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Dassault Systèmes erweitert KI-native agentische 3DEXPERIENCE Plattform um neue Funktionen für Virtual Companions – Co-Engineering von Mensch und KI",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZzN0VUFiQXJsQkc0VjZfQ2RpZU5sbThvZGZEZXJMNEx2eExBSzRMOGF6NGVCZHkyUDRwbnRla19TNlM1N3RtclFxcXM3QlowZTJ1b21VOE9fa0d1UHQyOFQ4azg4NlFFaFk1bjR6Nk5Mbnp0VFlaOHBCdTlmcHVfbi0zb3BJelYzdWdsUTQxUnJybFh1VzM5amx0V0dudTNOUGxEQVdrdEx6dUN6eUJDVDc1Y0VxalJ0RmxxX3RUQ25HNm1ySVNZdlYyRGtPX05zaVRYTEhZbGZXdDRoRUtUeG56bUcyNGF6SkZpS25TdWE5Zw?oc=5",
    "quelle": "Dassault Systèmes",
@@ -752,8 +763,41 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Dassault Systèmes bolsters 3DEXPERIENCE with three AI Agents for engineering, management and science",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaENhVk5kT3lJMmtpWlNVWVdJTWlrZmdWWE9tSzBicUg2ZWVMMlk4ZzJUa2RGcmtKcTdqUDVkNml3aUdyQmJRS1FqYnB4WXFuSmVVT212eEdNblpkUl9JYS1YZ2UtU3hQUXNyLXZjSEgzRDFJYVhud1JGTDZRaVVVWjR1MF9JTlA3VHlXQzZEbnlTaEQ4MzNrMFNpUVdpUVo0OGZ6QklRUEpMU01nbm15WVFnR28tSGVpd2NYckJsMXptUGFWeDF2RzdJb3J2Zw?oc=5",
+   "quelle": "Escudo Digital",
+   "datum": "2026-07-29",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "Aura, Leo, and Marie now available on 3DExperience",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYjJiQzBpNVRHZ2tFVVgzRTBWUjh6SDM0a2VsMkUwOHRuQUc2SURvSU9obmpuYTBubEtJSV84VVNDSDRSUTFkd1pJb081S2xRVk5rb2pXRGZzR2hhZ01pZ0FranNFMVdSV1JRWnhsaGZ5S0F6SkhjenNIai1TVUp5VmI4WQ?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-07-28",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "Dassault Systèmes adds three AI companions to 3DExperience, unveils virtual twin factory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TZ3BNZldXanA5VEJFWFVEeTNlT3pna0x1N3FaT3Y0ajZZcXRLbUNTdnJKS1VaTndtSzR2WXFhRTRqb2Z1VW1CaFdTZ0swVjZvNXp3NU1qem5oZWlMc2FleGVSazFhWVk2N3h0elBxRFdnSFZyUTJWNS130gGOAUFVX3lxTE15V3BfdmhoTzBfT1FUUHdpZkF5YzZQLWVsaWVxSzFuMjFHUVI2elJQWFp4MkR5WWhnMGx4ZmtFRFI5M2VjNHkwdWcxY29yVTlTUTB5bWJrMHltSEdnZmRBcGIyTzR1Q2lFdVlWcVpVT09GaDRWaUJ5ZEZiMC1URXd1Q0dudnk0TnZ5YXotUFE?oc=5",
+   "quelle": "Chosunbiz",
+   "datum": "2026-07-27",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "The Impact of Dassault Systèmes’ Virtual Twin Technology",
@@ -776,6 +820,17 @@
    "herkunft": "Google News",
    "suche": "\"3DEXPERIENCE\" Dassault",
    "erstmals": "2026-11-30"
+  },
+  {
+   "titel": "Dassault adds virtual companions to 3DEXPERIENCE",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWFkOE93TnQ3bmtJTktIVjEydHRCRjB3c2ZEU24xUjBUN0JDZm5PeHVheTlKaWVoRHlDeUluOEpiOHBnaDRZR3BjRTdPcXo5UWlSXzJEcjFjOGtWWjNQclJUUVFEVkp1TW4tRUdiUlFxb0xhdThPUDJmak1uZ0VUYVNqQQ?oc=5",
+   "quelle": "Engineering.com",
+   "datum": "2026-07-24",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"3DEXPERIENCE\" Dassault) OR (\"Dassault Systèmes\" \"virtual twin\")",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Dassault Systèmes Expands the 3DEXPERIENCE AI-Native Agentic Platform with New Virtual Companion Skills to Co-Engineer with Humans",
@@ -817,61 +872,6 @@
    "herkunft": "Google News",
    "suche": "\"3DEXPERIENCE\" Dassault",
    "erstmals": "2026-11-23"
-  },
-  {
-   "titel": "3DEXPERIENCE Works von Dassault Systèmes - Cloud-Plattform als Werkzeugkasten für Ingenieure",
-   "link": "https://www.ad-hoc-news.de/boerse/news/ueberblick/3dexperience-works-von-dassault-systemes-cloud-plattform-als/69670337",
-   "quelle": "ad-hoc-news",
-   "datum": "2026-07-01",
-   "auszug": "Verantwortlich: Thomas Rilke, ad hoc news Fachredaktion Zubehoer & Komponenten. Geprueft am 01.07.2026, 23:13 Uhr. Details im ...",
-   "region": "EU",
-   "herkunft": "Bing News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "3DEXPERIENCE Works from Dassault Systèmes SE - cloud bundles pull Solidworks into the browser",
-   "link": "https://www.ad-hoc-news.de/boerse/news/ueberblick/3dexperience-works-from-dassault-systemes-se-cloud-bundles-pull/69630718",
-   "quelle": "ad-hoc-news",
-   "datum": "2026-06-26",
-   "auszug": "The 3DEXPERIENCE Works portfolio ties familiar Solidworks tools into Dassault Systèmes’ cloud platform with role-based bundles and browser access. This subscription offer keeps the price of Dassault ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"3DEXPERIENCE\" Dassault",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Pininfarina creates a Virtual Twin of its custom vehicles with Capgemini and Dassault Systèmes",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcm50MWRvVTFkNWNNUlVZN3BRVlMzdm4tSGlib3BXak5RVUlRM1dmUGJGTWVZaXZrRWlmNGlfY21tU3RXWEt4TXpaTUdad1g4Q1RZcll1NFlSeEZaTmRsWklnU3VudHNET2xIeEZWZlZIVHFQU1YxbUFRYjFYYU8xVkFvRzZFOXM1d3dFMmVMX0h5SXVrRlFnd1dLSjBCY2hzanREQ2lXNXZaeExFa0xHMG5yLXVHak5tdmhzMkF4UGhaYXZoSE5IbWg5TmVkZ1hnbzBFUkJ1d19rSllWUzFXQw?oc=5",
-   "quelle": "Capgemini",
-   "datum": "2026-06-12",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Dassault Systèmes stock (FR0014003TT8): Virtual-twin demand stays in focus",
-   "link": "https://www.ad-hoc-news.de/boerse/news/ueberblick/dassault-systemes-stock-fr0014003tt8-virtual-twin-demand-stays-in/69411187",
-   "quelle": "ad-hoc-news",
-   "datum": "2026-05-24",
-   "auszug": "Dassault Systèmes remains in the spotlight as enterprise software demand, virtual-twin adoption and industrial digitalization continue to shape investor attention. Dassault Systèmes is drawing ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
-  },
-  {
-   "titel": "Dassault Systèmes, iHawk Deploy Virtual Twin Technology for Autonomous Cargo Operations",
-   "link": "https://www.marinelink.com/news/dassault-systmes-ihawk-deploy-virtual-539443",
-   "quelle": "Marine Link",
-   "datum": "2026-05-20",
-   "auszug": "Dassault Systèmes announced the real-world deployment of its virtual twin technology for autonomous cargo operations with Singapore-based deep-tech startup iHawk Global. The system is currently being ...",
-   "region": "USA",
-   "herkunft": "Bing News",
-   "suche": "\"Dassault Systèmes\" \"virtual twin\"",
-   "erstmals": "2026-11-04"
   }
  ]
 }

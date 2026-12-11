@@ -1,6 +1,6 @@
 {
  "firma": "Synera",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
   {
    "titel": "Synera Renewable Energy completes the horizontal directional drilling work for wind project",
@@ -27,7 +27,7 @@
   {
    "titel": "NASA Goddard Story: Agentic AI for aerospace engineering",
    "link": "https://www.synera.ai/news/agentic-ai-aerospace-engineering-nasa-goddard",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-12-07",
    "auszug": "How NASA explored 100+ bracket designs in an hour with agentic AI for aerospace engineering, and kept existing validation standards",
    "herkunft": "Website",
@@ -48,7 +48,7 @@
   {
    "titel": "In unserem Blog finden Sie die neuesten Nachrichten von Synera",
    "link": "https://www.synera.ai/de/news",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-11-20",
    "auszug": "Sie finden hier Updates, Artikel, Veröffentlichungen und Einblicke über Synera und vieles mehr. Schauen Sie es sich an und bleiben Sie auf dem Laufenden über Connected Engineering.",
    "herkunft": "Website",
@@ -58,7 +58,7 @@
   {
    "titel": "Pressebereich - Synera Presse-Kit",
    "link": "https://www.synera.ai/de/presse",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-11-20",
    "auszug": "Bleiben Sie auf dem Laufenden mit unseren neuesten Nachrichten, Pressemitteilungen und Medienberichten. Greifen Sie auf Ressourcen zu und kontaktieren Sie unser Presseteam.",
    "herkunft": "Website",
@@ -68,7 +68,7 @@
   {
    "titel": "Abaqus integration for crash simulation in Synera workflows",
    "link": "https://www.synera.ai/news/abaqus-integration-crash-simulation",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-11-20",
    "auszug": "Abaqus integration for crash simulation: run Abaqus/Explicit decks in a Synera workflow with spot welds, rods and shell thickness kept on import and export.",
    "herkunft": "Website",
@@ -78,7 +78,7 @@
   {
    "titel": "Scaling Agentic AI in Engineering: Why Pilots Stall",
    "link": "https://www.synera.ai/de/news/scaling-agentic-ai-in-engineering-why-pilots-stall",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-11-09",
    "auszug": "Agentic AI pilots in engineering rarely fail on tech. Learn the four workstreams and two-speed roadmap that move pilots into daily operations.",
    "herkunft": "Website",
@@ -153,12 +153,12 @@
   },
   {
    "titel": "Synera Funds Announces Launch of Takumi+ ETF",
-   "link": "https://www.morningstar.com/news/pr-newswire/20261007ne66234/synera-funds-announces-launch-of-takumi-etf",
-   "quelle": "Morningstar%2c Inc.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWxLVDFQdW11VTFjbEdLeG05T1Y2TnhvLXJHdFNpWDMwNFFXYUFyNWRaa2Jyd0owWHJ1dmVLUldtWldCZVVoQTBFbU9ub1NadUIyVUF1Qm1tTVFMWXJ6Y3prRDctM2o2cW5UWXEzeTl0cldZcGttcFMxNGtrQy0wSTJtTmd5WldJbmZDREQxTXN4YjdReF9xc3hZdkprYmky?oc=5",
+   "quelle": "PR Newswire",
    "datum": "2026-10-07",
-   "auszug": "NEW YORK, Oct. 7, 2026 /PRNewswire/ -- Synera Funds today announced the launch of the Synera Funds Takumi+ ETF (Ticker: SMTJ) on the NYSE Arca, providing investors with access to a differentiated, ...",
+   "auszug": "",
    "region": "USA",
-   "herkunft": "Bing News",
+   "herkunft": "Google News",
    "suche": "\"Synera\"",
    "erstmals": "2026-11-09"
   },
@@ -332,8 +332,8 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/synera-releases-advanced-ai-add-120000133.html",
    "quelle": "Yahoo Finance",
    "datum": "2026-07-14",
-   "auszug": "BEND, Ore., July 14, 2026--(BUSINESS WIRE)--Tech Soft 3D, the leading provider of engineering software development toolkits (SDKs ...",
-   "region": "EU",
+   "auszug": "BEND, Ore., July 14, 2026--(BUSINESS WIRE)--Tech Soft 3D, the leading provider of engineering software development toolkits (SDKs), and Synera, innovators in Agentic AI for engineering and hardware ...",
+   "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Synera\"",
    "erstmals": "2026-11-23"
@@ -494,10 +494,10 @@
   },
   {
    "titel": "Bremer KI-Unternehmen Synera erhält 35 Millionen Euro",
-   "link": "https://de.finance.yahoo.com/nachrichten/bremer-ki-unternehmen-synera-erh%C3%A4lt-120000459.html",
-   "quelle": "Yahoo Finanzen",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-04/68192861-bremer-ki-unternehmen-synera-erhaelt-35-millionen-euro-004.htm",
+   "quelle": "Finanznachrichten",
    "datum": "2026-04-14",
-   "auszug": "BREMEN, Germany, April 14, 2026--(BUSINESS WIRE)--Das Bremer Unternehmen Synera, das KI-Agenten zur Automatisierung industrieller ...",
+   "auszug": "Kapital fließt in die Weiterentwicklung agentischer KI für die Industrie Series-B-Finanzierungsrunde angeführt von Revaia ...",
    "region": "EU",
    "herkunft": "Bing News",
    "suche": "\"Synera\"",
@@ -736,7 +736,7 @@
   },
   {
    "titel": "AI Agents come to Additive Manufacturing with Synera",
-   "link": "https://www.3dprintingindustry.com/news/ai-agents-come-to-additive-manufacturing-with-synera-244151/",
+   "link": "https://3dprintingindustry.com/news/ai-agents-come-to-additive-manufacturing-with-synera-244151/",
    "quelle": "3DPrintingIndustry",
    "datum": "2025-09-08",
    "auszug": "Low-code engineering platform Synera has introduced a new generation of AI agents that are set to change the way engineering teams work, particularly in additive manufacturing (AM). Anyone who has ...",

@@ -1,22 +1,12 @@
 {
  "firma": "Visual Components",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
-  {
-   "titel": "Why manufacturing simulation is becoming a strategic business capability - Visual Components",
-   "link": "https://www.visualcomponents.com/blog/robotic-machining-check-toolpaths-reach-and-collisions-before-production/",
-   "quelle": "eigene Website",
-   "datum": "2026-12-08",
-   "auszug": "Discover how manufacturers are using simulation and virtual commissioning to accelerate sales, reduce project risk, improve collaboration, shorten commissioning, and enable continuous improvement. Learn from SEJFO Group, Konecranes Agilon, Vaisala, and Pivatic.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-12-08"
-  },
   {
    "titel": "Blog Archives - Visual Components",
    "link": "https://www.visualcomponents.com/category/blog-de/",
-   "quelle": "eigene Website",
-   "datum": "2026-12-08",
+   "quelle": "own website",
+   "datum": "2026-12-11",
    "auszug": "",
    "herkunft": "Website",
    "region": "",
@@ -24,20 +14,50 @@
   },
   {
    "titel": "Arc OLP: From workpiece to robot program - Visual Components",
-   "link": "https://www.visualcomponents.com/blog/avoid-costly-mistakes-find-bottlenecks/",
-   "quelle": "eigene Website",
-   "datum": "2026-12-07",
-   "auszug": "Discover how manufacturers are using simulation and virtual commissioning to accelerate sales, reduce project risk, improve collaboration, shorten commissioning, and enable continuous improvement. Learn from SEJFO Group, Konecranes Agilon, Vaisala, and Pivatic.",
+   "link": "https://www.visualcomponents.com/jp/blog/avoid-costly-mistakes-find-the-bottlenecks-before-they-reach-the-factory-floor/",
+   "quelle": "own website",
+   "datum": "2026-12-11",
+   "auszug": "シミュレーションやバーチャルコミッショニングを活用し、販売の加速、プロジェクトリスクの低減、連携の強化、コミッショニング期間の短縮、継続的な改善を実現する、製造業者の取り組みをご紹介します。SEJFOグループ、Konecranes Agilon社、Vaisala社、Pivatic社の事例をもとに解説します。",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-08"
   },
   {
    "titel": "Arc OLP: from CAD model to robot-ready welding programs faster - Visual Components",
-   "link": "https://www.visualcomponents.com/blog/weld-more-program-less-with-arc-olp/",
-   "quelle": "eigene Website",
-   "datum": "2026-12-04",
+   "link": "https://www.visualcomponents.com/blog/work-smarter-not-harder-how-simulation-helps-optimize-cobot-applications/",
+   "quelle": "own website",
+   "datum": "2026-12-11",
    "auszug": "Learn how Visual Components Arc OLP simplifies robotic welding programming with automated weld detection, Auto Weld technology, offline simulation, and multi-brand robot support, helping manufacturers reduce programming effort and bring products to production faster.",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-08"
+  },
+  {
+   "titel": "製造シミュレーションがビジネスを支える戦略的な強みとなりつつある理由- Visual Components",
+   "link": "https://www.visualcomponents.com/jp/blog/https-www-visualcomponents-com-jp-blog-warehouse-simulation-software-for-better-warehouse-planning/",
+   "quelle": "own website",
+   "datum": "2026-12-11",
+   "auszug": "製造業者における、シミュレーションやバーチャルコミッショニングの活用方法をご紹介します。販売の加速、プロジェクトリスクの低減、連携の強化、コミッショニング期間の短縮、継続的な改善を実現します。SEJFOグループ、Konecranes Agilon社、Vaisala社、Pivatic社の事例をもとに解説します。",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "ブログ Archives - Visual Components",
+   "link": "https://www.visualcomponents.com/jp/category/blog/",
+   "quelle": "own website",
+   "datum": "2026-12-11",
+   "auszug": "",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "Why manufacturing simulation is becoming a strategic business capability - Visual Components",
+   "link": "https://www.visualcomponents.com/blog/robotic-machining-check-toolpaths-reach-and-collisions-before-production/",
+   "quelle": "eigene Website",
+   "datum": "2026-12-08",
+   "auszug": "Discover how manufacturers are using simulation and virtual commissioning to accelerate sales, reduce project risk, improve collaboration, shorten commissioning, and enable continuous improvement. Learn from SEJFO Group, Konecranes Agilon, Vaisala, and Pivatic.",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-08"
@@ -459,6 +479,17 @@
    "erstmals": "2026-11-09"
   },
   {
+   "titel": "Effizienzsteigerung durch Simulationssoftware: Montagelinien für Automobildisplays optimiert",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZkMwR2hzR2hPSTdNcHh6Vl9BcHgzalJ5TXk1RktxWnNWcU9LX3ZyYTlYNHI3MzRXMjJ4ajZuVXh2ZUIxdXpfWUhmWUZNUDJwbjBvVTRuVlJUU3c0MG1vRzFwTDQzWmRGWHNpV1ljYlM1QThOVDh1UmZ0aVg0UDhDdnBpQ1J6VU5kSmVOU2RXUmVGUnVOc3JUMW9iTlo3b3hma2N5dFU2TW9aZVdoRjVyU25WeTBLRHFiX3QwOW5OT0pUd2NMX05IREUtbzFCanN6Y2dhX3pLaDVTdw?oc=5",
+   "quelle": "industrial-production.de",
+   "datum": "2026-02-18",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Fünf Trends stärken die Fertigungssimulation",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVm1JTmF0YVktSVZNaUd2YjFnd1kzNTIzWThTS0hfaWVsbXlPZWRDdjhhQ0hZOVUyUGswSERRUUNnU1RNVl9lWEtoQWlQMWZPNEptX3U2MlpabUtpenkwS3c1SGZBQW5iTHlERllRdENnMFJmTWpWUFFkVndtc25xTEozYmtJR2lMSV9vUUY1YncwZ2MwdUdMZzVlOVc0S185QnNQbVk4WDlfZVFlOUw4TWh3?oc=5",
    "quelle": "Schweizer MaschinenMarkt",
@@ -523,6 +554,17 @@
    "herkunft": "Google News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-09"
+  },
+  {
+   "titel": "Offline-Programmierung von Robotern: Vorteile von OLP in der Praxis",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRTRpckFYd0NXLVlCd1UwUDBkalBlaWlYR2s3eUZvSUNBbThBRmNtMVFLaW1GSy1GZmFoZjJkVVBPSWVLRTZIVmNjOWdaUG9VRG11amt3dTRRaFo1LXJub2J3SDRoOUpBb0tLTjZyYzVyaXpHSkg2aGROUVhWRDNVX3d6by10aThEMUM3QTczb0Q5RlhTZWl5UFJfOERXN1I1MHdKUEo5anVneGYwOEw5c05WUHI?oc=5",
+   "quelle": "Automationspraxis",
+   "datum": "2025-11-17",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Visual Components: Nvidia Omniverse-Add-on für Fabriklayouts",
@@ -745,6 +787,17 @@
    "erstmals": "2026-12-10"
   },
   {
+   "titel": "Retention Score: Quantifying Jailbreak Risks for Vision Language Models",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zMm9vYy0tMXlBR2tkZ045NC05bi1EcnFoLXg1M0w3NmI1WkZodmJ2a2otZ1Q0MFVOOVY2aHFKTTRVY1Y5QWdiUVMtTGlBVXhwNUJTVEdGckwzTE1qdzNkS0lXRGY?oc=5",
+   "quelle": "The Association for the Advancement of Artificial Intelligence",
+   "datum": "2025-04-11",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Visual Components’ immersive simulation experience at Automate 2025",
    "link": "https://www.todaysmedicaldevelopments.com/product/visual-components-to-deliver-an-immersive-simulation-experience-at-automate-2025/",
    "quelle": "Today's Medical Developments",
@@ -754,6 +807,17 @@
    "herkunft": "Bing News",
    "suche": "\"Visual Components\"",
    "erstmals": "2026-11-23"
+  },
+  {
+   "titel": "Intelligente Lösungen für die Intralogistik von Morgen",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvR3BhZEJyaXJjeHU0aW13S25rSU1YYTFjRDIzcTBkYXJEcWYxZ0IwS1NCcy1lTzBpNFExc0NINDQ1cTJCMEk3SHNIdHp3TVgtM2xuZGZFQzhRQ2VsdUI0LV9RVGxONlNUU3hfbGc0RU5hRS1nUmlOVnM3OHE0NVhHTUxsc1dPU1h2ZXVBXzU2eDA1b3ZuU3FaYWg5c3dmRTkxQQ?oc=5",
+   "quelle": "Technische Logistik",
+   "datum": "2025-01-30",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "\"Visual Components\"",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Visual Components at FABTECH 2024 – Welding Automation & Simulation",

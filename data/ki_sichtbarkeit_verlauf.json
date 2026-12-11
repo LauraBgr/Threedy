@@ -159,5 +159,27 @@
    "Visual Components": 0.0,
    "Emerson Electric": 0.0
   }
+ },
+ {
+  "datum": "2026-12-11",
+  "anteile": {
+   "Autodesk": 1.0,
+   "Siemens": 0.93,
+   "Siemens Teamcenter Visualization": 0.93,
+   "Dassault 3DEXPERIENCE": 0.86,
+   "PTC Creo View": 0.79,
+   "Rockwell Automation": 0.14,
+   "NVIDIA Omniverse": 0.07,
+   "Threedy": 0.0,
+   "Vertex Software": 0.0,
+   "Tech Soft 3D": 0.0,
+   "KISTERS 3DViewStation": 0.0,
+   "CoLab Software": 0.0,
+   "Hololight": 0.0,
+   "AVEVA": 0.0,
+   "Synera": 0.0,
+   "Visual Components": 0.0,
+   "Emerson Electric": 0.0
+  }
  }
 ]

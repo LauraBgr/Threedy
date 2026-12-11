@@ -1,90 +1,107 @@
 {
- "datum": "2026-12-10",
- "seiten": 85,
+ "datum": "2026-12-11",
+ "seiten": 97,
  "fehler": [
   {
-   "firma": "CoLab Software",
-   "url": "https://www.colabsoftware.com/portals-product-tour-guest-user",
-   "fehler": "kaum Text auf der Seite (evtl. nur per JavaScript geladen)"
-  },
-  {
-   "firma": "Autodesk",
-   "url": "https://www.autodesk.com/products/fusion-360/overview",
-   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/products/fusion-360/overview"
-  },
-  {
-   "firma": "Autodesk",
-   "url": "https://www.autodesk.com/products/fusion-360/fusion-manage",
-   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/products/fusion-360/fusion-manage"
-  },
-  {
-   "firma": "Autodesk",
-   "url": "https://www.autodesk.com/de/products/fusion-360/overview",
-   "fehler": "403 Client Error: Forbidden for url: https://www.autodesk.com/de/products/fusion-360/overview"
-  },
-  {
-   "firma": "Rockwell Automation",
-   "url": "http://www.rockwellautomation.com",
-   "fehler": "403 Client Error: Forbidden for url: https://www.rockwellautomation.com/"
-  },
-  {
-   "firma": "Threedy",
-   "url": "News",
-   "fehler": "Google News USA '\"instant3Dhub\"': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/products/giraffe-30c-tax-credit-for-alternative-fuel-vehicle-refueling/",
+   "fehler": "almost no text (content probably loaded via JavaScript)"
   }
  ],
  "aenderungen": [
   {
-   "firma": "Tech Soft 3D",
-   "url": "https://www.techsoft3d.com/enterprise/",
+   "firma": "CoLab Software",
+   "url": "https://www.colabsoftware.com/product/onboarding",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/overview",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/fusion-manage",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/de/products/fusion-360/overview",
+   "art": "neu erfasst"
+  },
+  {
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/",
    "art": "geändert",
-   "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-enterprise__2026-12-09.json"
+   "vorher": "schnappschuesse/visual-components/www-visualcomponents-com__2026-12-10.json"
   },
   {
-   "firma": "Tech Soft 3D",
-   "url": "https://www.techsoft3d.com/de/enterprise/",
+   "firma": "Visual Components",
+   "url": "https://www.visualcomponents.com/jp/products/",
    "art": "geändert",
-   "vorher": "schnappschuesse/tech-soft-3d/www-techsoft3d-com-de-enterprise__2026-12-09.json"
+   "vorher": "schnappschuesse/visual-components/www-visualcomponents-com-jp-products__2026-12-10.json"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/",
+   "firma": "Rockwell Automation",
+   "url": "http://www.rockwellautomation.com",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/industries/defense-aerospace",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/bilfinger-redefining-industrial-planning-with-ar-solutions",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/content/performance-measuring-comparison/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/industries/automotive",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/content/automation-product-pricelist-poland/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/industries/manufacturing",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/products/fonds-invest/alternative-investments/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/products/hololight-stream",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/products/designcenter/solid-edge/pricing/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/features/3d-viewer-for-ar-and-vr",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/products/polarion/polarion-x/plans-pricing/",
    "art": "neu erfasst"
   },
   {
-   "firma": "Hololight",
-   "url": "https://hololight.com/use-cases/sustainment-maintenance",
+   "firma": "Siemens",
+   "url": "https://www.siemens.com/en-us/products/nx-manufacturing/offerings/compare-features/",
    "art": "neu erfasst"
+  }
+ ],
+ "archiv": [
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/overview",
+   "stand": "2026-12-09"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/products/fusion-360/fusion-manage",
+   "stand": "2026-12-02"
+  },
+  {
+   "firma": "Autodesk",
+   "url": "https://www.autodesk.com/de/products/fusion-360/overview",
+   "stand": "2026-12-11"
+  },
+  {
+   "firma": "Rockwell Automation",
+   "url": "http://www.rockwellautomation.com",
+   "stand": "2026-12-08"
   }
  ]
 }

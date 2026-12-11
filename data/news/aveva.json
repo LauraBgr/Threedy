@@ -1,7 +1,17 @@
 {
  "firma": "AVEVA",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
+  {
+   "titel": "Experiences unify workflows to deliver scalability",
+   "link": "https://www.aveva.com/en/perspectives/blog/turning-disconnected-views-into-shared-context-with-experiences/",
+   "quelle": "own website",
+   "datum": "2026-12-11",
+   "auszug": "Find out how Experiences turns disconnected views into scalable unified workflows",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-12-11"
+  },
   {
    "titel": "OLIVER, AVEVA RAGIONE BUFFON. COSA LASCIA LA BEFFA DI DORTMUND. STANKOVIC, ORA ZITTI E BUONI",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTXdoV2dWSHdXa3hhSURwMm4tS0lYR1NCaDI1T3J3eWExZTBmY2R6V1N4Q1JTU2xock9MMEZ3Q29yeWN0MXBPQ3lpZGRHQ2lhYlNveHFqeU9SY3E0M0VHaU0wdnZkaU9VaTN6ZTljMlFGdFA3cnVQX2VnQ3FBMkJsMGxBTmdWMWZlOEZIdjlJT1hLYVhtUDZQNUU4N1NDd093VkFBcWVRMjdUOHUwOXduRjJyUEhyWGRZM0JUdzhHbE1vZkdlaEdSLVJB?oc=5",
@@ -16,12 +26,44 @@
   {
    "titel": "From insight to impact in CPG: Operationalizing industrial AI with Capgemini and AVEVA",
    "link": "https://www.aveva.com/en/perspectives/blog/from-insight-to-impact-in-cpg-operationalizing-industrial-ai-with-capgemini-and-aveva/",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-12-10",
    "auszug": "The partnership between AVEVA and Capgemini helps dairy and CPG manufacturers move beyond AI experimentation by building a trusted operational data foundation that turns industrial data into actionable insights, enabling scalable improvements in yield, quality, efficiency, sustainability, and operational resilience.\r\n",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-10"
+  },
+  {
+   "titel": "AVEVA to build a connected digital foundation for South32 Hermosa",
+   "link": "https://www.msn.com/en-xl/money/general/aveva-to-build-a-connected-digital-foundation-for-south32-hermosa/ar-AA2jiEZU",
+   "quelle": "Independent Newspaper Nigeria via MSN",
+   "datum": "2026-12-10",
+   "auszug": "AVEVA, a global leader in industrial software, has announced that South32 has selected its software to support integrated operations at the company’s first fully digital, low-emission, remotely ...",
+   "region": "EU",
+   "herkunft": "Bing News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-09"
+  },
+  {
+   "titel": "AVEVA recognised as a finalist of 2026 Microsoft Sustainability Changemaker Partner of the Year",
+   "link": "https://www.aveva.com/en/about/news/press-releases/2026/aveva-recognised-as-a-finalist-of-2026-microsoft-sustainability-changemaker-partner-of-the-year/",
+   "quelle": "own website",
+   "datum": "2026-12-10",
+   "auszug": "AVEVA today announced it has been named a finalist of the Sustainability Changemaker 2026 Microsoft Partner of the Year Award. ",
+   "herkunft": "Website",
+   "region": "",
+   "erstmals": "2026-11-16"
+  },
+  {
+   "titel": "Building trusted data for Industrial AI with AVEVA and Timeseer.ai | PartnerTalk - PartnerTalk",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUNXTkZMb2xlUTZJQkxqYTlkVkVDQTV0YjVKUFEwQ1NkcndUeng1d2ZWYS1XQ0JUQ1JJV2xFY2xoM1pGak1QZUl0Y0gyNXMtb0RGVzUtTUNpWUVLSWhWekF2dUtpTzl3Z2NTdXp3UzlFVkMtd0VrMFUzZmpQSmFBNFRNMUY2bGF1QTZpTm9jN3BZOGJSelRkd2t3?oc=5",
+   "quelle": "AVEVA",
+   "datum": "2026-12-10",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "\"AVEVA\"",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "TDengine Showcases AI-Powered PI System Alternative at SPS 2026",
@@ -59,7 +101,7 @@
   {
    "titel": "From data to dollars: bpx Energy jumpstarts its digital transformation",
    "link": "https://www.aveva.com/en/perspectives/blog/from-data-to-dollars-bpx-energy-jumpstarts-its-digital-transformation/",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-12-09",
    "auszug": "BPX Energy jumpstarts its digital transformation journey with AVEVA PI System and demonstrates rapid ROI. ",
    "herkunft": "Website",
@@ -135,7 +177,7 @@
   {
    "titel": "How can you trust your operations data visualization?",
    "link": "https://www.aveva.com/en/perspectives/blog/how-can-you-trust-your-operations-data-visualization/",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-12-09",
    "auszug": "Discover how Coromandel International overcame its operations data management challenges by adopting AVEVA PI System – including AVEVA PI Vision – for real-time, scalable and secure data visualization, enhancing decision-making and operational efficiency across its industrial processes. ",
    "herkunft": "Website",
@@ -145,7 +187,7 @@
   {
    "titel": "Industrial AI is the future of sustainable operations",
    "link": "https://www.aveva.com/en/perspectives/blog/industrial-ai-is-the-future-of-sustainable-operations/",
-   "quelle": "eigene Website",
+   "quelle": "own website",
    "datum": "2026-12-09",
    "auszug": "Today’s industrial winners will be those who embrace specialized digital technologies to optimize performance and resilience. That’s my takeaway from the ARC Industry Leadership Forum, recently staged in Orlando, Florida.",
    "herkunft": "Website",
@@ -199,16 +241,6 @@
    "quelle": "eigene Website",
    "datum": "2026-12-08",
    "auszug": "Los expertos de AVEVA explican cuáles son las mejores prácticas de AWP para lograr una reducción del 10 % de los costes, un aumento del 25 % de la productividad y una mejora de la seguridad.",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-12-09"
-  },
-  {
-   "titel": "AVEVA to build a connected digital foundation for South32 Hermosa",
-   "link": "https://www.aveva.com/en/about/news/press-releases/2026/aveva-to-build-a-connected-digital-foundation-for-south32-hermosa/",
-   "quelle": "eigene Website",
-   "datum": "2026-12-08",
-   "auszug": "From day one, AVEVA’s CONNECT will bring together data across the mine-to-market value chain, enabling integrated decision-making at South32’s next-generation Hermosa project.\r\n\r\n",
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-12-09"
@@ -479,7 +511,7 @@
   {
    "titel": "AVEVA, PETROJET Sign MoU to Advance Digital Transformation in EPC Projects",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW9mZUhvd3N3bEVmb1BwTG9hMFA4MGVIenM2YWszQXJkUWN4YUw1OHR6SWpXcVg4RlZVUmVxUGs3Ukt0ZGs0R25qc1ExeFdpbWoxRy1NVHM4cUg4Tl9xdDZpV1pUdkExUHF0bTdzUlpObEN5RXI3X0xGU2ZHd0o0ZktESjItQjRTcmNWdVFLMEdZSXBy?oc=5",
-   "quelle": "Dailynewsegypt",
+   "quelle": "Daily News Egypt",
    "datum": "2026-11-20",
    "auszug": "",
    "region": "USA",
@@ -799,16 +831,6 @@
    "erstmals": "2026-11-16"
   },
   {
-   "titel": "AVEVA recognised as a finalist of 2026 Microsoft Sustainability Changemaker Partner of the Year",
-   "link": "https://www.aveva.com/en/about/news/press-releases/2026/aveva-recognised-as-a-finalist-of-2026-microsoft-sustainability-changemaker-partner-of-the-year/",
-   "quelle": "eigene Website",
-   "datum": "2026-11-11",
-   "auszug": "AVEVA today announced it has been named a finalist of the Sustainability Changemaker 2026 Microsoft Partner of the Year Award. ",
-   "herkunft": "Website",
-   "region": "",
-   "erstmals": "2026-11-16"
-  },
-  {
    "titel": "AVEVA and RIB announce strategic partnership to enhance AVEVA Project Execution offerings for Process and Plant Industries",
    "link": "https://www.aveva.com/en/about/news/press-releases/2021/aveva-and-rib-announce-strategic-partnership/",
    "quelle": "eigene Website",
@@ -827,28 +849,6 @@
    "herkunft": "Website",
    "region": "",
    "erstmals": "2026-11-16"
-  },
-  {
-   "titel": "Accelerating project delivery with AI and connected technologies",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1lBMzV5VzFZYUFadFdvTmdNTXlYemtNUTdXMUVDMXRRR2hVbE11RTJGYTI3Y1NURDNsVHpOTnA0UDlWZm1RMFIzQTVaZkdscEhSN2R6akhSN2FZamdiZmlPNUl0VlNDWjhxZjBPWkIxT0ZkUU1QZWd1QmxqbDFTTmpRaWY5bFRXUjZ1dHh1cE9aX1RCX0xCaXhWRGNvd2ZpSHZRS2VTckRBV2RiS21ENkdn?oc=5",
-   "quelle": "Oil Review Middle East",
-   "datum": "2026-11-06",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-11-09"
-  },
-  {
-   "titel": "Morocco Needs to Scale Industrial AI Beyond Pilot Projects, AVEVA Executive Says",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3lWSEk3WDJiUmphV1hXYkZJOVRPZ3VNOWZ6d09mc0VMenFSZFp3Z2ZrTFlSM0N0eXdsU0xLVzZ1bHBaUGJONUVfRXoxdXJqQ2cyTFBobl8yN0xkSFZIQWltSU9FZF9DRG54Sm5PTHNIZTBfcUtSYktVeVRNOUdZZEI0MExJcXgycWdkX01sc014ZkxHOUlBU0VJOXJFQmVYT1JmbXF6cTlpOV9ZZC1mMXZSNWdja0hRMUgxekFhcEVxLTYxZUtJ?oc=5",
-   "quelle": "Morocco World News",
-   "datum": "2026-11-05",
-   "auszug": "",
-   "region": "USA",
-   "herkunft": "Google News",
-   "suche": "\"AVEVA\"",
-   "erstmals": "2026-12-08"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "firma": "Siemens Teamcenter Visualization",
- "abgerufen": "2026-12-10",
+ "abgerufen": "2026-12-11",
  "artikel": [
   {
    "titel": "Fischer Sports verkürzt Entwicklungszeit für Skivarianten mit Siemens Xcelerator um bis zu 80 Prozent",
@@ -58,6 +58,17 @@
    "erstmals": "2026-12-07"
   },
   {
+   "titel": "Run HPC Simulations faster with Siemens Teamcenter and AWS ParallelCluster | Amazon Web Services",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkhGUDByT1pfZTNnQ042U0dHQWFGRU5RWlhha0FOTXFFSUp2Wkk4ODNxTDhJYTdTVHkxSmpLMFNiYUswZ09HUGVSUllZeWlINTNxeWxHNzhfekcxNEkxVlgyREdEYTIzejU3eUxpQzhGSWJ6UDBZcnlfNkNfUC1xN1g0RDhXeThZdHZZSjlaM245bkFjTlQxRnRLWldZdEJ0REVmRjFxdW9JaUxHeDlqUDdvamFQQQ?oc=5",
+   "quelle": "Amazon Web Services (AWS)",
+   "datum": "2026-08-06",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "Simple Energy expands Siemens Xcelerator adoption to scale electric vehicle engineering",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4bG1TZlJBdXVqdnNEd05KUDd3NGNzdGZsYXNZUnFpcFVaaXpjdTFHR0ZqMUZZQllsVWVlMlNCcjM4cUhXYzd4YTR1X2dZSDRlU1VGT3Q0dlp2NmRlM1NvWXZfcw?oc=5",
    "quelle": "Siemens Newsroom",
@@ -65,7 +76,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -76,7 +87,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -87,8 +98,19 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-12-07"
+  },
+  {
+   "titel": "Siemens expands EV engineering partnership with Simple Energy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZjVYU3NxX3hVSXp3N3RQMEh2WWtTMG5IdVdqN3ZjQ1otSVZxSW1SMGdHY05JRWdFRnpWQ0xnSmVUQTE5eU5jYlN1Mk5taXNLQk1idllYMVh1WmFVTFlEc2hNb3FwY0xmMEt5ejRjVlJUSHc4aEJ2VGh2OGVXa3JtUU5pRzFDbFZvOUo3eEZyckpnTXJZaE51VmhrcDZKWVZpMjZj?oc=5",
+   "quelle": "Manufacturing Today India",
+   "datum": "2026-08-04",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Delta IT - [New] Siemens UG NX 3D CAD PLM Teamcenter",
@@ -109,29 +131,29 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-12-07"
   },
   {
    "titel": "Siemens is a Leader in Gartner Magic Quadrant for PLM Softwa",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobUxtanI1cXNsS1hRa0dVSzRrTzNtMUo0aFh3cFB6QnlzWHh0QnBid3dkTXF6NzQ2MmtDcDMxX2ViVjlGX1JON0dhdjIxZ1JkNzFwMENBclVCQU5GNmxmTVhWT3FPamZlMDBaa0JrUVNnUFpoTERJRXI3OG0yLTA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Uk1MUUp4Rm1PdjMteHdTSTNtczlZeHlKTjFBcHA4X1AtV0t1WG5wMUpVcGI3ZjlnNHlXVnhhbUk2cDFUNERadnB0NUx0Szc1RWk5Z2pvbjZqT0lQNThyUGZGOTFydWZwS0pPYS1NWVNNa1VXRUs4QzVRWko4SDg?oc=5",
    "quelle": "Siemens Newsroom",
    "datum": "2026-06-10",
    "auszug": "",
-   "region": "USA",
+   "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
    "titel": "Siemens unveils new 3D electrical systems design workflow for electromechanical innovation",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bVN5S2o3Qkx0SFdFUnVldkY5cWFXYTZJNjNWRXhXWTBMSXlsMkpkby1qOVFNSFZaZ05hOU8zcFozWlhPTlZFekoxMmx3YnV3UTIyTV9yOU02aTlaUmtOaWVtYm41Y3EyaFN0TUFxQU1JU1JpaDdV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMTFhMlF0dF9yODFLVzRPYWI2SWxudWRHajA4dWIyQWRZRFRYVklMb0MxZ3VRcGZ1WUY4OU8zb2RkeWRDZkhUZjFPdXltN0tYNWc1R0FxY0o5dGNJTnV2QzdBajVUWVdsMTlJN1M5aGhpNDVpcWhr?oc=5",
    "quelle": "Siemens Newsroom",
    "datum": "2026-06-02",
    "auszug": "",
-   "region": "USA",
+   "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -150,7 +172,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" visualization",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -161,7 +183,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -198,11 +220,11 @@
    "erstmals": "2026-11-04"
   },
   {
-   "titel": "Siemens Launches Teamcenter Digital Reality Viewer and Digital Twin Composer in India",
-   "link": "https://www.arcweb.com/blog/siemens-launches-teamcenter-digital-reality-viewer-digital-twin-composer-india",
-   "quelle": "arcweb",
-   "datum": "2026-03-26",
-   "auszug": "Siemens has launched Teamcenter Digital Reality Viewer and the Digital Twin Composer as key building blocks of its Industrial AI Operating System. The solutions, showcased at Transform – Innovation ...",
+   "titel": "Siemens launches Teamcenter Digital Reality Viewer and Digital Twin Composer in India",
+   "link": "https://www.design-reuse.com/news/202530274-siemens-launches-teamcenter-digital-reality-viewer-and-digital-twin-composer-in-india/",
+   "quelle": "Design-Reuse",
+   "datum": "2026-03-25",
+   "auszug": "Combines Siemens' leadership in industrial AI, software and automation with NVIDIA AI infrastructure and accelerated computing Digital Twin Composer supports Indian enterprises in scaling complex ...",
    "region": "USA",
    "herkunft": "Bing News",
    "suche": "\"Teamcenter\" visualization",
@@ -224,7 +246,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" visualization",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -246,7 +268,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-09"
   },
   {
@@ -270,6 +292,39 @@
    "herkunft": "Google News",
    "suche": "\"Teamcenter\" Siemens 3D",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Siemens’ Teamcenter software selected for Collins Class sustainment",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3l5UVA0N0xsRms3NTdBam9uZlcyQ2dwRDZaMVpSSnptZ01DNUNHdnlVUEhrLWVtYXU1dW9TcXZZS25HdXBPdnpFbkp5UHh5NzFzdDVhU29FTW8xRmlGVE5ISlIxRDBVbk5QTmVGSHJLLWs2Umg2Ymlmc19qQWdMOFhicWd3V210Z19lOEEtenNwY3dhTElucjhvWFhpZGRjRzAxQXBOYkdwY1YtQUo4czdB?oc=5",
+   "quelle": "defenceconnect.com.au",
+   "datum": "2025-11-12",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "ASC selects Siemens’ industrial software for Australia’s Collins Class submarines",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EWXJxTDc5NU5ONmpjbmh6THpzSlo0MndYSHdnWkNfdlFjdmtzYVJxVnBQakpKQWJVRW5RQ2xtZUNfUWhLS0dFdWdZT1FWSjNmZnRhWlIyOVFhRGZWZTlTVDhxX1ZjNTNlX0lnZg?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2025-11-11",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
+  },
+  {
+   "titel": "ASC selects Siemens’ software for Collins submarines",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2JLaXp0ZlVxcHd5Qm1GQmJQR0NVY19MVWNOYWFEUnR4enlyMjJjZ2R6ZUk5N1VhRVRhYW1teWt0RGFXTC1TT0hPZVIzdEdvYU1xel9HVnRQSHFqOXFNbkVkb2wxMHRIRXJEbnE3N1dxUmRmMnFTQm9BdEF0c2w1NUk0MUhYajQ4cjc2Qk1vSVRqS0hDaVgxTDhpaFYwODQ?oc=5",
+   "quelle": "Australian Defence Magazine",
+   "datum": "2025-11-11",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Siemens & ASE collaborate on 3Dblox workflows",
@@ -301,7 +356,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" visualization",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -310,9 +365,9 @@
    "quelle": "Siemens Newsroom",
    "datum": "2025-08-26",
    "auszug": "",
-   "region": "USA",
+   "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -323,7 +378,7 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" visualization",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {
@@ -334,8 +389,19 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" visualization",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Siemens Makes Teamcenter X Accessible to Companies of All Sizes",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZmoxMFNQMmlFS1l5WjNmWEE2VFptV2NfZDZWclpNa1JiNklqZkhOc3dCeU5nczl6cTJRUHVGdFRIdmdNWnVpVnVlZjFlR1NwN0MwU1RhdVozbnRhR1JZbkIwdVphUFlXRnlVdUs1TFkzZURhY2w5UmhNdHpoMERoMENOQVFtOTduSWdFN2xlN3ZJZmRmT1lya2RBekxGS3ZtN0tSck5IcDZJNnBKNDhXcmNBUDg5dmIyNmhRdmdOVms3WUN2dXdud0hiZGFJUmJuY3Awb1d6Q2c5ZjIzZktLRTBMazZlMVRxR1E?oc=5",
+   "quelle": "Automation World",
+   "datum": "2025-05-22",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Latest Siemens' Teamcenter X Versions: Accelerating Digital Transformation",
@@ -371,6 +437,17 @@
    "erstmals": "2026-12-07"
   },
   {
+   "titel": "Siemens expands Teamcenter X to make PLM accessible to companies of all sizes",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoUXZyS2JDUXlpeGlsNjFCdkJPbHd0QUhJZXBzbUpLblRjbl90aGRCRHBJbzc0YnpFM2VSSFl3VHk2bmtGcURWTDQtVDlHWUxHUmZnb1hMRUlWcnRidVhGaXNhM1VtX1JQWlpWTTNWMA?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2025-04-21",
+   "auszug": "",
+   "region": "EU",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
+  },
+  {
    "titel": "A demonstration of a lightweight PLM (Product Lifecycle Management) system inspired by Teamcenter, showcasing part lifecycle management and 3D model visualization capabilities.",
    "link": "https://github.com/TLodosDurak/teamcenter-plm-demo",
    "quelle": "GitHub",
@@ -389,8 +466,19 @@
    "auszug": "",
    "region": "EU",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
+  },
+  {
+   "titel": "Bombardier to digitally transform the aircraft engineering",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fY1ZJT1Jxdk5xcXJ0akhndVByUExEZTgtNU9xVXBtbWhFSjV0Nlo0SnJYeUpGM0N5ZDNreEdGek1Da0RDSHlvMzRHTWdGZmFiYzhMdGdKMTZMMG1kUV9XYkZTQTVrSi1nQ0xjemlB?oc=5",
+   "quelle": "Siemens Newsroom",
+   "datum": "2025-04-17",
+   "auszug": "",
+   "region": "USA",
+   "herkunft": "Google News",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
+   "erstmals": "2026-12-11"
   },
   {
    "titel": "Teamcenter-Visualization-Mockup-Manual-pdf-download-gratuit-qttih.md",
@@ -411,7 +499,7 @@
    "auszug": "",
    "region": "USA",
    "herkunft": "Google News",
-   "suche": "\"Teamcenter\" Siemens 3D",
+   "suche": "(\"Teamcenter\" visualization) OR (\"Teamcenter\" Siemens 3D)",
    "erstmals": "2026-11-04"
   },
   {

@@ -22,29 +22,29 @@
   "wertversprechen": [
    "instant 3d visualization",
    "no software installation",
-   "single source of truth",
    "secure browser-based access",
+   "multi-cad formats",
    "ai-ready 3d data",
-   "zero gpu requirement"
+   "single source of truth"
   ],
   "branchen": [
    "automotive",
-   "industrial",
+   "industrial manufacturing",
    "engineering",
-   "manufacturing",
-   "energy",
-   "aerospace"
+   "aerospace",
+   "energy"
   ],
   "cta_typen": [
-   "demo",
    "kontakt_vertrieb",
+   "demo",
    "video",
    "dokumentation",
    "download",
+   "event",
    "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business."
+  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices."
  },
  "https://www.threedy.io/3d-visualization": {
   "themen": [
@@ -55,8 +55,6 @@
    "zusammenarbeit",
    "digitaler_zwilling",
    "ar_vr",
-   "service_und_wartung",
-   "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
@@ -66,18 +64,17 @@
   ],
   "wertversprechen": [
    "instant 3d visualization",
+   "browser-based access",
    "no software installation",
    "single source of truth",
-   "cloud-native deployment",
    "secure collaboration",
-   "browser-based access"
+   "streaming large data"
   ],
   "branchen": [
    "automotive",
    "industrial",
    "manufacturing",
-   "energy",
-   "aerospace"
+   "engineering"
   ],
   "cta_typen": [
    "demo",
@@ -85,7 +82,7 @@
    "demo",
    "sonstiges"
   ],
-  "hauptbotschaft": "Make 3D visualization instant and interactive for every team in your workflow with instant3Dhub – fast, secure, and without disrupting your IT landscape."
+  "hauptbotschaft": "Book a guided demo tailored to your use case. We align on your data and workflows, show instant3Dhub live on real scenarios, and define clear next steps."
  },
  "https://www.threedy.io/instant-visualization": {
   "themen": [
@@ -103,22 +100,20 @@
   ],
   "wertversprechen": [
    "instant 3d access",
-   "no cad licenses",
+   "no cad license",
    "live model streaming",
-   "no conversions needed",
-   "full fidelity rendering",
-   "multi-cad support"
+   "multi-cad support",
+   "browser-based",
+   "no conversions"
   ],
   "branchen": [
    "automotive",
    "industrial machinery",
-   "manufacturing",
-   "engineering"
+   "manufacturing"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "video",
    "sonstiges"
   ],
   "hauptbotschaft": "instant3Dhub gives every team instant access to live 3D CAD data in any browser. No exports, no conversions, no CAD license required."
@@ -132,29 +127,25 @@
    "zusammenarbeit",
    "digitaler_zwilling",
    "ki_und_agenten",
-   "ar_vr",
-   "service_und_wartung",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
-   "live 3d cad data",
-   "no exports or conversions",
-   "no cad seats",
-   "instant streaming",
+   "live 3d cad streaming",
+   "no software installation",
    "single source of truth",
-   "multi-cad formats"
+   "multi-cad formats",
+   "instant load times",
+   "design review"
   ],
   "branchen": [
    "automotive",
-   "rail",
-   "industrial"
+   "industrial",
+   "manufacturing",
+   "engineering"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -164,7 +155,7 @@
    "download",
    "sonstiges"
   ],
-  "hauptbotschaft": "instant3Dhub streams million-part CAD assemblies live from your PLM to any browser. No exports, no conversions, no CAD seats."
+  "hauptbotschaft": "instant3Dhub streams million-part CAD assemblies live from your PLM to any browser, no exports, no conversions, no CAD seats."
  },
  "https://www.threedy.io/pricing": {
   "themen": [
@@ -173,7 +164,6 @@
    "multi_cad_formate",
    "zusammenarbeit",
    "digitaler_zwilling",
-   "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
    "skalierbarkeit_enterprise",
@@ -185,51 +175,53 @@
    "unlimited data formats",
    "unlimited users",
    "sdk & api access",
-   "technical support"
+   "real-time collaboration"
   ],
-  "branchen": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial",
+   "manufacturing",
+   "energy"
+  ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
    "preise",
    "sonstiges"
   ],
-  "hauptbotschaft": "Discover instant3Dhub licensing packages for 3D streaming and collaboration. Usage-based pricing, no hidden costs."
+  "hauptbotschaft": "Discover instant3Dhub licensing packages for 3D streaming and collaboration with usage-based pricing and no hidden costs."
  },
  "https://www.threedy.io/customer-stories/feature-sneak-peek-xr-red-green-compare": {
   "themen": [
    "ar_vr",
    "design_review",
-   "service_und_wartung",
    "digitaler_zwilling",
    "plm_integration",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "sdk_und_api",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
    "automated deviation detection",
    "accelerated quality inspection",
    "step toward semi-automated workflows",
-   "developer empowerment",
-   "real-time validation in ar",
-   "no manual checking required"
+   "developer empowerment"
   ],
   "branchen": [
    "automotive",
-   "industrial",
    "manufacturing",
-   "engineering",
-   "construction"
+   "industrial",
+   "aerospace",
+   "energy"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "event",
-   "newsletter",
+   "sonstiges",
    "sonstiges"
   ],
-  "hauptbotschaft": "instant3Dhub's XR Red Green Compare delivers real value in mixed reality use cases."
+  "hauptbotschaft": "With the upcoming 3.11 Release, Validating the physical product quality no longer needs to be manual, slow, or error-prone."
  },
  "https://www.threedy.io/product-newsletter": {
   "themen": [
@@ -249,11 +241,11 @@
   ],
   "wertversprechen": [
    "real-time 3d data access",
+   "ai with live cad data",
    "no cad geometry transfer",
-   "secure plm integration",
-   "ai agents with live data",
+   "plm master copy control",
    "browser-based access",
-   "zero gpu requirement"
+   "enterprise scalability"
   ],
   "branchen": [
    "automotive",
@@ -262,10 +254,10 @@
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "newsletter",
+   "download",
    "sonstiges"
   ],
-  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices. Threedy helps teams work with reliable engineering data across the business."
+  "hauptbotschaft": "Make complex 3D data available in real time across departments and devices."
  },
  "https://www.threedy.io/spare-parts": {
   "themen": [
@@ -283,29 +275,28 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "accurate parts identification",
-   "always up to date",
-   "no manual updates",
-   "single source of truth",
-   "seamless integration",
-   "web-based access"
+   "accurate 3d catalogs",
+   "real-time sync with cad",
+   "intelligent ordering logic",
+   "web-based access",
+   "secure integration",
+   "single source of truth"
   ],
   "branchen": [
    "industrial",
    "engineering",
    "manufacturing",
-   "service",
-   "after-sales"
+   "service"
   ],
   "cta_typen": [
-   "demo",
    "kontakt_vertrieb",
+   "demo",
    "video",
    "dokumentation",
    "download",
    "sonstiges"
   ],
-  "hauptbotschaft": "Generate accurate 3D spare parts catalogs from live CAD data. Enable precise parts identification and reduce service errors."
+  "hauptbotschaft": "Generate accurate 3D spare parts catalogs from live CAD data to enable precise parts identification and reduce service errors."
  },
  "https://www.threedy.io/3d-documentation": {
   "themen": [
@@ -324,19 +315,17 @@
   ],
   "wertversprechen": [
    "live cad reference",
-   "no software installation",
+   "no data conversion",
+   "browser-based access",
    "automatic updates",
-   "browserbased access",
    "secure data streaming",
-   "multi cad formats"
+   "multi-source integration"
   ],
   "branchen": [
    "engineering",
    "manufacturing",
-   "automotive",
-   "aerospace",
-   "industrial equipment",
-   "energy"
+   "service",
+   "production"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -351,33 +340,29 @@
  },
  "https://vertex3d.com/": {
   "themen": [
-   "browserbasiert",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
    "digitaler_zwilling",
    "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
+   "browserbasiert",
+   "streaming_grosser_daten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "zusammenarbeit",
+   "design_review"
   ],
   "wertversprechen": [
-   "governance-preserving",
-   "secure 3d access",
-   "no file export",
+   "governance-preserving access",
+   "no file distribution",
    "context-aware pixel streaming",
-   "plm authoritative",
-   "enterprise scale integration"
+   "keep plm authoritative",
+   "enterprise-scale integration",
+   "secure 3d access"
   ],
   "branchen": [
    "manufacturing",
-   "service operations",
+   "service",
+   "engineering",
    "automotive",
-   "industrial equipment",
-   "energy"
+   "industrial equipment"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -386,34 +371,28 @@
    "dokumentation",
    "download",
    "event",
-   "preise",
-   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Extend PLM governance without exporting CAD files. Vertex streams secure 3D access across suppliers, apps, and enterprise systems."
+  "hauptbotschaft": "Extend PLM governance without exporting CAD files by streaming secure 3D access across suppliers, apps, and enterprise systems."
  },
  "https://vertex3d.com/products": {
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
    "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit"
   ],
   "wertversprechen": [
-   "no file exports",
+   "governed access no files",
+   "pixel streaming",
    "preserves plm governance",
-   "secure pixel streaming",
-   "real-time access",
    "no configuration drift",
-   "enterprise-scale performance"
+   "secure enterprise-scale access",
+   "real-time access to plm"
   ],
   "branchen": [
    "manufacturing",
@@ -425,39 +404,38 @@
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "video",
-   "dokumentation",
-   "sonstiges"
+   "kontakt_vertrieb",
+   "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "Vertex extends authoritative product definition access beyond engineering without exporting geometry files or introducing new systems of record."
+  "hauptbotschaft": "Vertex extends PLM governance to enterprise workflows by streaming context-aware pixels instead of exporting geometry files."
  },
  "https://vertex3d.com/solutions/service": {
   "themen": [
-   "digitaler_zwilling",
    "service_und_wartung",
-   "plm_integration",
-   "sicherheit_und_datenschutz",
-   "kosten_und_roi",
-   "browserbasiert",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
+   "digitaler_zwilling",
    "design_review",
-   "zusammenarbeit"
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "technician productivity",
    "great customer experiences",
-   "right part first time",
-   "context-aware 3d",
-   "dynamic 3d work instructions",
-   "direct enterprise integration"
+   "reduce downtime",
+   "improve first-time fix rates",
+   "accurate part identification",
+   "context-aware 3d"
   ],
   "branchen": [
-   "industrial equipment",
-   "automotive",
+   "industrial",
+   "manufacturing",
    "aerospace",
+   "automotive",
    "energy",
-   "manufacturing"
+   "defense"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -478,52 +456,49 @@
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "sicherheit_und_datenschutz"
   ],
   "wertversprechen": [
-   "reduce cost of sales",
-   "accelerate time to market",
-   "secure ip protection",
-   "enable seamless collaboration",
-   "support multiple cad formats",
-   "streamline rfq process"
+   "streaming großer daten",
+   "multi-cad formate",
+   "design review",
+   "zusammenarbeit",
+   "digital twin",
+   "plm integration"
   ],
   "branchen": [
    "manufacturing",
+   "industrial",
+   "engineering",
    "automotive",
-   "industrial equipment"
+   "aerospace",
+   "energy"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "video",
    "dokumentation",
-   "download",
    "sonstiges"
   ],
-  "hauptbotschaft": "3D Visualization to Simplify the Supplier RFQ Process"
+  "hauptbotschaft": "Simplify the Supplier RFQ Process with 3D visualization to enable faster, more secure collaboration between manufacturers and suppliers."
  },
  "https://vertex3d.com/solutions/factory-floor": {
   "themen": [
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "design_review",
+   "zusammenarbeit",
    "browserbasiert",
    "streaming_grosser_daten",
    "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "fertigung_und_produktion",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "cloud_und_saas"
   ],
   "wertversprechen": [
+   "real-time 3d access",
    "increase yield",
    "reduce scrap",
-   "real-time access",
    "no software installation",
    "stream pixels not files",
    "as-built = as-ordered"
@@ -538,8 +513,8 @@
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "dokumentation",
-   "sonstiges"
+   "kontakt_vertrieb",
+   "kontakt_vertrieb"
   ],
   "hauptbotschaft": "3D visualization on the floor will transform your factory operations into a competitive advantage."
  },
@@ -552,33 +527,32 @@
    "zusammenarbeit",
    "digitaler_zwilling",
    "plm_integration",
-   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
-   "governed 3d access",
    "secure collaboration",
+   "operational workflows",
+   "governed product definition",
    "no geometry export",
-   "plm authoritative",
-   "instant product access",
-   "contextual coordination"
+   "instant access",
+   "plm alignment"
   ],
   "branchen": [
-   "utilities",
    "manufacturing",
+   "utilities",
+   "engineering",
    "service"
   ],
   "cta_typen": [
-   "demo",
    "kontakt_vertrieb",
-   "video",
-   "dokumentation",
+   "demo",
    "download",
-   "event",
-   "sonstiges"
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "demo"
   ],
   "hauptbotschaft": "Enable governed 3D access for collaboration, manufacturing, and service workflows without exporting CAD or geometry files."
  },
@@ -608,18 +582,16 @@
   "branchen": [
    "automotive",
    "industrial equipment",
-   "manufacturing",
-   "energy",
-   "aerospace"
+   "manufacturing"
   ],
   "cta_typen": [
-   "demo",
    "kontakt_vertrieb",
-   "video",
+   "demo",
    "dokumentation",
+   "download",
    "sonstiges"
   ],
-  "hauptbotschaft": "Embed 3D visualization in your aftermarket parts ordering experience to ensure customers and dealers find the right parts the first time."
+  "hauptbotschaft": "Embed 3D visualization in your aftermarket parts ordering experience and ensure customers and dealers find the right parts the first time."
  },
  "https://vertex3d.com/solutions/customer-experience": {
   "themen": [
@@ -630,30 +602,24 @@
    "browserbasiert",
    "streaming_grosser_daten",
    "multi_cad_formate",
-   "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "sicherheit_und_datenschutz"
   ],
   "wertversprechen": [
-   "hands-on engagement",
+   "interactive 3d visualization",
    "real-time collaboration",
-   "reduce sales cycle",
-   "increase close rates",
+   "shorten sales cycle",
    "reduce order errors",
-   "improve trust"
+   "increase close rates",
+   "improve customer satisfaction"
   ],
   "branchen": [
-   "manufacturing",
-   "industrial equipment"
+   "manufacturing"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "video",
-   "dokumentation",
-   "download",
    "sonstiges"
   ],
   "hauptbotschaft": "Create engaging and differentiated customer experiences with 3D visualization software."
@@ -665,11 +631,9 @@
    "design_review",
    "plm_integration",
    "browserbasiert",
-   "streaming_grosser_daten",
-   "zusammenarbeit",
    "digitaler_zwilling",
-   "kosten_und_roi",
-   "sicherheit_und_datenschutz"
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "unparalleled momentum",
@@ -677,13 +641,13 @@
    "faster time to market",
    "lower risk",
    "ready-made capabilities",
-   "full value from 3d data"
+   "improved interoperability"
   ],
   "branchen": [
    "engineering",
+   "manufacturing",
    "aerospace",
    "automotive",
-   "manufacturing",
    "industrial"
   ],
   "cta_typen": [
@@ -696,41 +660,39 @@
  "https://www.techsoft3d.com/enterprise/spinfire-insight/pricing/": {
   "themen": [
    "browserbasiert",
+   "streaming_grosser_daten",
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
+   "digitaler_zwilling",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
-   "sicherheit_und_datenschutz"
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
-   "instant access",
+   "instant access to cad data",
    "enterprise-wide access",
-   "view and interrogate",
-   "export to neutral formats",
-   "support for major cad formats",
+   "multi-cad formats",
+   "streaming large data",
+   "cad neutral exports",
    "no software installation"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "manufacturing",
-   "industrial equipment",
-   "energy",
-   "defense"
+   "industrial",
+   "engineering",
+   "energy"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "testversion",
-   "video",
-   "dokumentation",
-   "download",
-   "event",
-   "preise",
-   "newsletter",
-   "sonstiges"
+   "kontakt_vertrieb",
+   "kontakt_vertrieb",
+   "kontakt_vertrieb"
   ],
   "hauptbotschaft": "Discover SpinFire's Insight's flexible pricing options tailored to meet your business needs."
  },
@@ -741,26 +703,30 @@
    "design_review",
    "zusammenarbeit",
    "plm_integration",
-   "sdk_und_api"
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "unternehmensweiter zugriff",
    "direkter zugriff auf cad-daten",
-   "keine softwareinstallation",
-   "vollständige analyse",
-   "export in cad-neutrale formate"
+   "analyse von 2d und 3d-cad",
+   "export in cad-neutrale formate",
+   "unterstützung vieler cad-formate"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "industrie",
-   "engineering",
-   "manufacturing"
+   "fertigung",
+   "engineering"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "testversion",
-   "kontakt_vertrieb"
+   "kontakt_vertrieb",
+   "sonstiges"
   ],
   "hauptbotschaft": "Entdecken Sie die flexiblen Preisoptionen von SpinFire Insight, die auf Ihre Geschäftsanforderungen zugeschnitten sind."
  },
@@ -774,31 +740,29 @@
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "accès instantané à l'échelle entreprise",
    "visualisation complète des données cao",
-   "export vers des formats neutres",
+   "export vers plusieurs formats",
    "prise en charge de nombreux formats cad",
-   "collaboration simplifiée",
-   "intégration dans les flux métier"
+   "solutions flexibles pour les équipes"
   ],
   "branchen": [
    "industrie",
    "ingénierie",
    "manufacturing",
-   "automotive",
    "aerospace",
+   "automotive",
    "energy"
   ],
   "cta_typen": [
+   "kontakt_vertrieb",
    "demo",
    "testversion",
-   "kontakt_vertrieb",
-   "dokumentation",
    "download",
+   "dokumentation",
    "sonstiges"
   ],
   "hauptbotschaft": "Découvrez les options de tarification flexibles de SpinFire Insight adaptées à vos besoins professionnels."
@@ -810,21 +774,30 @@
    "design_review",
    "zusammenarbeit",
    "plm_integration",
-   "sdk_und_api"
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "visualización completa cad",
-   "exportación multi-formato",
    "soporte multi-cad",
+   "exportación flexible",
    "acceso empresarial",
-   "integración fácil",
+   "integración en la empresa",
    "análisis y medición"
   ],
   "branchen": [],
   "cta_typen": [
    "kontakt_vertrieb",
    "testversion",
-   "kontakt_vertrieb"
+   "kontakt_vertrieb",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
   ],
   "hauptbotschaft": "Descubra las opciones de precios flexibles de SpinFire Insight adaptadas para satisfacer las necesidades de su negocio."
  },
@@ -842,24 +815,25 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "immediate access to cad data",
-   "multi-cad format support",
-   "easy data sharing",
-   "no software installation",
-   "enterprise scalability",
-   "full data analysis"
+   "schnelle cad-analyse",
+   "multi-cad-unterstützung",
+   "nahtlose datenfreigabe",
+   "flexible lizenzierung",
+   "umfassende exportoptionen",
+   "unterstützt alle gängigen formate"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "manufacturing",
-   "engineering",
-   "industrial",
-   "energy"
+   "industrial equipment",
+   "energy",
+   "construction"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
+   "testversion",
    "download",
    "dokumentation",
    "sonstiges"
@@ -873,30 +847,174 @@
    "design_review",
    "zusammenarbeit",
    "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "sdk_und_api"
   ],
   "wertversprechen": [
    "acesso instantâneo",
    "visualização completa",
    "exportação multi-formato",
    "suporte a múltiplos cad",
-   "colaboração empresarial",
-   "gestão de dados cad"
+   "solução escalável",
+   "colaboração empresarial"
   ],
-  "branchen": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "manufacturing",
+   "industrial equipment",
+   "energy",
+   "construction"
+  ],
   "cta_typen": [
    "kontakt_vertrieb",
    "demo",
-   "testversion",
-   "preise",
-   "sonstiges"
+   "kontakt_vertrieb",
+   "download",
+   "download"
   ],
   "hauptbotschaft": "Descubra as opções de preços flexíveis do SpinFire Insight, adaptadas para atender às necessidades do seu negócio."
  },
  "https://www.techsoft3d.com/ja-jp/enterprise/spinfire-insight/pricing/": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "digitaler_zwilling"
+  ],
+  "wertversprechen": [
+   "即時アクセス",
+   "エンタープライズ全体でのアクセス",
+   "cad中立フォーマットエクスポート",
+   "多cadフォーマット対応",
+   "完全な解析機能"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "manufacturing",
+   "industrial equipment",
+   "energy"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "demo",
+   "preise",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "SpinFire Insightの柔軟な価格オプションをご確認いただき、貴社のビジネスニーズに合わせたソリューションを見つけましょう。"
+ },
+ "https://www.techsoft3d.com/enterprise/spinfire-insight/": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "no software installation",
+   "multi-cad formats",
+   "fast visualization",
+   "enterprise scalability",
+   "collaboration",
+   "format neutral"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "manufacturing",
+   "construction",
+   "consumer products",
+   "injection molding"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "kontakt_vertrieb",
+   "demo",
+   "dokumentation",
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "View, measure, and share 3D CAD data across your organization - no CAD license required. Fast, multi-CAD enterprise visualization made easy."
+ },
+ "https://www.techsoft3d.com/de/enterprise/": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "ar_vr"
+  ],
+  "wertversprechen": [
+   "nahtlose cad-übersetzung",
+   "intuitive cad-anzeige",
+   "immersive 3d-visualisierung",
+   "plm-integration",
+   "zugänglichkeit für alle",
+   "schnelligkeit und zuverlässigkeit"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial",
+   "manufacturing",
+   "engineering"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Konvertieren, anzeigen und erleben Sie CAD-Daten mit SpinFire Convert, SpinFire Insight und SpinFire XR — intuitive Werkzeuge für den Datenaustausch, die Zusammenarbeit und immersive 3D-Visualisierung."
+ },
+ "https://www.techsoft3d.com/enterprise/": {
+  "themen": [
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "ar_vr",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz"
+  ],
+  "wertversprechen": [
+   "intuitive tools",
+   "seamless integration",
+   "fast dependable conversion",
+   "improved collaboration",
+   "access to 3d data",
+   "multi-cad support"
+  ],
+  "branchen": [
+   "manufacturing",
+   "engineering",
+   "plm",
+   "aerospace",
+   "automotive"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "dokumentation"
+  ],
+  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert — intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats."
+ },
+ "https://viewer.kisters.de/en/": {
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
@@ -912,146 +1030,12 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "即時アクセス",
-   "エンタープライズ全体でのアクセス",
-   "cadデータの共有と再利用",
-   "多様なcadフォーマット対応",
-   "クラウドベースの可視化"
-  ],
-  "branchen": [
-   "automotive",
-   "aerospace",
-   "manufacturing",
-   "energy",
-   "industrial equipment",
-   "construction"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "demo",
-   "download",
-   "sonstiges"
-  ],
-  "hauptbotschaft": "SpinFire Insightの柔軟な価格オプションをご確認いただき、貴社のビジネスニーズに合わせたソリューションを見つけましょう。"
- },
- "https://www.techsoft3d.com/enterprise/spinfire-insight/": {
-  "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
-   "no cad license required",
-   "fast multi-cad viewing",
-   "enterprise visualization",
-   "intuitive interface",
-   "format neutral",
-   "unlimited licensing"
-  ],
-  "branchen": [
-   "automotive",
-   "aerospace",
-   "construction",
-   "consumer products",
-   "manufacturing",
-   "injection molding"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "testversion",
-   "demo",
-   "dokumentation",
-   "download",
-   "sonstiges"
-  ],
-  "hauptbotschaft": "View, measure, and share 3D CAD data across your organization - no CAD license required. Fast, multi-CAD enterprise visualization made easy."
- },
- "https://www.techsoft3d.com/de/enterprise/": {
-  "themen": [
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
-   "nahtlose cad-übersetzung",
-   "intuitive cad-anzeige",
-   "impressive 3d-visualisierung",
-   "plm-integration",
-   "mobile unterstützung",
-   "automatisierte stapelverarbeitung"
-  ],
-  "branchen": [
-   "automotive",
-   "aerospace",
-   "industrie",
-   "energy",
-   "manufacturing"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb"
-  ],
-  "hauptbotschaft": "Konvertieren, anzeigen und erleben Sie CAD-Daten mit SpinFire Convert, SpinFire Insight und SpinFire XR — intuitive Werkzeuge für den Datenaustausch, die Zusammenarbeit und immersive 3D-Visualisierung."
- },
- "https://www.techsoft3d.com/enterprise/": {
-  "themen": [
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas"
-  ],
-  "wertversprechen": [
-   "intuitive tools",
-   "seamless integration",
-   "fast dependable conversion",
-   "high-impact downstream use",
-   "reliable access to files",
-   "collaborate with confidence"
-  ],
-  "branchen": [
-   "manufacturing"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb"
-  ],
-  "hauptbotschaft": "Explore SpinFire Insight, XR, and Convert — intuitive applications for viewing, interacting with, and publishing 3D engineering data in industry-standard formats."
- },
- "https://viewer.kisters.de/en/": {
-  "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
    "fast intuitive viewer",
    "no training required",
-   "multi cad viewing",
-   "browser based",
-   "high performance",
-   "easy handling"
+   "multi-cad support",
+   "browser-based access",
+   "easy integration",
+   "high performance"
   ],
   "branchen": [
    "mechanical engineering",
@@ -1067,89 +1051,11 @@
    "testversion",
    "demo",
    "download",
-   "event",
-   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Use 3D CAD data for everyone – through a fast, intuitive and easy-to-use viewer."
+  "hauptbotschaft": "3D Viewer, Kisters 3DViewStation, Kisters Viewer, Catpart Viewer, Catia, NX, Creo, Solidworks, Autodesk Viewer for Windows, iOS, Android. Download now!"
  },
  "https://viewer.kisters.de/en/products/3dviewstation-product-family.html": {
-  "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "plm_integration",
-   "sdk_und_api",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
-   "fast 3d cad viewer",
-   "multi cad capable",
-   "no software installation",
-   "cost efficient",
-   "easy integration",
-   "secure visualization"
-  ],
-  "branchen": [
-   "manufacturing",
-   "automotive",
-   "aerospace",
-   "energy",
-   "industrial"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "demo",
-   "testversion",
-   "download",
-   "sonstiges",
-   "sonstiges"
-  ],
-  "hauptbotschaft": "Cost-Efficient & MultiCAD-Capable Viewer | 3DViewStation"
- },
- "https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html": {
-  "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
-   "plm_integration",
-   "sdk_und_api",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
-  ],
-  "wertversprechen": [
-   "fast 3d cad viewer",
-   "multi cad capable",
-   "no software installation",
-   "cost efficient",
-   "easy integration",
-   "secure visualization"
-  ],
-  "branchen": [
-   "manufacturing",
-   "automotive",
-   "aerospace",
-   "energy",
-   "industrial"
-  ],
-  "cta_typen": [
-   "kontakt_vertrieb",
-   "demo",
-   "testversion",
-   "download",
-   "sonstiges",
-   "sonstiges"
-  ],
-  "hauptbotschaft": "Cost-Efficient & MultiCAD-Capable Viewer | 3DViewStation"
- },
- "https://www.ptc.com/en/products/creo/creo-view": {
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
@@ -1165,12 +1071,88 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "faster design reviews",
+   "fast 3d visualization",
+   "multi cad capable",
+   "cost efficient",
+   "browser based",
    "no software installation",
-   "single source of truth",
-   "design review",
-   "real-time data access",
-   "multi cad formats"
+   "enterprise scalability"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "3DViewStation is a fast, cost-efficient, and multi-CAD capable CAD viewer for desktops, browsers, mobile devices, and VR with seamless integration into third-party systems."
+ },
+ "https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "fast 3d visualization",
+   "multi cad capable",
+   "cost efficient",
+   "browser based",
+   "no software installation",
+   "enterprise scalability"
+  ],
+  "branchen": [
+   "manufacturing",
+   "automotive",
+   "aerospace",
+   "energy",
+   "industrial"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "3DViewStation is a fast, cost-efficient, and multi-CAD capable CAD viewer for desktops, browsers, mobile devices, and VR with seamless integration into third-party systems."
+ },
+ "https://www.ptc.com/en/products/creo/creo-view": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "ar_vr",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "simple enterprise visualization",
+   "collaboration across teams",
+   "access to 3d cad and ecad data",
+   "interactive 2d 3d ar access",
+   "faster design reviews",
+   "traceable feedback"
   ],
   "branchen": [
    "automotive",
@@ -1181,14 +1163,11 @@
   ],
   "cta_typen": [
    "download",
-   "demo",
-   "testversion",
-   "kontakt_vertrieb",
-   "dokumentation",
-   "event",
-   "preise",
-   "newsletter",
-   "sonstiges"
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "download"
   ],
   "hauptbotschaft": "PTC Product View is a simple but powerful enterprise visualization solution for MCAD and ECAD data enabling collaboration across engineering and manufacturing teams."
  },
@@ -1202,9 +1181,6 @@
    "digitaler_zwilling",
    "plm_integration",
    "ar_vr",
-   "service_und_wartung",
-   "vertrieb_und_marketing",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise"
   ],
@@ -1212,96 +1188,92 @@
    "einfache visualisierung",
    "nahezu mühelose zusammenarbeit",
    "interaktiver zugriff",
-   "einzelne ansicht für alle daten",
+   "einheitliche ansicht",
    "schnellere entwurfsprüfungen",
    "niedrigere kosten"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "industrie",
-   "energie",
-   "fertigung"
+   "industrial equipment",
+   "electronics",
+   "energy"
   ],
   "cta_typen": [
    "download",
    "download"
   ],
-  "hauptbotschaft": "PTC Product View ist eine einfache und zugleich leistungsfähige Visualisierungstechnologie, die eine nahezu mühelose Zusammenarbeit zwischen mehreren lokalen und globalen Entwicklungs-Teams ermöglicht."
+  "hauptbotschaft": "PTC Product View ist eine einfache und zugleich leistungsfähige Visualisierungslösung für MCAD- und ECAD-Daten, die die Zusammenarbeit zwischen Entwicklungs- und Fertigungs-Teams ermöglicht."
  },
  "https://www.ptc.com/en/products/creo": {
   "themen": [
    "design_review",
-   "fertigung_und_produktion",
-   "ki_und_agenten",
    "plm_integration",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "ki_und_agenten",
+   "fertigung_und_produktion",
+   "digitaler_zwilling",
+   "sdk_und_api",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
    "faster design cycles",
    "lower cost",
    "better performance",
    "fewer physical prototypes",
-   "improved reuse across product families",
-   "higher first-pass manufacturing success"
+   "improved reuse",
+   "higher first-pass success"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "industrial equipment",
    "consumer products",
-   "energy",
-   "medical devices"
+   "energy"
   ],
   "cta_typen": [
    "demo",
    "testversion",
    "kontakt_vertrieb",
-   "video",
    "dokumentation",
    "download",
    "event",
    "preise",
-   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Creo is the industry’s leading 3D CAD software. Try Creo Parametric for free today and start advancing your design capabilities."
+  "hauptbotschaft": "Creo is the industry’s leading 3D CAD software that enables faster, smarter product design and manufacturing with integrated tools for design, simulation, and production."
  },
  "https://www.ptc.com/de/products/creo": {
   "themen": [
    "design_review",
    "fertigung_und_produktion",
    "plm_integration",
-   "digitaler_zwilling",
    "ki_und_agenten",
+   "sdk_und_api",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "niedrigere kosten",
+   "integrierte cad-plattform",
+   "einfache lizenzierung",
+   "höhere fertigungserfolgsquote",
    "schnellere entwicklungszyklen",
-   "höhere leistungsfähigkeit",
-   "weniger physische prototypen",
-   "verbesserte wiederverwendung",
-   "höherer fertigungserfolg"
+   "niedrigere kosten",
+   "verbesserte wiederverwendung"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "energy",
    "industrie",
+   "energie",
    "maschinenbau"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "testversion",
-   "demo",
    "download",
-   "sonstiges",
-   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Creo ist die branchenführende 3D-CAD-Software, die Produktdesign, Konstruktion und Fertigung in einer integrierten Umgebung vereint."
@@ -1309,40 +1281,32 @@
  "https://plm.sw.siemens.com/en-US/teamcenter/": {
   "themen": [
    "digitaler_zwilling",
-   "zusammenarbeit",
-   "plm_integration",
-   "ki_und_agenten",
    "cloud_und_saas",
-   "kosten_und_roi",
-   "sicherheit_und_datenschutz",
+   "plm_integration",
    "skalierbarkeit_enterprise",
-   "design_review",
-   "fertigung_und_produktion"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "single source of truth",
-   "faster decisions with ai",
-   "cloud saas plm",
-   "digital thread",
-   "embedded ai",
-   "scalable for growth"
+   "digital twin integration",
+   "ai built for plm",
+   "cloud and on-premises flexibility",
+   "fast time to value",
+   "enterprise scalability"
   ],
   "branchen": [
    "industrial machinery",
-   "discrete manufacturing",
    "automotive",
    "aerospace",
    "energy",
-   "electronics"
+   "manufacturing"
   ],
   "cta_typen": [
    "preise",
    "kontakt_vertrieb",
-   "video",
    "sonstiges",
    "sonstiges",
    "sonstiges",
-   "preise",
    "sonstiges",
    "sonstiges",
    "sonstiges"
@@ -1352,25 +1316,21 @@
  "https://www.siemens.com/de-de/products/teamcenter/": {
   "themen": [
    "digitaler_zwilling",
-   "design_review",
-   "zusammenarbeit",
-   "fertigung_und_produktion",
-   "service_und_wartung",
-   "vertrieb_und_marketing",
+   "ki_und_agenten",
    "plm_integration",
    "cloud_und_saas",
-   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi",
-   "sicherheit_und_datenschutz"
+   "design_review",
+   "zusammenarbeit"
   ],
   "wertversprechen": [
-   "zweite quelle von wahrheit",
-   "schnelle wertschöpfung",
-   "skalierbar für wachstum",
-   "eingebettete ki",
+   "zentrale datenquelle",
+   "digital twin",
+   "ai und generative ai",
    "cloud-basiertes saas",
-   "integrierte genai"
+   "schnelle wertschöpfung",
+   "skalierbar für unternehmen jeder größe"
   ],
   "branchen": [
    "industriemaschinen",
@@ -1380,9 +1340,10 @@
    "preise",
    "kontakt_vertrieb",
    "video",
-   "dokumentation",
-   "testversion",
    "sonstiges",
+   "sonstiges",
+   "sonstiges",
+   "testversion",
    "sonstiges",
    "sonstiges",
    "sonstiges",
@@ -1394,22 +1355,21 @@
   "themen": [
    "digitaler_zwilling",
    "zusammenarbeit",
+   "design_review",
    "plm_integration",
-   "ki_und_agenten",
    "cloud_und_saas",
+   "ki_und_agenten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi",
-   "design_review",
-   "fertigung_und_produktion"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "single source of truth",
-   "faster time to value",
-   "ai built for plm",
-   "cloud saas plm",
-   "scalable for growth",
-   "digital thread"
+   "digital twin integration",
+   "ai for plm",
+   "cloud and saas options",
+   "multi-cad support",
+   "enterprise scalability"
   ],
   "branchen": [
    "industrial machinery",
@@ -1426,6 +1386,7 @@
    "sonstiges",
    "sonstiges",
    "sonstiges",
+   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Connect people and processes throughout your product lifecycle with a single source of data with Siemens Teamcenter product lifecycle management (PLM) software."
@@ -1433,40 +1394,32 @@
  "https://www.siemens.com/en-us/products/teamcenter/": {
   "themen": [
    "digitaler_zwilling",
-   "zusammenarbeit",
-   "plm_integration",
-   "ki_und_agenten",
    "cloud_und_saas",
-   "kosten_und_roi",
-   "sicherheit_und_datenschutz",
+   "plm_integration",
    "skalierbarkeit_enterprise",
-   "design_review",
-   "fertigung_und_produktion"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "single source of truth",
-   "faster decisions with ai",
-   "cloud saas plm",
-   "digital thread",
-   "embedded ai",
-   "scalable for growth"
+   "digital twin integration",
+   "ai built for plm",
+   "cloud and on-premises flexibility",
+   "fast time to value",
+   "enterprise scalability"
   ],
   "branchen": [
    "industrial machinery",
-   "discrete manufacturing",
    "automotive",
    "aerospace",
    "energy",
-   "electronics"
+   "manufacturing"
   ],
   "cta_typen": [
    "preise",
    "kontakt_vertrieb",
-   "video",
    "sonstiges",
    "sonstiges",
    "sonstiges",
-   "preise",
    "sonstiges",
    "sonstiges",
    "sonstiges"
@@ -1478,23 +1431,20 @@
    "cloud_und_saas",
    "digitaler_zwilling",
    "design_review",
+   "zusammenarbeit",
    "plm_integration",
+   "ki_und_agenten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "ki_und_agenten",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
-   "service_und_wartung",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "fast saas plm",
    "scalable to your needs",
    "secure cloud plm",
    "reduce cost of ownership",
-   "get started quickly",
-   "all operations managed by siemens"
+   "preconfigured best practices",
+   "instant-on for quick time-to-value"
   ],
   "branchen": [
    "battery",
@@ -1508,46 +1458,39 @@
    "testversion",
    "dokumentation",
    "download",
-   "event",
-   "newsletter",
    "sonstiges"
   ],
   "hauptbotschaft": "Experience cloud PLM software as a service (SaaS) with Teamcenter X. Try the most trusted product lifecycle management (PLM) software for free!"
  },
  "https://www.3ds.com/3dexperience": {
   "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling",
    "ki_und_agenten",
-   "ar_vr",
-   "service_und_wartung",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "plm_integration",
-   "sdk_und_api",
-   "cloud_und_saas",
+   "digitaler_zwilling",
+   "multi_cad_formate",
+   "zusammenarbeit",
+   "sicherheit_und_datenschutz",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "kosten_und_roi",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
    "faster product development",
-   "unified environment",
-   "sovereign ai",
-   "governed agents",
+   "unified ai environment",
+   "sovereign ai governance",
    "physics-validated data",
-   "auditable processes"
+   "multi-agent orchestration",
+   "enterprise knowledge retention"
   ],
   "branchen": [
    "aerospace",
    "automotive",
    "energy",
-   "defense",
    "manufacturing",
-   "education"
+   "defense",
+   "construction"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -1555,7 +1498,6 @@
    "dokumentation",
    "download",
    "video",
-   "newsletter",
    "sonstiges"
   ],
   "hauptbotschaft": "3DEXPERIENCE brings together virtual companions, collective intelligence and science-grade AI in one unified environment, supporting faster product development."
@@ -1583,21 +1525,25 @@
   ],
   "wertversprechen": [
    "eine zentrale einheitliche umgebung",
-   "browserbasiert",
-   "sichere zusammenarbeit",
+   "browserbasiert auf jedem gerät",
    "cloud-basierte plattform",
-   "echtzeit-kollaboration",
-   "einheitliches datenmodell"
+   "einheitliche kollaborative umgebung",
+   "virtual twin experience",
+   "nachhaltige innovation"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "energy",
-   "manufacturing"
+   "fertigung",
+   "energie",
+   "transport"
   ],
   "cta_typen": [
-   "sonstiges",
+   "dokumentation",
    "kontakt_vertrieb",
+   "download",
+   "event",
+   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Die 3DEXPERIENCE Plattform führt alle Facetten Ihres Unternehmens in einer zentralen Plattform zusammen, um die Zusammenarbeit zu fördern, die Ausführung zu optimieren und Innovationen voranzutreiben."
@@ -1612,7 +1558,6 @@
    "digitaler_zwilling",
    "ki_und_agenten",
    "ar_vr",
-   "service_und_wartung",
    "fertigung_und_produktion",
    "vertrieb_und_marketing",
    "plm_integration",
@@ -1627,56 +1572,66 @@
    "single version of truth",
    "real-time collaboration",
    "cloud-based platform",
-   "secure environment",
-   "unified data model",
-   "accelerate innovation"
+   "unified environment",
+   "virtual twin experience",
+   "sustainable innovation"
   ],
   "branchen": [
    "aerospace",
-   "architecture",
-   "automotive",
-   "energy",
    "construction",
+   "automotive",
    "manufacturing",
-   "urban planning"
+   "urban planning",
+   "energy",
+   "industrial equipment"
   ],
   "cta_typen": [
    "download",
    "kontakt_vertrieb",
    "event",
-   "video"
+   "sonstiges",
+   "sonstiges"
   ],
-  "hauptbotschaft": "The 3DEXPERIENCE platform brings together all aspects of your business in a single platform to increase collaboration, improve execution and accelerate innovation"
+  "hauptbotschaft": "The 3DEXPERIENCE platform brings together all aspects of your business in a single platform to increase collaboration, improve execution and accelerate innovation."
  },
  "https://www.3ds.com/virtual-twin": {
   "themen": [
    "digitaler_zwilling",
+   "ki_und_agenten",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
+   "plm_integration",
    "sicherheit_und_datenschutz",
-   "kosten_und_roi",
-   "nachhaltigkeit"
+   "skalierbarkeit_enterprise",
+   "nachhaltigkeit",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "real-time simulation",
    "sustainable innovation",
    "predictive insights",
-   "end-to-end lifecycle",
-   "collaborative environment",
-   "fast insights, smarter decisions"
+   "system-level simulations",
+   "digital counterpart",
+   "optimized performance"
   ],
   "branchen": [
-   "manufacturing industries",
-   "life sciences & healthcare",
-   "infrastructure & cities",
-   "marine & offshore",
-   "transportation & mobility"
+   "manufacturing",
+   "life sciences",
+   "healthcare",
+   "infrastructure",
+   "cities",
+   "marine",
+   "offshore",
+   "transportation",
+   "mobility"
   ],
   "cta_typen": [
    "demo",
    "testversion",
    "kontakt_vertrieb",
-   "video",
    "dokumentation",
    "download",
    "event",
@@ -1684,16 +1639,28 @@
    "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Virtual Twin Experiences drive the transition to a sustainable, generative economy with science-based virtual twins."
+  "hauptbotschaft": "Explore how virtual twins go beyond digital twins by simulating real-time behavior and evolution, optimizing design and processes for sustainable innovation."
  },
  "https://www.3ds.com/de/virtual-twin": {
   "themen": [
    "digitaler_zwilling",
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
    "ki_und_agenten",
    "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "nachhaltigkeit"
+   "nachhaltigkeit",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "cloudbasierte virtual twin experience",
@@ -1704,54 +1671,44 @@
    "virtual twin as a service"
   ],
   "branchen": [
-   "fertigung",
-   "life sciences",
-   "gesundheitswesen",
-   "infrastruktur",
-   "stadtplanung",
-   "schiffbau",
-   "fahrzeugbau",
-   "mobilität"
+   "automotive",
+   "aerospace",
+   "construction",
+   "healthcare",
+   "manufacturing",
+   "infrastructure"
   ],
   "cta_typen": [
    "demo",
-   "testversion",
-   "kontakt_vertrieb",
-   "video",
-   "dokumentation",
    "download",
-   "event",
-   "preise",
-   "newsletter",
-   "sonstiges"
+   "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "Betreten Sie die Welt der Virtual Twin Experiences jenseits der Digital Twins und optimieren Sie Produktivität und Nachhaltigkeit in verschiedenen Branchen."
+  "hauptbotschaft": "Betreten Sie die Welt der Virtual Twin Experiences jenseits der Digital Twins. Erfahren Sie, wie die Lösungen von Dassault Systèmes die Produktivität und Nachhaltigkeit in verschiedenen Branchen optimieren."
  },
  "https://www.nvidia.com/en-us/omniverse/": {
   "themen": [
    "digitaler_zwilling",
    "ki_und_agenten",
    "fertigung_und_produktion",
+   "streaming_grosser_daten",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "physical ai simulation",
+   "simulation-ready worlds",
    "agent-ready workflows",
    "gpu-accelerated physics",
-   "simulation-ready worlds",
    "openusd interoperability",
    "real-time rendering"
   ],
   "branchen": [
    "industrial",
    "manufacturing",
-   "automotive",
    "robotics",
+   "automotive",
    "energy",
    "aerospace"
   ],
@@ -1771,36 +1728,35 @@
    "ki_und_agenten",
    "ar_vr",
    "fertigung_und_produktion",
-   "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
+   "streaming_grosser_daten",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
+   "modulare bibliotheken",
+   "agentenfähige tools",
    "gpu-beschleunigte physik",
-   "nvidia rtx rendering",
-   "sensorsimulation",
+   "nvidia rtx-rendering",
    "openusd-interoperabilität",
-   "simulationsfähige assets",
-   "agentenfähige workflows"
+   "simulationsfähige 3d-daten"
   ],
   "branchen": [
-   "automotive",
    "industrie",
+   "automotive",
    "fertigung",
    "robotik",
    "energie",
    "logistik"
   ],
   "cta_typen": [
-   "demo",
    "testversion",
+   "demo",
+   "dokumentation",
    "download",
    "video",
-   "dokumentation",
    "event",
    "sonstiges"
   ],
@@ -1810,46 +1766,44 @@
   "themen": [
    "digitaler_zwilling",
    "ki_und_agenten",
-   "ar_vr",
-   "fertigung_und_produktion",
-   "service_und_wartung",
-   "vertrieb_und_marketing",
-   "plm_integration",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
+   "plm_integration",
+   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "kosten_und_roi",
-   "nachhaltigkeit"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "ki-fähige digitale zwillinge",
    "physikalisch genaue simulation",
    "beschleunigte entwicklung",
    "echtzeit-rendering",
-   "integration mit openusd",
-   "physische ki-testfelder"
+   "openusd-basiert",
+   "integration mit ai"
   ],
   "branchen": [
    "automotive",
-   "data_center",
+   "data center",
    "energy",
    "manufacturing",
    "retail",
-   "consumer_goods",
-   "science_and_research",
+   "consumer goods",
+   "science",
+   "research",
    "telecommunications"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "newsletter",
    "demo",
-   "video",
    "dokumentation",
+   "video",
    "download",
    "event",
-   "preise",
    "sonstiges"
   ],
   "hauptbotschaft": "Erstellen Sie physikalisch genaue, KI-fähige digitale Zwillinge mit OpenUSD und NVIDIA Omniverse."
@@ -1858,32 +1812,31 @@
   "themen": [
    "design_review",
    "zusammenarbeit",
-   "digitaler_zwilling",
    "ki_und_agenten",
    "plm_integration",
-   "streaming_grosser_daten",
+   "browserbasiert",
+   "digitaler_zwilling",
    "sicherheit_und_datenschutz",
    "kosten_und_roi"
   ],
   "wertversprechen": [
    "ai-powered design reviews",
-   "faster decision-making",
-   "automated knowledge capture",
+   "faster decision making",
+   "automated issue tracking",
+   "centralized knowledge",
    "real-time collaboration",
-   "single source of truth",
-   "reduced copq"
+   "plm integration"
   ],
   "branchen": [
    "automotive",
-   "industrial",
+   "industrial equipment",
    "manufacturing",
    "energy",
-   "engineering"
+   "electronics"
   ],
   "cta_typen": [
    "demo",
    "kontakt_vertrieb",
-   "video",
    "dokumentation",
    "sonstiges"
   ],
@@ -1911,28 +1864,24 @@
    "single source of truth",
    "ai-powered suggestions",
    "secure cloud integration",
-   "real-time collaboration"
+   "multi-cad formats"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "industrial equipment",
    "energy",
-   "medical devices"
+   "consumer goods"
   ],
   "cta_typen": [
    "demo",
    "testversion",
    "kontakt_vertrieb",
-   "video",
    "dokumentation",
    "download",
-   "event",
-   "preise",
-   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "CoLab is AI-powered engineering collaboration that accelerates design reviews and turns institutional knowledge into actionable insights."
+  "hauptbotschaft": "CoLab helps engineering teams review designs, capture feedback, compare revisions, and make faster decisions using AI-powered collaboration."
  },
  "https://www.colabsoftware.com/product/comparisons": {
   "themen": [
@@ -1942,17 +1891,17 @@
    "streaming_grosser_daten",
    "multi_cad_formate",
    "plm_integration",
-   "sicherheit_und_datenschutz",
    "sdk_und_api",
-   "cloud_und_saas"
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "side-by-side viewing",
    "automated difference highlighting",
-   "faster design reviews",
-   "pull feedback forward",
-   "full context comparison",
-   "no tool switching"
+   "faster design validation",
+   "unified file review",
+   "feedback continuity",
+   "browser-based access"
   ],
   "branchen": [],
   "cta_typen": [
@@ -1966,29 +1915,29 @@
   "themen": [
    "design_review",
    "zusammenarbeit",
-   "plm_integration",
    "streaming_grosser_daten",
    "multi_cad_formate",
+   "plm_integration",
    "sicherheit_und_datenschutz",
-   "sdk_und_api",
-   "cloud_und_saas",
+   "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "30% shorter lead times",
-   "8 figures annual cost savings",
-   "15% copq improvement",
-   "4x faster supplier reviews",
-   "$3m savings in one va event",
-   "no software installation"
+   "faster design reviews",
+   "no software installation",
+   "single source of truth",
+   "design review",
+   "cloud-based collaboration",
+   "real-time feedback tracking"
   ],
   "branchen": [
-   "hardware engineering",
    "automotive",
    "aerospace",
-   "industrial equipment"
+   "industrial equipment",
+   "manufacturing"
   ],
   "cta_typen": [
+   "kontakt_vertrieb",
    "demo",
    "kontakt_vertrieb"
   ],
@@ -1996,25 +1945,33 @@
  },
  "https://www.colabsoftware.com/product-updates": {
   "themen": [
-   "browserbasiert",
-   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
+   "ki_und_agenten",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
    "plm_integration",
-   "sdk_und_api"
+   "digitaler_zwilling"
   ],
   "wertversprechen": [
-   "browserbasiert",
-   "multi_cad_formate",
-   "design_review",
-   "zusammenarbeit",
-   "plm_integration",
-   "sdk_und_api"
+   "design review",
+   "ai-powered insights",
+   "seamless cad integration",
+   "real-time feedback",
+   "centralized knowledge",
+   "automated reminders"
   ],
-  "branchen": [],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "industrial equipment",
+   "energy",
+   "consumer goods"
+  ],
   "cta_typen": [
-   "kontakt_vertrieb",
    "demo",
+   "kontakt_vertrieb",
    "sonstiges"
   ],
   "hauptbotschaft": "Dive into new features, enhancements, and fixes in our most recent product updates."
@@ -2022,23 +1979,23 @@
  "https://www.colabsoftware.com/product-design-cad-collaboration-for-mechanical-engineers": {
   "themen": [
    "browserbasiert",
+   "streaming_grosser_daten",
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "plm_integration",
-   "digitaler_zwilling",
+   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
-   "twice-as-fast design reviews",
+   "faster design reviews",
    "full mechanical context",
    "standardized collaboration",
-   "native cad-plm integrations",
-   "revision control",
-   "metadata capture"
+   "native cad integrations",
+   "twice-as-fast reviews",
+   "plm integration"
   ],
   "branchen": [
    "automotive",
@@ -2049,10 +2006,9 @@
   ],
   "cta_typen": [
    "demo",
-   "kontakt_vertrieb",
-   "sonstiges"
+   "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "CoLab is the best collaborative CAD tool for enterprises building complex products, enabling faster, standardized design reviews with full mechanical context and native integrations with CAD and PLM systems."
+  "hauptbotschaft": "CoLab is the best collaborative CAD software for enterprises building complex products, enabling faster, standardized design reviews with full mechanical context and integration across CAD and PLM systems."
  },
  "https://www.colabsoftware.com/a-step-by-step-roadmap-for-implementing-advanced-product-quality-planning": {
   "themen": [
@@ -2061,6 +2017,7 @@
    "plm_integration",
    "digitaler_zwilling",
    "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
@@ -2074,14 +2031,45 @@
   "branchen": [
    "manufacturing",
    "automotive",
-   "industrial",
-   "engineering"
+   "industrial"
   ],
   "cta_typen": [
    "demo",
    "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "Master Advanced Product Quality Planning with this comprehensive roadmap that guides your product from concept to production through five structured stages."
+  "hauptbotschaft": "Master Advanced Product Quality Planning with this comprehensive roadmap that breaks APQP into manageable stages from planning to continuous improvement for manufacturing."
+ },
+ "https://www.colabsoftware.com/product/onboarding": {
+  "themen": [
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration",
+   "ki_und_agenten",
+   "streaming_grosser_daten",
+   "digitaler_zwilling",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "faster design reviews",
+   "no software installation",
+   "single source of truth",
+   "design review",
+   "ai-powered error detection",
+   "streaming large data"
+  ],
+  "branchen": [
+   "industrial",
+   "manufacturing",
+   "engineering"
+  ],
+  "cta_typen": [
+   "demo",
+   "kontakt_vertrieb",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "See how teams use CoLab from day one to improve design communication and review workflows."
  },
  "https://aps.autodesk.com/viewer-sdk": {
   "themen": [
@@ -2098,8 +2086,8 @@
    "interactive controls",
    "easy sharing",
    "customizable interface",
-   "cloud integration",
-   "multi-cad support"
+   "multi-cad support",
+   "cloud integration"
   ],
   "branchen": [],
   "cta_typen": [
@@ -2110,16 +2098,17 @@
  "https://viewer.autodesk.com/": {
   "themen": [
    "browserbasiert",
+   "streaming_grosser_daten",
    "multi_cad_formate",
    "design_review",
-   "zusammenarbeit",
-   "cloud_und_saas"
+   "zusammenarbeit"
   ],
   "wertversprechen": [
    "free online viewer",
    "no software installation",
-   "supports multiple cad formats",
-   "browser-based access"
+   "multi-cad formats",
+   "streaming large data",
+   "browser-based"
   ],
   "branchen": [],
   "cta_typen": [
@@ -2127,7 +2116,7 @@
   ],
   "hauptbotschaft": "Autodesk Viewer is a free online viewer for 2D and 3D designs including AutoCAD DWG, DXF, Revit RVT and Inventor IPT, as well as STEP, SolidWorks, CATIA and others."
  },
- "https://hololight.com/": {
+ "https://www.autodesk.com/products/fusion-360/overview": {
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
@@ -2135,7 +2124,127 @@
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
+   "ki_und_agenten",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
    "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "integrated design and manufacturing",
+   "cloud-based collaboration",
+   "single source of truth",
+   "ai-powered automation",
+   "scalable for teams of all sizes",
+   "end-to-end product development"
+  ],
+  "branchen": [
+   "manufacturing",
+   "electronics",
+   "industrial design",
+   "mechanical engineering",
+   "product development"
+  ],
+  "cta_typen": [
+   "testversion",
+   "download",
+   "kontakt_vertrieb",
+   "dokumentation",
+   "preise",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Autodesk Fusion is a platform for 3D CAD, modeling, manufacturing, industrial design, electronics, and mechanical engineering, offering integrated design, manufacturing, electronics, and data management in a single solution."
+ },
+ "https://www.autodesk.com/products/fusion-360/fusion-manage": {
+  "themen": [
+   "cloud_und_saas",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "easy to implement",
+   "cloud plm",
+   "ai-powered canvas",
+   "real-time collaboration",
+   "flexible workflows",
+   "secure cloud storage"
+  ],
+  "branchen": [
+   "manufacturing",
+   "consumer product development",
+   "mechanical design",
+   "material handling",
+   "biogas upgrading",
+   "thermal technology"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "preise",
+   "sonstiges",
+   "download",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Cloud product lifecycle management that enhances workflows and improves collaboration for everyone involved in product development with integrated PLM processes, collaborative BOM and property editing, change and release management, and more."
+ },
+ "https://www.autodesk.com/de/products/fusion-360/overview": {
+  "themen": [
+   "browserbasiert",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "fertigung_und_produktion",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "einheitliche funktionen",
+   "integriertes pdm und plm",
+   "automatisierte zeichnungen",
+   "cloud-basiert",
+   "kollaborative arbeitsabläufe",
+   "sichere datenverwaltung"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "consumer goods",
+   "electronics",
+   "industrial design",
+   "manufacturing"
+  ],
+  "cta_typen": [
+   "testversion",
+   "preise",
+   "demo",
+   "dokumentation",
+   "download",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Autodesk Fusion ist nicht einfach nur CAD, sondern die Zukunft der Konstruktion und Fertigung."
+ },
+ "https://hololight.com/": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "ar_vr",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
@@ -2151,18 +2260,18 @@
    "central orchestration"
   ],
   "branchen": [
-   "automotive",
-   "aerospace",
+   "industrial",
+   "engineering",
+   "manufacturing",
    "energy",
-   "industrial manufacturing",
-   "engineering services"
+   "construction",
+   "technology"
   ],
   "cta_typen": [
    "download",
    "kontakt_vertrieb",
    "video",
    "dokumentation",
-   "event",
    "sonstiges"
   ],
   "hauptbotschaft": "Radically decoupling software from hardware makes Hololight's XR streaming technology the strategic decision for global XR scalability."
@@ -2172,61 +2281,52 @@
    "browserbasiert",
    "streaming_grosser_daten",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "plm_integration",
    "digitaler_zwilling",
-   "ar_vr",
-   "service_und_wartung",
-   "fertigung_und_produktion",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "skalierbarkeit_enterprise",
    "vertrieb_und_marketing",
-   "kosten_und_roi"
+   "service_und_wartung"
   ],
   "wertversprechen": [
    "data sovereignty by architecture",
    "air-gapped deployment",
    "on-premise deployment",
-   "device-agnostic access",
-   "no data on devices",
-   "centralized control"
+   "device-agnostic streaming",
+   "secure pixel streaming",
+   "centralized management"
   ],
   "branchen": [
    "defense",
    "aerospace"
   ],
   "cta_typen": [
-   "demo",
-   "testversion",
    "kontakt_vertrieb",
-   "video",
+   "demo",
    "dokumentation",
    "download",
    "event",
-   "preise",
-   "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Hololight is the only complete, independent enterprise XR streaming infrastructure on the market, designed for defense and aerospace organizations where classified data cannot leave the network."
+  "hauptbotschaft": "Hololight provides a secure XR streaming infrastructure for defense and aerospace, keeping classified data within your infrastructure through pixel streaming."
  },
  "https://hololight.com/bilfinger-redefining-industrial-planning-with-ar-solutions": {
   "themen": [
+   "digitaler_zwilling",
    "design_review",
    "zusammenarbeit",
-   "digitaler_zwilling",
    "ar_vr",
-   "fertigung_und_produktion",
-   "service_und_wartung",
    "plm_integration",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "streaming_grosser_daten"
   ],
   "wertversprechen": [
-   "1:1 scale on-site validation",
-   "eliminate spatial deception",
    "high-precision reviews",
-   "immediate feedback loop",
+   "1:1 scale validation",
    "spatial certainty",
-   "technical transparency"
+   "early conflict detection",
+   "improved collaboration",
+   "reduced errors"
   ],
   "branchen": [
    "industrial",
@@ -2237,34 +2337,36 @@
   "cta_typen": [
    "video",
    "kontakt_vertrieb",
-   "dokumentation",
-   "kontakt_vertrieb",
-   "dokumentation",
-   "dokumentation",
+   "download",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges",
    "kontakt_vertrieb"
   ],
-  "hauptbotschaft": "Bilfinger uses Hololight’s 3D viewer to optimize industrial plant design, brownfield overlays, and collaborative 3D reviews."
+  "hauptbotschaft": "Bilfinger redefines industrial plant design and brownfield projects with high-precision AR solutions powered by Hololight’s 3D viewer."
  },
  "https://hololight.com/industries/automotive": {
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
+   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
    "plm_integration",
-   "ar_vr",
+   "sdk_und_api",
+   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
    "high-fidelity xr streaming",
-   "no physical prototypes",
-   "cross-location collaboration",
+   "real-scale visualization",
+   "reduced physical prototypes",
+   "collaboration across locations",
    "secure data protection",
-   "real-time design validation",
-   "scalable xr infrastructure"
+   "seamless tool integration"
   ],
   "branchen": [
    "automotive"
@@ -2272,10 +2374,8 @@
   "cta_typen": [
    "kontakt_vertrieb",
    "sonstiges",
-   "sonstiges",
-   "sonstiges",
-   "event",
-   "download"
+   "dokumentation",
+   "sonstiges"
   ],
   "hauptbotschaft": "Hololight brings high-fidelity XR automotive development to your team: review full-scale models, validate concepts early, and collaborate across locations."
  },
@@ -2288,27 +2388,28 @@
    "zusammenarbeit",
    "digitaler_zwilling",
    "plm_integration",
+   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "faster design cycles",
    "fewer physical prototypes",
-   "seamless scaling across sites",
-   "no hardware limitations",
-   "centralized management",
-   "secure data handling"
+   "seamless scaling",
+   "real-time collaboration",
+   "high-fidelity visualization",
+   "reduced production costs"
   ],
   "branchen": [
    "manufacturing",
    "automotive",
-   "engineering",
-   "industrial",
-   "energy"
+   "aerospace",
+   "energy",
+   "industrial"
   ],
   "cta_typen": [
-   "kontakt_vertrieb",
    "kontakt_vertrieb",
    "sonstiges"
   ],
@@ -2318,14 +2419,10 @@
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
+   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
-   "ki_und_agenten",
-   "ar_vr",
-   "service_und_wartung",
-   "vertrieb_und_marketing",
-   "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
@@ -2335,23 +2432,24 @@
   "wertversprechen": [
    "pixel-streaming technology",
    "no data on devices",
-   "high-end visual effects",
    "device-agnostic deployment",
-   "centralized management",
+   "high-end visual effects",
+   "enterprise scalability",
    "secure data handling"
   ],
   "branchen": [
    "automotive",
+   "industrial",
    "aerospace",
-   "industrial equipment",
    "manufacturing",
+   "energy",
    "defense"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
    "download",
-   "sonstiges",
-   "sonstiges",
+   "video",
+   "dokumentation",
    "sonstiges"
   ],
   "hauptbotschaft": "Hololight's proprietary XR streaming technology pixel-streams VR and AR applications from cloud or on-premise servers to any major headset."
@@ -2376,26 +2474,25 @@
    "full-scale visualization",
    "no polygon reduction",
    "real-time collaboration",
+   "multi-cad support",
    "streaming large data",
-   "multi-cad formats",
-   "zero model preparation"
+   "enterprise scalability"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "industrial equipment",
+   "industrial manufacturing",
    "energy",
-   "manufacturing",
    "engineering"
   ],
   "cta_typen": [
    "demo",
    "kontakt_vertrieb",
    "download",
-   "video",
+   "sonstiges",
    "dokumentation"
   ],
-  "hauptbotschaft": "View full-scale, high-complexity CAD models in AR and VR with Hololight’s 3D CAD viewer."
+  "hauptbotschaft": "View full-scale, high-complexity CAD models in AR and VR with Hololight’s 3D CAD viewer without polygon reduction or time-consuming data preparation."
  },
  "https://hololight.com/use-cases/sustainment-maintenance": {
   "themen": [
@@ -2405,7 +2502,6 @@
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
-   "service_und_wartung",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
@@ -2414,39 +2510,38 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
+   "streaming large data",
+   "multi-cad formats",
    "secure data handling",
-   "no data on headsets",
-   "full model complexity",
-   "centralized updates",
-   "air-gapped deployment",
-   "multi-vendor headset support"
+   "enterprise scalability",
+   "on-premise deployment",
+   "no data on headsets"
   ],
   "branchen": [
    "aerospace",
-   "defense",
-   "aviation"
+   "defense"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "video",
+   "testversion",
    "dokumentation",
    "download",
-   "sonstiges",
-   "preise"
+   "event",
+   "sonstiges"
   ],
-  "hauptbotschaft": "XR for aerospace sustainment starts with the streaming layer, enabling secure, high-fidelity 3D visualization on enterprise headsets without data leaving your infrastructure."
+  "hauptbotschaft": "Hololight enables enterprise-scale XR for aerospace sustainment and maintenance by streaming high-fidelity 3D data from on-premise or air-gapped infrastructure to headsets without transferring sensitive data."
  },
  "http://www.aveva.com/": {
   "themen": [
    "digitaler_zwilling",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
-   "zusammenarbeit",
-   "plm_integration",
-   "ki_und_agenten",
-   "kosten_und_roi",
    "skalierbarkeit_enterprise",
-   "nachhaltigkeit"
+   "ki_und_agenten",
+   "zusammenarbeit",
+   "design_review",
+   "plm_integration",
+   "sicherheit_und_datenschutz"
   ],
   "wertversprechen": [
    "end-to-end digital insights",
@@ -2458,17 +2553,16 @@
   ],
   "branchen": [
    "chemicals",
-   "power and utilities",
+   "power_and_utilities",
    "epc",
    "manufacturing",
-   "oil and gas"
+   "oil_and_gas"
   ],
   "cta_typen": [
-   "event",
+   "kontakt_vertrieb",
    "dokumentation",
    "kontakt_vertrieb",
-   "video",
-   "dokumentation"
+   "kontakt_vertrieb"
   ],
   "hauptbotschaft": "At AVEVA, we work with you and harness the power of our ecosystem, to deliver solutions and expertise to optimize engineering, operations and performance."
  },
@@ -2476,12 +2570,11 @@
   "themen": [
    "browserbasiert",
    "streaming_grosser_daten",
+   "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
    "ki_und_agenten",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
@@ -2494,8 +2587,8 @@
    "unlimited clients",
    "lower pricing model",
    "architectural flexibility",
-   "future-proof operations",
-   "scalable across sites"
+   "future-proof design",
+   "scalable licensing"
   ],
   "branchen": [
    "industrial",
@@ -2506,19 +2599,32 @@
   "cta_typen": [
    "kontakt_vertrieb",
    "download",
-   "event",
+   "preise",
+   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Explore flexible AVEVA InTouch HMI pricing with unlimited tags and clients to scale efficiently across sites at a lower cost."
  },
  "https://www.aveva.com/ja-jp/info/intouch-hmi-pricing/": {
   "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "ar_vr",
+   "service_und_wartung",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "plm_integration",
+   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "design_review",
-   "zusammenarbeit",
-   "digitaler_zwilling"
+   "nachhaltigkeit",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "unlimited tags",
@@ -2536,22 +2642,49 @@
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "dokumentation",
-   "sonstiges"
+   "dokumentation"
   ],
-  "hauptbotschaft": "AVEVA InTouch HMIの新しい価格設定モデルにより、無制限のタグ、クライアント、およびアーキテクチャの完全な柔軟性を低価格で利用可能。"
+  "hauptbotschaft": "AVEVA InTouch HMIの新しい価格設定により、無制限のタグ、クライアント、およびアーキテクチャの完全な柔軟性を低価格モデルで利用可能になります。"
  },
  "https://www.aveva.com/en/our-industrial-life/type/article/modular-construction-a-storied-alternative-for-epc-firms/": {
   "themen": [
-   "browserbasiert",
-   "streaming_grosser_daten",
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
    "fertigung_und_produktion",
-   "vertrieb_und_marketing",
+   "sicherheit_und_datenschutz",
+   "nachhaltigkeit"
+  ],
+  "wertversprechen": [
+   "faster project timelines",
+   "reduced on-site risks",
+   "lower environmental impact",
+   "improved efficiency",
+   "scalable offsite production",
+   "better resource management"
+  ],
+  "branchen": [
+   "oil and gas",
+   "energy",
+   "nuclear",
+   "mining",
+   "chemicals",
+   "infrastructure"
+  ],
+  "cta_typen": [
+   "newsletter",
+   "sonstiges",
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Modular construction offers EPC firms a proven, efficient alternative for building in remote and challenging environments, combining offsite manufacturing with modern technology to improve speed, safety, and sustainability."
+ },
+ "https://www.aveva.com/en/solutions/": {
+  "themen": [
+   "digitaler_zwilling",
+   "design_review",
+   "zusammenarbeit",
    "plm_integration",
-   "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
@@ -2559,54 +2692,17 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "offsite manufacturing",
-   "reduced project timelines",
-   "improved safety",
-   "lower environmental impact",
-   "better resource efficiency",
-   "scalable project execution"
-  ],
-  "branchen": [
-   "energy",
-   "oil_and_gas",
-   "mining",
-   "nuclear",
-   "construction",
-   "industrial_manufacturing"
-  ],
-  "cta_typen": [
-   "newsletter"
-  ],
-  "hauptbotschaft": "Modular construction offers EPC firms a proven, efficient, and sustainable alternative for building in remote and challenging environments."
- },
- "https://www.aveva.com/en/solutions/": {
-  "themen": [
-   "digitaler_zwilling",
-   "zusammenarbeit",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi",
-   "nachhaltigkeit",
-   "plm_integration",
-   "browserbasiert",
-   "streaming_grosser_daten",
-   "design_review"
-  ],
-  "wertversprechen": [
    "optimize value",
    "increase efficiency",
    "maximize collaboration",
-   "balance operating expenses",
-   "customize data visualization",
-   "flexible purchasing"
+   "streamline operations",
+   "flexible purchasing",
+   "digital maturity calculator"
   ],
   "branchen": [
-   "energy",
-   "chemicals",
-   "oil and gas",
-   "marine",
-   "power",
-   "process industries"
+   "industrial",
+   "plant",
+   "facilities"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -2621,17 +2717,12 @@
   "themen": [
    "digitaler_zwilling",
    "ki_und_agenten",
-   "sicherheit_und_datenschutz",
-   "plm_integration",
-   "kosten_und_roi",
-   "nachhaltigkeit",
+   "design_review",
    "zusammenarbeit",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "service_und_wartung",
-   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
-   "design_review"
+   "nachhaltigkeit",
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "sustainable future",
@@ -2642,15 +2733,16 @@
    "real-time monitoring"
   ],
   "branchen": [
-   "oil_gas_and_energy",
-   "power_and_utilities",
+   "oil and gas",
+   "energy",
+   "power and utilities",
    "chemicals",
    "infrastructure",
    "marine",
-   "mining_metal_minerals",
+   "mining",
    "manufacturing",
    "transportation",
-   "engineering_procurement_and_construction"
+   "engineering procurement and construction"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -2662,28 +2754,32 @@
  },
  "https://www.aveva.com/fr-fr/solutions/": {
   "themen": [
-   "cloud_und_saas",
    "digitaler_zwilling",
+   "cloud_und_saas",
    "ki_und_agenten",
-   "zusammenarbeit",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
    "nachhaltigkeit",
-   "kosten_und_roi"
+   "kosten_und_roi",
+   "design_review",
+   "zusammenarbeit",
+   "plm_integration"
   ],
   "wertversprechen": [
-   "flexibilité totale",
-   "accès sécurisé",
-   "intelligence artificielle industrielle",
-   "optimisation de la stratégie",
-   "collaboration plus intelligente",
-   "soutien aux odd"
+   "optimise value",
+   "improve performance",
+   "enhance sustainability",
+   "secure access",
+   "ai-powered",
+   "flexible deployment"
   ],
-  "branchen": [],
+  "branchen": [
+   "industrie",
+   "usines",
+   "installations"
+  ],
   "cta_typen": [
    "kontakt_vertrieb",
    "dokumentation",
-   "sonstiges",
    "sonstiges"
   ],
   "hauptbotschaft": "Nos solutions logicielles apportent une valeur ajoutée et favorisent la durabilité à l'aide de technologies et de connaissances qui permettent d'améliorer continuellement les activités des usines et des installations."
@@ -2691,22 +2787,20 @@
  "https://www.aveva.com/ja-jp/solutions/": {
   "themen": [
    "digitaler_zwilling",
-   "plm_integration",
-   "cloud_und_saas",
    "sicherheit_und_datenschutz",
+   "cloud_und_saas",
    "skalierbarkeit_enterprise",
    "kosten_und_roi",
-   "nachhaltigkeit",
    "zusammenarbeit",
-   "design_review"
+   "nachhaltigkeit"
   ],
   "wertversprechen": [
-   "hohe operationelle effizienz",
-   "flexible software usage",
-   "sichere saas-plattform",
-   "optimierte kosten und risiken",
-   "schnelle datenvisualisierung",
-   "unterstützung der sdgs"
+   "höhere betriebseffizienz",
+   "optimierte kosten",
+   "sicherheit und datenschutz",
+   "skalierbarkeit enterprise",
+   "digital twin",
+   "kollaboration"
   ],
   "branchen": [
    "manufacturing",
@@ -2723,9 +2817,11 @@
  },
  "https://www.synera.io/": {
   "themen": [
+   "ki_und_agenten",
+   "plm_integration",
    "design_review",
    "zusammenarbeit",
-   "plm_integration",
+   "digitaler_zwilling",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
@@ -2734,26 +2830,25 @@
   ],
   "wertversprechen": [
    "precise deterministic workflows",
-   "no stack changes required",
    "cut cost and dev time",
-   "on your infrastructure",
+   "no stack change",
    "90 days to production",
-   "inspectable results"
+   "up to 95% time saved",
+   "99% faster engineering cycles"
   ],
   "branchen": [
    "automotive",
    "aerospace",
    "industrial",
-   "engineering"
+   "manufacturing"
   ],
   "cta_typen": [
-   "preise",
    "kontakt_vertrieb",
    "demo",
    "video",
    "download",
    "event",
-   "newsletter",
+   "preise",
    "sonstiges"
   ],
   "hauptbotschaft": "Deploy specialized AI agents across 76+ CAx and PLM tools. Precise, deterministic workflows that cut cost and dev time without changing your stack."
@@ -2765,7 +2860,6 @@
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
-   "digitaler_zwilling",
    "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
@@ -2774,24 +2868,27 @@
    "kosten_und_roi"
   ],
   "wertversprechen": [
-   "maximum flexibility",
+   "unparalleled flexibility",
    "resource utilization",
    "cost-effectiveness",
+   "maximum efficiency",
    "seamless operations",
-   "instant token returns",
-   "efficient cross-team collaboration"
+   "instant token returns"
   ],
   "branchen": [
    "automotive",
    "engineering",
-   "industrial"
+   "industrial",
+   "manufacturing"
   ],
   "cta_typen": [
    "preise",
    "kontakt_vertrieb",
    "demo",
    "video",
-   "sonstiges"
+   "kontakt_vertrieb",
+   "kontakt_vertrieb",
+   "preise"
   ],
   "hauptbotschaft": "Find all about the pricing of Synera and the advantages of the token-based licensing system. It gives engineers the full flexibility they need."
  },
@@ -2816,14 +2913,14 @@
    "speed up design iterations",
    "automate everything",
    "integrated 3d viewer",
-   "connect 90+ tools",
+   "connect your tools",
    "customizable nodes"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "industrial",
    "manufacturing",
+   "industrial design",
    "energy",
    "consumer goods"
   ],
@@ -2832,29 +2929,17 @@
    "kontakt_vertrieb",
    "demo",
    "video",
-   "sonstiges",
-   "sonstiges",
-   "sonstiges",
-   "sonstiges",
-   "preise",
-   "sonstiges",
-   "sonstiges",
-   "preise"
+   "sonstiges"
   ],
   "hauptbotschaft": "Model your product development steps in a simple visual editor and integrate the CAE tools you know and rely on."
  },
  "https://www.synera.ai/de/plattform": {
   "themen": [
    "browserbasiert",
-   "streaming_grosser_daten",
    "multi_cad_formate",
    "design_review",
    "zusammenarbeit",
    "digitaler_zwilling",
-   "ki_und_agenten",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "plm_integration",
    "sdk_und_api",
    "cloud_und_saas",
    "sicherheit_und_datenschutz",
@@ -2863,23 +2948,22 @@
   ],
   "wertversprechen": [
    "keine programmierung erforderlich",
-   "speed up of design iterations",
-   "integrierter 3d-viewer",
-   "über 1000 integrierte nodes",
-   "fernsteuerung von cad-tools",
-   "skriptunterstützung über python"
+   "zeit sparen",
+   "qualität steigern",
+   "alle visualisieren",
+   "tools verbinden",
+   "personalisieren und erweitern"
   ],
   "branchen": [
    "automotive",
    "aerospace",
-   "industrie",
-   "fertigung",
-   "energie",
-   "maschinenbau"
+   "manufacturing",
+   "energy",
+   "industrial"
   ],
   "cta_typen": [
-   "demo",
    "kontakt_vertrieb",
+   "demo",
    "video",
    "sonstiges"
   ],
@@ -2890,24 +2974,23 @@
    "design_review",
    "zusammenarbeit",
    "plm_integration",
-   "digitaler_zwilling",
-   "ki_und_agenten",
+   "sdk_und_api",
+   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
   ],
   "wertversprechen": [
    "prozessautomatisierung",
-   "beschleunigte produktentwicklung",
+   "produktentwicklung beschleunigen",
    "maßgeschneiderte lösungen",
-   "langfristige kundenbeziehungen",
    "qualitätsgarantie",
-   "erstklassige dienstleistungen"
+   "langfristige kundenbeziehungen",
+   "skalierung ohne zusätzliche ressourcen"
   ],
   "branchen": [
    "automotive",
-   "engineering",
-   "industrie"
+   "engineering"
   ],
   "cta_typen": [
    "kontakt_vertrieb",
@@ -2922,20 +3005,18 @@
   "themen": [
    "ki_und_agenten",
    "design_review",
+   "fertigung_und_produktion",
    "digitaler_zwilling",
    "plm_integration",
-   "kosten_und_roi",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "zusammenarbeit"
+   "kosten_und_roi"
   ],
   "wertversprechen": [
    "practical assessment framework",
-   "actionable insights",
-   "faster stakeholder alignment",
+   "actionable ai roadmap",
    "tailored scoring tool",
    "ready-to-use presentation deck",
-   "reduced ai risk"
+   "faster stakeholder alignment"
   ],
   "branchen": [
    "manufacturing"
@@ -2945,25 +3026,24 @@
    "kontakt_vertrieb",
    "demo",
    "video",
-   "newsletter",
-   "sonstiges"
+   "newsletter"
   ],
-  "hauptbotschaft": "Discover 20 Gartner®-evaluated AI use cases for design and engineering in manufacturing and prioritize AI investments with a practical assessment framework."
+  "hauptbotschaft": "Discover 20 Gartner®-evaluated AI use cases for design and engineering in manufacturing with a practical assessment framework to prioritize AI investments."
  },
  "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality": {
   "themen": [
    "ki_und_agenten",
    "design_review",
-   "digitaler_zwilling",
+   "zusammenarbeit",
    "plm_integration",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "streaming_grosser_daten",
+   "multi_cad_formate",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
-   "reduce errors",
-   "improve product quality",
-   "free engineers for strategic work",
    "automate repetitive tasks",
+   "improve product quality",
+   "free engineers for strategy",
    "ai-ready platform",
    "unified software ecosystem"
   ],
@@ -2979,28 +3059,26 @@
    "demo",
    "video",
    "download",
-   "newsletter",
-   "sonstiges"
+   "preise"
   ],
   "hauptbotschaft": "AI-powered workflow automates crankshaft FEM analysis, reducing errors, improving product quality, and freeing engineers for strategic work."
  },
  "https://www.synera.ai/focused-case-study/design-automation-for-production-equipment": {
   "themen": [
    "design_review",
-   "zusammenarbeit",
    "fertigung_und_produktion",
-   "digitaler_zwilling",
-   "plm_integration",
    "ki_und_agenten",
-   "kosten_und_roi"
+   "plm_integration",
+   "digitaler_zwilling",
+   "sicherheit_und_datenschutz"
   ],
   "wertversprechen": [
-   "80% time savings",
+   "80% development time savings",
    "60% lighter",
-   "enhanced ergonomics",
+   "increased ergonomics",
    "faster design iterations",
    "automation of tool design",
-   "innovation enablement"
+   "additive manufacturing integration"
   ],
   "branchen": [
    "automotive",
@@ -3013,41 +3091,38 @@
    "demo",
    "video",
    "download",
-   "newsletter",
-   "sonstiges"
+   "preise"
   ],
   "hauptbotschaft": "Synera automates automotive production tool design, reducing costs and enhancing performance with additive manufacturing."
  },
  "https://www.visualcomponents.com/": {
   "themen": [
+   "digitaler_zwilling",
    "design_review",
    "zusammenarbeit",
-   "digitaler_zwilling",
    "fertigung_und_produktion",
-   "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
+   "browserbasiert",
+   "multi_cad_formate",
    "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
    "faster design reviews",
    "error-free robot programs",
    "virtual commissioning",
-   "collaborative planning",
+   "collaborative decision-making",
    "ready-made cad components",
-   "digital twin simulation"
+   "digital twin"
   ],
   "branchen": [
-   "automotive",
-   "aerospace",
    "industrial automation",
    "manufacturing",
+   "system integration",
    "logistics",
-   "energy",
-   "heavy industry"
+   "aerospace",
+   "automotive"
   ],
   "cta_typen": [
    "demo",
@@ -3055,33 +3130,30 @@
    "video",
    "dokumentation",
    "download",
-   "event",
    "preise",
    "newsletter",
    "sonstiges"
   ],
-  "hauptbotschaft": "Fastest way from concept to reality."
+  "hauptbotschaft": "Fastest way from concept to reality. Designed for manufacturing professionals and built on a powerful, flexible and easy-to-use platform."
  },
  "https://www.visualcomponents.com/products/": {
   "themen": [
    "digitaler_zwilling",
-   "fertigung_und_produktion",
    "design_review",
    "zusammenarbeit",
+   "fertigung_und_produktion",
    "plm_integration",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi",
    "browserbasiert",
-   "streaming_grosser_daten"
+   "streaming_grosser_daten",
+   "multi_cad_formate"
   ],
   "wertversprechen": [
-   "simple visual powerful",
-   "fast easy compatible",
+   "simple design reviews",
    "error-free robot programs",
-   "find bottlenecks before factory floor",
-   "reduce risk boost efficiency",
-   "accelerate production"
+   "digital twin in manufacturing",
+   "streaming large data",
+   "multi-cad formats",
+   "collaboration"
   ],
   "branchen": [
    "industrial automation",
@@ -3090,11 +3162,10 @@
    "system integrators"
   ],
   "cta_typen": [
-   "demo",
+   "video",
    "kontakt_vertrieb",
    "download",
-   "newsletter",
-   "sonstiges"
+   "newsletter"
   ],
   "hauptbotschaft": "Visual Components' manufacturing simulation and robot offline programming software enhances your production process at every step."
  },
@@ -3107,17 +3178,15 @@
    "vertrieb_und_marketing",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise"
+   "cloud_und_saas"
   ],
   "wertversprechen": [
    "easy production management",
    "powerful simulation tools",
    "offline programming",
-   "collaborative design",
+   "design review",
    "virtual commissioning",
-   "faster proposal turnaround"
+   "sales acceleration"
   ],
   "branchen": [
    "industrial automation",
@@ -3128,11 +3197,11 @@
   ],
   "cta_typen": [
    "kontakt_vertrieb",
-   "video",
-   "download",
    "sonstiges",
-   "newsletter",
-   "sonstiges"
+   "sonstiges",
+   "download",
+   "video",
+   "newsletter"
   ],
   "hauptbotschaft": "Design and manage your production systems with ease, no matter where you are."
  },
@@ -3142,24 +3211,20 @@
    "zusammenarbeit",
    "digitaler_zwilling",
    "fertigung_und_produktion",
-   "vertrieb_und_marketing",
    "plm_integration",
-   "cloud_und_saas",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "multi_cad_formate",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
-   "collaborate with ease",
-   "execute with confidence",
-   "speed up design-to-deployment",
-   "minimize risks",
-   "faster investment payback",
-   "optimize production efficiency"
+   "design review",
+   "faster deployment",
+   "reduced risks",
+   "personalized proposals",
+   "faster payback",
+   "design for manufacturability"
   ],
   "branchen": [
-   "industrial automation",
-   "manufacturing",
-   "engineering"
+   "industrial automation"
   ],
   "cta_typen": [
    "video",
@@ -3174,10 +3239,7 @@
    "digitaler_zwilling",
    "design_review",
    "fertigung_und_produktion",
-   "zusammenarbeit",
    "plm_integration",
-   "streaming_grosser_daten",
-   "multi_cad_formate",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi"
@@ -3185,7 +3247,7 @@
   "wertversprechen": [
    "single platform",
    "realistic simulations",
-   "free-to-use models",
+   "offline robot programming",
    "accelerate design",
    "reduce time to market",
    "improve efficiency"
@@ -3211,20 +3273,21 @@
  },
  "https://www.visualcomponents.com/expertise-in-manufacturing-production-design-since-1999/": {
   "themen": [
+   "fertigung_und_produktion",
    "digitaler_zwilling",
-   "design_review",
    "zusammenarbeit",
+   "design_review",
    "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise"
   ],
   "wertversprechen": [
-   "25 years innovation",
-   "global impact",
-   "shared passion",
-   "clear vision",
-   "hard work",
-   "international success"
+   "innovation in manufacturing",
+   "production design expertise",
+   "global business support",
+   "25 years of experience"
   ],
   "branchen": [
    "industrial automation",
@@ -3235,9 +3298,9 @@
   "cta_typen": [
    "video",
    "kontakt_vertrieb",
+   "sonstiges",
    "download",
-   "newsletter",
-   "sonstiges"
+   "newsletter"
   ],
   "hauptbotschaft": "For 25 years, we’ve been at the forefront of innovation in manufacturing production design, helping businesses around the world bring their ideas to life."
  },
@@ -3252,32 +3315,28 @@
    "multi_cad_formate",
    "plm_integration",
    "sdk_und_api",
-   "cloud_und_saas",
-   "sicherheit_und_datenschutz",
-   "skalierbarkeit_enterprise",
-   "kosten_und_roi"
+   "cloud_und_saas"
   ],
   "wertversprechen": [
-   "simple and visual",
-   "powerful simulation",
-   "fast and easy",
+   "simpler design",
+   "visual verification",
    "error-free programming",
-   "multi-device access",
-   "web-based access"
+   "streaming large data",
+   "multi-cad formats",
+   "digital twin"
   ],
   "branchen": [
    "manufacturing",
    "automotive",
-   "industrial equipment",
-   "electronics",
-   "heavy machinery"
+   "machinery",
+   "industrial automation"
   ],
   "cta_typen": [
-   "download",
+   "testversion",
    "kontakt_vertrieb",
-   "event",
    "newsletter",
-   "sonstiges",
+   "dokumentation",
+   "download",
    "sonstiges"
   ],
   "hauptbotschaft": "Visual Components' manufacturing simulation and robot offline programming software enhances your production process at every step."
@@ -3287,17 +3346,17 @@
    "fertigung_und_produktion",
    "design_review",
    "digitaler_zwilling",
-   "ar_vr",
    "plm_integration",
-   "streaming_grosser_daten"
+   "ar_vr",
+   "cloud_und_saas"
   ],
   "wertversprechen": [
-   "einfach visuell leistungsstark",
-   "schnell einfach universell",
-   "erlebe wie nie zuvor",
-   "mühelos entwerfen validieren",
-   "optimiere roboterarbeiten",
-   "minimiere risiken"
+   "einfach visuell",
+   "leistungsstark",
+   "schnell einfach",
+   "universell einsetzbar",
+   "präsentation in vr",
+   "3d-fertigungssimulation"
   ],
   "branchen": [
    "automotive",
@@ -3307,8 +3366,7 @@
   ],
   "cta_typen": [
    "demo",
-   "testversion",
-   "kontakt_vertrieb",
+   "sonstiges",
    "download",
    "newsletter",
    "sonstiges"
@@ -3317,26 +3375,24 @@
  },
  "http://www.emerson.com": {
   "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
    "digitaler_zwilling",
    "ki_und_agenten",
-   "plm_integration",
    "sicherheit_und_datenschutz",
    "skalierbarkeit_enterprise",
    "kosten_und_roi",
-   "nachhaltigkeit",
-   "design_review",
-   "zusammenarbeit",
-   "fertigung_und_produktion",
-   "vertrieb_und_marketing",
-   "service_und_wartung"
+   "nachhaltigkeit"
   ],
   "wertversprechen": [
    "optimize performance",
+   "unlock critical data",
+   "modernize operations",
+   "drive operational excellence",
    "connected operations",
-   "long-term operational excellence",
-   "minimize business disruption",
-   "real-time reliable data",
-   "data-driven ai era"
+   "real-time reliable data"
   ],
   "branchen": [
    "power",
@@ -3349,13 +3405,244 @@
    "kontakt_vertrieb",
    "dokumentation",
    "video",
-   "sonstiges",
-   "event",
    "download",
    "newsletter",
-   "demo",
-   "preise"
+   "sonstiges"
   ],
   "hauptbotschaft": "Emerson delivers leading automation solutions and technology to help industries innovate for a safer, smarter and more sustainable world."
+ },
+ "http://www.rockwellautomation.com": {
+  "themen": [
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "region-specific solutions",
+   "global product access"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "sonstiges",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Select a region to find products and solutions specific to your country or territory."
+ },
+ "https://www.siemens.com/": {
+  "themen": [
+   "digitaler_zwilling",
+   "ki_und_agenten",
+   "sicherheit_und_datenschutz",
+   "plm_integration",
+   "cloud_und_saas",
+   "fertigung_und_produktion",
+   "vertrieb_und_marketing",
+   "design_review"
+  ],
+  "wertversprechen": [
+   "ai for engineering tasks",
+   "digital twin in real world",
+   "end-to-end automation",
+   "sustainable impact",
+   "real-time operations",
+   "collaborative innovation"
+  ],
+  "branchen": [
+   "education",
+   "agriculture",
+   "energy",
+   "infrastructure",
+   "manufacturing",
+   "transportation"
+  ],
+  "cta_typen": [
+   "testversion",
+   "demo",
+   "video",
+   "dokumentation",
+   "download",
+   "event",
+   "preise",
+   "newsletter",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Siemens drives innovation in industry, infrastructure and mobility through digital transformation."
+ },
+ "https://www.siemens.com/en-us/content/performance-measuring-comparison/": {
+  "themen": [
+   "digitaler_zwilling",
+   "sicherheit_und_datenschutz",
+   "design_review",
+   "zusammenarbeit",
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz"
+  ],
+  "wertversprechen": [
+   "unbiased performance data",
+   "energy efficiency",
+   "superior contaminant control",
+   "optimized user comfort",
+   "digital twin simulation",
+   "real-world testing"
+  ],
+  "branchen": [
+   "research",
+   "laboratory",
+   "industrial",
+   "healthcare",
+   "education"
+  ],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "video",
+   "kontakt_vertrieb"
+  ],
+  "hauptbotschaft": "Project PEARL delivers unbiased, comprehensive performance data to optimize laboratory ventilation for safety, energy efficiency, and occupant comfort."
+ },
+ "https://www.siemens.com/en-us/content/automation-product-pricelist-poland/": {
+  "themen": [
+   "cloud_und_saas",
+   "plm_integration",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi",
+   "skalierbarkeit_enterprise"
+  ],
+  "wertversprechen": [
+   "check prices and configurations",
+   "automatic program updates",
+   "online access to full portfolio",
+   "fast e-invoicing",
+   "direct product ordering"
+  ],
+  "branchen": [
+   "industrial automation",
+   "building automation",
+   "energy"
+  ],
+  "cta_typen": [
+   "download",
+   "preise",
+   "sonstiges"
+  ],
+  "hauptbotschaft": "Download the pricing program where you can check prices* and configurations of industrial automation, building automation and energy products."
+ },
+ "https://www.siemens.com/en-us/products/fonds-invest/alternative-investments/": {
+  "themen": [
+   "kosten_und_roi",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "plm_integration",
+   "cloud_und_saas"
+  ],
+  "wertversprechen": [
+   "high long-term returns",
+   "risk-optimized portfolios",
+   "global private assets",
+   "systematic diversification",
+   "active portfolio management"
+  ],
+  "branchen": [
+   "financial services",
+   "institutional investing",
+   "pension funds"
+  ],
+  "cta_typen": [
+   "sonstiges"
+  ],
+  "hauptbotschaft": "We structure, develop, and actively manage global, high-yield, and risk-optimized private asset portfolios for our institutional clients."
+ },
+ "https://www.siemens.com/en-us/products/designcenter/solid-edge/pricing/": {
+  "themen": [
+   "browserbasiert",
+   "streaming_grosser_daten",
+   "design_review",
+   "zusammenarbeit",
+   "ki_und_agenten",
+   "plm_integration",
+   "sdk_und_api",
+   "cloud_und_saas",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "cloud-based design",
+   "ai assistance",
+   "integrated data management",
+   "collaboration across teams",
+   "automatic updates",
+   "flexible token packs"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion",
+   "preise",
+   "dokumentation"
+  ],
+  "hauptbotschaft": "Explore flexible subscription pricing and package options to get started with Designcenter Solid Edge."
+ },
+ "https://www.siemens.com/en-us/products/polarion/polarion-x/plans-pricing/": {
+  "themen": [
+   "cloud_und_saas",
+   "plm_integration",
+   "design_review",
+   "zusammenarbeit",
+   "digitaler_zwilling",
+   "skalierbarkeit_enterprise",
+   "sicherheit_und_datenschutz",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "cloud-based deployment",
+   "flexible pricing",
+   "faster updates",
+   "enhanced collaboration",
+   "compliance assurance",
+   "streamlined development"
+  ],
+  "branchen": [],
+  "cta_typen": [
+   "kontakt_vertrieb",
+   "testversion"
+  ],
+  "hauptbotschaft": "Polarion X delivers cloud-based software lifecycle management with flexible pricing plans."
+ },
+ "https://www.siemens.com/en-us/products/nx-manufacturing/offerings/compare-features/": {
+  "themen": [
+   "cloud_und_saas",
+   "multi_cad_formate",
+   "design_review",
+   "zusammenarbeit",
+   "fertigung_und_produktion",
+   "plm_integration",
+   "sdk_und_api",
+   "sicherheit_und_datenschutz",
+   "skalierbarkeit_enterprise",
+   "kosten_und_roi"
+  ],
+  "wertversprechen": [
+   "cost effective",
+   "scalable and flexible",
+   "cloud collaboration",
+   "secured access",
+   "simplified it",
+   "powerful machining capabilities"
+  ],
+  "branchen": [
+   "automotive",
+   "aerospace",
+   "manufacturing",
+   "moldmaking",
+   "injection molding",
+   "precision engineering"
+  ],
+  "cta_typen": [
+   "dokumentation",
+   "testversion",
+   "testversion"
+  ],
+  "hauptbotschaft": "NX X Manufacturing offers cloud-based CAD/CAM with flexibility, security, and scalability to streamline deployment and boost productivity."
  }
 }
