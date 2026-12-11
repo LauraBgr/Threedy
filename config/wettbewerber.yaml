@@ -19,6 +19,8 @@ einstellungen:
   max_eigene_meldungen: 6          # neueste Presse-/Blogseiten von der Firmenwebsite (nur bei sitemap: true)
   rhythmus: weekly (Mondays)       # nur Anzeige im Dashboard; der echte Takt steht in .github/workflows/woechentlich.yml
   pause_sekunden: 2                # Wartezeit zwischen zwei Abrufen derselben Website
+  archiv_max_alter_tage: 21        # sperrt eine Website den Abruf (z. B. 403 aus GitHub), wird die Kopie aus dem Internet Archive genommen, wenn sie höchstens so alt ist
+  seiten_ausschliessen: [product-tour, guest-user, login, signin, sign-in, signup, sign-up]   # Sitemap-Seiten mit diesen Wortteilen auslassen (Touren, Logins: kaum Text)
   seiten_stichworte: [pricing, preise, compare, comparison, vergleich, alternative, product, products, solution, solutions, platform, industr, use-case, usecase, visuali, viewer, digital-twin, produkt, loesung, losung, plattform, spare-part, ersatzteil, point-cloud, documentation]
 
 wettbewerber:

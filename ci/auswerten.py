@@ -167,7 +167,7 @@ def auswerten(cfg, protokoll=print):
                 a = bereinigen(ersatz_auswertung(s)); a["ersatz"] = True
                 if not mit_ki:
                     cache[schluessel] = a
-        firmen[info["firma"]]["seiten"].append({"url": url, "region": info["region"], "datum": info["datum"], "titel": s["titel"], **a})
+        firmen[info["firma"]]["seiten"].append({"url": url, "region": info["region"], "datum": info["datum"], "titel": s["titel"], "archiv": s.get("archiv", ""), **a})
     schreib_json(DATEN / "analyse_cache.json", cache)
 
     # Zusammenfassen je Firma
@@ -241,7 +241,7 @@ def auswerten(cfg, protokoll=print):
                 "firmen": list(firmen.values()), "luecken": luecken, "markt": markt, "radar": radar_daten, "ki_sichtbarkeit": sichtbarkeit, "ads_keywords": ads,
                 "scorecard": bewertung.scorecard(list(firmen.values()), log), "kpis": bewertung.kpis(cfg, list(firmen.values()), luecken, log, lauf.get("fehler", []), ads),
                 "beleg_arten": BELEG_ARTEN, "toene": TOENE, "aenderungen": log[:60],
-                "fehler": lauf.get("fehler", []), "themenliste": THEMEN, "cta_typen": CTA_TYPEN}
+                "fehler": lauf.get("fehler", []), "archiv": lauf.get("archiv", []), "themenliste": THEMEN, "cta_typen": CTA_TYPEN}
 
     # KI-Zusammenfassung
     if mit_ki:

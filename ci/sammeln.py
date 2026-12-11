@@ -46,14 +46,80 @@ def abrufen(url, pause=2.0):
     """Holt eine Seite höflich: robots.txt, Pause pro Website, Zeitlimit."""
     if not darf_abrufen(url):
         raise PermissionError("robots.txt verbietet den Abruf")
-    host = urlparse(url).netloc
+    _warten(urlparse(url).netloc, pause)
+    r = SITZUNG.get(url, timeout=25)
+    r.raise_for_status()
+    return r
+
+
+# ---------- Ersatzweg über das Internet Archive ----------
+# Manche Websites (z. B. Autodesk, Rockwell) sperren Abrufe aus Rechenzentren wie GitHub Actions (403),
+# obwohl robots.txt sie erlaubt und sie von einem normalen Anschluss aus gehen. Dann holt das System die
+# Seite aus der Wayback Machine von archive.org: eine öffentliche Kopie, die das Archiv selbst abgerufen hat.
+# Gibt es dort keine aktuelle Kopie, bittet es das Archiv, eine neue anzulegen ("Save Page Now").
+# robots.txt gilt weiter: eine dort verbotene Seite wird auch nicht über das Archiv geholt.
+ARCHIV_BEI = {401, 403, 405, 429, 451, 503}   # HTTP-Fehler, bei denen sich der Ersatzweg lohnt
+
+
+class ArchivAntwort:
+    """Verhält sich wie eine requests-Antwort (text, content), merkt sich aber den Stand der Archivkopie."""
+    def __init__(self, r, stand):
+        self.text, self.content, self.status_code, self.archiv_stand = r.text, r.content, r.status_code, stand
+
+
+def _archiv_suchen(url):
+    """Neueste Kopie in der Wayback Machine: (Zeitstempel JJJJMMTThhmmss, Datum JJJJ-MM-TT) oder None."""
+    r = SITZUNG.get("https://archive.org/wayback/available", params={"url": url, "timestamp": dt.date.today().strftime("%Y%m%d")}, timeout=30)
+    k = (r.json().get("archived_snapshots") or {}).get("closest") or {}
+    if not k.get("available") or str(k.get("status")) != "200":
+        return None
+    ts = k["timestamp"]
+    return ts, f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"
+
+
+def aus_archiv(url, max_alter_tage=21, neu_anlegen=True):
+    """Seite aus der Wayback Machine holen, nur wenn die Kopie höchstens max_alter_tage alt ist."""
+    grenze = (dt.date.today() - dt.timedelta(days=max_alter_tage)).isoformat()
+    treffer = _archiv_suchen(url)
+    if (not treffer or treffer[1] < grenze) and neu_anlegen:
+        try:   # Archiv um eine frische Kopie bitten; das dauert oft 20–60 Sekunden
+            _warten("web.archive.org", 5)
+            r = SITZUNG.get("https://web.archive.org/save/" + url, timeout=120)
+            # Das Archiv leitet auf die neue Kopie weiter (/web/JJJJMMTThhmmss/…); die Suche kennt sie erst Stunden später
+            m = re.search(r"/web/(\d{14})/", r.url) if r.ok else None
+            if m:
+                ts = m.group(1)
+                treffer = ts, f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}"
+        except requests.RequestException:
+            pass
+    if not treffer or treffer[1] < grenze:
+        raise LookupError(f"keine Archivkopie der letzten {max_alter_tage} Tage")
+    _warten("web.archive.org", 3)
+    # "id_" liefert das Original-HTML ohne die Leiste der Wayback Machine
+    r = SITZUNG.get(f"https://web.archive.org/web/{treffer[0]}id_/{url}", timeout=60)
+    r.raise_for_status()
+    return ArchivAntwort(r, treffer[1])
+
+
+def _warten(host, pause):
     warten = pause - (time.time() - _letzter_abruf.get(host, 0))
     if warten > 0:
         time.sleep(warten)
     _letzter_abruf[host] = time.time()
-    r = SITZUNG.get(url, timeout=25)
-    r.raise_for_status()
-    return r
+
+
+def abrufen_oder_archiv(url, pause=2.0, max_alter_tage=21):
+    """Erst direkt abrufen; sperrt die Website den Abruf, die Kopie aus dem Internet Archive nehmen."""
+    try:
+        return abrufen(url, pause)
+    except (requests.HTTPError, requests.ConnectionError, requests.Timeout) as ex:
+        status = getattr(getattr(ex, "response", None), "status_code", None)
+        if status is not None and status not in ARCHIV_BEI:
+            raise
+        try:
+            return aus_archiv(url, max_alter_tage)
+        except Exception as ex2:
+            raise RuntimeError(f"{str(ex)[:120]} · Internet Archive: {str(ex2)[:80]}") from ex
 
 
 def _host(u):
@@ -95,10 +161,11 @@ def sitemap_eintraege(start, pause, max_sitemaps=12):
     return list(eintraege.items())
 
 
-def seiten_aus_sitemap(start, stichworte, maximal, pause):
+def seiten_aus_sitemap(start, stichworte, maximal, pause, ausschliessen=()):
     """Produkt- und Lösungsseiten aus der Sitemap: passende Stichworte, kurze Pfade (Übersichtsseiten) zuerst."""
     sperr = re.compile(r"/(blog|post|news|press|career|jobs|event|webinar|tag|author|legal|privacy|imprint|impressum)", re.I)
-    passend = [u for u, _ in sitemap_eintraege(start, pause) if any(s in u.lower() for s in stichworte) and not sperr.search(u)]
+    passend = [u for u, _ in sitemap_eintraege(start, pause) if any(s in u.lower() for s in stichworte) and not sperr.search(u)
+               and not any(a in u.lower() for a in ausschliessen)]
     vorrang = re.compile(r"pric|preis|compar|vergleich|alternative", re.I)   # Preis- und Vergleichsseiten zuerst (Projektvorgabe)
     passend.sort(key=lambda u: (not vorrang.search(urlparse(u).path), urlparse(u).path.count("/"), len(u)))
     return passend[:maximal]
@@ -153,7 +220,7 @@ def sammeln(cfg, protokoll=print):
     e = cfg["einstellungen"]
     heute = dt.date.today().isoformat()
     stand = lies_json(DATEN / "stand.json", {})   # url -> {fingerabdruck, datum, datei}
-    fehler, aenderungen, seiten_gesamt = [], [], 0
+    fehler, aenderungen, archiv, seiten_gesamt = [], [], [], 0
     for w in cfg["wettbewerber"]:
         name = w["name"]
         protokoll(f"– {name}")
@@ -162,7 +229,8 @@ def sammeln(cfg, protokoll=print):
             ziele.append({"url": s["url"], "region": s.get("region", w["region"])})
         if w.get("sitemap"):
             try:
-                for u in seiten_aus_sitemap(w["start"], e["seiten_stichworte"], e["max_seiten_pro_firma"], e["pause_sekunden"]):
+                for u in seiten_aus_sitemap(w["start"], e["seiten_stichworte"], e["max_seiten_pro_firma"], e["pause_sekunden"],
+                                            [a.lower() for a in e.get("seiten_ausschliessen", [])]):
                     if u not in [z["url"] for z in ziele]:
                         ziele.append({"url": u, "region": w["region"]})
             except Exception as ex:
@@ -170,8 +238,12 @@ def sammeln(cfg, protokoll=print):
         for z in ziele[: e["max_seiten_pro_firma"]]:
             url = z["url"]
             try:
-                r = abrufen(url, e["pause_sekunden"])
+                r = abrufen_oder_archiv(url, e["pause_sekunden"], e.get("archiv_max_alter_tage", 21))
                 inhalt = seite_zerlegen(r.text, url)
+                if getattr(r, "archiv_stand", None):
+                    inhalt["archiv"] = r.archiv_stand
+                    archiv.append({"firma": name, "url": url, "stand": r.archiv_stand})
+                    protokoll(f"   ↺ {url}: direkt gesperrt, Kopie aus dem Internet Archive vom {r.archiv_stand}")
                 if len(inhalt["text"]) < 200:
                     raise ValueError("kaum Text auf der Seite (evtl. nur per JavaScript geladen)")
             except Exception as ex:
@@ -196,6 +268,6 @@ def sammeln(cfg, protokoll=print):
     fehler += news.sammeln(cfg, protokoll)
     schreib_json(DATEN / "stand.json", stand)
     aufraeumen(stand, behalten=e.get("schnappschuesse_behalten", 8))
-    lauf = {"datum": heute, "seiten": seiten_gesamt, "fehler": fehler, "aenderungen": aenderungen}
+    lauf = {"datum": heute, "seiten": seiten_gesamt, "fehler": fehler, "aenderungen": aenderungen, "archiv": archiv}
     schreib_json(DATEN / "letzter_lauf.json", lauf)
     return lauf

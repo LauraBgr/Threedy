@@ -703,8 +703,9 @@ function sources(m) {
     el("div", { class: "tags" }, [["findings_pages.csv", "Pages: headlines, keywords, claims, CTAs, proof points"], ["findings_news.csv", "News and press items"], ["changes.csv", "Change log"]]
       .map(([d, t]) => el("a", { class: "tag", href: d, download: d, title: t }, "⬇ " + d)))));
   if (D.fehler.length) m.append(el("div", { class: "hinweis" }, el("strong", {}, `${D.fehler.length} ${D.fehler.length === 1 ? "item" : "items"} could not be captured: `), D.fehler.map((x) => el("div", {}, `${x.firma}: ${x.url} · ${FEHLER(x.fehler)}`))));
+  if ((D.archiv || []).length) m.append(el("div", { class: "hinweis" }, el("strong", {}, `${D.archiv.length} ${D.archiv.length === 1 ? "page blocks" : "pages block"} automated access from GitHub, so the latest copy from the Internet Archive (archive.org) was used: `), D.archiv.map((x) => el("div", {}, `${x.firma}: ${x.url} · copy of ${x.stand}`))));
   m.append(el("div", { class: "tabwrap" }, el("table", {}, el("tr", {}, el("th", {}, "Company"), el("th", {}, "Region"), el("th", {}, "Page"), el("th", {}, "Type"), el("th", {}, "Language"), el("th", {}, "Captured")),
-    firmen.flatMap((f) => f.seiten.map((p) => el("tr", {}, el("td", {}, f.name), el("td", {}, region(p.region)), el("td", {}, el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.titel || p.url)), el("td", {}, PAGETYPES[p.seitentyp] || p.seitentyp), el("td", {}, p.sprache), el("td", {}, p.datum)))))));
+    firmen.flatMap((f) => f.seiten.map((p) => el("tr", {}, el("td", {}, f.name), el("td", {}, region(p.region)), el("td", {}, el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.titel || p.url)), el("td", {}, PAGETYPES[p.seitentyp] || p.seitentyp), el("td", {}, p.sprache), el("td", {}, p.archiv ? `${p.datum} (archive.org copy of ${p.archiv})` : p.datum)))))));
 }
 
 // ---------- Theme toggle ----------

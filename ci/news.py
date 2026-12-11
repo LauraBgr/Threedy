@@ -53,11 +53,28 @@ def _schluessel(titel):
     return re.sub(r"[^a-z0-9äöü]", "", titel.lower())[:70]
 
 
+PAUSE_JE_DIENST = {"news.google.com": 4.0}   # Google News drosselt schnelle Abfolgen (429), deshalb langsamer
+WIEDERHOLEN_NACH = (30, 90, 180)              # Sekunden Wartezeit vor dem 2., 3. und 4. Versuch
+_gedrosselt = {}                              # Dienst -> Zahl der Abfragen, die trotz Wiederholung scheiterten
+
+
 def _rss(url):
-    _pause(urlparse(url).netloc)
-    r = SITZUNG.get(url, timeout=20)
-    r.raise_for_status()
-    return ET.fromstring(r.content)
+    """RSS-Feed holen. Bei 429/503 (zu viele Anfragen) warten und erneut versuchen, wie vom Dienst verlangt."""
+    host = urlparse(url).netloc
+    versuche = WIEDERHOLEN_NACH if _gedrosselt.get(host, 0) < 3 else ()   # nach 3 Fehlschlägen nicht mehr lange warten
+    for i in range(len(versuche) + 1):
+        _pause(host, PAUSE_JE_DIENST.get(host, 1.0))
+        r = SITZUNG.get(url, timeout=20)
+        if r.status_code in (429, 503) and i < len(versuche):
+            angabe = r.headers.get("Retry-After", "")
+            warten = min(int(angabe), 300) if angabe.isdigit() else versuche[i]
+            time.sleep(warten)
+            continue
+        if r.status_code in (429, 503):
+            _gedrosselt[host] = _gedrosselt.get(host, 0) + 1
+        r.raise_for_status()
+        _gedrosselt[host] = 0
+        return ET.fromstring(r.content)
 
 
 def google_news(suche, region, param):
@@ -89,17 +106,32 @@ def bing_news(suche, region, param):
     return out
 
 
+def _buendeln(begriffe, max_laenge=180):
+    """["a", "b c", "d"] -> ["(a) OR (b c) OR (d)"], in Stücken von höchstens max_laenge Zeichen."""
+    gruppen, aktuell = [], []
+    for b in begriffe:
+        if aktuell and len(" OR ".join(aktuell + [f"({b})"])) > max_laenge:
+            gruppen.append(aktuell)
+            aktuell = []
+        aktuell.append(f"({b})")
+    if aktuell:
+        gruppen.append(aktuell)
+    return [g[0][1:-1] if len(g) == 1 else " OR ".join(g) for g in gruppen]
+
+
 def suchen(begriffe, max_alter_tage, protokoll=print):
     """Alle Begriffe in allen Quellen und Märkten suchen, doppelte Artikel zusammenführen."""
     grenze = (dt.date.today() - dt.timedelta(days=max_alter_tage)).isoformat()
     gefunden, fehler = [], []
-    for suche in begriffe:
+    auftraege = [("Bing News", bing_news, s) for s in begriffe]
+    # Google: Begriffe einer Firma als ODER-Suche bündeln, das spart etwa zwei Drittel der Anfragen (weniger 429)
+    auftraege += [("Google News", google_news, s) for s in _buendeln(begriffe)]
+    for quelle, f, suche in auftraege:
         for region, g_param, b_param in MAERKTE:
-            for quelle, f in (("Google News", google_news), ("Bing News", bing_news)):
-                try:
-                    gefunden += f(suche, region, g_param if f is google_news else b_param)
-                except Exception as ex:
-                    fehler.append(f"{quelle} {region} '{suche}': {str(ex)[:80]}")
+            try:
+                gefunden += f(suche, region, g_param if f is google_news else b_param)
+            except Exception as ex:
+                fehler.append(f"{quelle} {region} '{suche}': {str(ex)[:80]}")
     eindeutig = {}
     for a in sorted(gefunden, key=lambda a: (bool(a["auszug"]), a["datum"]), reverse=True):   # Einträge mit Auszug bevorzugen
         if not a["titel"] or (a["datum"] and a["datum"] < grenze):
