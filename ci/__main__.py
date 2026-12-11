@@ -1,15 +1,23 @@
-"""Aufruf: python -m ci [alles|sammeln|auswerten|seite|modelle|keywords <Berichte.xlsx>]"""
+"""Usage: python -m ci [all|collect|analyze|build|models|keywords <reports.xlsx>]
+
+all       collect + analyze + build (default, this is what the weekly GitHub run does)
+collect   fetch pages and news (data/)
+analyze   AI analysis, comparison, gaps, summary (data/ergebnis.json)
+build     rebuild the dashboard and CSV files (docs/)
+models    list the AI models the configured key may use
+keywords  import Google Ads keyword reports into config/keywords.yaml
+The old German command names (alles, sammeln, auswerten, seite, modelle) still work.
+"""
 import os
 import sys
-from pathlib import Path
 
-import yaml
+from .pfade import WURZEL, load_config
 
-from .pfade import CONFIG, WURZEL
+ALIASE = {"alles": "all", "sammeln": "collect", "auswerten": "analyze", "seite": "build", "modelle": "models"}
 
 
 def lade_env():
-    """Lokale Einstellungen aus .env (auf GitHub kommen sie aus den Secrets)."""
+    """Local settings from .env (on GitHub they come from the repository secrets)."""
     p = WURZEL / ".env"
     if p.exists():
         for zeile in p.read_text(encoding="utf-8").splitlines():
@@ -20,33 +28,37 @@ def lade_env():
 
 def main():
     lade_env()
-    befehl = sys.argv[1] if len(sys.argv) > 1 else "alles"
-    cfg = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
+    befehl = sys.argv[1] if len(sys.argv) > 1 else "all"
+    befehl = ALIASE.get(befehl, befehl)
+    if befehl not in ("all", "collect", "analyze", "build", "models", "keywords"):
+        sys.exit(__doc__)
+    cfg = load_config()
     from . import auswerten, keywords, ki, radar, sammeln, seite
-    if befehl == "keywords":   # Google-Ads-Berichte nach config/keywords.yaml übernehmen
+    if befehl == "keywords":   # import Google Ads reports into config/keywords.yaml
         if len(sys.argv) < 3:
-            sys.exit("Aufruf: python -m ci keywords <Bericht1.xlsx> <Bericht2.xlsx> ...")
+            sys.exit("Usage: python -m ci keywords <report1.xlsx> <report2.xlsx> ...")
         keywords.importieren(sys.argv[2:])
         return
-    cfg["keywords"] = keywords.laden()                    # Threedys Google-Ads-Keywords
-    cfg["wettbewerber"] += radar.auto_wettbewerber(cfg)   # vom Radar automatisch aufgenommene Firmen
-    if befehl == "modelle":
+    cfg["keywords"] = keywords.laden()                    # Threedy's Google Ads keywords
+    cfg["wettbewerber"] += radar.auto_wettbewerber(cfg)   # companies added automatically by the radar
+    if befehl == "models":
         for m in ki.modelle():
             print(m)
         return
-    if befehl in ("alles", "sammeln"):
+    if befehl in ("all", "collect"):
         lauf = sammeln.sammeln(cfg)
-        print(f"Gesammelt: {lauf['seiten']} Seiten, {len(lauf['aenderungen'])} Änderungen, {len(lauf['fehler'])} Fehler")
-    if befehl in ("alles", "auswerten"):
+        print(f"Collected: {lauf['seiten']} pages, {len(lauf['aenderungen'])} changes, {len(lauf['fehler'])} errors, "
+              f"{len(lauf.get('archiv', []))} from the Internet Archive")
+    if befehl in ("all", "analyze"):
         e = auswerten.auswerten(cfg)
-        print(f"Ausgewertet: {sum(len(f['seiten']) for f in e['firmen'])} Seiten ({e['modus']})")
-    if befehl in ("alles", "seite"):
+        print(f"Analyzed: {sum(len(f['seiten']) for f in e['firmen'])} pages ({e['modus']})")
+    if befehl in ("all", "build"):
         print("Dashboard:", seite.bauen())
-    # Exit-Code 1, wenn viele Seiten fehlschlagen → GitHub schickt eine Fehlermail
+    # exit code 1 if no page at all could be fetched -> GitHub sends a failure e-mail
     from .pfade import DATEN, lies_json
     lauf = lies_json(DATEN / "letzter_lauf.json", {})
-    if befehl in ("alles", "sammeln") and lauf and lauf.get("seiten", 0) == 0:
-        sys.exit("Keine einzige Seite abgerufen – bitte Quellen und Netzwerk prüfen.")
+    if befehl in ("all", "collect") and lauf and lauf.get("seiten", 0) == 0:
+        sys.exit("Not a single page could be fetched – please check the sources and the network.")
 
 
 if __name__ == "__main__":

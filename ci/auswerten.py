@@ -1,4 +1,9 @@
-"""Schnappschüsse mit der KI (oder im Ersatzmodus) auswerten und für das Dashboard zusammenfassen."""
+"""Analyze the snapshots with the AI (or in fallback mode) and aggregate them for the dashboard.
+
+The field names and fixed values (themes, CTA types, proof types, tones) are technical keys that are partly German.
+The dashboard shows them with English labels. If you add a theme, add it here (THEMEN) and in prompts/analyze_page.md
+and prompts/analyze_news.md.
+"""
 import datetime as dt
 import hashlib
 import json
@@ -15,7 +20,7 @@ BELEG_ARTEN = ["kundenlogos", "fallstudie", "zahlen", "zertifikat", "auszeichnun
 TOENE = ["technisch", "nutzen_und_roi", "visionaer", "vertrauen_und_sicherheit", "einfach_und_zugaenglich"]
 CTA_TYPEN = ["demo", "testversion", "kontakt_vertrieb", "video", "dokumentation", "download", "event", "preise", "newsletter", "sonstiges"]
 
-# Ersatzmodus: Stichwörter je Thema (englisch und deutsch)
+# fallback mode (no AI): keyword patterns per theme (English and German)
 THEMEN_MUSTER = {
     "browserbasiert": r"browser|web-based|webbasiert|no install|ohne installation|any device",
     "streaming_grosser_daten": r"stream|large (assembl|model|data)|massive|große datenmengen|lightweight|leichtgewicht",
@@ -52,17 +57,22 @@ def _liste(x, n=20):
     return [str(v).strip() for v in (x or []) if str(v).strip()][:n]
 
 
+def _schl(x):
+    """'produkt (product)' -> 'produkt': the AI sometimes repeats the English explanation from the prompt."""
+    return str(x).split(" (")[0].strip().lower()
+
+
 def bereinigen(a):
-    """Antwort der KI auf das feste Format bringen (fehlende Felder ergänzen, falsche Werte entfernen)."""
+    """Bring the AI answer into the fixed format (add missing fields, drop invalid values)."""
     return {
-        "seitentyp": str(a.get("seitentyp", "sonstiges"))[:20],
+        "seitentyp": _schl(a.get("seitentyp", "sonstiges"))[:20],
         "sprache": str(a.get("sprache", ""))[:5],
         "hauptbotschaft": str(a.get("hauptbotschaft", ""))[:300],
         "ueberschriften": _liste(a.get("ueberschriften"), 5),
         "keywords": [k.lower() for k in _liste(a.get("keywords"), 15)],
-        "themen": [t for t in _liste(a.get("themen")) if t in THEMEN],
+        "themen": [t for t in map(_schl, _liste(a.get("themen"))) if t in THEMEN],
         "ctas": _liste(a.get("ctas"), 10),
-        "cta_typen": [c for c in _liste(a.get("cta_typen")) if c in CTA_TYPEN],
+        "cta_typen": [c for c in map(_schl, _liste(a.get("cta_typen"))) if c in CTA_TYPEN],
         "belege": _liste(a.get("belege"), 10),
         "kunden": _liste(a.get("kunden"), 15),
         "branchen": _liste(a.get("branchen"), 10),
@@ -72,8 +82,8 @@ def bereinigen(a):
         "anwendungsfaelle": [w.lower() for w in _liste(a.get("anwendungsfaelle"), 6)],
         "keyword_arten": {k: [w.lower() for w in _liste((a.get("keyword_arten") or {}).get(k) if isinstance(a.get("keyword_arten"), dict) else [], 10)]
                           for k in ("kategorie", "produkt", "problem")},
-        "beleg_arten": [b for b in _liste(a.get("beleg_arten")) if b in BELEG_ARTEN],
-        "ton": a.get("ton") if a.get("ton") in TOENE else "",
+        "beleg_arten": [b for b in map(_schl, _liste(a.get("beleg_arten"))) if b in BELEG_ARTEN],
+        "ton": _schl(a.get("ton", "")) if _schl(a.get("ton", "")) in TOENE else "",
         "klarheit": _zahl(a.get("klarheit")),
     }
 
@@ -86,7 +96,7 @@ def _zahl(x):
 
 
 def synonyme_anwenden(cfg, firmen):
-    """Ähnliche Begriffe zusammenfassen (config: keyword_synonyme), z. B. 'engineering review' -> 'design review'."""
+    """Merge similar terms (config: keyword_synonyms), e.g. 'engineering review' -> 'design review'."""
     ziel = {}
     for haupt, liste in ((cfg.get("keyword_synonyme") or {}).items()):
         for v in liste or []:
@@ -101,7 +111,7 @@ def synonyme_anwenden(cfg, firmen):
 
 
 def ersatz_auswertung(s):
-    """Einfache Auswertung ohne KI, damit der Prototyp auch ohne Schlüssel läuft."""
+    """Simple analysis without AI, so the system also runs without a key."""
     kopf = " ".join([s["titel"], s["beschreibung"], " ".join(s["ueberschriften"])])
     alles = (kopf + " " + s["text"]).lower()
     woerter = [w for w in re.findall(r"[a-zäöüß][a-zäöüß0-9\-]{2,}", kopf.lower()) if w not in STOPP]
@@ -125,18 +135,18 @@ def ersatz_auswertung(s):
 def auswerten(cfg, protokoll=print):
     stand = lies_json(DATEN / "stand.json", {})
     lauf = lies_json(DATEN / "letzter_lauf.json", {"aenderungen": [], "fehler": []})
-    vorlage = (PROMPTS / "seite_auswerten.md").read_text(encoding="utf-8")
-    pv = hashlib.sha256(vorlage.encode()).hexdigest()[:8]   # Prompt geändert = Seiten neu auswerten
-    texte = {}   # Firma -> gesamter Seitentext (für die Keyword-Lücken)
+    vorlage = (PROMPTS / "analyze_page.md").read_text(encoding="utf-8")
+    pv = hashlib.sha256(vorlage.encode()).hexdigest()[:8]   # prompt changed = analyze all pages again
+    texte = {}   # company -> all page text (for the keyword gaps)
     mit_ki = ki.verfuegbar()
-    modus = f"KI ({ki.konfiguration()['modell']})" if mit_ki else "Ersatzmodus ohne KI"
-    protokoll(f"Auswertung im {modus}")
-    cache = lies_json(DATEN / "analyse_cache.json", {})   # fingerabdruck+modus -> auswertung
-    fehlversuche = 0   # nach 3 KI-Fehlern in Folge: Rest im Ersatzmodus, statt stundenlang zu warten
+    modus = f"AI ({ki.konfiguration()['modell']})" if mit_ki else "Fallback mode without AI"
+    protokoll(f"Analysis mode: {modus}")
+    cache = lies_json(DATEN / "analyse_cache.json", {})   # fingerprint + mode -> analysis
+    fehlversuche = 0   # after 3 AI errors in a row: rest in fallback mode instead of waiting for hours
     firmen = {w["name"]: {"name": w["name"], "region": w["region"], "start": w.get("start", ""), "referenz": bool(w.get("referenz")),
                           "automatisch": bool(w.get("automatisch")), "seiten": []}
               for w in cfg["wettbewerber"]}
-    aktuell_ab = (dt.date.today() - dt.timedelta(days=21)).isoformat()   # Seiten, die länger nicht mehr erfasst wurden, zählen nicht mehr
+    aktuell_ab = (dt.date.today() - dt.timedelta(days=21)).isoformat()   # pages not captured for 21 days no longer count
     for url, info in stand.items():
         if info["firma"] not in firmen or info.get("datum", "") < aktuell_ab:
             continue
@@ -148,21 +158,21 @@ def auswerten(cfg, protokoll=print):
         a = cache.get(schluessel)
         if a is None:
             if mit_ki and fehlversuche < 3:
-                prompt = (vorlage.replace("{firma}", s["firma"]).replace("{region}", s["region"]).replace("{url}", url)
-                          .replace("{text}", f"TITEL: {s['titel']}\nBESCHREIBUNG: {s['beschreibung']}\nÜBERSCHRIFTEN: {' | '.join(s['ueberschriften'])}\n"
+                prompt = (vorlage.replace("{company}", s["firma"]).replace("{region}", s["region"]).replace("{url}", url)
+                          .replace("{text}", f"TITLE: {s['titel']}\nDESCRIPTION: {s['beschreibung']}\nHEADINGS: {' | '.join(s['ueberschriften'])}\n"
                                              f"BUTTONS/LINKS: {' | '.join(s['cta_kandidaten'])}\n\n{s['text'][:12000]}"))
                 try:
                     a = bereinigen(ki.fragen(prompt))
                     fehlversuche = 0
-                    protokoll(f"   KI ✓ {s['firma']}: {url}")
+                    protokoll(f"   AI ✓ {s['firma']}: {url}")
                     cache[schluessel] = a
-                    schreib_json(DATEN / "analyse_cache.json", cache)   # sofort sichern, falls der Lauf abbricht
+                    schreib_json(DATEN / "analyse_cache.json", cache)   # save immediately in case the run is interrupted
                 except Exception as ex:
                     fehlversuche += 1
-                    protokoll(f"   KI ! {url}: {ex} → Ersatzmodus")
+                    protokoll(f"   AI ! {url}: {ex} → fallback mode")
                     if fehlversuche == 3:
-                        protokoll("   KI antwortet nicht – restliche Seiten im Ersatzmodus (Schlüssel, Modellname und GWDG-Status prüfen)")
-                    a = bereinigen(ersatz_auswertung(s)); a["ersatz"] = True   # nicht speichern: nächster Lauf fragt die KI erneut
+                        protokoll("   AI not responding – remaining pages in fallback mode (check key, model name and provider status)")
+                    a = bereinigen(ersatz_auswertung(s)); a["ersatz"] = True   # not cached: the next run asks the AI again
             else:
                 a = bereinigen(ersatz_auswertung(s)); a["ersatz"] = True
                 if not mit_ki:
@@ -170,7 +180,7 @@ def auswerten(cfg, protokoll=print):
         firmen[info["firma"]]["seiten"].append({"url": url, "region": info["region"], "datum": info["datum"], "titel": s["titel"], "archiv": s.get("archiv", ""), **a})
     schreib_json(DATEN / "analyse_cache.json", cache)
 
-    # Zusammenfassen je Firma
+    # aggregate per company
     synonyme_anwenden(cfg, firmen)
     for f in firmen.values():
         kw, th, ct = Counter(), Counter(), Counter()
@@ -196,22 +206,22 @@ def auswerten(cfg, protokoll=print):
         f.update(news=n["artikel"], news_analyse=n["analyse"])
     markt = nachrichten.get("_markt", {"artikel": [], "analyse": {}, "gefiltert": []})
     schreib_json(DATEN / "analyse_cache.json", cache)
-    ads = keywords.auswerten(cfg, firmen, texte, nachrichten)   # Threedys Google-Ads-Keywords
+    ads = keywords.auswerten(cfg, firmen, texte, nachrichten)   # Threedy's Google Ads keywords
     radar_daten = radar.pruefen(cfg, nachrichten, cache, mit_ki, protokoll)
     schreib_json(DATEN / "analyse_cache.json", cache)
 
     sichtbarkeit = ki_sichtbarkeit.pruefen(cfg, cache, mit_ki, protokoll)
     schreib_json(DATEN / "analyse_cache.json", cache)
 
-    # Lücken für Threedy
+    # gaps for Threedy
     luecken = lueckenmodul.berechnen(list(firmen.values()), texte, THEMEN, CTA_TYPEN)
     if mit_ki and luecken.get("referenz"):
         luecken["ki"] = lueckenmodul.empfehlungen(luecken, firmen, markt["analyse"], cache, protokoll, ads)
         schreib_json(DATEN / "analyse_cache.json", cache)
 
-    # Änderungsprotokoll fortschreiben
+    # update the change log
     log = lies_json(DATEN / "aenderungen.json", [])
-    analyse_stand = lies_json(DATEN / "analyse_stand.json", {})   # url -> Auswertung beim letzten Lauf
+    analyse_stand = lies_json(DATEN / "analyse_stand.json", {})   # url -> analysis from the previous run
     seiten_jetzt = {p["url"]: {k: p.get(k) for k in ("themen", "wertversprechen", "branchen", "cta_typen", "hauptbotschaft")}
                     for f in firmen.values() for p in f["seiten"]}
     for aend in lauf.get("aenderungen", []):
@@ -231,7 +241,7 @@ def auswerten(cfg, protokoll=print):
                 if alt_a.get("hauptbotschaft") and alt_a.get("hauptbotschaft") != neu_a.get("hauptbotschaft"):
                     aend["botschaft_vorher"], aend["botschaft_jetzt"] = alt_a["hauptbotschaft"], neu_a.get("hauptbotschaft", "")
         elif aend["art"] == "neu erfasst" and any(a.get("datum", "") < lauf.get("datum", "") for a in log):
-            aend = dict(aend, art="neue Seite")   # nach der Erst-Erfassung neu aufgetauchte Seite
+            aend = dict(aend, art="neue Seite")   # page that appeared after the first capture
         log.insert(0, dict(aend, datum=lauf.get("datum", "")))
     log = log[:300]
     schreib_json(DATEN / "aenderungen.json", log)
@@ -243,7 +253,7 @@ def auswerten(cfg, protokoll=print):
                 "beleg_arten": BELEG_ARTEN, "toene": TOENE, "aenderungen": log[:60],
                 "fehler": lauf.get("fehler", []), "archiv": lauf.get("archiv", []), "themenliste": THEMEN, "cta_typen": CTA_TYPEN}
 
-    # KI-Zusammenfassung
+    # AI summary
     if mit_ki:
         kurz = [{"firma": f["name"], "region": f["region"], "referenz": f["referenz"], "themen": f["themen"],
                  "keywords": [k for k, _ in f["keywords"][:12]], "cta": f["cta_typen"], "botschaften": f["hauptbotschaften"], "automatisch_aufgenommen": f.get("automatisch", False),
@@ -255,16 +265,16 @@ def auswerten(cfg, protokoll=print):
         kurz.append({"luecken_fuer_threedy": [z["thema"] for z in luecken.get("themen_tabelle", []) if z["status"] in ("luecke", "schwach")],
                      "staerken_von_threedy": [z["thema"] for z in luecken.get("themen_tabelle", []) if z["status"] == "staerke"]})
         kurz.append({"neu_entdeckte_wettbewerber": [{"name": k["name"], "gefahr": k["gefahr"], "begruendung": k["begruendung"]} for k in radar_daten["kandidaten"] if k["gefahr"] >= 3][:6]})
-        # Nur die Änderungen dieses Laufs; "neu erfasst" = erstmals beobachtet, keine Änderung durch die Firma
+        # only the changes of this run; "neu erfasst" = first observed, not a change by the company
         art_en = {"neu erfasst": "first captured", "geändert": "changed", "neue Seite": "new page"}
         neue = [dict(a, art=art_en.get(a["art"], a["art"])) for a in lauf.get("aenderungen", [])]
         frueher = any(a.get("datum", "") < lauf.get("datum", "") for a in log)
         erster = bool(neue) and not frueher and all(a["art"] == "first captured" for a in neue)
         status = (f"FIRST_RUN ({sum(len(f['seiten']) for f in firmen.values())} pages, {len([f for f in firmen.values() if f['seiten']])} companies)"
                   if erster else "FOLLOW_UP_RUN")
-        p = (PROMPTS / "zusammenfassung.md").read_text(encoding="utf-8").replace("{daten}", json.dumps(kurz, ensure_ascii=False)) \
-            .replace("{laufstatus}", status) \
-            .replace("{aenderungen}", json.dumps(neue[:40], ensure_ascii=False) if neue else "none")
+        p = (PROMPTS / "summary.md").read_text(encoding="utf-8").replace("{data}", json.dumps(kurz, ensure_ascii=False)) \
+            .replace("{run_status}", status) \
+            .replace("{changes}", json.dumps(neue[:40], ensure_ascii=False) if neue else "none")
         try:
             ergebnis["zusammenfassung"] = ki.fragen(p, json_antwort=False)
         except Exception as ex:

@@ -1,1264 +1,1264 @@
-# Threedys Keywords aus Google Ads. Erzeugt mit: python -m ci keywords <Berichte.xlsx>
-# Von Hand ändern ist erlaubt: eine Zeile = ein Keyword. Beim nächsten Import wird die Datei neu geschrieben.
+# Threedy's keywords from Google Ads. Generated with: python -m ci keywords <reports.xlsx>
+# Editing by hand is fine: one line = one keyword. The next import rewrites the whole file.
 #
-# marke:        Keywords nur für die Marke Threedy (Slogans, Schreibvarianten)
-# loesungen:    Keywords für Threedys Lösungen – das Dashboard prüft, wer sie auf seinen Seiten verwendet
-# wettbewerber: Keywords zu Wettbewerbern – werden den beobachteten Firmen über Name und aliase zugeordnet
-# negativ:      Keywords, für die Threedy NICHT gefunden werden will – filtern Markt-News und Radar
-# typ: exact = genau dieser Begriff, phrase = diese Wortfolge, broad = alle Wörter irgendwo
-stand: "2026-12-03"
-quellen: ["Branded_Search keyword report (9).xlsx", "Solution Awareness.xlsx", "Competitors_Search keyword report.xlsx", "Negative keyword details report.xlsx"]
+# branded:     keywords for the Threedy brand only (slogans, spelling variants)
+# solution:    keywords for Threedy's solutions – the dashboard checks who uses them on their pages
+# competitor:  keywords about competitors – matched to the monitored companies via name and aliases
+# negative:    keywords Threedy does NOT want to be found for – they filter market news and the radar
+# match_type:  exact = exactly this term, phrase = this word sequence, broad = all words anywhere
+updated: "2026-12-03"
+sources: ["Branded_Search keyword report (9).xlsx", "Solution Awareness.xlsx", "Competitors_Search keyword report.xlsx", "Negative keyword details report.xlsx"]
 
-marke:
-  - {keyword: "threedy", typ: "phrase, exact", status: "Eligible", impressionen: 2661, klicks: 711}
-  - {keyword: "threedy 3d for every team", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "instant3dhub", typ: "exact, phrase", status: "Eligible", impressionen: 96, klicks: 22}
-  - {keyword: "threedy for faster sales", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "threedy gmbh", typ: "phrase, exact", status: "Eligible", impressionen: 611, klicks: 167}
-  - {keyword: "threedy 3d visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "threedy platform", typ: "phrase", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "threedy 3d", typ: "phrase", status: "Eligible", impressionen: 6, klicks: 0}
-  - {keyword: "treedy", typ: "phrase, exact", status: "Eligible", impressionen: 55, klicks: 2}
-  - {keyword: "threedy enterprise-scale 3d", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "threedy.io", typ: "phrase, exact", status: "Eligible", impressionen: 58, klicks: 17}
-  - {keyword: "threedy instant3dhub", typ: "phrase", status: "Eligible", impressionen: 22, klicks: 7}
-  - {keyword: "threedy connects your 3d data", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
+branded:
+  - {keyword: "threedy", match_type: "phrase, exact", status: "Eligible", impressions: 2661, clicks: 711}
+  - {keyword: "threedy 3d for every team", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "instant3dhub", match_type: "exact, phrase", status: "Eligible", impressions: 96, clicks: 22}
+  - {keyword: "threedy for faster sales", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "threedy gmbh", match_type: "phrase, exact", status: "Eligible", impressions: 611, clicks: 167}
+  - {keyword: "threedy 3d visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "threedy platform", match_type: "phrase", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "threedy 3d", match_type: "phrase", status: "Eligible", impressions: 6, clicks: 0}
+  - {keyword: "treedy", match_type: "phrase, exact", status: "Eligible", impressions: 55, clicks: 2}
+  - {keyword: "threedy enterprise-scale 3d", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "threedy.io", match_type: "phrase, exact", status: "Eligible", impressions: 58, clicks: 17}
+  - {keyword: "threedy instant3dhub", match_type: "phrase", status: "Eligible", impressions: 22, clicks: 7}
+  - {keyword: "threedy connects your 3d data", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
 
-loesungen:
-  - {keyword: "3d asset visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "digital twin factory 3d visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "3d visualization and augmented reality for surgery", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "service parts catalog software", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "web based 3d cad viewer", typ: "phrase", status: "Not eligible", impressionen: 3677, klicks: 323}
-  - {keyword: "digital twin 3d visualization technology", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "digital twin 3d visualization", typ: "exact", status: "Not eligible", impressionen: 8, klicks: 0}
-  - {keyword: "digital spare parts catalogue", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "3d point cloud visualization", typ: "exact", status: "Not eligible", impressionen: 1, klicks: 0}
-  - {keyword: "sap cloud platform 3d visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "3d product documentation", typ: "phrase", status: "Not eligible", impressionen: 1, klicks: 0}
-  - {keyword: "3d design review software", typ: "phrase", status: "Not eligible", impressionen: 47, klicks: 5}
-  - {keyword: "cad collaboration software", typ: "phrase", status: "Not eligible", impressionen: 1494, klicks: 64}
-  - {keyword: "point cloud visualization 3d", typ: "exact", status: "Not eligible", impressionen: 5, klicks: 0}
-  - {keyword: "3d technical documentation", typ: "phrase", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "electronic spare parts catalog", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "lidar point cloud 3d visualization", typ: "exact", status: "Not eligible", impressionen: 1, klicks: 0}
-  - {keyword: "integrated 3d asset visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "3d cad viewer online", typ: "exact", status: "Not eligible", impressionen: 5, klicks: 0}
-  - {keyword: "aveva 3d asset visualization", typ: "exact", status: "Not eligible", impressionen: 7, klicks: 0}
-  - {keyword: "3d visualization software for cad", typ: "phrase", status: "Not eligible", impressionen: 4425, klicks: 281}
-  - {keyword: "thingsboard digital twin 3d visualization", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "3d cad data visualization software", typ: "exact", status: "Not eligible", impressionen: 3, klicks: 0}
+solution:
+  - {keyword: "3d asset visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "digital twin factory 3d visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "3d visualization and augmented reality for surgery", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "service parts catalog software", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "web based 3d cad viewer", match_type: "phrase", status: "Not eligible", impressions: 3677, clicks: 323}
+  - {keyword: "digital twin 3d visualization technology", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "digital twin 3d visualization", match_type: "exact", status: "Not eligible", impressions: 8, clicks: 0}
+  - {keyword: "digital spare parts catalogue", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "3d point cloud visualization", match_type: "exact", status: "Not eligible", impressions: 1, clicks: 0}
+  - {keyword: "sap cloud platform 3d visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "3d product documentation", match_type: "phrase", status: "Not eligible", impressions: 1, clicks: 0}
+  - {keyword: "3d design review software", match_type: "phrase", status: "Not eligible", impressions: 47, clicks: 5}
+  - {keyword: "cad collaboration software", match_type: "phrase", status: "Not eligible", impressions: 1494, clicks: 64}
+  - {keyword: "point cloud visualization 3d", match_type: "exact", status: "Not eligible", impressions: 5, clicks: 0}
+  - {keyword: "3d technical documentation", match_type: "phrase", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "electronic spare parts catalog", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "lidar point cloud 3d visualization", match_type: "exact", status: "Not eligible", impressions: 1, clicks: 0}
+  - {keyword: "integrated 3d asset visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "3d cad viewer online", match_type: "exact", status: "Not eligible", impressions: 5, clicks: 0}
+  - {keyword: "aveva 3d asset visualization", match_type: "exact", status: "Not eligible", impressions: 7, clicks: 0}
+  - {keyword: "3d visualization software for cad", match_type: "phrase", status: "Not eligible", impressions: 4425, clicks: 281}
+  - {keyword: "thingsboard digital twin 3d visualization", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "3d cad data visualization software", match_type: "exact", status: "Not eligible", impressions: 3, clicks: 0}
 
-wettbewerber:
-  - {keyword: "cheryl laboratories pvt ltd", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab platform share price", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad file viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colabweb", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab cloud share", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "3dexperience solidworks", typ: "exact", status: "Paused", impressionen: 19, klicks: 0}
-  - {keyword: "soft tech", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "windchill integration", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autoreview ai", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab cloud platforms", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad viewer for mac download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autodesk viewer alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "catia composer", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "s3d software", typ: "exact", status: "Paused", impressionen: 30, klicks: 3}
-  - {keyword: "dgn viewer", typ: "exact", status: "Paused", impressionen: 13, klicks: 1}
-  - {keyword: "tetra 4d", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dfm engineering", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "iatf meaning", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "tetra4d converter", typ: "exact", status: "Paused", impressionen: 4, klicks: 1}
-  - {keyword: "cdr adalah", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "creo tools", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "komatsu logo", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "siemens parasolid", typ: "exact", status: "Paused", impressionen: 4, klicks: 0}
-  - {keyword: "hoops alternative", typ: "exact", status: "Not eligible", impressionen: 1, klicks: 0}
-  - {keyword: "nx generative design", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "spinfire ultimate", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "hoops software", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "tile34", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colabs careers", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "polaris case study", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "nvidia omniverse price", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "parasolids", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "actify spinfire", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab cloud platforms ltd share price", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "trusted autodesk mechanical supplier", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colllab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "3d pdf viewer", typ: "exact", status: "Paused", impressionen: 11, klicks: 2}
-  - {keyword: "cplab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "firstbit solutions", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad viewer indir", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad viewer trueview", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "co-lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "cdr full form in design", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoops 3d alternative", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab com", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "clab", typ: "exact", status: "Paused", impressionen: 5, klicks: 0}
-  - {keyword: "catia viewer", typ: "exact", status: "Not eligible", impressionen: 75, klicks: 8}
-  - {keyword: "best tool and engineering", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad alternative", typ: "phrase", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "what is teamcenter", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab web", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad drawing viewer download", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "dwf autocad viewer", typ: "exact", status: "Paused", impressionen: 7, klicks: 0}
-  - {keyword: "theorem solutions", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "dgn", typ: "exact", status: "Paused", impressionen: 3, klicks: 0}
-  - {keyword: "colab company", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "multi cad solutions", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab logo", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "download autocad viewer", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "coalb", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "co lab alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "icem surf", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "colav", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab platforms share price", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "download autocad drawing viewer", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad dxf viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colabdesign", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "l40 gpu", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "cdr full form in computer", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "solidworks integration", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoops exchange", typ: "exact", status: "Paused", impressionen: 6, klicks: 1}
-  - {keyword: "actify", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "collab", typ: "exact", status: "Paused", impressionen: 14, klicks: 0}
-  - {keyword: ".bcf file", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colob", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoops graphics", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab careers", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "teamcenter x", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: ".jt file", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "ppap", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "fusion 360 alternative", typ: "exact", status: "Not eligible", impressionen: 443, klicks: 34}
-  - {keyword: "hoops", typ: "exact", status: "Paused", impressionen: 18, klicks: 2}
-  - {keyword: "parasolid", typ: "exact", status: "Paused", impressionen: 13, klicks: 1}
-  - {keyword: "coloab", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "autocad viewer 64 bit", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad dwf viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colb", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "nvidia l40", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "download autocad dwg viewer", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hio publish", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "shape labs erfahrungen", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autodesk resellers", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab address", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colad", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "tetra4d", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dgn format", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab pro price", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "teamcenter alternative", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "realdwg", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "i-deas", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "creo view", typ: "exact", status: "Paused", impressionen: 18, klicks: 1}
-  - {keyword: "parasolid viewer", typ: "exact", status: "Paused", impressionen: 7, klicks: 1}
-  - {keyword: "autodesk generative design", typ: "exact", status: "Paused", impressionen: 8, klicks: 0}
-  - {keyword: "creo tool", typ: "exact", status: "Paused", impressionen: 32, klicks: 0}
-  - {keyword: "autodesk.in", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "jt file", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "l40 nvidia", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab collaboration", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab pro", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab.", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "3mf", typ: "exact", status: "Paused", impressionen: 20, klicks: 2}
-  - {keyword: "tinkercad alternative", typ: "exact", status: "Not eligible", impressionen: 384, klicks: 45}
-  - {keyword: "co lab online", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dgn file extension", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "co.labs", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "parasolid file", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colap", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "teamcenter visualization", typ: "exact", status: "Not eligible", impressionen: 22, klicks: 0}
-  - {keyword: ".rfa file", typ: "exact", status: "Paused", impressionen: 4, klicks: 0}
-  - {keyword: "apa itu cdr", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autoreviewer", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autodesk autocad dwg viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "jt file type", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dxdiag", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "tech-soft", typ: "phrase", status: "Paused", impressionen: 8, klicks: 0}
-  - {keyword: "3d experience solidworks", typ: "exact", status: "Paused", impressionen: 5, klicks: 0}
-  - {keyword: "colabe", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dfm tools", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "shapepoint", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colabs", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "what is colab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab software", typ: "exact", status: "Not eligible", impressionen: 8, klicks: 0}
-  - {keyword: "plm windchill", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "creo translator", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autodesk autocad viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "cad soft alter", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoops visualize", typ: "exact", status: "Paused", impressionen: 10, klicks: 3}
-  - {keyword: "vancouver co lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "theorem careers", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoopsai", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "3d hoops alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "autocad dwg viewer download", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "co:lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "the co-lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autoreview", typ: "exact", status: "Paused", impressionen: 3, klicks: 0}
-  - {keyword: "3mf file", typ: "exact", status: "Paused", impressionen: 23, klicks: 1}
-  - {keyword: "colab research", typ: "exact", status: "Paused", impressionen: 15, klicks: 2}
-  - {keyword: "parasolid model", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "plm design", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "i.deas", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "parasolid kernel", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "pengertian cdr", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "tech soft 3d alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "exclusive autodesk software sale", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "cadgen", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "dgn file format", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "filson europe", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "3dcatia alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "solidworks plm", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "colaboratory", typ: "exact", status: "Paused", impressionen: 21, klicks: 0}
-  - {keyword: "pdr meaning", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "windchill plm", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "co.lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "co labs", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "parasolid file extension", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "solidworks 3dexperience", typ: "exact", status: "Paused", impressionen: 5, klicks: 0}
-  - {keyword: "solidworks file types", typ: "exact", status: "Paused", impressionen: 1, klicks: 0}
-  - {keyword: "solidworks reader", typ: "exact", status: "Paused", impressionen: 18, klicks: 4}
-  - {keyword: "techsoft 3d alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: ".jt file type", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hsf file", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "spinfire alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "hooos", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "3dx", typ: "exact", status: "Paused", impressionen: 58, klicks: 0}
-  - {keyword: "hoops 3d", typ: "exact", status: "Paused", impressionen: 2, klicks: 0}
-  - {keyword: "autodesk inventor", typ: "exact", status: "Paused", impressionen: 289, klicks: 7}
-  - {keyword: "colab tools", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "creo translate", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "techsoft alternative", typ: "exact", status: "Not eligible", impressionen: 0, klicks: 0}
-  - {keyword: "collab reviews", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "jt file format", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "new hoops alternative", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "hoops visual", typ: "exact", status: "Not eligible", impressionen: 3, klicks: 0}
-  - {keyword: "autodesk viewer", typ: "exact", status: "Paused", impressionen: 439, klicks: 54}
-  - {keyword: "co/lab", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "solidworks logo", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "solidworks visualize", typ: "exact", status: "Paused", impressionen: 29, klicks: 0}
-  - {keyword: "colab'", typ: "exact", status: "Paused", impressionen: 101, klicks: 4}
-  - {keyword: "nvidia l40 gpu", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "colab co to", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "best hoops alternative", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "iatf full form in quality", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: ".jt file format", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "developerzone", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "autocad viewer download", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "data theorem", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
-  - {keyword: "pdr design", typ: "exact", status: "Paused", impressionen: 0, klicks: 0}
+competitor:
+  - {keyword: "cheryl laboratories pvt ltd", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab platform share price", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad file viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colabweb", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab cloud share", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "3dexperience solidworks", match_type: "exact", status: "Paused", impressions: 19, clicks: 0}
+  - {keyword: "soft tech", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "windchill integration", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autoreview ai", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab cloud platforms", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad viewer for mac download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autodesk viewer alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "catia composer", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "s3d software", match_type: "exact", status: "Paused", impressions: 30, clicks: 3}
+  - {keyword: "dgn viewer", match_type: "exact", status: "Paused", impressions: 13, clicks: 1}
+  - {keyword: "tetra 4d", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dfm engineering", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "iatf meaning", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "tetra4d converter", match_type: "exact", status: "Paused", impressions: 4, clicks: 1}
+  - {keyword: "cdr adalah", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "creo tools", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "komatsu logo", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "siemens parasolid", match_type: "exact", status: "Paused", impressions: 4, clicks: 0}
+  - {keyword: "hoops alternative", match_type: "exact", status: "Not eligible", impressions: 1, clicks: 0}
+  - {keyword: "nx generative design", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "spinfire ultimate", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "hoops software", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "tile34", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colabs careers", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "polaris case study", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "nvidia omniverse price", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "parasolids", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "actify spinfire", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab cloud platforms ltd share price", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "trusted autodesk mechanical supplier", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colllab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "3d pdf viewer", match_type: "exact", status: "Paused", impressions: 11, clicks: 2}
+  - {keyword: "cplab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "firstbit solutions", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad viewer indir", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad viewer trueview", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "co-lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "cdr full form in design", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoops 3d alternative", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab com", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "clab", match_type: "exact", status: "Paused", impressions: 5, clicks: 0}
+  - {keyword: "catia viewer", match_type: "exact", status: "Not eligible", impressions: 75, clicks: 8}
+  - {keyword: "best tool and engineering", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad alternative", match_type: "phrase", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "what is teamcenter", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab web", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad drawing viewer download", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "dwf autocad viewer", match_type: "exact", status: "Paused", impressions: 7, clicks: 0}
+  - {keyword: "theorem solutions", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "dgn", match_type: "exact", status: "Paused", impressions: 3, clicks: 0}
+  - {keyword: "colab company", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "multi cad solutions", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab logo", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "download autocad viewer", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "coalb", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "co lab alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "icem surf", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "colav", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab platforms share price", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "download autocad drawing viewer", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad dxf viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colabdesign", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "l40 gpu", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "cdr full form in computer", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "solidworks integration", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoops exchange", match_type: "exact", status: "Paused", impressions: 6, clicks: 1}
+  - {keyword: "actify", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "collab", match_type: "exact", status: "Paused", impressions: 14, clicks: 0}
+  - {keyword: ".bcf file", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colob", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoops graphics", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab careers", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "teamcenter x", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: ".jt file", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "ppap", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "fusion 360 alternative", match_type: "exact", status: "Not eligible", impressions: 443, clicks: 34}
+  - {keyword: "hoops", match_type: "exact", status: "Paused", impressions: 18, clicks: 2}
+  - {keyword: "parasolid", match_type: "exact", status: "Paused", impressions: 13, clicks: 1}
+  - {keyword: "coloab", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "autocad viewer 64 bit", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad dwf viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colb", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "nvidia l40", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "download autocad dwg viewer", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hio publish", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "shape labs erfahrungen", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autodesk resellers", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab address", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colad", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "tetra4d", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dgn format", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab pro price", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "teamcenter alternative", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "realdwg", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "i-deas", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "creo view", match_type: "exact", status: "Paused", impressions: 18, clicks: 1}
+  - {keyword: "parasolid viewer", match_type: "exact", status: "Paused", impressions: 7, clicks: 1}
+  - {keyword: "autodesk generative design", match_type: "exact", status: "Paused", impressions: 8, clicks: 0}
+  - {keyword: "creo tool", match_type: "exact", status: "Paused", impressions: 32, clicks: 0}
+  - {keyword: "autodesk.in", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "jt file", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "l40 nvidia", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab collaboration", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab pro", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab.", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "3mf", match_type: "exact", status: "Paused", impressions: 20, clicks: 2}
+  - {keyword: "tinkercad alternative", match_type: "exact", status: "Not eligible", impressions: 384, clicks: 45}
+  - {keyword: "co lab online", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dgn file extension", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "co.labs", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "parasolid file", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colap", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "teamcenter visualization", match_type: "exact", status: "Not eligible", impressions: 22, clicks: 0}
+  - {keyword: ".rfa file", match_type: "exact", status: "Paused", impressions: 4, clicks: 0}
+  - {keyword: "apa itu cdr", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autoreviewer", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autodesk autocad dwg viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "jt file type", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dxdiag", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "tech-soft", match_type: "phrase", status: "Paused", impressions: 8, clicks: 0}
+  - {keyword: "3d experience solidworks", match_type: "exact", status: "Paused", impressions: 5, clicks: 0}
+  - {keyword: "colabe", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dfm tools", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "shapepoint", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colabs", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "what is colab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab software", match_type: "exact", status: "Not eligible", impressions: 8, clicks: 0}
+  - {keyword: "plm windchill", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "creo translator", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autodesk autocad viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "cad soft alter", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoops visualize", match_type: "exact", status: "Paused", impressions: 10, clicks: 3}
+  - {keyword: "vancouver co lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "theorem careers", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoopsai", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "3d hoops alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "autocad dwg viewer download", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "co:lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "the co-lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autoreview", match_type: "exact", status: "Paused", impressions: 3, clicks: 0}
+  - {keyword: "3mf file", match_type: "exact", status: "Paused", impressions: 23, clicks: 1}
+  - {keyword: "colab research", match_type: "exact", status: "Paused", impressions: 15, clicks: 2}
+  - {keyword: "parasolid model", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "plm design", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "i.deas", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "parasolid kernel", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "pengertian cdr", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "tech soft 3d alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "exclusive autodesk software sale", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "cadgen", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "dgn file format", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "filson europe", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "3dcatia alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "solidworks plm", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "colaboratory", match_type: "exact", status: "Paused", impressions: 21, clicks: 0}
+  - {keyword: "pdr meaning", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "windchill plm", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "co.lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "co labs", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "parasolid file extension", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "solidworks 3dexperience", match_type: "exact", status: "Paused", impressions: 5, clicks: 0}
+  - {keyword: "solidworks file types", match_type: "exact", status: "Paused", impressions: 1, clicks: 0}
+  - {keyword: "solidworks reader", match_type: "exact", status: "Paused", impressions: 18, clicks: 4}
+  - {keyword: "techsoft 3d alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: ".jt file type", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hsf file", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "spinfire alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "hooos", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "3dx", match_type: "exact", status: "Paused", impressions: 58, clicks: 0}
+  - {keyword: "hoops 3d", match_type: "exact", status: "Paused", impressions: 2, clicks: 0}
+  - {keyword: "autodesk inventor", match_type: "exact", status: "Paused", impressions: 289, clicks: 7}
+  - {keyword: "colab tools", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "creo translate", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "techsoft alternative", match_type: "exact", status: "Not eligible", impressions: 0, clicks: 0}
+  - {keyword: "collab reviews", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "jt file format", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "new hoops alternative", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "hoops visual", match_type: "exact", status: "Not eligible", impressions: 3, clicks: 0}
+  - {keyword: "autodesk viewer", match_type: "exact", status: "Paused", impressions: 439, clicks: 54}
+  - {keyword: "co/lab", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "solidworks logo", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "solidworks visualize", match_type: "exact", status: "Paused", impressions: 29, clicks: 0}
+  - {keyword: "colab'", match_type: "exact", status: "Paused", impressions: 101, clicks: 4}
+  - {keyword: "nvidia l40 gpu", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "colab co to", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "best hoops alternative", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "iatf full form in quality", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: ".jt file format", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "developerzone", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "autocad viewer download", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "data theorem", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
+  - {keyword: "pdr design", match_type: "exact", status: "Paused", impressions: 0, clicks: 0}
 
-negativ:
-  - {keyword: "dwg", typ: "broad"}
-  - {keyword: "logo", typ: "broad"}
-  - {keyword: "medical imaging", typ: "phrase"}
-  - {keyword: "game", typ: "phrase"}
-  - {keyword: "video game", typ: "phrase"}
-  - {keyword: "solidworks", typ: "exact"}
-  - {keyword: "buy online", typ: "phrase"}
-  - {keyword: "jewelry", typ: "phrase"}
-  - {keyword: "inventor", typ: "exact"}
-  - {keyword: "autocad", typ: "exact"}
-  - {keyword: "unity", typ: "exact, phrase"}
-  - {keyword: "training", typ: "phrase"}
-  - {keyword: "vectorworks", typ: "exact"}
-  - {keyword: "promo code", typ: "phrase"}
-  - {keyword: "coupon", typ: "phrase"}
-  - {keyword: "university", typ: "phrase"}
-  - {keyword: "download", typ: "phrase"}
-  - {keyword: "careers", typ: "phrase"}
-  - {keyword: "jobs", typ: "phrase"}
-  - {keyword: "freecad", typ: "exact"}
-  - {keyword: "unreal", typ: "phrase"}
-  - {keyword: "animation", typ: "phrase"}
-  - {keyword: "3d animation", typ: "phrase"}
-  - {keyword: "rhino", typ: "exact"}
-  - {keyword: "blender", typ: "exact, phrase"}
-  - {keyword: "architecture", typ: "phrase"}
-  - {keyword: "amazon", typ: "phrase"}
-  - {keyword: "troubleshoot", typ: "phrase"}
-  - {keyword: "architectural", typ: "phrase"}
-  - {keyword: "spline", typ: "phrase"}
-  - {keyword: "error", typ: "phrase"}
-  - {keyword: "avatar", typ: "phrase"}
-  - {keyword: "ebay", typ: "phrase"}
-  - {keyword: "uninstall", typ: "phrase"}
-  - {keyword: "maya", typ: "exact, phrase"}
-  - {keyword: "anatomy", typ: "phrase"}
-  - {keyword: "salary", typ: "phrase"}
-  - {keyword: "hiring", typ: "phrase"}
-  - {keyword: "course", typ: "phrase"}
-  - {keyword: "classroom", typ: "phrase"}
-  - {keyword: "cura", typ: "exact"}
-  - {keyword: "crash", typ: "phrase"}
-  - {keyword: "3d printing", typ: "phrase"}
-  - {keyword: "lecture", typ: "phrase"}
-  - {keyword: "fix", typ: "phrase"}
-  - {keyword: "motion capture", typ: "phrase"}
-  - {keyword: "archicad", typ: "exact"}
-  - {keyword: "revit", typ: "phrase, exact"}
-  - {keyword: "home design 3d", typ: "phrase"}
-  - {keyword: "texture mapping", typ: "phrase"}
-  - {keyword: "filament", typ: "phrase"}
-  - {keyword: "printable", typ: "phrase"}
-  - {keyword: "bim", typ: "phrase"}
-  - {keyword: "prosthetic", typ: "phrase"}
-  - {keyword: "surgical", typ: "phrase"}
-  - {keyword: "building design software", typ: "phrase"}
-  - {keyword: "not working", typ: "phrase"}
-  - {keyword: "render farm", typ: "exact"}
-  - {keyword: "vfx", typ: "phrase"}
-  - {keyword: "modelisation 3d", typ: "phrase"}
-  - {keyword: "autocad free", typ: "exact"}
-  - {keyword: "solidworks free", typ: "exact"}
-  - {keyword: "youtube", typ: "phrase"}
-  - {keyword: "zbrush", typ: "phrase"}
-  - {keyword: "3d website", typ: "exact"}
-  - {keyword: "stl file", typ: "phrase"}
-  - {keyword: "spline 3d", typ: "phrase"}
-  - {keyword: "spare parts online", typ: "phrase"}
-  - {keyword: "cad salary", typ: "exact"}
-  - {keyword: "3d websites", typ: "exact"}
-  - {keyword: "dental cad", typ: "exact"}
-  - {keyword: "3d tattoo", typ: "phrase"}
-  - {keyword: "tinkercad", typ: "exact, phrase"}
-  - {keyword: "udemy", typ: "phrase"}
-  - {keyword: "3d models", typ: "exact"}
-  - {keyword: "3d cloud", typ: "phrase"}
-  - {keyword: "thingiverse", typ: "exact, phrase"}
-  - {keyword: "cabinet cad software", typ: "exact"}
-  - {keyword: "personal use", typ: "phrase"}
-  - {keyword: "architectural cad software", typ: "exact"}
-  - {keyword: "3d architectural visualization services", typ: "exact"}
-  - {keyword: "substance painter", typ: "phrase"}
-  - {keyword: "generative design", typ: "phrase"}
-  - {keyword: "arcgis pro 3d visualization", typ: "exact"}
-  - {keyword: "3d math visualization", typ: "exact"}
-  - {keyword: "d3 js 3d visualization", typ: "exact"}
-  - {keyword: "fbx viewer online", typ: "phrase"}
-  - {keyword: "3d construction visualization", typ: "exact"}
-  - {keyword: "3d weather visualization", typ: "exact"}
-  - {keyword: "how much costs 3d interior visualization", typ: "exact"}
-  - {keyword: "pca 3d visualization python", typ: "exact"}
-  - {keyword: "python interactive 3d visualization", typ: "exact"}
-  - {keyword: "tensorboard 3d visualization", typ: "exact"}
-  - {keyword: "wayfair 3d visualization", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp инструкция", typ: "exact"}
-  - {keyword: "3d event visualization", typ: "exact"}
-  - {keyword: "python library for 3d visualization", typ: "exact"}
-  - {keyword: "3d molecular visualization", typ: "exact"}
-  - {keyword: "neo4j 3d visualization", typ: "exact"}
-  - {keyword: "3d art architecture visualization", typ: "exact"}
-  - {keyword: "skillsusa 3d visualization and animation", typ: "exact"}
-  - {keyword: "3d gps track visualization", typ: "exact"}
-  - {keyword: "google 3d visualization", typ: "exact"}
-  - {keyword: "3d packaging visualization", typ: "exact"}
-  - {keyword: "3d visualization philadelphia", typ: "exact"}
-  - {keyword: "3d visualization of solar system", typ: "exact"}
-  - {keyword: "3d creative visualization lamp price", typ: "exact"}
-  - {keyword: "ai 3d video", typ: "exact"}
-  - {keyword: "open pit mining 3d visualization", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp stitch", typ: "exact"}
-  - {keyword: "uizard io", typ: "phrase"}
-  - {keyword: "leiapix", typ: "phrase"}
-  - {keyword: "3d visualization training online", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp naruto", typ: "exact"}
-  - {keyword: "3d scientific visualization software", typ: "exact"}
-  - {keyword: "landscape 3d visualization", typ: "exact"}
-  - {keyword: "ai mockup generator", typ: "phrase"}
-  - {keyword: "maket ai", typ: "phrase"}
-  - {keyword: "uizard oi", typ: "phrase"}
-  - {keyword: "openscad online", typ: "phrase"}
-  - {keyword: "folding home 3d visualization", typ: "exact"}
-  - {keyword: "spline ai", typ: "phrase"}
-  - {keyword: "3d visualization wellington", typ: "exact"}
-  - {keyword: "interactive 3d visualization python", typ: "exact"}
-  - {keyword: "python 3d visualization libraries", typ: "exact"}
-  - {keyword: "python 3d visualization packages", typ: "exact"}
-  - {keyword: "python 3d object visualization", typ: "exact"}
-  - {keyword: "3d text animation ai", typ: "exact"}
-  - {keyword: "3d visualization in construction", typ: "exact"}
-  - {keyword: "3d python visualization", typ: "exact"}
-  - {keyword: "python 3d point cloud visualization", typ: "exact"}
-  - {keyword: "best 3d interior visualization", typ: "exact"}
-  - {keyword: "visily ai", typ: "phrase"}
-  - {keyword: "3d creative visualization lamp instructions", typ: "exact"}
-  - {keyword: "mockey ai", typ: "phrase"}
-  - {keyword: "rodin ai", typ: "phrase"}
-  - {keyword: "3d mesh visualization", typ: "exact"}
-  - {keyword: "cad software explained", typ: "phrase"}
-  - {keyword: "3d visualization for interior design", typ: "exact"}
-  - {keyword: "3d gaussian splatting visualization", typ: "exact"}
-  - {keyword: "uizard miro", typ: "phrase"}
-  - {keyword: "visualization lamp creative 3d", typ: "exact"}
-  - {keyword: "python 3d visualization package", typ: "exact"}
-  - {keyword: "yacht 3d visualization", typ: "exact"}
-  - {keyword: "boat 3d visualization studio", typ: "exact"}
-  - {keyword: "arcadium 3d", typ: "phrase"}
-  - {keyword: "creative 3d visualization lamp anime", typ: "exact"}
-  - {keyword: "3d visualization software for interior design", typ: "exact"}
-  - {keyword: "3d garment visualization", typ: "exact"}
-  - {keyword: "tripo ai", typ: "phrase"}
-  - {keyword: "3d visualization tools for interior design", typ: "exact"}
-  - {keyword: "3d creative visualization lamp how to use", typ: "exact"}
-  - {keyword: "cnn 3d visualization", typ: "exact"}
-  - {keyword: "vibe3d ai", typ: "phrase"}
-  - {keyword: "plotly 3d visualization", typ: "exact"}
-  - {keyword: "3i/atlas 3d orbit visualization", typ: "exact"}
-  - {keyword: "3d visualization for furniture retailers", typ: "exact"}
-  - {keyword: "top 3d packaging visualization tools 2026", typ: "exact"}
-  - {keyword: "real estate developer visualization 3d", typ: "exact"}
-  - {keyword: "living room 3d visualization", typ: "exact"}
-  - {keyword: "nudivirus new zealand 3d visualization", typ: "exact"}
-  - {keyword: "3d packaging visualization software", typ: "exact"}
-  - {keyword: "home 3d visualization company", typ: "exact"}
-  - {keyword: "mining+vehicles+3d+visualization", typ: "exact"}
-  - {keyword: "3d stereo-visualization test", typ: "exact"}
-  - {keyword: "multiple linear regression plane 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization newmarket on", typ: "exact"}
-  - {keyword: "unreal engine", typ: "exact, phrase"}
-  - {keyword: "matlab 3d visualization", typ: "exact"}
-  - {keyword: "onshape", typ: "exact"}
-  - {keyword: "building cad software", typ: "exact"}
-  - {keyword: "brl cad", typ: "phrase"}
-  - {keyword: "spare parts price", typ: "phrase"}
-  - {keyword: "sketchup online", typ: "phrase"}
-  - {keyword: "vfx software", typ: "phrase"}
-  - {keyword: "3d glasses", typ: "phrase"}
-  - {keyword: "3d sketch", typ: "phrase"}
-  - {keyword: "mockup maker", typ: "phrase"}
-  - {keyword: "one shape", typ: "phrase"}
-  - {keyword: "nft", typ: "phrase"}
-  - {keyword: "cad software for home design", typ: "exact"}
-  - {keyword: "construction drawing", typ: "phrase"}
-  - {keyword: "cad software interior design", typ: "exact"}
-  - {keyword: "architectural 3d visualization and rendering company", typ: "exact"}
-  - {keyword: "3d exterior visualization", typ: "exact"}
-  - {keyword: "body visualizer", typ: "exact"}
-  - {keyword: "3d movie", typ: "phrase"}
-  - {keyword: "sketchup 3d", typ: "phrase"}
-  - {keyword: "dental cad software", typ: "phrase, exact"}
-  - {keyword: "cad drawing tool", typ: "phrase"}
-  - {keyword: "3d visualization london", typ: "exact"}
-  - {keyword: "cad software for interior design", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp instructions", typ: "exact"}
-  - {keyword: "cad house design software", typ: "exact"}
-  - {keyword: "edrawings viewer", typ: "phrase"}
-  - {keyword: "artcam software", typ: "exact"}
-  - {keyword: "3d floor plan visualization", typ: "exact"}
-  - {keyword: "character model", typ: "phrase"}
-  - {keyword: "3d interior design visualization", typ: "exact"}
-  - {keyword: "3dsky", typ: "phrase"}
-  - {keyword: "3d house visualization", typ: "exact"}
-  - {keyword: "3d home design visualization", typ: "exact"}
-  - {keyword: "packaging cad software", typ: "exact"}
-  - {keyword: "3d visualization interior design services", typ: "exact"}
-  - {keyword: "ai for marketing", typ: "phrase"}
-  - {keyword: "3d visualization studio london", typ: "exact"}
-  - {keyword: "parts by vin", typ: "phrase"}
-  - {keyword: "mockup gratis", typ: "phrase"}
-  - {keyword: "3d visualization companies in dubai", typ: "exact"}
-  - {keyword: "free stl files", typ: "phrase"}
-  - {keyword: "cad software for landscape design", typ: "exact"}
-  - {keyword: "archicad online", typ: "phrase"}
-  - {keyword: "render software", typ: "phrase"}
-  - {keyword: "gis 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization christchurch", typ: "exact"}
-  - {keyword: "sla printing", typ: "phrase"}
-  - {keyword: "resin printer", typ: "phrase"}
-  - {keyword: "free 3d viewer", typ: "phrase"}
-  - {keyword: "onshape cad", typ: "phrase"}
-  - {keyword: "modélisation 3d en ligne gratuit", typ: "phrase"}
-  - {keyword: "3d cad architecture software", typ: "exact"}
-  - {keyword: "cad kitchen design software", typ: "exact"}
-  - {keyword: "modélisation 3d gratuit en ligne", typ: "phrase"}
-  - {keyword: "architectural 3d visualization company", typ: "exact"}
-  - {keyword: "what is cad", typ: "phrase, exact"}
-  - {keyword: "electrical cad design software", typ: "exact"}
-  - {keyword: "login issue", typ: "phrase"}
-  - {keyword: "online dxf viewer", typ: "phrase"}
-  - {keyword: "d3 3d visualization", typ: "exact"}
-  - {keyword: "3d arch visualization", typ: "exact"}
-  - {keyword: "javascript 3d visualization", typ: "exact"}
-  - {keyword: "3d image generator", typ: "exact"}
-  - {keyword: "3d cad home design software", typ: "exact"}
-  - {keyword: "blender tutorial", typ: "phrase"}
-  - {keyword: "ai writing", typ: "phrase"}
-  - {keyword: "3d data visualization open source", typ: "exact"}
-  - {keyword: "3d visualization johannesburg", typ: "exact"}
-  - {keyword: "3d data visualization javascript", typ: "exact"}
-  - {keyword: "3d visualization houston", typ: "exact"}
-  - {keyword: "3d visualization los angeles", typ: "exact"}
-  - {keyword: "3d visualization australia", typ: "exact"}
-  - {keyword: "3d visualization new zealand", typ: "exact"}
-  - {keyword: "meshy", typ: "phrase"}
-  - {keyword: "3d visualization lamp", typ: "exact"}
-  - {keyword: "3d visualization california", typ: "exact"}
-  - {keyword: "mining+3d+visualization", typ: "exact"}
-  - {keyword: "3d body visualization app height weight", typ: "exact"}
-  - {keyword: "3d visualization trends in architecture for 2025", typ: "exact"}
-  - {keyword: "3d creative visualization lamp bts", typ: "exact"}
-  - {keyword: "3i/atlas trajectory 3d visualization", typ: "exact"}
-  - {keyword: "biodigital 3d human visualization platform", typ: "exact"}
-  - {keyword: "3d network graph visualization", typ: "exact"}
-  - {keyword: "3d visualization for resort exteriors", typ: "exact"}
-  - {keyword: "planner 5d 3d room visualization", typ: "exact"}
-  - {keyword: "building visualization and 3d design", typ: "exact"}
-  - {keyword: "3d brain model visualization", typ: "exact"}
-  - {keyword: "3d jewelry visualization india", typ: "exact"}
-  - {keyword: "titanic wreck 3d visualization", typ: "exact"}
-  - {keyword: "top 3d visualization companies florida", typ: "exact"}
-  - {keyword: "3d visualization of mining-pit", typ: "exact"}
-  - {keyword: "3d visualization of sound waves", typ: "exact"}
-  - {keyword: "3d home visualization perth", typ: "exact"}
-  - {keyword: "3d data visualization for training and sales", typ: "exact"}
-  - {keyword: "wichita 3d visualization companies", typ: "exact"}
-  - {keyword: "peter doherty institute 3d visualization virus", typ: "exact"}
-  - {keyword: "china cost 3d visualization", typ: "exact"}
-  - {keyword: "3d node visualization", typ: "exact"}
-  - {keyword: "python 3d network visualization", typ: "exact"}
-  - {keyword: "neural network visualization 3d", typ: "exact"}
-  - {keyword: "3d visualization companies in guwahati assam", typ: "exact"}
-  - {keyword: "3d tensor cube data visualization", typ: "exact"}
-  - {keyword: "3d furniture visualization examples", typ: "exact"}
-  - {keyword: "3d+mining+and+visualization", typ: "exact"}
-  - {keyword: "brighton 3d visualization competitors", typ: "exact"}
-  - {keyword: "protein folding 3d model visualization", typ: "exact"}
-  - {keyword: "high-end residential 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization company in india", typ: "exact"}
-  - {keyword: "3d visualization kelp fly virus", typ: "exact"}
-  - {keyword: "3d visualization resource center", typ: "exact"}
-  - {keyword: "modern apartment interior 3d visualization", typ: "exact"}
-  - {keyword: "aella-data-explorer 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization whataroa virus", typ: "exact"}
-  - {keyword: "visualization 3d python", typ: "exact"}
-  - {keyword: "webgl 3d visualization", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp dinosaur", typ: "exact"}
-  - {keyword: "globe.gl library for 3d globe visualization", typ: "exact"}
-  - {keyword: "3d apparel visualization tool", typ: "exact"}
-  - {keyword: "3d dna molecule visualization", typ: "exact"}
-  - {keyword: "3d visualization flock house virus", typ: "exact"}
-  - {keyword: "medreality 3d visualization treatment room", typ: "exact"}
-  - {keyword: "protein 3d structure visualization", typ: "exact"}
-  - {keyword: "python 3d visualization interactive", typ: "exact"}
-  - {keyword: "3d visualization bangladesh", typ: "exact"}
-  - {keyword: "3d garden visualization", typ: "exact"}
-  - {keyword: "godrej properties invision 3d visualization tool", typ: "exact"}
-  - {keyword: "3d visualization insect virus new zealand doherty", typ: "exact"}
-  - {keyword: "aella.inference.net 3d visualization", typ: "exact"}
-  - {keyword: "solar system 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization matplotlib", typ: "exact"}
-  - {keyword: "3d interior visualization render", typ: "exact"}
-  - {keyword: "modern 3d realistic residential visualization", typ: "exact"}
-  - {keyword: "svm kernel trick visualization 2d to 3d", typ: "exact"}
-  - {keyword: "3d human anatomy visualization", typ: "exact"}
-  - {keyword: "3d visualization training courses", typ: "exact"}
-  - {keyword: "flock house virus 3d visualization doherty", typ: "exact"}
-  - {keyword: "lines studio of design shillong 3d visualization", typ: "exact"}
-  - {keyword: "shumool realestate 3d visualization challenges", typ: "exact"}
-  - {keyword: "3d vector field visualization", typ: "exact"}
-  - {keyword: "matlab visualization 3d", typ: "exact"}
-  - {keyword: "doherty institute 3d virus visualization", typ: "exact"}
-  - {keyword: "how to use a 3d creative visualization lamp", typ: "exact"}
-  - {keyword: "3d jobsite visualization", typ: "exact"}
-  - {keyword: "3d bim rendering & visualization walkthrough", typ: "exact"}
-  - {keyword: "interactive 3d earth globe visualization", typ: "exact"}
-  - {keyword: "best 3d gis tools for visualization usa", typ: "exact"}
-  - {keyword: "best 3d visualization company in oman", typ: "exact"}
-  - {keyword: "3d skin visualization", typ: "exact"}
-  - {keyword: "3d visualization service in pune", typ: "exact"}
-  - {keyword: "python 3d geometry visualization", typ: "exact"}
-  - {keyword: "aella data explorer 3d visualization", typ: "exact"}
-  - {keyword: "dimensionality reduction for visualization 2d 3d", typ: "exact"}
-  - {keyword: "cincinnati 3d visualization", typ: "exact"}
-  - {keyword: "3d interior visualization master", typ: "exact"}
-  - {keyword: "3d real estate developer visualization studio", typ: "exact"}
-  - {keyword: "kitchen and bath 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization course near me", typ: "exact"}
-  - {keyword: "doherty institute 3d visualization insect virus", typ: "exact"}
-  - {keyword: "the big fitout 3d visualization renovation plans", typ: "exact"}
-  - {keyword: "3d visualization for facility management", typ: "exact"}
-  - {keyword: "artcam 2018 download", typ: "phrase"}
-  - {keyword: "3d visualization england", typ: "exact"}
-  - {keyword: "3d kitchen visualization", typ: "exact"}
-  - {keyword: "3d visualization definition", typ: "exact"}
-  - {keyword: "3d visualization of a convolutional neural network", typ: "exact"}
-  - {keyword: "3d visualization house", typ: "exact"}
-  - {keyword: "laptop for cad software", typ: "exact"}
-  - {keyword: "3d images for ppt", typ: "exact"}
-  - {keyword: "clo 3d", typ: "phrase"}
-  - {keyword: "cad for construction", typ: "phrase"}
-  - {keyword: "uizard", typ: "phrase"}
-  - {keyword: "architectural visualization", typ: "exact"}
-  - {keyword: "3d visualization price list india", typ: "exact"}
-  - {keyword: "mri 3d visualization", typ: "exact"}
-  - {keyword: "tableau 3d visualization", typ: "exact"}
-  - {keyword: "3d exterior visualization services", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp pikachu", typ: "exact"}
-  - {keyword: "3d visualization construction", typ: "exact"}
-  - {keyword: "3d visualization studio england", typ: "exact"}
-  - {keyword: "3d visualization studio sydney", typ: "exact"}
-  - {keyword: "3d visualization indonesia", typ: "exact"}
-  - {keyword: "interior design 3d visualization", typ: "exact"}
-  - {keyword: "3d graph visualization", typ: "exact"}
-  - {keyword: "3d property visualization", typ: "exact"}
-  - {keyword: "3d real estate visualization", typ: "exact"}
-  - {keyword: "java 3d data visualization library", typ: "exact"}
-  - {keyword: "matlab 3d data visualization", typ: "exact"}
-  - {keyword: "tableau 3d data visualization", typ: "exact"}
-  - {keyword: "3d globe visualization", typ: "exact"}
-  - {keyword: "3d interior visualization software", typ: "exact"}
-  - {keyword: "3d visualization portland", typ: "exact"}
-  - {keyword: "3d visualization software interior design", typ: "exact"}
-  - {keyword: "cad jobs remote", typ: "phrase"}
-  - {keyword: "3d visualization cape town", typ: "exact"}
-  - {keyword: "best 3d architectural visualization companies", typ: "exact"}
-  - {keyword: "matlab mri 3d visualization", typ: "exact"}
-  - {keyword: "top 3d visualization companies in india", typ: "exact"}
-  - {keyword: "javascript 3d graph visualization", typ: "exact"}
-  - {keyword: "3d printing data visualization", typ: "exact"}
-  - {keyword: "3d architectural visualization & rendering", typ: "exact"}
-  - {keyword: "light 3d max", typ: "exact"}
-  - {keyword: "visualization 3d architecture", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp star wars", typ: "exact"}
-  - {keyword: "house 3d visualization", typ: "exact"}
-  - {keyword: "3d music visualization", typ: "exact"}
-  - {keyword: "3d city visualization", typ: "exact"}
-  - {keyword: "icograms 3d", typ: "phrase"}
-  - {keyword: "dental 3d", typ: "phrase"}
-  - {keyword: "3d app online", typ: "exact"}
-  - {keyword: "what is the best 3d cad software", typ: "exact"}
-  - {keyword: "prusaslicer", typ: "exact"}
-  - {keyword: "3d animation visualization", typ: "exact"}
-  - {keyword: "3d visualization marketing", typ: "exact"}
-  - {keyword: "jupyter notebook 3d visualization", typ: "exact"}
-  - {keyword: "3d scientific visualization with blender pdf", typ: "exact"}
-  - {keyword: "3d cinema", typ: "phrase"}
-  - {keyword: "architectural visualization and 3d rendering services", typ: "exact"}
-  - {keyword: "3d visualization meaning", typ: "exact"}
-  - {keyword: "logo into 3d", typ: "exact"}
-  - {keyword: "3d terrain visualization software", typ: "exact"}
-  - {keyword: "3d interior visualization in dubai", typ: "exact"}
-  - {keyword: "bentley view free", typ: "exact"}
-  - {keyword: "3d logo mockup design", typ: "exact"}
-  - {keyword: "3d cnn visualization", typ: "exact"}
-  - {keyword: "arcgis 3d visualization", typ: "exact"}
-  - {keyword: "milky way 3d visualization", typ: "exact"}
-  - {keyword: "3d audio visualization", typ: "exact"}
-  - {keyword: "quixel bridge", typ: "phrase"}
-  - {keyword: "python 3d map visualization", typ: "exact"}
-  - {keyword: "3dc io", typ: "phrase"}
-  - {keyword: "3d furniture visualization software", typ: "exact"}
-  - {keyword: "free cad modeling", typ: "phrase"}
-  - {keyword: "3d visualization artist portfolio", typ: "exact"}
-  - {keyword: "numpy 3d array visualization", typ: "exact"}
-  - {keyword: "grabcad community website", typ: "exact"}
-  - {keyword: "master's in 3d visualization", typ: "exact"}
-  - {keyword: "graph visualization 3d", typ: "exact"}
-  - {keyword: "3d fractal generator online", typ: "exact"}
-  - {keyword: "3d point cloud visualization python", typ: "exact"}
-  - {keyword: "3d stock market visualization", typ: "exact"}
-  - {keyword: "shapediver", typ: "phrase"}
-  - {keyword: "3d data visualization matlab", typ: "exact"}
-  - {keyword: "3d gis visualization", typ: "exact"}
-  - {keyword: "mapbox 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization virus doherty institute", typ: "exact"}
-  - {keyword: "sports field 3d visualization", typ: "exact"}
-  - {keyword: "real-time 3d packaging visualization benefits", typ: "exact"}
-  - {keyword: "3d stage visualization", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp among us", typ: "exact"}
-  - {keyword: "small adu 3d design and visualization pasadena", typ: "exact"}
-  - {keyword: "new zealand insect virus 3d visualization", typ: "exact"}
-  - {keyword: "3d legal visualization", typ: "exact"}
-  - {keyword: "3i/atlas orbit visualization 3d", typ: "exact"}
-  - {keyword: "luxury resort 3d visualization", typ: "exact"}
-  - {keyword: "3d interior visualization examples", typ: "exact"}
-  - {keyword: "fashion 3d models for visualization", typ: "exact"}
-  - {keyword: "interior design 3d visualization living room", typ: "exact"}
-  - {keyword: "china 3d visualization outsourcing", typ: "exact"}
-  - {keyword: "kelp fly virus 3d structure or visualization", typ: "exact"}
-  - {keyword: "3d animation in industrial process visualization", typ: "exact"}
-  - {keyword: "introduction to 3d visualization", typ: "exact"}
-  - {keyword: "modern kitchen 3d visualization", typ: "exact"}
-  - {keyword: "interior 3d visualization quotes", typ: "exact"}
-  - {keyword: "wyoming 3d shell visualization center", typ: "exact"}
-  - {keyword: "ski resort 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization service in kolkata", typ: "exact"}
-  - {keyword: "gaussian splatting 3d visualization", typ: "exact"}
-  - {keyword: "dimensionality reduction visualization 2d 3d", typ: "exact"}
-  - {keyword: "satellite derived city 3d twin visualization", typ: "exact"}
-  - {keyword: "3d periodic table visualization", typ: "exact"}
-  - {keyword: "3d interior visualization studio florida", typ: "exact"}
-  - {keyword: "3d furniture visualization company", typ: "exact"}
-  - {keyword: "kitchen furniture 3d visualization", typ: "exact"}
-  - {keyword: "arch visual", typ: "exact"}
-  - {keyword: "architectural visualization software", typ: "exact"}
-  - {keyword: "3d interactive earth globe visualization", typ: "exact"}
-  - {keyword: "3d surgical visualization", typ: "exact"}
-  - {keyword: "tinkercad alternative", typ: "exact"}
-  - {keyword: "architectural visualization soft", typ: "exact"}
-  - {keyword: "real estate developer 3d visualization", typ: "exact"}
-  - {keyword: "interior 3d visualization pricelist", typ: "exact"}
-  - {keyword: "roomsketcher 3d visualization", typ: "exact"}
-  - {keyword: "python libraries for 3d visualization", typ: "exact"}
-  - {keyword: "renderist 3d visualization zurich", typ: "exact"}
-  - {keyword: "3d+mining+visualization+videos", typ: "exact"}
-  - {keyword: "3d earth visualization", typ: "exact"}
-  - {keyword: "klein bottle 3d visualization", typ: "exact"}
-  - {keyword: "china 3d visualization", typ: "exact"}
-  - {keyword: "pyqt 3d visualization", typ: "exact"}
-  - {keyword: "dna molecule 3d visualization medical", typ: "exact"}
-  - {keyword: "3d visualization service in mumbai", typ: "exact"}
-  - {keyword: "3d bones visualization", typ: "exact"}
-  - {keyword: "open+pit+mining+3d+visualization", typ: "exact"}
-  - {keyword: "shoe 3d models for fashion visualization", typ: "exact"}
-  - {keyword: "jason roberts 3d visualization virus new zealand", typ: "exact"}
-  - {keyword: "medical 3d visualization software crm software", typ: "exact"}
-  - {keyword: "best medical 3d visualization software 2025", typ: "exact"}
-  - {keyword: "medical 3d visualization software safety software", typ: "exact"}
-  - {keyword: "medical 3d visualization software erp software", typ: "exact"}
-  - {keyword: "3d real estate developer visualization", typ: "exact"}
-  - {keyword: "3d swimming pool visualization", typ: "exact"}
-  - {keyword: "3d interior visualization portfolio", typ: "exact"}
-  - {keyword: "axial3d treatment room 3d visualization", typ: "exact"}
-  - {keyword: "3d real estate developer visualization companies", typ: "exact"}
-  - {keyword: "mike catton 3d visualization virus", typ: "exact"}
-  - {keyword: "protein structure 3d visualization", typ: "exact"}
-  - {keyword: "3d home visualization studio", typ: "exact"}
-  - {keyword: "wichita 3d visualization studios", typ: "exact"}
-  - {keyword: "planner 5d 3d interior visualization", typ: "exact"}
-  - {keyword: "3d visualization studios florida", typ: "exact"}
-  - {keyword: "pyvista 3d visualization python", typ: "exact"}
-  - {keyword: "multiple linear regression 3d plane visualization", typ: "exact"}
-  - {keyword: "3d visualization for apparel", typ: "exact"}
-  - {keyword: "learn 3d visualization essentials", typ: "exact"}
-  - {keyword: "3d medical visualization and animation", typ: "exact"}
-  - {keyword: "china 3d rendering visualization", typ: "exact"}
-  - {keyword: "kelp fly virus 3d visualization", typ: "exact"}
-  - {keyword: "3d dna double helix visualization", typ: "exact"}
-  - {keyword: "medical 3d visualization statistics", typ: "exact"}
-  - {keyword: "umap 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization virus insect new zealand", typ: "exact"}
-  - {keyword: "3d vector space visualization", typ: "exact"}
-  - {keyword: "arch render prompts", typ: "phrase"}
-  - {keyword: "3d svg design", typ: "exact"}
-  - {keyword: "cad viewer comparison", typ: "phrase"}
-  - {keyword: "jak otworzyć plik stp", typ: "phrase"}
-  - {keyword: "tripo3d", typ: "phrase"}
-  - {keyword: "3d prompt seen", typ: "phrase"}
-  - {keyword: "yacht 3d visualization studio", typ: "exact"}
-  - {keyword: "3d boat visualization", typ: "exact"}
-  - {keyword: "meshmixer online", typ: "phrase"}
-  - {keyword: "demo f4map com", typ: "phrase"}
-  - {keyword: "rigging", typ: "phrase"}
-  - {keyword: "auto parts", typ: "exact"}
-  - {keyword: "help desk", typ: "phrase"}
-  - {keyword: "customer support", typ: "phrase"}
-  - {keyword: "3ds max", typ: "exact, phrase"}
-  - {keyword: "floor plan", typ: "phrase"}
-  - {keyword: "resume", typ: "phrase"}
-  - {keyword: "car parts", typ: "exact"}
-  - {keyword: "godot", typ: "exact"}
-  - {keyword: "interior design", typ: "phrase"}
-  - {keyword: "free", typ: "phrase"}
-  - {keyword: "fashion design", typ: "phrase"}
-  - {keyword: "cinema 4d", typ: "exact, phrase"}
-  - {keyword: "discount", typ: "phrase"}
-  - {keyword: "mri", typ: "phrase"}
-  - {keyword: "tutorial", typ: "phrase"}
-  - {keyword: "retail", typ: "phrase"}
-  - {keyword: "gaming", typ: "phrase"}
-  - {keyword: "free cad", typ: "exact"}
-  - {keyword: "cheap", typ: "phrase"}
-  - {keyword: "homework", typ: "phrase"}
-  - {keyword: "open source", typ: "phrase"}
-  - {keyword: "modeling software", typ: "phrase"}
-  - {keyword: "cad training", typ: "phrase"}
-  - {keyword: "dental", typ: "phrase"}
-  - {keyword: "learn", typ: "phrase"}
-  - {keyword: "deal", typ: "phrase"}
-  - {keyword: "houdini", typ: "exact"}
-  - {keyword: "print", typ: "phrase"}
-  - {keyword: "student", typ: "phrase"}
-  - {keyword: "freeware", typ: "phrase"}
-  - {keyword: "slicer", typ: "phrase"}
-  - {keyword: "consumer", typ: "phrase"}
-  - {keyword: "price list", typ: "phrase"}
-  - {keyword: "thesis", typ: "phrase"}
-  - {keyword: "vacancy", typ: "phrase"}
-  - {keyword: "crack", typ: "phrase"}
-  - {keyword: "reset password", typ: "phrase"}
-  - {keyword: "certification", typ: "phrase"}
-  - {keyword: "beginner", typ: "phrase"}
-  - {keyword: "internship", typ: "phrase"}
-  - {keyword: "microstation", typ: "exact"}
-  - {keyword: "body scan", typ: "phrase"}
-  - {keyword: "organ", typ: "phrase"}
-  - {keyword: "free cad software", typ: "phrase"}
-  - {keyword: "floor plan software", typ: "phrase"}
-  - {keyword: "academic", typ: "phrase"}
-  - {keyword: "cad jobs", typ: "exact"}
-  - {keyword: "fdm", typ: "phrase"}
-  - {keyword: "sketchup", typ: "exact, phrase"}
-  - {keyword: "orthodontic", typ: "phrase"}
-  - {keyword: "bug", typ: "phrase"}
-  - {keyword: "3d printer", typ: "phrase"}
-  - {keyword: "cad certification", typ: "phrase"}
-  - {keyword: "metaverse", typ: "phrase"}
-  - {keyword: "torrent", typ: "phrase"}
-  - {keyword: "home use", typ: "phrase"}
-  - {keyword: "3d sculpting", typ: "phrase"}
-  - {keyword: "support ticket", typ: "phrase"}
-  - {keyword: "civil 3d", typ: "exact"}
-  - {keyword: "jewelry cad software", typ: "exact, phrase"}
-  - {keyword: "chatbot", typ: "phrase"}
-  - {keyword: "3d animation maker", typ: "exact"}
-  - {keyword: "cad viewer download", typ: "phrase"}
-  - {keyword: "fusion 360", typ: "exact"}
-  - {keyword: "3d printing software", typ: "phrase"}
-  - {keyword: "mockups design", typ: "phrase"}
-  - {keyword: "3d printed", typ: "phrase"}
-  - {keyword: "3d architectural visualization studio", typ: "exact"}
-  - {keyword: "three js", typ: "phrase"}
-  - {keyword: "mockup world", typ: "phrase"}
-  - {keyword: "car spare parts", typ: "phrase"}
-  - {keyword: "3d tv", typ: "phrase"}
-  - {keyword: "game engine", typ: "phrase"}
-  - {keyword: "allplan", typ: "exact"}
-  - {keyword: "learn cad online", typ: "phrase"}
-  - {keyword: "3d landscape visualization", typ: "exact"}
-  - {keyword: "3d interior visualization studio", typ: "exact"}
-  - {keyword: "qgis 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization python", typ: "exact"}
-  - {keyword: "paraview 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization in python", typ: "exact"}
-  - {keyword: "3d apartment visualization", typ: "exact"}
-  - {keyword: "3d medical visualization software", typ: "exact"}
-  - {keyword: "utah 3d visualization", typ: "exact"}
-  - {keyword: "prisma 3d models", typ: "phrase"}
-  - {keyword: "3d visualization company in oman", typ: "exact"}
-  - {keyword: "substance 3d painter", typ: "phrase"}
-  - {keyword: "pca 3d visualization", typ: "exact"}
-  - {keyword: "winamp 3d visualization plugins", typ: "exact"}
-  - {keyword: "home visualization 3d", typ: "exact"}
-  - {keyword: "3d color space visualization", typ: "exact"}
-  - {keyword: "3d flow visualization", typ: "exact"}
-  - {keyword: "3d visualization javascript", typ: "exact"}
-  - {keyword: "3d visualization music", typ: "exact"}
-  - {keyword: "packaging 3d visualization", typ: "exact"}
-  - {keyword: "3d network visualization python", typ: "exact"}
-  - {keyword: "3d visualization in tableau", typ: "exact"}
-  - {keyword: "3d visualization for furniture", typ: "exact"}
-  - {keyword: "3d graph visualization python", typ: "exact"}
-  - {keyword: "gemvision matrix 9", typ: "phrase"}
-  - {keyword: "neural network 3d visualization", typ: "exact"}
-  - {keyword: "python 3d graph visualization", typ: "exact"}
-  - {keyword: "chatgpt", typ: "exact"}
-  - {keyword: "stl visualizer", typ: "phrase"}
-  - {keyword: "3d visualization course online", typ: "exact"}
-  - {keyword: "techsoft design v3", typ: "phrase"}
-  - {keyword: "3d interior visualization artist", typ: "exact"}
-  - {keyword: "git 3d visualization", typ: "exact"}
-  - {keyword: "claude ai", typ: "exact"}
-  - {keyword: "visualization lamp 3d", typ: "exact"}
-  - {keyword: "home 3d visualization", typ: "exact"}
-  - {keyword: "3d building visualization software", typ: "exact"}
-  - {keyword: "protein 3d structure visualization software", typ: "exact"}
-  - {keyword: "mining 3d visualization", typ: "exact"}
-  - {keyword: "3d jewelry visualization", typ: "exact"}
-  - {keyword: "unblast mockup", typ: "phrase"}
-  - {keyword: "3d mining visualization videos", typ: "exact"}
-  - {keyword: "best monitor for 3d visualization", typ: "exact"}
-  - {keyword: "wichita 3d visualization agency", typ: "exact"}
-  - {keyword: "python 3d cube visualization", typ: "exact"}
-  - {keyword: "rerender ai", typ: "phrase"}
-  - {keyword: "dolphin ai", typ: "phrase"}
-  - {keyword: "meshy ai", typ: "phrase"}
-  - {keyword: "3d ai studio", typ: "exact"}
-  - {keyword: "matplotlib 3d visualization", typ: "exact"}
-  - {keyword: "python 3d visualization library", typ: "exact"}
-  - {keyword: "3d boat visualization app", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp amazon", typ: "exact"}
-  - {keyword: "onshape ai", typ: "phrase"}
-  - {keyword: "3d architecture visualization in oman", typ: "exact"}
-  - {keyword: "china 3d visualization studio", typ: "exact"}
-  - {keyword: "visoid ai", typ: "phrase"}
-  - {keyword: "immersity ai", typ: "phrase"}
-  - {keyword: "3d visualization for restaurant interiors", typ: "exact"}
-  - {keyword: "render ai", typ: "exact"}
-  - {keyword: "trellis 3d", typ: "phrase"}
-  - {keyword: "3d visualization lamp price", typ: "exact"}
-  - {keyword: "messy ai", typ: "broad"}
-  - {keyword: "mining machinery 3d visualization", typ: "exact"}
-  - {keyword: "style3d ai", typ: "phrase"}
-  - {keyword: "3d logo lab io", typ: "phrase"}
-  - {keyword: "3dlogolab io", typ: "phrase"}
-  - {keyword: "icograms com", typ: "phrase"}
-  - {keyword: "3d embedding visualization", typ: "exact"}
-  - {keyword: "boat 3d visualization", typ: "exact"}
-  - {keyword: "interior 3d visualization companies", typ: "exact"}
-  - {keyword: "floor plan ai 3d", typ: "phrase"}
-  - {keyword: "landscape 3d visualization company", typ: "exact"}
-  - {keyword: "best 3d visualization companies florida", typ: "exact"}
-  - {keyword: "grafana 3d visualization plugin", typ: "exact"}
-  - {keyword: "best tools for 3d embedding visualization 2025", typ: "exact"}
-  - {keyword: "three.js 3d visualization", typ: "exact"}
-  - {keyword: "3d interior visualization modern apartment", typ: "exact"}
-  - {keyword: "3d interior concept visualization", typ: "exact"}
-  - {keyword: "3d visualization interior studio florida", typ: "exact"}
-  - {keyword: "python 3d array visualization", typ: "exact"}
-  - {keyword: "3d globe earth visualization", typ: "exact"}
-  - {keyword: "doherty institute virus 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization company in egypt", typ: "exact"}
-  - {keyword: "3d matrix visualization matlab", typ: "exact"}
-  - {keyword: "gradient descent 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization techniques in nepal", typ: "exact"}
-  - {keyword: "molecular structure 3d visualization", typ: "exact"}
-  - {keyword: "electrical cad software", typ: "exact"}
-  - {keyword: "3d visualization artist", typ: "exact"}
-  - {keyword: "3d maker", typ: "phrase"}
-  - {keyword: "turbosquid", typ: "phrase"}
-  - {keyword: "3d visualization architecture", typ: "exact"}
-  - {keyword: "home design cad software", typ: "exact"}
-  - {keyword: "rebusfarm", typ: "phrase"}
-  - {keyword: "cad designer salary", typ: "phrase"}
-  - {keyword: "python 3d visualization", typ: "exact"}
-  - {keyword: "hvac cad software", typ: "exact"}
-  - {keyword: "architectural 3d visualization services", typ: "exact"}
-  - {keyword: "3d animation software", typ: "phrase"}
-  - {keyword: "3d architectural visualization companies", typ: "exact"}
-  - {keyword: "spare parts shop", typ: "phrase"}
-  - {keyword: "buy spare parts", typ: "phrase"}
-  - {keyword: "cad tutorial", typ: "phrase"}
-  - {keyword: "cad engineer jobs", typ: "phrase"}
-  - {keyword: "3d scientific visualization with blender", typ: "exact"}
-  - {keyword: "ct scan", typ: "phrase"}
-  - {keyword: "meshmixer", typ: "exact"}
-  - {keyword: "bim software", typ: "phrase"}
-  - {keyword: "grabcad", typ: "phrase"}
-  - {keyword: "unity game", typ: "phrase"}
-  - {keyword: "3d rendering software", typ: "phrase"}
-  - {keyword: "ai image", typ: "phrase"}
-  - {keyword: "ai video", typ: "phrase"}
-  - {keyword: "logolab", typ: "broad"}
-  - {keyword: "architecture 3d visualization", typ: "exact"}
-  - {keyword: "mockup creator", typ: "phrase"}
-  - {keyword: "cad building software", typ: "exact"}
-  - {keyword: "kitchen cad software", typ: "exact"}
-  - {keyword: "3d visualization course", typ: "exact"}
-  - {keyword: "3d photo", typ: "phrase"}
-  - {keyword: "landscape design cad software", typ: "exact"}
-  - {keyword: "mockup design", typ: "phrase"}
-  - {keyword: "3d visualization toronto", typ: "exact"}
-  - {keyword: "bim 3d visualization", typ: "exact"}
-  - {keyword: "3d architect visualization", typ: "exact"}
-  - {keyword: "3d architecture visualization", typ: "exact"}
-  - {keyword: "openscad", typ: "broad, phrase"}
-  - {keyword: "fashion cad software", typ: "exact"}
-  - {keyword: "architectural cad", typ: "phrase"}
-  - {keyword: "3d architectural visualization company", typ: "exact"}
-  - {keyword: "cad software free download", typ: "phrase"}
-  - {keyword: "free online cad", typ: "phrase"}
-  - {keyword: "floor plan cad software", typ: "exact"}
-  - {keyword: "3d home visualization", typ: "exact"}
-  - {keyword: "mockup generator", typ: "phrase"}
-  - {keyword: "resin print", typ: "phrase"}
-  - {keyword: "oneshape", typ: "phrase"}
-  - {keyword: "learn solidworks free", typ: "exact"}
-  - {keyword: "cad meaning", typ: "exact"}
-  - {keyword: "free cad viewer", typ: "phrase"}
-  - {keyword: "modélisation 3d en ligne", typ: "phrase"}
-  - {keyword: "sketchup trimble", typ: "phrase"}
-  - {keyword: "cad for architecture", typ: "phrase"}
-  - {keyword: "stl viewer", typ: "phrase"}
-  - {keyword: "character modeling", typ: "phrase"}
-  - {keyword: "3d game", typ: "phrase"}
-  - {keyword: "3d rendering app", typ: "exact"}
-  - {keyword: "3d art", typ: "phrase"}
-  - {keyword: "parametric design", typ: "phrase"}
-  - {keyword: "cadmapper", typ: "broad, phrase"}
-  - {keyword: "site de modélisation 3d", typ: "phrase"}
-  - {keyword: "order spare parts", typ: "phrase"}
-  - {keyword: "envisioneer express", typ: "phrase"}
-  - {keyword: "game asset", typ: "phrase"}
-  - {keyword: "3d medical visualization", typ: "exact"}
-  - {keyword: "medical 3d visualization", typ: "exact"}
-  - {keyword: "syncronia", typ: "phrase"}
-  - {keyword: "exterior 3d visualization", typ: "exact"}
-  - {keyword: "3d neural network visualization", typ: "exact"}
-  - {keyword: "3d animated websites", typ: "exact"}
-  - {keyword: "open source cad viewer", typ: "phrase"}
-  - {keyword: "3d visualization portfolio", typ: "exact"}
-  - {keyword: "site de modélisation 3d gratuit", typ: "phrase"}
-  - {keyword: "python 3d data visualization", typ: "exact"}
-  - {keyword: "3d scientific visualization", typ: "exact"}
-  - {keyword: "3d rendering companies in usa", typ: "exact"}
-  - {keyword: "3d visualization new york", typ: "exact"}
-  - {keyword: "3d visualization companies london", typ: "exact"}
-  - {keyword: "depth map generator", typ: "phrase"}
-  - {keyword: "cad vs bim", typ: "exact, phrase"}
-  - {keyword: "3d interior visualization services", typ: "exact"}
-  - {keyword: "building 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization sydney", typ: "exact"}
-  - {keyword: "3d visualization south africa", typ: "exact"}
-  - {keyword: "moi3d", typ: "phrase"}
-  - {keyword: "3d visualization of flock house virus", typ: "exact"}
-  - {keyword: "3d interior room visualization", typ: "exact"}
-  - {keyword: "coffee shop interior 3d visualization", typ: "exact"}
-  - {keyword: "3d rotation matrix visualization", typ: "exact"}
-  - {keyword: "3d sneaker visualization platforms", typ: "exact"}
-  - {keyword: "3d visualization arch-viz", typ: "exact"}
-  - {keyword: "3d visualization auckland", typ: "exact"}
-  - {keyword: "mining vehicles 3d visualization", typ: "exact"}
-  - {keyword: "python 3d model visualization", typ: "exact"}
-  - {keyword: "3d visualization insect virus new zealand", typ: "exact"}
-  - {keyword: "3d mining and visualization", typ: "exact"}
-  - {keyword: "axial3d 3d visualization treatment room", typ: "exact"}
-  - {keyword: "3d visualization norcross ga", typ: "exact"}
-  - {keyword: "cesiumjs 3d geospatial visualization library", typ: "exact"}
-  - {keyword: "3d brain visualization apple vision pro", typ: "exact"}
-  - {keyword: "wichita 3d visualization firm", typ: "exact"}
-  - {keyword: "3i/atlas orbit 3d visualization", typ: "exact"}
-  - {keyword: "iphone lidar 3d indoor visualization", typ: "exact"}
-  - {keyword: "cbct dental 3d visualization", typ: "exact"}
-  - {keyword: "home design apps with 3d visualization", typ: "exact"}
-  - {keyword: "streamlit 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization newmarket", typ: "exact"}
-  - {keyword: "3d visualization service in kerala", typ: "exact"}
-  - {keyword: "pymol 3d visualization", typ: "exact"}
-  - {keyword: "3d home visualization companies", typ: "exact"}
-  - {keyword: "3d+visualization+of+mining-pit", typ: "exact"}
-  - {keyword: "home builder website 3d visualization tools", typ: "exact"}
-  - {keyword: "las vegas 3d visualization", typ: "exact"}
-  - {keyword: "fitness studio 3d visualization", typ: "exact"}
-  - {keyword: "3d creative desk lamp visualization lamp", typ: "exact"}
-  - {keyword: "m&e company frame.io 3d visualization", typ: "exact"}
-  - {keyword: "ikea 3d visualization", typ: "exact"}
-  - {keyword: "godrej properties 3d visualization tool", typ: "exact"}
-  - {keyword: "3d visualization libraries for scientific data", typ: "exact"}
-  - {keyword: "baculovirus new zealand 3d visualization", typ: "exact"}
-  - {keyword: "3d interior design project visualization", typ: "exact"}
-  - {keyword: "3d interior visualization modern living room", typ: "exact"}
-  - {keyword: "3d stereo-visualization test.", typ: "exact"}
-  - {keyword: "3d visualization luxury apartment", typ: "exact"}
-  - {keyword: "mining+machinery+3d+visualization", typ: "exact"}
-  - {keyword: "3d home design visualization st. johns", typ: "exact"}
-  - {keyword: "networkx 3d visualization", typ: "exact"}
-  - {keyword: "3d stereo visualization test", typ: "exact"}
-  - {keyword: "3d home visualization software", typ: "exact"}
-  - {keyword: "3d visualization real estate news", typ: "exact"}
-  - {keyword: "doherty institute 3d visualization virus", typ: "exact"}
-  - {keyword: "matlab 3d volume visualization", typ: "exact"}
-  - {keyword: "what is a 3d creative visualization lamp", typ: "exact"}
-  - {keyword: "3d image visualization python", typ: "exact"}
-  - {keyword: "restaurant 3d visualization company", typ: "exact"}
-  - {keyword: "3d visualization companies in meghalaya shillong", typ: "exact"}
-  - {keyword: "3d landscape visualization companies", typ: "exact"}
-  - {keyword: "3d visualization for home exteriors", typ: "exact"}
-  - {keyword: "unity 3d graph visualization", typ: "exact"}
-  - {keyword: "tensorspace.js 3d neural network visualization", typ: "exact"}
-  - {keyword: "3d visualization tools for home decor", typ: "exact"}
-  - {keyword: "3d visualization views rate in gujarat", typ: "exact"}
-  - {keyword: "biodigital 3d anatomy visualization tutorials", typ: "exact"}
-  - {keyword: "pyvista 3d visualization", typ: "exact"}
-  - {keyword: "digital twin smart city 3d visualization", typ: "exact"}
-  - {keyword: "manawatu virus 3d visualization", typ: "exact"}
-  - {keyword: "3d gaussian visualization", typ: "exact"}
-  - {keyword: "t-sne 3d visualization", typ: "exact"}
-  - {keyword: "3d dna helix medical visualization", typ: "exact"}
-  - {keyword: "become master in 3d interior visualization", typ: "exact"}
-  - {keyword: "3d remodel visualization", typ: "exact"}
-  - {keyword: "3d visualization for elder care facilities", typ: "exact"}
-  - {keyword: "whataroa virus 3d visualization", typ: "exact"}
-  - {keyword: "iphone lidar 3d indoor visualization tutorial", typ: "exact"}
-  - {keyword: "3d visualization companies in shillong meghalaya", typ: "exact"}
-  - {keyword: "neurolucida 3d visualization", typ: "exact"}
-  - {keyword: "revina 3d visualization real estate", typ: "exact"}
-  - {keyword: "3d gaussian splatting point cloud visualization", typ: "exact"}
-  - {keyword: "3d interior rendering visualization studios", typ: "exact"}
-  - {keyword: "gradient descent visualization 3d surface", typ: "exact"}
-  - {keyword: "julian druce 3d visualization virus", typ: "exact"}
-  - {keyword: "3d visualization virus new zealand insect", typ: "exact"}
-  - {keyword: "3d visualization service in raipur", typ: "exact"}
-  - {keyword: "digital twin city 3d visualization", typ: "exact"}
-  - {keyword: "3d knitting visualization houdini", typ: "exact"}
-  - {keyword: "residential interior 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization service in thane", typ: "exact"}
-  - {keyword: "3d visualization of insect virus from new zealand", typ: "exact"}
-  - {keyword: "3d landscape visualization studio", typ: "exact"}
-  - {keyword: "china interior 3d visualization", typ: "exact"}
-  - {keyword: "protein folding 3d structure visualization", typ: "exact"}
-  - {keyword: "3d visualization companies meghalaya", typ: "exact"}
-  - {keyword: "godrej properties visualization tool vr 3d", typ: "exact"}
-  - {keyword: "best architecture cad software", typ: "exact"}
-  - {keyword: "onshape online", typ: "phrase"}
-  - {keyword: "3d visualization open source", typ: "exact"}
-  - {keyword: "3d visualization room", typ: "exact"}
-  - {keyword: "3d visualization tutorial", typ: "exact"}
-  - {keyword: "3d interior visualization california", typ: "exact"}
-  - {keyword: "3d visualization studio united kingdom", typ: "exact"}
-  - {keyword: "3d visualization united kingdom", typ: "exact"}
-  - {keyword: "free autocad", typ: "phrase"}
-  - {keyword: "3d visualization interior design", typ: "exact"}
-  - {keyword: "what is 3d visualization", typ: "exact"}
-  - {keyword: "cad for students", typ: "phrase"}
-  - {keyword: "revit alternative", typ: "phrase"}
-  - {keyword: "3d visualization india", typ: "exact"}
-  - {keyword: "ai chatbot builder", typ: "phrase"}
-  - {keyword: "3d furniture visualization", typ: "exact"}
-  - {keyword: "open source 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization for beginners", typ: "exact"}
-  - {keyword: "real estate 3d visualization", typ: "exact"}
-  - {keyword: "3d architecture visualization company", typ: "exact"}
-  - {keyword: "3d bathroom visualization", typ: "exact"}
-  - {keyword: "3d room visualization", typ: "exact"}
-  - {keyword: "3d visualization ireland", typ: "exact"}
-  - {keyword: "image to 3d model", typ: "exact"}
-  - {keyword: "3d visualization architecture houston", typ: "exact"}
-  - {keyword: "3d residential visualization", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp how to use", typ: "exact"}
-  - {keyword: "3d data visualization python", typ: "exact"}
-  - {keyword: "civil 3d visualization", typ: "exact"}
-  - {keyword: "3d explainer video toolkit", typ: "exact"}
-  - {keyword: "3d printed data visualization", typ: "exact"}
-  - {keyword: "what is 3d data visualization", typ: "exact"}
-  - {keyword: "3d interior visualization service", typ: "exact"}
-  - {keyword: "spline design", typ: "phrase"}
-  - {keyword: "3d geometry visualization", typ: "exact"}
-  - {keyword: "3d visualization power bi", typ: "exact"}
-  - {keyword: "3d visualization companies in india", typ: "exact"}
-  - {keyword: "blueprint cad software", typ: "exact"}
-  - {keyword: "3d visualization dubai", typ: "exact"}
-  - {keyword: "3d geospatial visualization", typ: "exact"}
-  - {keyword: "furniture 3d visualization", typ: "exact"}
-  - {keyword: "kaedim", typ: "phrase"}
-  - {keyword: "property 3d visualization", typ: "exact"}
-  - {keyword: "ai writing tool", typ: "phrase"}
-  - {keyword: "python visualization 3d", typ: "exact"}
-  - {keyword: "3d visualization logo", typ: "exact"}
-  - {keyword: "sketchup for web", typ: "phrase"}
-  - {keyword: "3d visualization of house plans", typ: "exact"}
-  - {keyword: "landscape visualization 3d", typ: "exact"}
-  - {keyword: "3d visualization furniture", typ: "exact"}
-  - {keyword: "introduction to 3d spatial visualization answers", typ: "exact"}
-  - {keyword: "jupyter 3d visualization", typ: "exact"}
-  - {keyword: "gephi 3d visualization", typ: "exact"}
-  - {keyword: "human body visualizer", typ: "exact"}
-  - {keyword: "stl editor online", typ: "phrase"}
-  - {keyword: "3d visualization greece", typ: "exact"}
-  - {keyword: "3d terrain visualization", typ: "exact"}
-  - {keyword: "petra 3d visualization", typ: "exact"}
-  - {keyword: "grabcad library", typ: "phrase"}
-  - {keyword: "3d website ideas", typ: "exact"}
-  - {keyword: "3d animation engineering visualization", typ: "exact"}
-  - {keyword: "creative visualization lamp 3d", typ: "exact"}
-  - {keyword: "3d data visualization tools open source", typ: "exact"}
-  - {keyword: "creative 3d visualization night lamp", typ: "exact"}
-  - {keyword: "3d brain visualization", typ: "exact"}
-  - {keyword: "site pour faire de la 3d", typ: "phrase"}
-  - {keyword: "gemini ai", typ: "exact"}
-  - {keyword: "3d matrix visualization", typ: "exact"}
-  - {keyword: "real estate 3d visualization company", typ: "exact"}
-  - {keyword: "3d visualization commercial real estate", typ: "exact"}
-  - {keyword: "masters in 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization interior company", typ: "exact"}
-  - {keyword: "construction 3d visualization", typ: "exact"}
-  - {keyword: "qt 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization matlab", typ: "exact"}
-  - {keyword: "3d visualization interior firm", typ: "exact"}
-  - {keyword: "3d visualization interior service", typ: "exact"}
-  - {keyword: "javascript 3d data visualization", typ: "exact"}
-  - {keyword: "icograms", typ: "exact"}
-  - {keyword: "bricscad shape", typ: "phrase"}
-  - {keyword: "3d visualization in power bi", typ: "exact"}
-  - {keyword: "3d sound visualization", typ: "exact"}
-  - {keyword: "grafana 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization interior studio", typ: "exact"}
-  - {keyword: "top 10 3d visualization companies in india", typ: "exact"}
-  - {keyword: "3d visualization dyslexia", typ: "exact"}
-  - {keyword: "realizzer 3d lighting visualization software", typ: "exact"}
-  - {keyword: "3d visualization for luxury homes", typ: "exact"}
-  - {keyword: "paraview visualization 3d", typ: "exact"}
-  - {keyword: "moments & media company 3d visualization", typ: "exact"}
-  - {keyword: "mayavi python 3d visualization", typ: "exact"}
-  - {keyword: "golf course 3d visualization", typ: "exact"}
-  - {keyword: "insect virus new zealand 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization course for beginners", typ: "exact"}
-  - {keyword: "python 3d volume visualization", typ: "exact"}
-  - {keyword: "3d interior visualization solutions", typ: "exact"}
-  - {keyword: "3d visualization of your dream home", typ: "exact"}
-  - {keyword: "qgis 3d visualization tutorial", typ: "exact"}
-  - {keyword: "real estate developer 3d visualization company", typ: "exact"}
-  - {keyword: "3d visualization flock house virus doherty", typ: "exact"}
-  - {keyword: "3d visualization libraries python", typ: "exact"}
-  - {keyword: "3d floor plan visualization tools", typ: "exact"}
-  - {keyword: "yacht 3d visualization companies", typ: "exact"}
-  - {keyword: "gradient descent visualization 3d", typ: "exact"}
-  - {keyword: "3d visualization flock house virus scientist", typ: "exact"}
-  - {keyword: "3d gis visualization platform", typ: "exact"}
-  - {keyword: "3d visualization microscope", typ: "exact"}
-  - {keyword: "define 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization service for marketing agencies", typ: "exact"}
-  - {keyword: "skin care 3d visualization", typ: "exact"}
-  - {keyword: "medical 3d visualization tools", typ: "exact"}
-  - {keyword: "3d building visualization tools", typ: "exact"}
-  - {keyword: "3d knowledge graph visualization", typ: "exact"}
-  - {keyword: "in-person 3d visualization classes near me", typ: "exact"}
-  - {keyword: "online pc builder 3d visualization", typ: "exact"}
-  - {keyword: "best interior 3d models for visualization", typ: "exact"}
-  - {keyword: "3d visualization service in aurangabad", typ: "exact"}
-  - {keyword: "3d visualization virus new zealand doherty", typ: "exact"}
-  - {keyword: "3d protein structure visualization", typ: "exact"}
-  - {keyword: "best tools for 3d embedding visualization", typ: "exact"}
-  - {keyword: "3d wave visualization", typ: "exact"}
-  - {keyword: "3d visualization companies in meghalaya", typ: "exact"}
-  - {keyword: "3d visualization color renderings florida", typ: "exact"}
-  - {keyword: "mayavi 3d visualization python", typ: "exact"}
-  - {keyword: "3d visualization company meghalaya or shillong", typ: "exact"}
-  - {keyword: "3d residential front visualization", typ: "exact"}
-  - {keyword: "high quality 3d visualization interior", typ: "exact"}
-  - {keyword: "scientist 3d visualization flock house virus", typ: "exact"}
-  - {keyword: "best 3d building visualization tools 2025", typ: "exact"}
-  - {keyword: "creative 3d visualization lamp spider man", typ: "exact"}
-  - {keyword: "clo 3d garment visualization software", typ: "exact"}
-  - {keyword: "3d floor plan visualization software", typ: "exact"}
-  - {keyword: "3d medical visualization dna structure medical", typ: "exact"}
-  - {keyword: "3d event space visualization", typ: "exact"}
-  - {keyword: "titanic wreck 3d model visualization", typ: "exact"}
-  - {keyword: "3d restaurant visualization", typ: "exact"}
-  - {keyword: "3d tensor cube visualization", typ: "exact"}
-  - {keyword: "3d medical visualization dna molecule", typ: "exact"}
-  - {keyword: "3d real estate visualization studio", typ: "exact"}
-  - {keyword: "3d array visualization python", typ: "exact"}
-  - {keyword: "3d visualization architecture news", typ: "exact"}
-  - {keyword: "protein folding 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization companies in los angeles", typ: "exact"}
-  - {keyword: "3d visualization service in hyderabad", typ: "exact"}
-  - {keyword: "best medical 3d visualization software", typ: "exact"}
-  - {keyword: "medical 3d visualization software", typ: "exact"}
-  - {keyword: "folding at home 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization portfolio examples", typ: "exact"}
-  - {keyword: "3d visualization companies in guwahati", typ: "exact"}
-  - {keyword: "3d visualization black beetle virus", typ: "exact"}
-  - {keyword: "3d visualization in dubai", typ: "exact"}
-  - {keyword: "whataroa virus 3d structure or visualization", typ: "exact"}
-  - {keyword: "3d clothing visualization", typ: "exact"}
-  - {keyword: "3d course visualization", typ: "exact"}
-  - {keyword: "3d visualization companies guwahati assam", typ: "exact"}
-  - {keyword: "3d visualization baculovirus new zealand", typ: "exact"}
-  - {keyword: "3d earth globe visualization", typ: "exact"}
-  - {keyword: "coffee shop interior design 3d visualization", typ: "exact"}
-  - {keyword: "3d visualization for architecture firms", typ: "exact"}
-  - {keyword: "3d visualization company in dubai", typ: "exact"}
-  - {keyword: "3d tensor visualization", typ: "exact"}
-  - {keyword: "oneshape online", typ: "phrase"}
-  - {keyword: "maya tutorial", typ: "phrase"}
-  - {keyword: "what is a cad viewer", typ: "phrase"}
-  - {keyword: "3d food", typ: "phrase"}
-  - {keyword: "blueprint am", typ: "phrase"}
-  - {keyword: "mockup online", typ: "phrase"}
-  - {keyword: "formia 3d", typ: "phrase"}
-  - {keyword: "ai-powered 3d construction visualization tools", typ: "exact"}
-  - {keyword: "genia 3", typ: "phrase"}
+negative:
+  - {keyword: "dwg", match_type: "broad"}
+  - {keyword: "logo", match_type: "broad"}
+  - {keyword: "medical imaging", match_type: "phrase"}
+  - {keyword: "game", match_type: "phrase"}
+  - {keyword: "video game", match_type: "phrase"}
+  - {keyword: "solidworks", match_type: "exact"}
+  - {keyword: "buy online", match_type: "phrase"}
+  - {keyword: "jewelry", match_type: "phrase"}
+  - {keyword: "inventor", match_type: "exact"}
+  - {keyword: "autocad", match_type: "exact"}
+  - {keyword: "unity", match_type: "exact, phrase"}
+  - {keyword: "training", match_type: "phrase"}
+  - {keyword: "vectorworks", match_type: "exact"}
+  - {keyword: "promo code", match_type: "phrase"}
+  - {keyword: "coupon", match_type: "phrase"}
+  - {keyword: "university", match_type: "phrase"}
+  - {keyword: "download", match_type: "phrase"}
+  - {keyword: "careers", match_type: "phrase"}
+  - {keyword: "jobs", match_type: "phrase"}
+  - {keyword: "freecad", match_type: "exact"}
+  - {keyword: "unreal", match_type: "phrase"}
+  - {keyword: "animation", match_type: "phrase"}
+  - {keyword: "3d animation", match_type: "phrase"}
+  - {keyword: "rhino", match_type: "exact"}
+  - {keyword: "blender", match_type: "exact, phrase"}
+  - {keyword: "architecture", match_type: "phrase"}
+  - {keyword: "amazon", match_type: "phrase"}
+  - {keyword: "troubleshoot", match_type: "phrase"}
+  - {keyword: "architectural", match_type: "phrase"}
+  - {keyword: "spline", match_type: "phrase"}
+  - {keyword: "error", match_type: "phrase"}
+  - {keyword: "avatar", match_type: "phrase"}
+  - {keyword: "ebay", match_type: "phrase"}
+  - {keyword: "uninstall", match_type: "phrase"}
+  - {keyword: "maya", match_type: "exact, phrase"}
+  - {keyword: "anatomy", match_type: "phrase"}
+  - {keyword: "salary", match_type: "phrase"}
+  - {keyword: "hiring", match_type: "phrase"}
+  - {keyword: "course", match_type: "phrase"}
+  - {keyword: "classroom", match_type: "phrase"}
+  - {keyword: "cura", match_type: "exact"}
+  - {keyword: "crash", match_type: "phrase"}
+  - {keyword: "3d printing", match_type: "phrase"}
+  - {keyword: "lecture", match_type: "phrase"}
+  - {keyword: "fix", match_type: "phrase"}
+  - {keyword: "motion capture", match_type: "phrase"}
+  - {keyword: "archicad", match_type: "exact"}
+  - {keyword: "revit", match_type: "phrase, exact"}
+  - {keyword: "home design 3d", match_type: "phrase"}
+  - {keyword: "texture mapping", match_type: "phrase"}
+  - {keyword: "filament", match_type: "phrase"}
+  - {keyword: "printable", match_type: "phrase"}
+  - {keyword: "bim", match_type: "phrase"}
+  - {keyword: "prosthetic", match_type: "phrase"}
+  - {keyword: "surgical", match_type: "phrase"}
+  - {keyword: "building design software", match_type: "phrase"}
+  - {keyword: "not working", match_type: "phrase"}
+  - {keyword: "render farm", match_type: "exact"}
+  - {keyword: "vfx", match_type: "phrase"}
+  - {keyword: "modelisation 3d", match_type: "phrase"}
+  - {keyword: "autocad free", match_type: "exact"}
+  - {keyword: "solidworks free", match_type: "exact"}
+  - {keyword: "youtube", match_type: "phrase"}
+  - {keyword: "zbrush", match_type: "phrase"}
+  - {keyword: "3d website", match_type: "exact"}
+  - {keyword: "stl file", match_type: "phrase"}
+  - {keyword: "spline 3d", match_type: "phrase"}
+  - {keyword: "spare parts online", match_type: "phrase"}
+  - {keyword: "cad salary", match_type: "exact"}
+  - {keyword: "3d websites", match_type: "exact"}
+  - {keyword: "dental cad", match_type: "exact"}
+  - {keyword: "3d tattoo", match_type: "phrase"}
+  - {keyword: "tinkercad", match_type: "exact, phrase"}
+  - {keyword: "udemy", match_type: "phrase"}
+  - {keyword: "3d models", match_type: "exact"}
+  - {keyword: "3d cloud", match_type: "phrase"}
+  - {keyword: "thingiverse", match_type: "exact, phrase"}
+  - {keyword: "cabinet cad software", match_type: "exact"}
+  - {keyword: "personal use", match_type: "phrase"}
+  - {keyword: "architectural cad software", match_type: "exact"}
+  - {keyword: "3d architectural visualization services", match_type: "exact"}
+  - {keyword: "substance painter", match_type: "phrase"}
+  - {keyword: "generative design", match_type: "phrase"}
+  - {keyword: "arcgis pro 3d visualization", match_type: "exact"}
+  - {keyword: "3d math visualization", match_type: "exact"}
+  - {keyword: "d3 js 3d visualization", match_type: "exact"}
+  - {keyword: "fbx viewer online", match_type: "phrase"}
+  - {keyword: "3d construction visualization", match_type: "exact"}
+  - {keyword: "3d weather visualization", match_type: "exact"}
+  - {keyword: "how much costs 3d interior visualization", match_type: "exact"}
+  - {keyword: "pca 3d visualization python", match_type: "exact"}
+  - {keyword: "python interactive 3d visualization", match_type: "exact"}
+  - {keyword: "tensorboard 3d visualization", match_type: "exact"}
+  - {keyword: "wayfair 3d visualization", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp инструкция", match_type: "exact"}
+  - {keyword: "3d event visualization", match_type: "exact"}
+  - {keyword: "python library for 3d visualization", match_type: "exact"}
+  - {keyword: "3d molecular visualization", match_type: "exact"}
+  - {keyword: "neo4j 3d visualization", match_type: "exact"}
+  - {keyword: "3d art architecture visualization", match_type: "exact"}
+  - {keyword: "skillsusa 3d visualization and animation", match_type: "exact"}
+  - {keyword: "3d gps track visualization", match_type: "exact"}
+  - {keyword: "google 3d visualization", match_type: "exact"}
+  - {keyword: "3d packaging visualization", match_type: "exact"}
+  - {keyword: "3d visualization philadelphia", match_type: "exact"}
+  - {keyword: "3d visualization of solar system", match_type: "exact"}
+  - {keyword: "3d creative visualization lamp price", match_type: "exact"}
+  - {keyword: "ai 3d video", match_type: "exact"}
+  - {keyword: "open pit mining 3d visualization", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp stitch", match_type: "exact"}
+  - {keyword: "uizard io", match_type: "phrase"}
+  - {keyword: "leiapix", match_type: "phrase"}
+  - {keyword: "3d visualization training online", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp naruto", match_type: "exact"}
+  - {keyword: "3d scientific visualization software", match_type: "exact"}
+  - {keyword: "landscape 3d visualization", match_type: "exact"}
+  - {keyword: "ai mockup generator", match_type: "phrase"}
+  - {keyword: "maket ai", match_type: "phrase"}
+  - {keyword: "uizard oi", match_type: "phrase"}
+  - {keyword: "openscad online", match_type: "phrase"}
+  - {keyword: "folding home 3d visualization", match_type: "exact"}
+  - {keyword: "spline ai", match_type: "phrase"}
+  - {keyword: "3d visualization wellington", match_type: "exact"}
+  - {keyword: "interactive 3d visualization python", match_type: "exact"}
+  - {keyword: "python 3d visualization libraries", match_type: "exact"}
+  - {keyword: "python 3d visualization packages", match_type: "exact"}
+  - {keyword: "python 3d object visualization", match_type: "exact"}
+  - {keyword: "3d text animation ai", match_type: "exact"}
+  - {keyword: "3d visualization in construction", match_type: "exact"}
+  - {keyword: "3d python visualization", match_type: "exact"}
+  - {keyword: "python 3d point cloud visualization", match_type: "exact"}
+  - {keyword: "best 3d interior visualization", match_type: "exact"}
+  - {keyword: "visily ai", match_type: "phrase"}
+  - {keyword: "3d creative visualization lamp instructions", match_type: "exact"}
+  - {keyword: "mockey ai", match_type: "phrase"}
+  - {keyword: "rodin ai", match_type: "phrase"}
+  - {keyword: "3d mesh visualization", match_type: "exact"}
+  - {keyword: "cad software explained", match_type: "phrase"}
+  - {keyword: "3d visualization for interior design", match_type: "exact"}
+  - {keyword: "3d gaussian splatting visualization", match_type: "exact"}
+  - {keyword: "uizard miro", match_type: "phrase"}
+  - {keyword: "visualization lamp creative 3d", match_type: "exact"}
+  - {keyword: "python 3d visualization package", match_type: "exact"}
+  - {keyword: "yacht 3d visualization", match_type: "exact"}
+  - {keyword: "boat 3d visualization studio", match_type: "exact"}
+  - {keyword: "arcadium 3d", match_type: "phrase"}
+  - {keyword: "creative 3d visualization lamp anime", match_type: "exact"}
+  - {keyword: "3d visualization software for interior design", match_type: "exact"}
+  - {keyword: "3d garment visualization", match_type: "exact"}
+  - {keyword: "tripo ai", match_type: "phrase"}
+  - {keyword: "3d visualization tools for interior design", match_type: "exact"}
+  - {keyword: "3d creative visualization lamp how to use", match_type: "exact"}
+  - {keyword: "cnn 3d visualization", match_type: "exact"}
+  - {keyword: "vibe3d ai", match_type: "phrase"}
+  - {keyword: "plotly 3d visualization", match_type: "exact"}
+  - {keyword: "3i/atlas 3d orbit visualization", match_type: "exact"}
+  - {keyword: "3d visualization for furniture retailers", match_type: "exact"}
+  - {keyword: "top 3d packaging visualization tools 2026", match_type: "exact"}
+  - {keyword: "real estate developer visualization 3d", match_type: "exact"}
+  - {keyword: "living room 3d visualization", match_type: "exact"}
+  - {keyword: "nudivirus new zealand 3d visualization", match_type: "exact"}
+  - {keyword: "3d packaging visualization software", match_type: "exact"}
+  - {keyword: "home 3d visualization company", match_type: "exact"}
+  - {keyword: "mining+vehicles+3d+visualization", match_type: "exact"}
+  - {keyword: "3d stereo-visualization test", match_type: "exact"}
+  - {keyword: "multiple linear regression plane 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization newmarket on", match_type: "exact"}
+  - {keyword: "unreal engine", match_type: "exact, phrase"}
+  - {keyword: "matlab 3d visualization", match_type: "exact"}
+  - {keyword: "onshape", match_type: "exact"}
+  - {keyword: "building cad software", match_type: "exact"}
+  - {keyword: "brl cad", match_type: "phrase"}
+  - {keyword: "spare parts price", match_type: "phrase"}
+  - {keyword: "sketchup online", match_type: "phrase"}
+  - {keyword: "vfx software", match_type: "phrase"}
+  - {keyword: "3d glasses", match_type: "phrase"}
+  - {keyword: "3d sketch", match_type: "phrase"}
+  - {keyword: "mockup maker", match_type: "phrase"}
+  - {keyword: "one shape", match_type: "phrase"}
+  - {keyword: "nft", match_type: "phrase"}
+  - {keyword: "cad software for home design", match_type: "exact"}
+  - {keyword: "construction drawing", match_type: "phrase"}
+  - {keyword: "cad software interior design", match_type: "exact"}
+  - {keyword: "architectural 3d visualization and rendering company", match_type: "exact"}
+  - {keyword: "3d exterior visualization", match_type: "exact"}
+  - {keyword: "body visualizer", match_type: "exact"}
+  - {keyword: "3d movie", match_type: "phrase"}
+  - {keyword: "sketchup 3d", match_type: "phrase"}
+  - {keyword: "dental cad software", match_type: "phrase, exact"}
+  - {keyword: "cad drawing tool", match_type: "phrase"}
+  - {keyword: "3d visualization london", match_type: "exact"}
+  - {keyword: "cad software for interior design", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp instructions", match_type: "exact"}
+  - {keyword: "cad house design software", match_type: "exact"}
+  - {keyword: "edrawings viewer", match_type: "phrase"}
+  - {keyword: "artcam software", match_type: "exact"}
+  - {keyword: "3d floor plan visualization", match_type: "exact"}
+  - {keyword: "character model", match_type: "phrase"}
+  - {keyword: "3d interior design visualization", match_type: "exact"}
+  - {keyword: "3dsky", match_type: "phrase"}
+  - {keyword: "3d house visualization", match_type: "exact"}
+  - {keyword: "3d home design visualization", match_type: "exact"}
+  - {keyword: "packaging cad software", match_type: "exact"}
+  - {keyword: "3d visualization interior design services", match_type: "exact"}
+  - {keyword: "ai for marketing", match_type: "phrase"}
+  - {keyword: "3d visualization studio london", match_type: "exact"}
+  - {keyword: "parts by vin", match_type: "phrase"}
+  - {keyword: "mockup gratis", match_type: "phrase"}
+  - {keyword: "3d visualization companies in dubai", match_type: "exact"}
+  - {keyword: "free stl files", match_type: "phrase"}
+  - {keyword: "cad software for landscape design", match_type: "exact"}
+  - {keyword: "archicad online", match_type: "phrase"}
+  - {keyword: "render software", match_type: "phrase"}
+  - {keyword: "gis 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization christchurch", match_type: "exact"}
+  - {keyword: "sla printing", match_type: "phrase"}
+  - {keyword: "resin printer", match_type: "phrase"}
+  - {keyword: "free 3d viewer", match_type: "phrase"}
+  - {keyword: "onshape cad", match_type: "phrase"}
+  - {keyword: "modélisation 3d en ligne gratuit", match_type: "phrase"}
+  - {keyword: "3d cad architecture software", match_type: "exact"}
+  - {keyword: "cad kitchen design software", match_type: "exact"}
+  - {keyword: "modélisation 3d gratuit en ligne", match_type: "phrase"}
+  - {keyword: "architectural 3d visualization company", match_type: "exact"}
+  - {keyword: "what is cad", match_type: "phrase, exact"}
+  - {keyword: "electrical cad design software", match_type: "exact"}
+  - {keyword: "login issue", match_type: "phrase"}
+  - {keyword: "online dxf viewer", match_type: "phrase"}
+  - {keyword: "d3 3d visualization", match_type: "exact"}
+  - {keyword: "3d arch visualization", match_type: "exact"}
+  - {keyword: "javascript 3d visualization", match_type: "exact"}
+  - {keyword: "3d image generator", match_type: "exact"}
+  - {keyword: "3d cad home design software", match_type: "exact"}
+  - {keyword: "blender tutorial", match_type: "phrase"}
+  - {keyword: "ai writing", match_type: "phrase"}
+  - {keyword: "3d data visualization open source", match_type: "exact"}
+  - {keyword: "3d visualization johannesburg", match_type: "exact"}
+  - {keyword: "3d data visualization javascript", match_type: "exact"}
+  - {keyword: "3d visualization houston", match_type: "exact"}
+  - {keyword: "3d visualization los angeles", match_type: "exact"}
+  - {keyword: "3d visualization australia", match_type: "exact"}
+  - {keyword: "3d visualization new zealand", match_type: "exact"}
+  - {keyword: "meshy", match_type: "phrase"}
+  - {keyword: "3d visualization lamp", match_type: "exact"}
+  - {keyword: "3d visualization california", match_type: "exact"}
+  - {keyword: "mining+3d+visualization", match_type: "exact"}
+  - {keyword: "3d body visualization app height weight", match_type: "exact"}
+  - {keyword: "3d visualization trends in architecture for 2025", match_type: "exact"}
+  - {keyword: "3d creative visualization lamp bts", match_type: "exact"}
+  - {keyword: "3i/atlas trajectory 3d visualization", match_type: "exact"}
+  - {keyword: "biodigital 3d human visualization platform", match_type: "exact"}
+  - {keyword: "3d network graph visualization", match_type: "exact"}
+  - {keyword: "3d visualization for resort exteriors", match_type: "exact"}
+  - {keyword: "planner 5d 3d room visualization", match_type: "exact"}
+  - {keyword: "building visualization and 3d design", match_type: "exact"}
+  - {keyword: "3d brain model visualization", match_type: "exact"}
+  - {keyword: "3d jewelry visualization india", match_type: "exact"}
+  - {keyword: "titanic wreck 3d visualization", match_type: "exact"}
+  - {keyword: "top 3d visualization companies florida", match_type: "exact"}
+  - {keyword: "3d visualization of mining-pit", match_type: "exact"}
+  - {keyword: "3d visualization of sound waves", match_type: "exact"}
+  - {keyword: "3d home visualization perth", match_type: "exact"}
+  - {keyword: "3d data visualization for training and sales", match_type: "exact"}
+  - {keyword: "wichita 3d visualization companies", match_type: "exact"}
+  - {keyword: "peter doherty institute 3d visualization virus", match_type: "exact"}
+  - {keyword: "china cost 3d visualization", match_type: "exact"}
+  - {keyword: "3d node visualization", match_type: "exact"}
+  - {keyword: "python 3d network visualization", match_type: "exact"}
+  - {keyword: "neural network visualization 3d", match_type: "exact"}
+  - {keyword: "3d visualization companies in guwahati assam", match_type: "exact"}
+  - {keyword: "3d tensor cube data visualization", match_type: "exact"}
+  - {keyword: "3d furniture visualization examples", match_type: "exact"}
+  - {keyword: "3d+mining+and+visualization", match_type: "exact"}
+  - {keyword: "brighton 3d visualization competitors", match_type: "exact"}
+  - {keyword: "protein folding 3d model visualization", match_type: "exact"}
+  - {keyword: "high-end residential 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization company in india", match_type: "exact"}
+  - {keyword: "3d visualization kelp fly virus", match_type: "exact"}
+  - {keyword: "3d visualization resource center", match_type: "exact"}
+  - {keyword: "modern apartment interior 3d visualization", match_type: "exact"}
+  - {keyword: "aella-data-explorer 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization whataroa virus", match_type: "exact"}
+  - {keyword: "visualization 3d python", match_type: "exact"}
+  - {keyword: "webgl 3d visualization", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp dinosaur", match_type: "exact"}
+  - {keyword: "globe.gl library for 3d globe visualization", match_type: "exact"}
+  - {keyword: "3d apparel visualization tool", match_type: "exact"}
+  - {keyword: "3d dna molecule visualization", match_type: "exact"}
+  - {keyword: "3d visualization flock house virus", match_type: "exact"}
+  - {keyword: "medreality 3d visualization treatment room", match_type: "exact"}
+  - {keyword: "protein 3d structure visualization", match_type: "exact"}
+  - {keyword: "python 3d visualization interactive", match_type: "exact"}
+  - {keyword: "3d visualization bangladesh", match_type: "exact"}
+  - {keyword: "3d garden visualization", match_type: "exact"}
+  - {keyword: "godrej properties invision 3d visualization tool", match_type: "exact"}
+  - {keyword: "3d visualization insect virus new zealand doherty", match_type: "exact"}
+  - {keyword: "aella.inference.net 3d visualization", match_type: "exact"}
+  - {keyword: "solar system 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization matplotlib", match_type: "exact"}
+  - {keyword: "3d interior visualization render", match_type: "exact"}
+  - {keyword: "modern 3d realistic residential visualization", match_type: "exact"}
+  - {keyword: "svm kernel trick visualization 2d to 3d", match_type: "exact"}
+  - {keyword: "3d human anatomy visualization", match_type: "exact"}
+  - {keyword: "3d visualization training courses", match_type: "exact"}
+  - {keyword: "flock house virus 3d visualization doherty", match_type: "exact"}
+  - {keyword: "lines studio of design shillong 3d visualization", match_type: "exact"}
+  - {keyword: "shumool realestate 3d visualization challenges", match_type: "exact"}
+  - {keyword: "3d vector field visualization", match_type: "exact"}
+  - {keyword: "matlab visualization 3d", match_type: "exact"}
+  - {keyword: "doherty institute 3d virus visualization", match_type: "exact"}
+  - {keyword: "how to use a 3d creative visualization lamp", match_type: "exact"}
+  - {keyword: "3d jobsite visualization", match_type: "exact"}
+  - {keyword: "3d bim rendering & visualization walkthrough", match_type: "exact"}
+  - {keyword: "interactive 3d earth globe visualization", match_type: "exact"}
+  - {keyword: "best 3d gis tools for visualization usa", match_type: "exact"}
+  - {keyword: "best 3d visualization company in oman", match_type: "exact"}
+  - {keyword: "3d skin visualization", match_type: "exact"}
+  - {keyword: "3d visualization service in pune", match_type: "exact"}
+  - {keyword: "python 3d geometry visualization", match_type: "exact"}
+  - {keyword: "aella data explorer 3d visualization", match_type: "exact"}
+  - {keyword: "dimensionality reduction for visualization 2d 3d", match_type: "exact"}
+  - {keyword: "cincinnati 3d visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization master", match_type: "exact"}
+  - {keyword: "3d real estate developer visualization studio", match_type: "exact"}
+  - {keyword: "kitchen and bath 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization course near me", match_type: "exact"}
+  - {keyword: "doherty institute 3d visualization insect virus", match_type: "exact"}
+  - {keyword: "the big fitout 3d visualization renovation plans", match_type: "exact"}
+  - {keyword: "3d visualization for facility management", match_type: "exact"}
+  - {keyword: "artcam 2018 download", match_type: "phrase"}
+  - {keyword: "3d visualization england", match_type: "exact"}
+  - {keyword: "3d kitchen visualization", match_type: "exact"}
+  - {keyword: "3d visualization definition", match_type: "exact"}
+  - {keyword: "3d visualization of a convolutional neural network", match_type: "exact"}
+  - {keyword: "3d visualization house", match_type: "exact"}
+  - {keyword: "laptop for cad software", match_type: "exact"}
+  - {keyword: "3d images for ppt", match_type: "exact"}
+  - {keyword: "clo 3d", match_type: "phrase"}
+  - {keyword: "cad for construction", match_type: "phrase"}
+  - {keyword: "uizard", match_type: "phrase"}
+  - {keyword: "architectural visualization", match_type: "exact"}
+  - {keyword: "3d visualization price list india", match_type: "exact"}
+  - {keyword: "mri 3d visualization", match_type: "exact"}
+  - {keyword: "tableau 3d visualization", match_type: "exact"}
+  - {keyword: "3d exterior visualization services", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp pikachu", match_type: "exact"}
+  - {keyword: "3d visualization construction", match_type: "exact"}
+  - {keyword: "3d visualization studio england", match_type: "exact"}
+  - {keyword: "3d visualization studio sydney", match_type: "exact"}
+  - {keyword: "3d visualization indonesia", match_type: "exact"}
+  - {keyword: "interior design 3d visualization", match_type: "exact"}
+  - {keyword: "3d graph visualization", match_type: "exact"}
+  - {keyword: "3d property visualization", match_type: "exact"}
+  - {keyword: "3d real estate visualization", match_type: "exact"}
+  - {keyword: "java 3d data visualization library", match_type: "exact"}
+  - {keyword: "matlab 3d data visualization", match_type: "exact"}
+  - {keyword: "tableau 3d data visualization", match_type: "exact"}
+  - {keyword: "3d globe visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization software", match_type: "exact"}
+  - {keyword: "3d visualization portland", match_type: "exact"}
+  - {keyword: "3d visualization software interior design", match_type: "exact"}
+  - {keyword: "cad jobs remote", match_type: "phrase"}
+  - {keyword: "3d visualization cape town", match_type: "exact"}
+  - {keyword: "best 3d architectural visualization companies", match_type: "exact"}
+  - {keyword: "matlab mri 3d visualization", match_type: "exact"}
+  - {keyword: "top 3d visualization companies in india", match_type: "exact"}
+  - {keyword: "javascript 3d graph visualization", match_type: "exact"}
+  - {keyword: "3d printing data visualization", match_type: "exact"}
+  - {keyword: "3d architectural visualization & rendering", match_type: "exact"}
+  - {keyword: "light 3d max", match_type: "exact"}
+  - {keyword: "visualization 3d architecture", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp star wars", match_type: "exact"}
+  - {keyword: "house 3d visualization", match_type: "exact"}
+  - {keyword: "3d music visualization", match_type: "exact"}
+  - {keyword: "3d city visualization", match_type: "exact"}
+  - {keyword: "icograms 3d", match_type: "phrase"}
+  - {keyword: "dental 3d", match_type: "phrase"}
+  - {keyword: "3d app online", match_type: "exact"}
+  - {keyword: "what is the best 3d cad software", match_type: "exact"}
+  - {keyword: "prusaslicer", match_type: "exact"}
+  - {keyword: "3d animation visualization", match_type: "exact"}
+  - {keyword: "3d visualization marketing", match_type: "exact"}
+  - {keyword: "jupyter notebook 3d visualization", match_type: "exact"}
+  - {keyword: "3d scientific visualization with blender pdf", match_type: "exact"}
+  - {keyword: "3d cinema", match_type: "phrase"}
+  - {keyword: "architectural visualization and 3d rendering services", match_type: "exact"}
+  - {keyword: "3d visualization meaning", match_type: "exact"}
+  - {keyword: "logo into 3d", match_type: "exact"}
+  - {keyword: "3d terrain visualization software", match_type: "exact"}
+  - {keyword: "3d interior visualization in dubai", match_type: "exact"}
+  - {keyword: "bentley view free", match_type: "exact"}
+  - {keyword: "3d logo mockup design", match_type: "exact"}
+  - {keyword: "3d cnn visualization", match_type: "exact"}
+  - {keyword: "arcgis 3d visualization", match_type: "exact"}
+  - {keyword: "milky way 3d visualization", match_type: "exact"}
+  - {keyword: "3d audio visualization", match_type: "exact"}
+  - {keyword: "quixel bridge", match_type: "phrase"}
+  - {keyword: "python 3d map visualization", match_type: "exact"}
+  - {keyword: "3dc io", match_type: "phrase"}
+  - {keyword: "3d furniture visualization software", match_type: "exact"}
+  - {keyword: "free cad modeling", match_type: "phrase"}
+  - {keyword: "3d visualization artist portfolio", match_type: "exact"}
+  - {keyword: "numpy 3d array visualization", match_type: "exact"}
+  - {keyword: "grabcad community website", match_type: "exact"}
+  - {keyword: "master's in 3d visualization", match_type: "exact"}
+  - {keyword: "graph visualization 3d", match_type: "exact"}
+  - {keyword: "3d fractal generator online", match_type: "exact"}
+  - {keyword: "3d point cloud visualization python", match_type: "exact"}
+  - {keyword: "3d stock market visualization", match_type: "exact"}
+  - {keyword: "shapediver", match_type: "phrase"}
+  - {keyword: "3d data visualization matlab", match_type: "exact"}
+  - {keyword: "3d gis visualization", match_type: "exact"}
+  - {keyword: "mapbox 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization virus doherty institute", match_type: "exact"}
+  - {keyword: "sports field 3d visualization", match_type: "exact"}
+  - {keyword: "real-time 3d packaging visualization benefits", match_type: "exact"}
+  - {keyword: "3d stage visualization", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp among us", match_type: "exact"}
+  - {keyword: "small adu 3d design and visualization pasadena", match_type: "exact"}
+  - {keyword: "new zealand insect virus 3d visualization", match_type: "exact"}
+  - {keyword: "3d legal visualization", match_type: "exact"}
+  - {keyword: "3i/atlas orbit visualization 3d", match_type: "exact"}
+  - {keyword: "luxury resort 3d visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization examples", match_type: "exact"}
+  - {keyword: "fashion 3d models for visualization", match_type: "exact"}
+  - {keyword: "interior design 3d visualization living room", match_type: "exact"}
+  - {keyword: "china 3d visualization outsourcing", match_type: "exact"}
+  - {keyword: "kelp fly virus 3d structure or visualization", match_type: "exact"}
+  - {keyword: "3d animation in industrial process visualization", match_type: "exact"}
+  - {keyword: "introduction to 3d visualization", match_type: "exact"}
+  - {keyword: "modern kitchen 3d visualization", match_type: "exact"}
+  - {keyword: "interior 3d visualization quotes", match_type: "exact"}
+  - {keyword: "wyoming 3d shell visualization center", match_type: "exact"}
+  - {keyword: "ski resort 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization service in kolkata", match_type: "exact"}
+  - {keyword: "gaussian splatting 3d visualization", match_type: "exact"}
+  - {keyword: "dimensionality reduction visualization 2d 3d", match_type: "exact"}
+  - {keyword: "satellite derived city 3d twin visualization", match_type: "exact"}
+  - {keyword: "3d periodic table visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization studio florida", match_type: "exact"}
+  - {keyword: "3d furniture visualization company", match_type: "exact"}
+  - {keyword: "kitchen furniture 3d visualization", match_type: "exact"}
+  - {keyword: "arch visual", match_type: "exact"}
+  - {keyword: "architectural visualization software", match_type: "exact"}
+  - {keyword: "3d interactive earth globe visualization", match_type: "exact"}
+  - {keyword: "3d surgical visualization", match_type: "exact"}
+  - {keyword: "tinkercad alternative", match_type: "exact"}
+  - {keyword: "architectural visualization soft", match_type: "exact"}
+  - {keyword: "real estate developer 3d visualization", match_type: "exact"}
+  - {keyword: "interior 3d visualization pricelist", match_type: "exact"}
+  - {keyword: "roomsketcher 3d visualization", match_type: "exact"}
+  - {keyword: "python libraries for 3d visualization", match_type: "exact"}
+  - {keyword: "renderist 3d visualization zurich", match_type: "exact"}
+  - {keyword: "3d+mining+visualization+videos", match_type: "exact"}
+  - {keyword: "3d earth visualization", match_type: "exact"}
+  - {keyword: "klein bottle 3d visualization", match_type: "exact"}
+  - {keyword: "china 3d visualization", match_type: "exact"}
+  - {keyword: "pyqt 3d visualization", match_type: "exact"}
+  - {keyword: "dna molecule 3d visualization medical", match_type: "exact"}
+  - {keyword: "3d visualization service in mumbai", match_type: "exact"}
+  - {keyword: "3d bones visualization", match_type: "exact"}
+  - {keyword: "open+pit+mining+3d+visualization", match_type: "exact"}
+  - {keyword: "shoe 3d models for fashion visualization", match_type: "exact"}
+  - {keyword: "jason roberts 3d visualization virus new zealand", match_type: "exact"}
+  - {keyword: "medical 3d visualization software crm software", match_type: "exact"}
+  - {keyword: "best medical 3d visualization software 2025", match_type: "exact"}
+  - {keyword: "medical 3d visualization software safety software", match_type: "exact"}
+  - {keyword: "medical 3d visualization software erp software", match_type: "exact"}
+  - {keyword: "3d real estate developer visualization", match_type: "exact"}
+  - {keyword: "3d swimming pool visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization portfolio", match_type: "exact"}
+  - {keyword: "axial3d treatment room 3d visualization", match_type: "exact"}
+  - {keyword: "3d real estate developer visualization companies", match_type: "exact"}
+  - {keyword: "mike catton 3d visualization virus", match_type: "exact"}
+  - {keyword: "protein structure 3d visualization", match_type: "exact"}
+  - {keyword: "3d home visualization studio", match_type: "exact"}
+  - {keyword: "wichita 3d visualization studios", match_type: "exact"}
+  - {keyword: "planner 5d 3d interior visualization", match_type: "exact"}
+  - {keyword: "3d visualization studios florida", match_type: "exact"}
+  - {keyword: "pyvista 3d visualization python", match_type: "exact"}
+  - {keyword: "multiple linear regression 3d plane visualization", match_type: "exact"}
+  - {keyword: "3d visualization for apparel", match_type: "exact"}
+  - {keyword: "learn 3d visualization essentials", match_type: "exact"}
+  - {keyword: "3d medical visualization and animation", match_type: "exact"}
+  - {keyword: "china 3d rendering visualization", match_type: "exact"}
+  - {keyword: "kelp fly virus 3d visualization", match_type: "exact"}
+  - {keyword: "3d dna double helix visualization", match_type: "exact"}
+  - {keyword: "medical 3d visualization statistics", match_type: "exact"}
+  - {keyword: "umap 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization virus insect new zealand", match_type: "exact"}
+  - {keyword: "3d vector space visualization", match_type: "exact"}
+  - {keyword: "arch render prompts", match_type: "phrase"}
+  - {keyword: "3d svg design", match_type: "exact"}
+  - {keyword: "cad viewer comparison", match_type: "phrase"}
+  - {keyword: "jak otworzyć plik stp", match_type: "phrase"}
+  - {keyword: "tripo3d", match_type: "phrase"}
+  - {keyword: "3d prompt seen", match_type: "phrase"}
+  - {keyword: "yacht 3d visualization studio", match_type: "exact"}
+  - {keyword: "3d boat visualization", match_type: "exact"}
+  - {keyword: "meshmixer online", match_type: "phrase"}
+  - {keyword: "demo f4map com", match_type: "phrase"}
+  - {keyword: "rigging", match_type: "phrase"}
+  - {keyword: "auto parts", match_type: "exact"}
+  - {keyword: "help desk", match_type: "phrase"}
+  - {keyword: "customer support", match_type: "phrase"}
+  - {keyword: "3ds max", match_type: "exact, phrase"}
+  - {keyword: "floor plan", match_type: "phrase"}
+  - {keyword: "resume", match_type: "phrase"}
+  - {keyword: "car parts", match_type: "exact"}
+  - {keyword: "godot", match_type: "exact"}
+  - {keyword: "interior design", match_type: "phrase"}
+  - {keyword: "free", match_type: "phrase"}
+  - {keyword: "fashion design", match_type: "phrase"}
+  - {keyword: "cinema 4d", match_type: "exact, phrase"}
+  - {keyword: "discount", match_type: "phrase"}
+  - {keyword: "mri", match_type: "phrase"}
+  - {keyword: "tutorial", match_type: "phrase"}
+  - {keyword: "retail", match_type: "phrase"}
+  - {keyword: "gaming", match_type: "phrase"}
+  - {keyword: "free cad", match_type: "exact"}
+  - {keyword: "cheap", match_type: "phrase"}
+  - {keyword: "homework", match_type: "phrase"}
+  - {keyword: "open source", match_type: "phrase"}
+  - {keyword: "modeling software", match_type: "phrase"}
+  - {keyword: "cad training", match_type: "phrase"}
+  - {keyword: "dental", match_type: "phrase"}
+  - {keyword: "learn", match_type: "phrase"}
+  - {keyword: "deal", match_type: "phrase"}
+  - {keyword: "houdini", match_type: "exact"}
+  - {keyword: "print", match_type: "phrase"}
+  - {keyword: "student", match_type: "phrase"}
+  - {keyword: "freeware", match_type: "phrase"}
+  - {keyword: "slicer", match_type: "phrase"}
+  - {keyword: "consumer", match_type: "phrase"}
+  - {keyword: "price list", match_type: "phrase"}
+  - {keyword: "thesis", match_type: "phrase"}
+  - {keyword: "vacancy", match_type: "phrase"}
+  - {keyword: "crack", match_type: "phrase"}
+  - {keyword: "reset password", match_type: "phrase"}
+  - {keyword: "certification", match_type: "phrase"}
+  - {keyword: "beginner", match_type: "phrase"}
+  - {keyword: "internship", match_type: "phrase"}
+  - {keyword: "microstation", match_type: "exact"}
+  - {keyword: "body scan", match_type: "phrase"}
+  - {keyword: "organ", match_type: "phrase"}
+  - {keyword: "free cad software", match_type: "phrase"}
+  - {keyword: "floor plan software", match_type: "phrase"}
+  - {keyword: "academic", match_type: "phrase"}
+  - {keyword: "cad jobs", match_type: "exact"}
+  - {keyword: "fdm", match_type: "phrase"}
+  - {keyword: "sketchup", match_type: "exact, phrase"}
+  - {keyword: "orthodontic", match_type: "phrase"}
+  - {keyword: "bug", match_type: "phrase"}
+  - {keyword: "3d printer", match_type: "phrase"}
+  - {keyword: "cad certification", match_type: "phrase"}
+  - {keyword: "metaverse", match_type: "phrase"}
+  - {keyword: "torrent", match_type: "phrase"}
+  - {keyword: "home use", match_type: "phrase"}
+  - {keyword: "3d sculpting", match_type: "phrase"}
+  - {keyword: "support ticket", match_type: "phrase"}
+  - {keyword: "civil 3d", match_type: "exact"}
+  - {keyword: "jewelry cad software", match_type: "exact, phrase"}
+  - {keyword: "chatbot", match_type: "phrase"}
+  - {keyword: "3d animation maker", match_type: "exact"}
+  - {keyword: "cad viewer download", match_type: "phrase"}
+  - {keyword: "fusion 360", match_type: "exact"}
+  - {keyword: "3d printing software", match_type: "phrase"}
+  - {keyword: "mockups design", match_type: "phrase"}
+  - {keyword: "3d printed", match_type: "phrase"}
+  - {keyword: "3d architectural visualization studio", match_type: "exact"}
+  - {keyword: "three js", match_type: "phrase"}
+  - {keyword: "mockup world", match_type: "phrase"}
+  - {keyword: "car spare parts", match_type: "phrase"}
+  - {keyword: "3d tv", match_type: "phrase"}
+  - {keyword: "game engine", match_type: "phrase"}
+  - {keyword: "allplan", match_type: "exact"}
+  - {keyword: "learn cad online", match_type: "phrase"}
+  - {keyword: "3d landscape visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization studio", match_type: "exact"}
+  - {keyword: "qgis 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization python", match_type: "exact"}
+  - {keyword: "paraview 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization in python", match_type: "exact"}
+  - {keyword: "3d apartment visualization", match_type: "exact"}
+  - {keyword: "3d medical visualization software", match_type: "exact"}
+  - {keyword: "utah 3d visualization", match_type: "exact"}
+  - {keyword: "prisma 3d models", match_type: "phrase"}
+  - {keyword: "3d visualization company in oman", match_type: "exact"}
+  - {keyword: "substance 3d painter", match_type: "phrase"}
+  - {keyword: "pca 3d visualization", match_type: "exact"}
+  - {keyword: "winamp 3d visualization plugins", match_type: "exact"}
+  - {keyword: "home visualization 3d", match_type: "exact"}
+  - {keyword: "3d color space visualization", match_type: "exact"}
+  - {keyword: "3d flow visualization", match_type: "exact"}
+  - {keyword: "3d visualization javascript", match_type: "exact"}
+  - {keyword: "3d visualization music", match_type: "exact"}
+  - {keyword: "packaging 3d visualization", match_type: "exact"}
+  - {keyword: "3d network visualization python", match_type: "exact"}
+  - {keyword: "3d visualization in tableau", match_type: "exact"}
+  - {keyword: "3d visualization for furniture", match_type: "exact"}
+  - {keyword: "3d graph visualization python", match_type: "exact"}
+  - {keyword: "gemvision matrix 9", match_type: "phrase"}
+  - {keyword: "neural network 3d visualization", match_type: "exact"}
+  - {keyword: "python 3d graph visualization", match_type: "exact"}
+  - {keyword: "chatgpt", match_type: "exact"}
+  - {keyword: "stl visualizer", match_type: "phrase"}
+  - {keyword: "3d visualization course online", match_type: "exact"}
+  - {keyword: "techsoft design v3", match_type: "phrase"}
+  - {keyword: "3d interior visualization artist", match_type: "exact"}
+  - {keyword: "git 3d visualization", match_type: "exact"}
+  - {keyword: "claude ai", match_type: "exact"}
+  - {keyword: "visualization lamp 3d", match_type: "exact"}
+  - {keyword: "home 3d visualization", match_type: "exact"}
+  - {keyword: "3d building visualization software", match_type: "exact"}
+  - {keyword: "protein 3d structure visualization software", match_type: "exact"}
+  - {keyword: "mining 3d visualization", match_type: "exact"}
+  - {keyword: "3d jewelry visualization", match_type: "exact"}
+  - {keyword: "unblast mockup", match_type: "phrase"}
+  - {keyword: "3d mining visualization videos", match_type: "exact"}
+  - {keyword: "best monitor for 3d visualization", match_type: "exact"}
+  - {keyword: "wichita 3d visualization agency", match_type: "exact"}
+  - {keyword: "python 3d cube visualization", match_type: "exact"}
+  - {keyword: "rerender ai", match_type: "phrase"}
+  - {keyword: "dolphin ai", match_type: "phrase"}
+  - {keyword: "meshy ai", match_type: "phrase"}
+  - {keyword: "3d ai studio", match_type: "exact"}
+  - {keyword: "matplotlib 3d visualization", match_type: "exact"}
+  - {keyword: "python 3d visualization library", match_type: "exact"}
+  - {keyword: "3d boat visualization app", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp amazon", match_type: "exact"}
+  - {keyword: "onshape ai", match_type: "phrase"}
+  - {keyword: "3d architecture visualization in oman", match_type: "exact"}
+  - {keyword: "china 3d visualization studio", match_type: "exact"}
+  - {keyword: "visoid ai", match_type: "phrase"}
+  - {keyword: "immersity ai", match_type: "phrase"}
+  - {keyword: "3d visualization for restaurant interiors", match_type: "exact"}
+  - {keyword: "render ai", match_type: "exact"}
+  - {keyword: "trellis 3d", match_type: "phrase"}
+  - {keyword: "3d visualization lamp price", match_type: "exact"}
+  - {keyword: "messy ai", match_type: "broad"}
+  - {keyword: "mining machinery 3d visualization", match_type: "exact"}
+  - {keyword: "style3d ai", match_type: "phrase"}
+  - {keyword: "3d logo lab io", match_type: "phrase"}
+  - {keyword: "3dlogolab io", match_type: "phrase"}
+  - {keyword: "icograms com", match_type: "phrase"}
+  - {keyword: "3d embedding visualization", match_type: "exact"}
+  - {keyword: "boat 3d visualization", match_type: "exact"}
+  - {keyword: "interior 3d visualization companies", match_type: "exact"}
+  - {keyword: "floor plan ai 3d", match_type: "phrase"}
+  - {keyword: "landscape 3d visualization company", match_type: "exact"}
+  - {keyword: "best 3d visualization companies florida", match_type: "exact"}
+  - {keyword: "grafana 3d visualization plugin", match_type: "exact"}
+  - {keyword: "best tools for 3d embedding visualization 2025", match_type: "exact"}
+  - {keyword: "three.js 3d visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization modern apartment", match_type: "exact"}
+  - {keyword: "3d interior concept visualization", match_type: "exact"}
+  - {keyword: "3d visualization interior studio florida", match_type: "exact"}
+  - {keyword: "python 3d array visualization", match_type: "exact"}
+  - {keyword: "3d globe earth visualization", match_type: "exact"}
+  - {keyword: "doherty institute virus 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization company in egypt", match_type: "exact"}
+  - {keyword: "3d matrix visualization matlab", match_type: "exact"}
+  - {keyword: "gradient descent 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization techniques in nepal", match_type: "exact"}
+  - {keyword: "molecular structure 3d visualization", match_type: "exact"}
+  - {keyword: "electrical cad software", match_type: "exact"}
+  - {keyword: "3d visualization artist", match_type: "exact"}
+  - {keyword: "3d maker", match_type: "phrase"}
+  - {keyword: "turbosquid", match_type: "phrase"}
+  - {keyword: "3d visualization architecture", match_type: "exact"}
+  - {keyword: "home design cad software", match_type: "exact"}
+  - {keyword: "rebusfarm", match_type: "phrase"}
+  - {keyword: "cad designer salary", match_type: "phrase"}
+  - {keyword: "python 3d visualization", match_type: "exact"}
+  - {keyword: "hvac cad software", match_type: "exact"}
+  - {keyword: "architectural 3d visualization services", match_type: "exact"}
+  - {keyword: "3d animation software", match_type: "phrase"}
+  - {keyword: "3d architectural visualization companies", match_type: "exact"}
+  - {keyword: "spare parts shop", match_type: "phrase"}
+  - {keyword: "buy spare parts", match_type: "phrase"}
+  - {keyword: "cad tutorial", match_type: "phrase"}
+  - {keyword: "cad engineer jobs", match_type: "phrase"}
+  - {keyword: "3d scientific visualization with blender", match_type: "exact"}
+  - {keyword: "ct scan", match_type: "phrase"}
+  - {keyword: "meshmixer", match_type: "exact"}
+  - {keyword: "bim software", match_type: "phrase"}
+  - {keyword: "grabcad", match_type: "phrase"}
+  - {keyword: "unity game", match_type: "phrase"}
+  - {keyword: "3d rendering software", match_type: "phrase"}
+  - {keyword: "ai image", match_type: "phrase"}
+  - {keyword: "ai video", match_type: "phrase"}
+  - {keyword: "logolab", match_type: "broad"}
+  - {keyword: "architecture 3d visualization", match_type: "exact"}
+  - {keyword: "mockup creator", match_type: "phrase"}
+  - {keyword: "cad building software", match_type: "exact"}
+  - {keyword: "kitchen cad software", match_type: "exact"}
+  - {keyword: "3d visualization course", match_type: "exact"}
+  - {keyword: "3d photo", match_type: "phrase"}
+  - {keyword: "landscape design cad software", match_type: "exact"}
+  - {keyword: "mockup design", match_type: "phrase"}
+  - {keyword: "3d visualization toronto", match_type: "exact"}
+  - {keyword: "bim 3d visualization", match_type: "exact"}
+  - {keyword: "3d architect visualization", match_type: "exact"}
+  - {keyword: "3d architecture visualization", match_type: "exact"}
+  - {keyword: "openscad", match_type: "broad, phrase"}
+  - {keyword: "fashion cad software", match_type: "exact"}
+  - {keyword: "architectural cad", match_type: "phrase"}
+  - {keyword: "3d architectural visualization company", match_type: "exact"}
+  - {keyword: "cad software free download", match_type: "phrase"}
+  - {keyword: "free online cad", match_type: "phrase"}
+  - {keyword: "floor plan cad software", match_type: "exact"}
+  - {keyword: "3d home visualization", match_type: "exact"}
+  - {keyword: "mockup generator", match_type: "phrase"}
+  - {keyword: "resin print", match_type: "phrase"}
+  - {keyword: "oneshape", match_type: "phrase"}
+  - {keyword: "learn solidworks free", match_type: "exact"}
+  - {keyword: "cad meaning", match_type: "exact"}
+  - {keyword: "free cad viewer", match_type: "phrase"}
+  - {keyword: "modélisation 3d en ligne", match_type: "phrase"}
+  - {keyword: "sketchup trimble", match_type: "phrase"}
+  - {keyword: "cad for architecture", match_type: "phrase"}
+  - {keyword: "stl viewer", match_type: "phrase"}
+  - {keyword: "character modeling", match_type: "phrase"}
+  - {keyword: "3d game", match_type: "phrase"}
+  - {keyword: "3d rendering app", match_type: "exact"}
+  - {keyword: "3d art", match_type: "phrase"}
+  - {keyword: "parametric design", match_type: "phrase"}
+  - {keyword: "cadmapper", match_type: "broad, phrase"}
+  - {keyword: "site de modélisation 3d", match_type: "phrase"}
+  - {keyword: "order spare parts", match_type: "phrase"}
+  - {keyword: "envisioneer express", match_type: "phrase"}
+  - {keyword: "game asset", match_type: "phrase"}
+  - {keyword: "3d medical visualization", match_type: "exact"}
+  - {keyword: "medical 3d visualization", match_type: "exact"}
+  - {keyword: "syncronia", match_type: "phrase"}
+  - {keyword: "exterior 3d visualization", match_type: "exact"}
+  - {keyword: "3d neural network visualization", match_type: "exact"}
+  - {keyword: "3d animated websites", match_type: "exact"}
+  - {keyword: "open source cad viewer", match_type: "phrase"}
+  - {keyword: "3d visualization portfolio", match_type: "exact"}
+  - {keyword: "site de modélisation 3d gratuit", match_type: "phrase"}
+  - {keyword: "python 3d data visualization", match_type: "exact"}
+  - {keyword: "3d scientific visualization", match_type: "exact"}
+  - {keyword: "3d rendering companies in usa", match_type: "exact"}
+  - {keyword: "3d visualization new york", match_type: "exact"}
+  - {keyword: "3d visualization companies london", match_type: "exact"}
+  - {keyword: "depth map generator", match_type: "phrase"}
+  - {keyword: "cad vs bim", match_type: "exact, phrase"}
+  - {keyword: "3d interior visualization services", match_type: "exact"}
+  - {keyword: "building 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization sydney", match_type: "exact"}
+  - {keyword: "3d visualization south africa", match_type: "exact"}
+  - {keyword: "moi3d", match_type: "phrase"}
+  - {keyword: "3d visualization of flock house virus", match_type: "exact"}
+  - {keyword: "3d interior room visualization", match_type: "exact"}
+  - {keyword: "coffee shop interior 3d visualization", match_type: "exact"}
+  - {keyword: "3d rotation matrix visualization", match_type: "exact"}
+  - {keyword: "3d sneaker visualization platforms", match_type: "exact"}
+  - {keyword: "3d visualization arch-viz", match_type: "exact"}
+  - {keyword: "3d visualization auckland", match_type: "exact"}
+  - {keyword: "mining vehicles 3d visualization", match_type: "exact"}
+  - {keyword: "python 3d model visualization", match_type: "exact"}
+  - {keyword: "3d visualization insect virus new zealand", match_type: "exact"}
+  - {keyword: "3d mining and visualization", match_type: "exact"}
+  - {keyword: "axial3d 3d visualization treatment room", match_type: "exact"}
+  - {keyword: "3d visualization norcross ga", match_type: "exact"}
+  - {keyword: "cesiumjs 3d geospatial visualization library", match_type: "exact"}
+  - {keyword: "3d brain visualization apple vision pro", match_type: "exact"}
+  - {keyword: "wichita 3d visualization firm", match_type: "exact"}
+  - {keyword: "3i/atlas orbit 3d visualization", match_type: "exact"}
+  - {keyword: "iphone lidar 3d indoor visualization", match_type: "exact"}
+  - {keyword: "cbct dental 3d visualization", match_type: "exact"}
+  - {keyword: "home design apps with 3d visualization", match_type: "exact"}
+  - {keyword: "streamlit 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization newmarket", match_type: "exact"}
+  - {keyword: "3d visualization service in kerala", match_type: "exact"}
+  - {keyword: "pymol 3d visualization", match_type: "exact"}
+  - {keyword: "3d home visualization companies", match_type: "exact"}
+  - {keyword: "3d+visualization+of+mining-pit", match_type: "exact"}
+  - {keyword: "home builder website 3d visualization tools", match_type: "exact"}
+  - {keyword: "las vegas 3d visualization", match_type: "exact"}
+  - {keyword: "fitness studio 3d visualization", match_type: "exact"}
+  - {keyword: "3d creative desk lamp visualization lamp", match_type: "exact"}
+  - {keyword: "m&e company frame.io 3d visualization", match_type: "exact"}
+  - {keyword: "ikea 3d visualization", match_type: "exact"}
+  - {keyword: "godrej properties 3d visualization tool", match_type: "exact"}
+  - {keyword: "3d visualization libraries for scientific data", match_type: "exact"}
+  - {keyword: "baculovirus new zealand 3d visualization", match_type: "exact"}
+  - {keyword: "3d interior design project visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization modern living room", match_type: "exact"}
+  - {keyword: "3d stereo-visualization test.", match_type: "exact"}
+  - {keyword: "3d visualization luxury apartment", match_type: "exact"}
+  - {keyword: "mining+machinery+3d+visualization", match_type: "exact"}
+  - {keyword: "3d home design visualization st. johns", match_type: "exact"}
+  - {keyword: "networkx 3d visualization", match_type: "exact"}
+  - {keyword: "3d stereo visualization test", match_type: "exact"}
+  - {keyword: "3d home visualization software", match_type: "exact"}
+  - {keyword: "3d visualization real estate news", match_type: "exact"}
+  - {keyword: "doherty institute 3d visualization virus", match_type: "exact"}
+  - {keyword: "matlab 3d volume visualization", match_type: "exact"}
+  - {keyword: "what is a 3d creative visualization lamp", match_type: "exact"}
+  - {keyword: "3d image visualization python", match_type: "exact"}
+  - {keyword: "restaurant 3d visualization company", match_type: "exact"}
+  - {keyword: "3d visualization companies in meghalaya shillong", match_type: "exact"}
+  - {keyword: "3d landscape visualization companies", match_type: "exact"}
+  - {keyword: "3d visualization for home exteriors", match_type: "exact"}
+  - {keyword: "unity 3d graph visualization", match_type: "exact"}
+  - {keyword: "tensorspace.js 3d neural network visualization", match_type: "exact"}
+  - {keyword: "3d visualization tools for home decor", match_type: "exact"}
+  - {keyword: "3d visualization views rate in gujarat", match_type: "exact"}
+  - {keyword: "biodigital 3d anatomy visualization tutorials", match_type: "exact"}
+  - {keyword: "pyvista 3d visualization", match_type: "exact"}
+  - {keyword: "digital twin smart city 3d visualization", match_type: "exact"}
+  - {keyword: "manawatu virus 3d visualization", match_type: "exact"}
+  - {keyword: "3d gaussian visualization", match_type: "exact"}
+  - {keyword: "t-sne 3d visualization", match_type: "exact"}
+  - {keyword: "3d dna helix medical visualization", match_type: "exact"}
+  - {keyword: "become master in 3d interior visualization", match_type: "exact"}
+  - {keyword: "3d remodel visualization", match_type: "exact"}
+  - {keyword: "3d visualization for elder care facilities", match_type: "exact"}
+  - {keyword: "whataroa virus 3d visualization", match_type: "exact"}
+  - {keyword: "iphone lidar 3d indoor visualization tutorial", match_type: "exact"}
+  - {keyword: "3d visualization companies in shillong meghalaya", match_type: "exact"}
+  - {keyword: "neurolucida 3d visualization", match_type: "exact"}
+  - {keyword: "revina 3d visualization real estate", match_type: "exact"}
+  - {keyword: "3d gaussian splatting point cloud visualization", match_type: "exact"}
+  - {keyword: "3d interior rendering visualization studios", match_type: "exact"}
+  - {keyword: "gradient descent visualization 3d surface", match_type: "exact"}
+  - {keyword: "julian druce 3d visualization virus", match_type: "exact"}
+  - {keyword: "3d visualization virus new zealand insect", match_type: "exact"}
+  - {keyword: "3d visualization service in raipur", match_type: "exact"}
+  - {keyword: "digital twin city 3d visualization", match_type: "exact"}
+  - {keyword: "3d knitting visualization houdini", match_type: "exact"}
+  - {keyword: "residential interior 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization service in thane", match_type: "exact"}
+  - {keyword: "3d visualization of insect virus from new zealand", match_type: "exact"}
+  - {keyword: "3d landscape visualization studio", match_type: "exact"}
+  - {keyword: "china interior 3d visualization", match_type: "exact"}
+  - {keyword: "protein folding 3d structure visualization", match_type: "exact"}
+  - {keyword: "3d visualization companies meghalaya", match_type: "exact"}
+  - {keyword: "godrej properties visualization tool vr 3d", match_type: "exact"}
+  - {keyword: "best architecture cad software", match_type: "exact"}
+  - {keyword: "onshape online", match_type: "phrase"}
+  - {keyword: "3d visualization open source", match_type: "exact"}
+  - {keyword: "3d visualization room", match_type: "exact"}
+  - {keyword: "3d visualization tutorial", match_type: "exact"}
+  - {keyword: "3d interior visualization california", match_type: "exact"}
+  - {keyword: "3d visualization studio united kingdom", match_type: "exact"}
+  - {keyword: "3d visualization united kingdom", match_type: "exact"}
+  - {keyword: "free autocad", match_type: "phrase"}
+  - {keyword: "3d visualization interior design", match_type: "exact"}
+  - {keyword: "what is 3d visualization", match_type: "exact"}
+  - {keyword: "cad for students", match_type: "phrase"}
+  - {keyword: "revit alternative", match_type: "phrase"}
+  - {keyword: "3d visualization india", match_type: "exact"}
+  - {keyword: "ai chatbot builder", match_type: "phrase"}
+  - {keyword: "3d furniture visualization", match_type: "exact"}
+  - {keyword: "open source 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization for beginners", match_type: "exact"}
+  - {keyword: "real estate 3d visualization", match_type: "exact"}
+  - {keyword: "3d architecture visualization company", match_type: "exact"}
+  - {keyword: "3d bathroom visualization", match_type: "exact"}
+  - {keyword: "3d room visualization", match_type: "exact"}
+  - {keyword: "3d visualization ireland", match_type: "exact"}
+  - {keyword: "image to 3d model", match_type: "exact"}
+  - {keyword: "3d visualization architecture houston", match_type: "exact"}
+  - {keyword: "3d residential visualization", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp how to use", match_type: "exact"}
+  - {keyword: "3d data visualization python", match_type: "exact"}
+  - {keyword: "civil 3d visualization", match_type: "exact"}
+  - {keyword: "3d explainer video toolkit", match_type: "exact"}
+  - {keyword: "3d printed data visualization", match_type: "exact"}
+  - {keyword: "what is 3d data visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization service", match_type: "exact"}
+  - {keyword: "spline design", match_type: "phrase"}
+  - {keyword: "3d geometry visualization", match_type: "exact"}
+  - {keyword: "3d visualization power bi", match_type: "exact"}
+  - {keyword: "3d visualization companies in india", match_type: "exact"}
+  - {keyword: "blueprint cad software", match_type: "exact"}
+  - {keyword: "3d visualization dubai", match_type: "exact"}
+  - {keyword: "3d geospatial visualization", match_type: "exact"}
+  - {keyword: "furniture 3d visualization", match_type: "exact"}
+  - {keyword: "kaedim", match_type: "phrase"}
+  - {keyword: "property 3d visualization", match_type: "exact"}
+  - {keyword: "ai writing tool", match_type: "phrase"}
+  - {keyword: "python visualization 3d", match_type: "exact"}
+  - {keyword: "3d visualization logo", match_type: "exact"}
+  - {keyword: "sketchup for web", match_type: "phrase"}
+  - {keyword: "3d visualization of house plans", match_type: "exact"}
+  - {keyword: "landscape visualization 3d", match_type: "exact"}
+  - {keyword: "3d visualization furniture", match_type: "exact"}
+  - {keyword: "introduction to 3d spatial visualization answers", match_type: "exact"}
+  - {keyword: "jupyter 3d visualization", match_type: "exact"}
+  - {keyword: "gephi 3d visualization", match_type: "exact"}
+  - {keyword: "human body visualizer", match_type: "exact"}
+  - {keyword: "stl editor online", match_type: "phrase"}
+  - {keyword: "3d visualization greece", match_type: "exact"}
+  - {keyword: "3d terrain visualization", match_type: "exact"}
+  - {keyword: "petra 3d visualization", match_type: "exact"}
+  - {keyword: "grabcad library", match_type: "phrase"}
+  - {keyword: "3d website ideas", match_type: "exact"}
+  - {keyword: "3d animation engineering visualization", match_type: "exact"}
+  - {keyword: "creative visualization lamp 3d", match_type: "exact"}
+  - {keyword: "3d data visualization tools open source", match_type: "exact"}
+  - {keyword: "creative 3d visualization night lamp", match_type: "exact"}
+  - {keyword: "3d brain visualization", match_type: "exact"}
+  - {keyword: "site pour faire de la 3d", match_type: "phrase"}
+  - {keyword: "gemini ai", match_type: "exact"}
+  - {keyword: "3d matrix visualization", match_type: "exact"}
+  - {keyword: "real estate 3d visualization company", match_type: "exact"}
+  - {keyword: "3d visualization commercial real estate", match_type: "exact"}
+  - {keyword: "masters in 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization interior company", match_type: "exact"}
+  - {keyword: "construction 3d visualization", match_type: "exact"}
+  - {keyword: "qt 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization matlab", match_type: "exact"}
+  - {keyword: "3d visualization interior firm", match_type: "exact"}
+  - {keyword: "3d visualization interior service", match_type: "exact"}
+  - {keyword: "javascript 3d data visualization", match_type: "exact"}
+  - {keyword: "icograms", match_type: "exact"}
+  - {keyword: "bricscad shape", match_type: "phrase"}
+  - {keyword: "3d visualization in power bi", match_type: "exact"}
+  - {keyword: "3d sound visualization", match_type: "exact"}
+  - {keyword: "grafana 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization interior studio", match_type: "exact"}
+  - {keyword: "top 10 3d visualization companies in india", match_type: "exact"}
+  - {keyword: "3d visualization dyslexia", match_type: "exact"}
+  - {keyword: "realizzer 3d lighting visualization software", match_type: "exact"}
+  - {keyword: "3d visualization for luxury homes", match_type: "exact"}
+  - {keyword: "paraview visualization 3d", match_type: "exact"}
+  - {keyword: "moments & media company 3d visualization", match_type: "exact"}
+  - {keyword: "mayavi python 3d visualization", match_type: "exact"}
+  - {keyword: "golf course 3d visualization", match_type: "exact"}
+  - {keyword: "insect virus new zealand 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization course for beginners", match_type: "exact"}
+  - {keyword: "python 3d volume visualization", match_type: "exact"}
+  - {keyword: "3d interior visualization solutions", match_type: "exact"}
+  - {keyword: "3d visualization of your dream home", match_type: "exact"}
+  - {keyword: "qgis 3d visualization tutorial", match_type: "exact"}
+  - {keyword: "real estate developer 3d visualization company", match_type: "exact"}
+  - {keyword: "3d visualization flock house virus doherty", match_type: "exact"}
+  - {keyword: "3d visualization libraries python", match_type: "exact"}
+  - {keyword: "3d floor plan visualization tools", match_type: "exact"}
+  - {keyword: "yacht 3d visualization companies", match_type: "exact"}
+  - {keyword: "gradient descent visualization 3d", match_type: "exact"}
+  - {keyword: "3d visualization flock house virus scientist", match_type: "exact"}
+  - {keyword: "3d gis visualization platform", match_type: "exact"}
+  - {keyword: "3d visualization microscope", match_type: "exact"}
+  - {keyword: "define 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization service for marketing agencies", match_type: "exact"}
+  - {keyword: "skin care 3d visualization", match_type: "exact"}
+  - {keyword: "medical 3d visualization tools", match_type: "exact"}
+  - {keyword: "3d building visualization tools", match_type: "exact"}
+  - {keyword: "3d knowledge graph visualization", match_type: "exact"}
+  - {keyword: "in-person 3d visualization classes near me", match_type: "exact"}
+  - {keyword: "online pc builder 3d visualization", match_type: "exact"}
+  - {keyword: "best interior 3d models for visualization", match_type: "exact"}
+  - {keyword: "3d visualization service in aurangabad", match_type: "exact"}
+  - {keyword: "3d visualization virus new zealand doherty", match_type: "exact"}
+  - {keyword: "3d protein structure visualization", match_type: "exact"}
+  - {keyword: "best tools for 3d embedding visualization", match_type: "exact"}
+  - {keyword: "3d wave visualization", match_type: "exact"}
+  - {keyword: "3d visualization companies in meghalaya", match_type: "exact"}
+  - {keyword: "3d visualization color renderings florida", match_type: "exact"}
+  - {keyword: "mayavi 3d visualization python", match_type: "exact"}
+  - {keyword: "3d visualization company meghalaya or shillong", match_type: "exact"}
+  - {keyword: "3d residential front visualization", match_type: "exact"}
+  - {keyword: "high quality 3d visualization interior", match_type: "exact"}
+  - {keyword: "scientist 3d visualization flock house virus", match_type: "exact"}
+  - {keyword: "best 3d building visualization tools 2025", match_type: "exact"}
+  - {keyword: "creative 3d visualization lamp spider man", match_type: "exact"}
+  - {keyword: "clo 3d garment visualization software", match_type: "exact"}
+  - {keyword: "3d floor plan visualization software", match_type: "exact"}
+  - {keyword: "3d medical visualization dna structure medical", match_type: "exact"}
+  - {keyword: "3d event space visualization", match_type: "exact"}
+  - {keyword: "titanic wreck 3d model visualization", match_type: "exact"}
+  - {keyword: "3d restaurant visualization", match_type: "exact"}
+  - {keyword: "3d tensor cube visualization", match_type: "exact"}
+  - {keyword: "3d medical visualization dna molecule", match_type: "exact"}
+  - {keyword: "3d real estate visualization studio", match_type: "exact"}
+  - {keyword: "3d array visualization python", match_type: "exact"}
+  - {keyword: "3d visualization architecture news", match_type: "exact"}
+  - {keyword: "protein folding 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization companies in los angeles", match_type: "exact"}
+  - {keyword: "3d visualization service in hyderabad", match_type: "exact"}
+  - {keyword: "best medical 3d visualization software", match_type: "exact"}
+  - {keyword: "medical 3d visualization software", match_type: "exact"}
+  - {keyword: "folding at home 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization portfolio examples", match_type: "exact"}
+  - {keyword: "3d visualization companies in guwahati", match_type: "exact"}
+  - {keyword: "3d visualization black beetle virus", match_type: "exact"}
+  - {keyword: "3d visualization in dubai", match_type: "exact"}
+  - {keyword: "whataroa virus 3d structure or visualization", match_type: "exact"}
+  - {keyword: "3d clothing visualization", match_type: "exact"}
+  - {keyword: "3d course visualization", match_type: "exact"}
+  - {keyword: "3d visualization companies guwahati assam", match_type: "exact"}
+  - {keyword: "3d visualization baculovirus new zealand", match_type: "exact"}
+  - {keyword: "3d earth globe visualization", match_type: "exact"}
+  - {keyword: "coffee shop interior design 3d visualization", match_type: "exact"}
+  - {keyword: "3d visualization for architecture firms", match_type: "exact"}
+  - {keyword: "3d visualization company in dubai", match_type: "exact"}
+  - {keyword: "3d tensor visualization", match_type: "exact"}
+  - {keyword: "oneshape online", match_type: "phrase"}
+  - {keyword: "maya tutorial", match_type: "phrase"}
+  - {keyword: "what is a cad viewer", match_type: "phrase"}
+  - {keyword: "3d food", match_type: "phrase"}
+  - {keyword: "blueprint am", match_type: "phrase"}
+  - {keyword: "mockup online", match_type: "phrase"}
+  - {keyword: "formia 3d", match_type: "phrase"}
+  - {keyword: "ai-powered 3d construction visualization tools", match_type: "exact"}
+  - {keyword: "genia 3", match_type: "phrase"}

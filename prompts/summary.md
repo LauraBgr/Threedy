@@ -13,7 +13,7 @@ Write a short insight summary in English for the marketing team, at most 300 wor
 ## What Threedy should do next
 - 2 to 4 concrete actions for messaging, SEO/AISEO, paid media or campaigns, based on the gaps
 
-Status of this run: {laufstatus}
+Status of this run: {run_status}
 
 Rules for "What changed":
 - If the status is FIRST_RUN, write exactly one sentence: this is the first capture of the pages (list how many pages and companies), so there is no comparison with a previous run yet. Do not claim that anything was updated or changed.
@@ -22,7 +22,7 @@ Rules for "What changed":
 General rules: rely only on the data, name companies and terms concretely, do not invent anything. Quote messaging in its original language.
 
 Data:
-{daten}
+{data}
 
 Changes since the previous run:
-{aenderungen}
+{changes}

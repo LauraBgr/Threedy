@@ -1,13 +1,13 @@
-"""Wettbewerber-Radar: neue Firmen in den Nachrichten erkennen, bewerten und bei hoher Gefahr automatisch beobachten.
+"""Competitor radar: find new companies in the news, rate them and monitor them automatically if the threat is high.
 
-Ablauf je Lauf:
-1. Die KI liest Markt- und Wettbewerber-Artikel und nennt Firmen, die noch nicht beobachtet werden,
-   mit Gefahr 1–5, Schlagwörtern und Begründung.
-2. Das Programm zählt selbst, in wie vielen Artikeln der Name vorkommt (über alle Läufe).
-3. Ist eine Firma ein Wettbewerber mit Gefahr >= min_gefahr und oft genug erwähnt, wird sie in
-   data/auto_wettbewerber.json aufgenommen. Die offizielle Website kommt aus Wikidata.
-   Ab dem nächsten Lauf werden Website und Nachrichten erfasst wie bei allen anderen Firmen.
-Ausschließen: Namen unter radar.ausschliessen in config/wettbewerber.yaml eintragen.
+Each run:
+1. The AI reads market and competitor articles and names companies that are not monitored yet,
+   with a threat of 1–5, keywords and a reason.
+2. The program itself counts in how many articles the name appears (across all runs).
+3. If a company is a competitor with threat >= min_threat and is mentioned often enough, it is added to
+   data/auto_wettbewerber.json. The official website comes from Wikidata.
+   From the next run on, its website and news are captured like those of all other companies.
+To exclude a company: add its name under radar.exclude in config/competitors.yaml.
 """
 import datetime as dt
 import hashlib
@@ -37,14 +37,14 @@ def einstellungen(cfg):
 
 
 def auto_wettbewerber(cfg):
-    """Automatisch aufgenommene Firmen (für __main__), ohne ausgeschlossene."""
+    """Automatically added companies (for __main__), without excluded ones."""
     aus = einstellungen(cfg)["ausschliessen"]
     bekannt = {norm(w["name"]) for w in cfg["wettbewerber"]}
     return [w for w in lies_json(AUTO, []) if norm(w["name"]) not in aus and norm(w["name"]) not in bekannt]
 
 
 def website(name):
-    """Offizielle Website aus Wikidata (Eigenschaft P856). Leer, wenn nichts Passendes gefunden wird."""
+    """Official website from Wikidata (property P856). Empty if nothing suitable is found."""
     try:
         treffer = SITZUNG.get("https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=5&search="
                               + quote(name), timeout=20).json().get("search", [])
@@ -53,7 +53,7 @@ def website(name):
             for c in ent["entities"][t["id"]].get("claims", {}).get("P856", []):
                 url = c["mainsnak"].get("datavalue", {}).get("value", "")
                 host = urlparse(url).netloc.lower()
-                # Plausibel: ein Namensteil (mind. 4 Zeichen) steckt in der Domain
+                # plausible: part of the name (at least 4 characters) is in the domain
                 if url and any(len(tl) >= 4 and tl in host for tl in re.findall(r"[a-z0-9]+", name.lower())):
                     return url
     except Exception:
@@ -76,20 +76,20 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
 
     neu_gefunden = []
     if mit_ki and artikel:
-        vorlage = (PROMPTS / "wettbewerber_finden.md").read_text(encoding="utf-8")
+        vorlage = (PROMPTS / "find_competitors.md").read_text(encoding="utf-8")
         zeilen = "\n".join(f"{i} | {a.get('datum') or '?'} | {a.get('quelle', '')} | {a.get('region', '')} | {a['titel']}"
                            + (f" | {a['auszug'][:200]}" if a.get("auszug") else "") for i, a in enumerate(artikel))
         gesperrt = bekannte + list((cfg.get("radar") or {}).get("ausschliessen") or [])
-        vorlage = vorlage.replace("{nicht_zielmarkt}", ", ".join((cfg.get("radar") or {}).get("nicht_zielmarkt") or []) or "–")
+        vorlage = vorlage.replace("{not_target_markets}", ", ".join((cfg.get("radar") or {}).get("nicht_zielmarkt") or []) or "–")
         k = "radar|" + hashlib.sha256((zeilen + vorlage + ",".join(gesperrt) + ki.konfiguration()["modell"]).encode()).hexdigest()[:20]
         antwort = cache.get(k)
         if antwort is None:
             try:
-                antwort = ki.fragen(vorlage.replace("{bekannte}", ", ".join(gesperrt)).replace("{artikel}", zeilen))
+                antwort = ki.fragen(vorlage.replace("{known}", ", ".join(gesperrt)).replace("{articles}", zeilen))
                 cache[k] = antwort
-                protokoll(f"   KI ✓ Wettbewerber-Radar ({len(antwort.get('kandidaten') or [])} Kandidaten)")
+                protokoll(f"   AI ✓ competitor radar ({len(antwort.get('kandidaten') or [])} candidates)")
             except Exception as ex:
-                protokoll(f"   KI ! Wettbewerber-Radar: {ex}")
+                protokoll(f"   AI ! competitor radar: {ex}")
                 antwort = {}
         bekannt_norm = {norm(b) for b in gesperrt}
         for c in (antwort.get("kandidaten") or [])[:12]:
@@ -108,7 +108,7 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
                                  "produkt": str(c.get("produkt", ""))[:150], "begruendung": str(c.get("begruendung", ""))[:400],
                                  "schlagwoerter": [str(s)[:60] for s in (c.get("schlagwoerter") or [])][:6], "quellen": quellen[:5]})
 
-    # In das Radar-Archiv übernehmen und Erwähnungen selbst zählen
+    # add to the radar archive and count mentions
     for c in neu_gefunden:
         k = norm(c["name"])
         alt = radar.get(k, {})
@@ -124,15 +124,15 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
         if k in e["ausschliessen"]:
             c["status"] = "ausgeschlossen"
         elif c.get("status") != "aufgenommen":
-            # Negativ-Keywords von Threedy: Firmenname oder Produkt passt zu einem Thema, das Threedy nicht verfolgt
+            # Threedy's negative keywords: company name or product matches a topic Threedy does not pursue
             neg = (keywords.negativ_treffer(c["name"], negative, ignorieren)
                    or keywords.negativ_treffer(c.get("produkt", ""), negative, ignorieren, nur_mehrteilig=True)) if negative else None
             if neg:
                 c["status"], c["negativ"] = "ausgeschlossen", neg
-            elif c.get("negativ"):   # Keyword wurde aus der Liste entfernt
+            elif c.get("negativ"):   # keyword was removed from the list
                 c["status"] = "beobachtet"; c.pop("negativ")
 
-    # Automatisch aufnehmen
+    # add automatically
     auto = lies_json(AUTO, []) or []
     aufgenommen = []
     if e["automatisch"]:
@@ -144,12 +144,12 @@ def pruefen(cfg, nachrichten, cache, mit_ki, protokoll=print):
                 start = website(c["name"])
                 auto.append({"name": c["name"], "region": "EU" if c["region"] == "EU" else "USA", "start": start, "sitemap": bool(start),
                              "news": [f'"{c["name"]}"'], "automatisch": True, "aufgenommen": heute,
-                             "grund": f"Gefahr {c['gefahr']}/5, {c['erwaehnungen']} Erwähnungen: {c['begruendung']}"})
+                             "grund": f"Threat {c['gefahr']}/5, {c['erwaehnungen']} mentions: {c['begruendung']}"})
                 c["status"] = "aufgenommen"; c["website"] = start
                 aufgenommen.append(c["name"])
-                protokoll(f"   Radar: {c['name']} automatisch aufgenommen (Gefahr {c['gefahr']}/5, Website: {start or 'nicht gefunden, nur News'})")
+                protokoll(f"   Radar: {c['name']} added automatically (threat {c['gefahr']}/5, website: {start or 'not found, news only'})")
         schreib_json(AUTO, auto)
     schreib_json(RADAR, radar)
     kandidaten = sorted(radar.values(), key=lambda c: (c["status"] == "ausgeschlossen", -c["gefahr"], -c["erwaehnungen"]))
-    return {"modus": "KI" if mit_ki else "aus (kein KI-Schlüssel)", "kandidaten": kandidaten, "aufgenommen": aufgenommen,
+    return {"modus": "AI" if mit_ki else "off (no AI key)", "kandidaten": kandidaten, "aufgenommen": aufgenommen,
             "regeln": {k: e[k] for k in ("min_gefahr", "min_erwaehnungen", "max_automatisch", "automatisch")}}

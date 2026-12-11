@@ -1,9 +1,9 @@
-"""Scorecard nach den festen Bewertungskriterien und die KPIs aus dem Projektdokument."""
+"""Scorecard based on the fixed evaluation criteria and the KPIs from the project brief."""
 import datetime as dt
 
 
 def _rel(wert, maximum):
-    """1 bis 5 relativ zum besten Wert aller Firmen."""
+    """1 to 5 relative to the best value of all companies."""
     return 1 + round(4 * wert / maximum) if maximum else 1
 
 
@@ -15,15 +15,15 @@ LAENDERTEIL = re.compile(r"^/(?:[a-z]{2}(?:[-_][a-z]{2})?)(?=/|$)", re.I)   # /d
 
 
 def _seitenschluessel(url):
-    """Gleiche Seite in anderer Länderversion = gleicher Schlüssel: /en-us/products/x/ und /de-de/products/x/ -> products/x"""
+    """Same page in another country version = same key: /en-us/products/x/ and /de-de/products/x/ -> products/x"""
     u = urlparse(url)
     return u.netloc.lower().removeprefix("www.") + LAENDERTEIL.sub("", u.path).rstrip("/")
 
 
 def regionalvergleich(f):
-    """Dieselbe Firma in zwei Versionen: EU- gegen US-Seiten, sonst Deutsch gegen Englisch.
-    Verglichen werden nur Seitenpaare (dieselbe Seite in zwei Länderversionen), damit ungleich viele Seiten
-    keine Schein-Unterschiede erzeugen. Liefert je Feld, was nur auf einer Seite vorkommt."""
+    """The same company in two versions: EU vs. US pages, otherwise German vs. English.
+    Only page pairs are compared (the same page in two country versions), so that unequal numbers of pages
+    do not create false differences. Returns per field what appears on only one side."""
     regionen = {p["region"] for p in f["seiten"]}
     if {"EU", "USA"} <= regionen:
         art, a, b, gruppe = "region", "EU", "USA", lambda p: p["region"]
@@ -49,13 +49,13 @@ def regionalvergleich(f):
                            "ctas": list(dict.fromkeys(c for p in seiten for c in p.get("ctas", [])))[:6],
                            "toene": sorted({p["ton"] for p in seiten if p.get("ton")}),
                            "urls": [p["url"] for p in seiten]}
-    # "klar" = Unterschiede bei festen Kategorien (Themen, CTA-Typen, Belegarten); freie Formulierungen zählen nicht
+    # "klar" (clear) = differences in fixed categories (themes, CTA types, proof types); free wording does not count
     klar = sum(len(u["nur_a"]) + len(u["nur_b"]) for u in unterschiede if u["feld"] != "wertversprechen")
     return {"art": art, "a": a, "b": b, "paare": len(gemeinsam), "gruppe_a": kurz(pa), "gruppe_b": kurz(pb), "unterschiede": unterschiede, "klar": klar}
 
 
 def scorecard(firmen, log):
-    """Ein Wert 1–5 je Firma und Kriterium, mit kurzer Begründung (für den Tooltip)."""
+    """A score of 1–5 per company and criterion, with a short reason (for the tooltip)."""
     liste = [f for f in firmen if f["seiten"]]
     kw = {f["name"]: len({k for p in f["seiten"] for k in p["keywords"]}) for f in liste}
     bel = {f["name"]: len(f["belege"]) + len(f["kunden"]) + 2 * len(f.get("beleg_arten", {})) for f in liste}
@@ -103,7 +103,7 @@ def kpis(cfg, firmen, luecken, log, fehler, ads=None):
             claims.setdefault(w, set()).add(f["name"])
     claims_wdh = [w for w, fs in claims.items() if len(fs) >= 2]
     regional = sorted(t for t in themen if abs(anteil(eu, t) - anteil(us, t)) >= 0.34)
-    # dazu: dieselbe Firma zeigt in EU und USA unterschiedliche Themen, CTA- oder Belegarten
+    # plus: the same company shows different themes, CTA or proof types in the EU and the USA
     paare = [f for f in andere if (f.get("regional_vergleich") or {}).get("art") == "region" and f["regional_vergleich"]["paare"]]
     je_firma = [f"{f['name']}: {u['label'].lower()} {'EU only' if seite == 'nur_a' else 'USA only'}: {x}"
                 for f in paare for u in f["regional_vergleich"]["unterschiede"] if u["feld"] != "wertversprechen"

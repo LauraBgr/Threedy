@@ -2,9 +2,9 @@ You are a competitive-intelligence analyst for Threedy (maker of instant3Dhub: b
 
 Below are recent news articles (market news and articles about known competitors). Find companies mentioned in them that are NOT yet monitored and could matter for Threedy.
 
-Already monitored or excluded (do not list these): {bekannte}
+Already monitored or excluded (do not list these): {known}
 
-Markets Threedy does NOT target (companies active only there get "gefahr" 1 or 2): {nicht_zielmarkt}
+Markets Threedy does NOT target (companies active only there get "gefahr" 1 or 2): {not_target_markets}
 
 Each article line: number | date | source | market | title | excerpt
 
@@ -40,4 +40,4 @@ Rules:
 - "region" is where the company is headquartered (EU = Europe incl. UK, Switzerland and Norway; USA = USA and Canada; andere = anywhere else) – not the market or source of the article.
 
 Articles:
-{artikel}
+{articles}

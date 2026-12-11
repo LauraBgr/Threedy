@@ -1,67 +1,70 @@
-# Competitive Intelligence für Threedy
+# Competitive Intelligence for Threedy
 
-Prototyp aus dem PFH-Praxisprojekt (WiSe 2026/27). Er beobachtet, wie Wettbewerber von Threedy in Europa und den USA ihre Produkte darstellen, und zeigt das Ergebnis als Dashboard im Browser.
+Prototype from the PFH practice project (winter term 2026/27). It monitors how Threedy's competitors present their products in Europe and the USA and shows the result as a dashboard in the browser.
 
-**Ablauf, jede Woche automatisch:**
+**Dashboard:** https://laurabgr.github.io/Threedy/ · **Maintenance guide:** [MAINTENANCE.md](MAINTENANCE.md) · German: [README.de.md](README.de.md), [WARTUNG.md](WARTUNG.md)
 
-1. **Sammeln:** öffentliche Webseiten (Startseite, Produkt-, Lösungs-, Preis- und Vergleichsseiten über die Sitemap), Nachrichten (Google News und Bing News, EU und USA), eigene Presse- und Blogseiten der Firmen, Markt-News
-2. **Auswerten:** eine KI liest jede Seite mit einem festen Prompt und liefert immer dasselbe Format: Botschaft, Wertversprechen, Keywords (Kategorie/Produkt/Problem), Themen, CTAs, Belege und Belegarten, Branchen, Ton, Klarheit. Dazu News-Zusammenfassungen je Firma
-3. **Beobachten:** Wettbewerber-Radar (neue Firmen in den Nachrichten, automatisch aufgenommen bei hoher Gefahr) und Sichtbarkeit in KI-Antworten (AISEO)
-4. **Vergleichen:** Änderungen seit dem Vorlauf, Scorecard nach festen Kriterien, Lücken und Empfehlungen für Threedy, KPIs aus dem Projektauftrag, Abgleich mit Threedys eigenen Google-Ads-Keywords (Negativ-Keywords filtern Markt-News und Radar)
-5. **Zusammenfassen:** What changed, Why it matters, Market patterns, EU vs. USA, What Threedy should do next
-6. **Veröffentlichen:** `docs/index.html` wird neu gebaut und über GitHub Pages bereitgestellt: https://laurabgr.github.io/Threedy/. Alle Funde gibt es zusätzlich als CSV-Tabellen (`findings_pages.csv`, `findings_news.csv`, `changes.csv`) zum Weiterverarbeiten
+**What happens every week, automatically:**
 
-## Ordner
+1. **Collect:** public web pages (home, product, solution, pricing and comparison pages via the sitemap), news (Google News and Bing News, EU and USA), the companies' own press and blog pages, market news. Pages that block GitHub are taken from the Internet Archive
+2. **Analyze:** an AI reads every page with a fixed prompt and always returns the same format: message, value proposition, keywords (category/product/problem), themes, CTAs, proof points and proof types, industries, tone, clarity. Plus news digests per company
+3. **Watch:** competitor radar (new companies in the news, added automatically if the threat is high) and visibility in AI answers (AISEO)
+4. **Compare:** changes since the previous run, scorecard with fixed criteria, gaps and recommendations for Threedy, KPIs from the project brief, comparison with Threedy's own Google Ads keywords (negative keywords filter market news and the radar)
+5. **Summarize:** What changed, Why it matters, Market patterns, EU vs. USA, What Threedy should do next
+6. **Publish:** `docs/index.html` is rebuilt and published via GitHub Pages. All findings are also available as CSV tables (`findings_pages.csv`, `findings_news.csv`, `changes.csv`)
 
-| Ordner | Inhalt |
+## Folders
+
+| Folder | Content |
 |---|---|
-| `config/wettbewerber.yaml` | **die Liste der Wettbewerber und Quellen**, das einzige, was man regelmäßig anpasst |
-| `config/keywords.yaml` | Threedys Google-Ads-Keywords (Marke, Lösungen, Wettbewerber, Negativ), Import mit `python -m ci keywords <Berichte.xlsx>` |
-| `prompts/` | die beiden Prompts als Text, ändern ohne Programmieren |
-| `ci/` | das Programm (Python) |
-| `data/` | gesammelte Schnappschüsse, Auswertungen, Änderungsprotokoll |
-| `docs/` | das fertige Dashboard |
-| `.github/workflows/` | der automatische Wochenlauf |
+| `config/competitors.yaml` | **the list of competitors and sources** and all settings – the only file you adjust regularly |
+| `config/keywords.yaml` | Threedy's Google Ads keywords (branded, solution, competitor, negative), import with `python -m ci keywords <reports.xlsx>` |
+| `prompts/` | the AI prompts as plain text, editable without programming |
+| `ci/` | the program (Python) |
+| `data/` | collected snapshots, analyses, change log |
+| `docs/` | the finished dashboard |
+| `.github/workflows/weekly.yml` | the automatic weekly run |
 
-## Lokal ausprobieren
+## Try it locally
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-cp .env.beispiel .env          # GWDG-Schlüssel eintragen
-.venv/bin/python -m ci modelle # zeigt, welche Modelle der Schlüssel nutzen darf
-.venv/bin/python -m ci alles   # sammeln + auswerten + Dashboard bauen
+cp .env.example .env            # enter the AI key
+.venv/bin/python -m ci models   # lists the models the key may use
+.venv/bin/python -m ci all      # collect + analyze + build the dashboard
 open docs/index.html
 ```
 
-Ohne Schlüssel läuft ein **Ersatzmodus**, der Keywords und Themen nur grob per Stichwortsuche bestimmt. So lässt sich alles testen, bevor die KI angeschlossen ist.
+Without a key, a **fallback mode** runs that determines keywords and themes roughly by keyword matching, so everything can be tested before an AI is connected.
 
-Einzelne Schritte: `python -m ci sammeln`, `python -m ci auswerten`, `python -m ci seite`.
+Single steps: `python -m ci collect`, `python -m ci analyze`, `python -m ci build`.
 
-## Einrichtung auf GitHub (einmalig)
+## Setting it up on GitHub (once)
 
-1. Neues Repository anlegen (am besten gleich im GitHub-Konto von Threedy oder später dorthin übertragen) und diesen Ordner hochladen:
+1. Create a repository (ideally directly in Threedy's GitHub account, or transfer it there later) and upload this folder:
    ```bash
-   git init && git add . && git commit -m "Prototyp"
+   git init && git add . && git commit -m "Prototype"
    git branch -M main
-   git remote add origin https://github.com/<konto>/<repo>.git
+   git remote add origin https://github.com/<account>/<repo>.git
    git push -u origin main
    ```
-2. **Settings → Secrets and variables → Actions → New repository secret**, drei Einträge:
-   - `KI_BASIS_URL` = `https://chat-ai.academiccloud.de/v1` (GWDG)
-   - `KI_SCHLUESSEL` = euer GWDG-API-Schlüssel
-   - `KI_MODELL` = ein Modell aus `python -m ci modelle`
+2. **Settings → Secrets and variables → Actions → New repository secret**, three entries:
+   - `AI_BASE_URL` = address of the API, e.g. `https://chat-ai.academiccloud.de/v1` (GWDG) or `https://api.openai.com/v1`
+   - `AI_API_KEY` = your API key
+   - `AI_MODEL` = a model from `python -m ci models`
 3. **Settings → Pages → Source: GitHub Actions**
-4. **Actions → Wöchentliche Wettbewerbsanalyse → Run workflow**, für den ersten Lauf. Danach läuft er jeden Montag von allein.
-5. Die Adresse des Dashboards steht danach unter Settings → Pages (z. B. `https://<konto>.github.io/<repo>/`).
+4. **Actions → Weekly competitive analysis → Run workflow** for the first run. After that it runs every Monday on its own.
+5. The dashboard address is then shown under Settings → Pages (e.g. `https://<account>.github.io/<repo>/`).
 
-Schlägt ein Lauf fehl, schickt GitHub automatisch eine Mail an die Besitzer des Repositorys.
+If a run fails, GitHub automatically e-mails the repository owners.
 
-## Regeln beim Sammeln
+## Collection rules
 
-- nur öffentlich zugängliche Seiten, keine Logins
-- `robots.txt` wird beachtet: gesperrte Seiten werden ausgelassen und unter „Quellen“ angezeigt
-- höchstens eine Anfrage alle 2 Sekunden pro Website, eindeutige Kennung im User-Agent
-- Anzeigen-Bibliotheken von LinkedIn und Google haben keine offene Schnittstelle und sind bewusst nicht automatisiert
+- only publicly accessible pages, no logins
+- `robots.txt` is respected: blocked pages are skipped and listed under "Sources"
+- at most one request every 2 seconds per website, a clear identifier in the user agent
+- pages that block requests from GitHub's servers are taken from the public Internet Archive (archive.org), never pages forbidden by `robots.txt`
+- the ad libraries of LinkedIn and Google have no open interface and are deliberately not automated
 
-Weitere Hinweise zur Pflege: [WARTUNG.md](WARTUNG.md)
+More on maintenance: [MAINTENANCE.md](MAINTENANCE.md)

@@ -189,8 +189,9 @@ const THEMA = (t) => THEMES[t] || t.replace(/_/g, " ");
 const status = (s) => el("span", { class: "status s-" + s }, el("i", {}, (STATUS[s] || ["?"])[0]), (STATUS[s] || [s, s])[1]);
 const region = (r) => el("span", { class: "region " + (r || "") }, r || "own site");
 const pct = (x) => Math.round(x * 100) + "%";
-const FEHLER = (f) => f.replace("robots.txt verbietet den Abruf", "blocked by robots.txt").replace("kaum Text auf der Seite (evtl. nur per JavaScript geladen)", "almost no text (content probably loaded via JavaScript)");
-const ersatz = D.modus.startsWith("Ersatz");
+// older runs stored German error texts
+const FEHLER = (f) => f.replace("robots.txt verbietet den Abruf", "blocked by robots.txt").replace("kaum Text auf der Seite (evtl. nur per JavaScript geladen)", "almost no text (content probably loaded via JavaScript)").replace("KI-Anfrage fehlgeschlagen", "AI request failed").replace("Presseseiten", "Press pages");
+const ersatz = /^(Ersatz|Fallback)/.test(D.modus);
 const modus = ersatz ? "keyword fallback (no AI)" : D.modus.replace(/^KI/, "AI");
 const datum = (s) => { const d = new Date(s); return isNaN(d) ? String(s).replace("T", " ") : d.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }); };
 const heute = new Date().toISOString().slice(0, 10);
@@ -416,7 +417,7 @@ function radar(m) {
       el("td", { style: "min-width:260px" }, c.begruendung, c.schlagwoerter.length ? el("div", { class: "tags" }, c.schlagwoerter.map((s) => el("span", { class: "tag" }, s))) : null,
         c.quellen.length ? el("div", { style: "margin-top:4px" }, c.quellen.slice(0, 2).map((q) => el("div", { class: "klein" }, el("a", { href: q.link, target: "_blank", rel: "noopener" }, q.titel.slice(0, 80)), ` · ${q.datum}`))) : null),
       el("td", {}, status(c.status), c.negativ ? el("div", { class: "klein" }, `Threedy negative keyword: “${c.negativ}”`) : null, el("div", { class: "klein" }, `since ${c.erstmals}`)))))));
-  m.append(el("p", { class: "klein", style: "margin-top:10px" }, "To stop monitoring a company, add its name under radar → ausschliessen in config/wettbewerber.yaml."));
+  m.append(el("p", { class: "klein", style: "margin-top:10px" }, "To stop monitoring a company, add its name under radar → exclude in config/competitors.yaml."));
 }
 
 function news(m) {
@@ -482,7 +483,7 @@ function euUsa(m) {
   if (tone.length || proofs.length) m.append(el("div", { class: "raster r2 abschnitt" },
     el("div", { class: "karte" }, el("h3", {}, "Tone"), el("p", { class: "unter" }, "Share of competitors whose pages use each tone."), tone.length ? hantel(tone, { a: { name: "EU", farbe: "var(--eu)" }, b: { name: "USA", farbe: "var(--usa)" } }) : el("p", { class: "leer" }, "no data")),
     el("div", { class: "karte" }, el("h3", {}, "Proof point types"), el("p", { class: "unter" }, "Share of competitors using each kind of evidence."), proofs.length ? hantel(proofs, { a: { name: "EU", farbe: "var(--eu)" }, b: { name: "USA", farbe: "var(--usa)" } }) : el("p", { class: "leer" }, "no data"))));
-  // Dieselbe Firma: EU-Version gegen US-Version (sonst Sprache gegen Sprache)
+  // same company: EU version vs. US version (otherwise language vs. language)
   const mehr = firmen.filter((f) => f.regional_vergleich && f.regional_vergleich.paare).sort((a, b) => (b.regional_vergleich.art === "region") - (a.regional_vergleich.art === "region") || b.regional_vergleich.klar - a.regional_vergleich.klar);
   const wert = (feld, x) => feld === "themen" ? THEMA(x) : feld === "cta_typen" ? (CTAS[x] || x) : feld === "beleg_arten" ? (PROOFS[x] || x) : x;
   const spalte = (name, g, farbe) => el("div", {}, el("div", { class: "klein", style: `margin-bottom:4px;font-weight:600;color:${farbe}` }, `${name} · ${g.seiten} ${g.seiten === 1 ? "page" : "pages"}`),
@@ -490,7 +491,7 @@ function euUsa(m) {
     g.ctas.length ? el("div", { class: "tags", style: "margin-top:6px" }, g.ctas.map((c) => el("span", { class: "tag" }, c))) : null,
     g.toene.length ? el("div", { class: "klein", style: "margin-top:4px" }, "Tone: ", g.toene.map((x) => TONES[x] || x).join(", ")) : null);
   if (mehr.length) m.append(el("div", { class: "abschnitt" }, el("h2", {}, "Same company, EU site vs. US site"),
-    el("p", { class: "unter" }, "The same page in two country versions (e.g. /en-us/… and /de-de/…), compared side by side. Rows list what appears on only one side. To add a pair, list both URLs with their region in config/wettbewerber.yaml.")),
+    el("p", { class: "unter" }, "The same page in two country versions (e.g. /en-us/… and /de-de/…), compared side by side. Rows list what appears on only one side. To add a pair, list both URLs with their region in config/competitors.yaml.")),
     ...mehr.map((f) => { const v = f.regional_vergleich; const fa = v.art === "region" ? "var(--eu)" : "var(--accent)", fb = v.art === "region" ? "var(--usa)" : "var(--ink-2)";
       return el("div", { class: "karte", style: "margin-bottom:10px" },
         el("div", { style: "display:flex;justify-content:space-between;gap:8px;align-items:baseline" }, el("h3", { style: "margin:0" }, f.name),
@@ -555,12 +556,12 @@ function zielKeywords(m) {
   unten.append(el("div", { class: "karte" }, el("h3", {}, "Competitor keywords per monitored company"), el("p", { class: "unter" }, "Threedy's competitor keywords, matched via company name and aliases. Hover for examples."),
     wz.length ? balken(wz.map((w) => ({ label: w.firma, wert: w.keywords.length, w })), { tipp: (z) => [`${z.w.impressionen.toLocaleString("en-GB")} impressions · ${z.w.klicks} clicks`, z.w.keywords.slice(0, 8).join(", ")] }) : el("p", { class: "leer" }, "none"),
     A.wettbewerber.filter((w) => !w.keywords.length).length ? el("p", { class: "klein", style: "margin-top:8px" }, "Monitored, but no Threedy keyword: " + A.wettbewerber.filter((w) => !w.keywords.length).map((w) => w.firma).join(", ")) : null,
-    el("h3", { class: "abschnitt" }, `Not matched to a monitored company (${A.anzahl_ohne_zuordnung})`), el("p", { class: "unter" }, "Highest impressions first. A recurring brand here may be worth adding to config/wettbewerber.yaml (or as an alias)."),
+    el("h3", { class: "abschnitt" }, `Not matched to a monitored company (${A.anzahl_ohne_zuordnung})`), el("p", { class: "unter" }, "Highest impressions first. A recurring brand here may be worth adding to config/competitors.yaml (or as an alias)."),
     el("div", { class: "tags" }, A.ohne_zuordnung.slice(0, 40).map((z) => el("span", { class: "tag" }, z.keyword + (z.impressionen ? ` · ${z.impressionen}` : ""))))));
   m.append(unten);
 
   const neg = el("div", { class: "karte abschnitt" }, el("h3", {}, `Negative keywords (${A.anzahl.negativ})`),
-    el("p", { class: "unter" }, "Topics Threedy does not want to be found for. Market news with such a term in the title and matching radar companies are left out (settings: negativ_filter in config/wettbewerber.yaml)."));
+    el("p", { class: "unter" }, "Topics Threedy does not want to be found for. Market news with such a term in the title and matching radar companies are left out (settings: negative_filter in config/competitors.yaml)."));
   if (gefiltert) neg.append(el("div", {}, M.gefiltert.slice(0, 20).map((a) => el("div", { class: "artikel" }, el("a", { href: a.link, target: "_blank", rel: "noopener" }, a.titel), el("div", { class: "meta" }, el("span", { class: "chip" }, a.negativ), a.quelle, a.datum)))));
   if (radarNeg) neg.append(el("p", { class: "klein" }, "Radar companies excluded: " + R.kandidaten.filter((k) => k.negativ).map((k) => `${k.name} (“${k.negativ}”)`).join(", ")));
   if (!gefiltert && !radarNeg) neg.append(el("p", { class: "leer" }, "Nothing filtered in this run."));
@@ -640,7 +641,7 @@ function aiAnswers(m) {
   const A = D.ki_sichtbarkeit || {};
   m.append(el("h2", {}, "Visibility in AI answers"), el("p", { class: "unter" }, "Typical buyer questions are put to the AI model every run. Which monitored vendors does it name? " +
     "A proxy for AI-search (AISEO) visibility; the model answers from its training knowledge, not a live web search."));
-  if (!A.aktiv) { m.append(el("p", { class: "leer" }, "Needs the AI key; questions are set under ki_sichtbarkeit in config/wettbewerber.yaml.")); return; }
+  if (!A.aktiv) { m.append(el("p", { class: "leer" }, "Needs the AI key; questions are set under ai_visibility in config/competitors.yaml.")); return; }
   const ref = (A.firmen || []).find((f) => firmen.find((x) => x.name === f.firma && x.referenz));
   m.append(kacheln([[ref ? pct(ref.anteil) : "–", "Answers naming Threedy", `${A.fragen.length} buyer questions`],
     [A.firmen[0] ? A.firmen[0].firma : "–", "Most visible vendor", A.firmen[0] ? `named in ${pct(A.firmen[0].anteil)} of answers` : ""], [A.modell || "", "Model asked"]]));
@@ -692,7 +693,7 @@ function questions(m) {
       el("li", {}, "Every Monday a GitHub Action collects public pages (robots.txt respected), Google/Bing news and the companies' own press pages."),
       el("li", {}, "An AI model (GWDG, swappable) extracts the same fields from every page with a fixed prompt, digests the news, rates newcomers and writes the summary."),
       el("li", {}, "Changes are compared with the previous run and logged; new high-threat companies are added automatically."),
-      el("li", {}, "The dashboard is rebuilt and published; maintenance needs only the YAML config and the prompt files (see WARTUNG.md).")),
+      el("li", {}, "The dashboard is rebuilt and published; maintenance needs only the YAML config and the prompt files (see MAINTENANCE.md).")),
     el("p", { class: "klein" }, `Last run: ${datum(D.erstellt)} · ${D.fehler.length} capture errors`)));
 }
 

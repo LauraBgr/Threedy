@@ -1,4 +1,4 @@
-"""Lücken für Threedy: Vergleich mit allen Wettbewerbern und Empfehlungen der KI."""
+"""Gaps for Threedy: comparison with all competitors and recommendations from the AI."""
 import datetime as dt
 import hashlib
 import json
@@ -8,7 +8,7 @@ from .pfade import PROMPTS
 
 
 def berechnen(firmen, texte, themen, cta_typen):
-    """Vergleicht Threedy (referenz) mit allen Wettbewerbern: Themen, Keywords, CTAs, Belege, Presse."""
+    """Compares Threedy (reference) with all competitors: themes, keywords, CTAs, proof points, press."""
     ref = next((f for f in firmen if f["referenz"] and f["seiten"]), None)
     andere = [f for f in firmen if not f["referenz"] and f["seiten"]]
     if not ref or not andere:
@@ -35,7 +35,7 @@ def berechnen(firmen, texte, themen, cta_typen):
     reihenfolge = {"luecke": 0, "schwach": 1, "staerke": 2, "gleichauf": 3, "offen": 4}
     tabelle.sort(key=lambda z: (reihenfolge[z["status"]], -len(z["firmen"])))
 
-    # Keywords: von mindestens 2 Wettbewerbern genutzt und auf keiner erfassten Threedy-Seite zu finden
+    # keywords: used by at least 2 competitors and not found on any captured Threedy page
     ref_text = texte.get(ref["name"], "")
     nutzer_kw = {}
     for f in andere:
@@ -64,8 +64,8 @@ def berechnen(firmen, texte, themen, cta_typen):
 
 
 def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print, ads=None):
-    """Eine KI-Anfrage: konkrete Empfehlungen aus der Lückenanalyse."""
-    vorlage = (PROMPTS / "luecken_empfehlungen.md").read_text(encoding="utf-8")
+    """One AI request: concrete recommendations from the gap analysis."""
+    vorlage = (PROMPTS / "gaps_recommendations.md").read_text(encoding="utf-8")
     ref = firmen[luecken["referenz"]]
     daten = {
         "themes": [{k: z[k] for k in ("thema", "status", "threedy_anteil", "wettbewerber_anteil", "firmen", "in_threedy_news")} for z in luecken["themen_tabelle"]],
@@ -88,9 +88,9 @@ def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print, ads=Non
     if k in cache:
         return cache[k]
     try:
-        a = ki.fragen(vorlage.replace("{daten}", roh))
+        a = ki.fragen(vorlage.replace("{data}", roh))
     except Exception as ex:
-        protokoll(f"   KI ! Empfehlungen: {ex}")
+        protokoll(f"   AI ! recommendations: {ex}")
         return None
     emp = []
     for e in (a.get("empfehlungen") or [])[:8]:
@@ -102,5 +102,5 @@ def empfehlungen(luecken, firmen, markt_analyse, cache, protokoll=print, ads=Non
                 "nicht_verfolgen": [{"luecke": str(x.get("luecke", ""))[:150], "grund": str(x.get("grund", ""))[:300]}
                                     for x in (a.get("nicht_verfolgen") or [])[:3] if isinstance(x, dict)]}
     cache[k] = ergebnis
-    protokoll("   KI ✓ Empfehlungen für Threedy")
+    protokoll("   AI ✓ recommendations for Threedy")
     return ergebnis

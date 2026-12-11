@@ -1,7 +1,7 @@
-"""Sichtbarkeit in KI-Antworten (AISEO): Welche Anbieter nennt ein Sprachmodell auf typische Käuferfragen?
+"""Visibility in AI answers (AISEO): which vendors does a language model name for typical buyer questions?
 
-Hinweis: Das Modell antwortet aus seinem Trainingswissen, nicht aus einer Live-Suche. Das Ergebnis ist ein
-Näherungswert dafür, wie präsent eine Marke im 'Gedächtnis' von KI-Assistenten ist, und wird über die Zeit verfolgt.
+Note: the model answers from its training knowledge, not from a live search. The result approximates how present
+a brand is in the 'memory' of AI assistants and is tracked over time.
 """
 import datetime as dt
 import hashlib
@@ -16,7 +16,7 @@ SYSTEM = ("Answer the question as a helpful, neutral assistant would for a buyer
 
 
 def _treffer(text, aliase):
-    """Position der ersten Erwähnung (oder None)."""
+    """Position of the first mention (or None)."""
     pos = [m.start() for a in aliase for m in re.finditer(r"(?<![a-z0-9])" + re.escape(a.lower()) + r"(?![a-z0-9])", text.lower())]
     return min(pos) if pos else None
 
@@ -36,11 +36,11 @@ def pruefen(cfg, cache, mit_ki, protokoll=print):
                 antwort = ki.fragen(SYSTEM + frage, json_antwort=False)
                 cache[k] = antwort
             except Exception as ex:
-                protokoll(f"   KI ! Sichtbarkeit: {ex}")
+                protokoll(f"   AI ! visibility: {ex}")
                 continue
         genannt = sorted(((pos, name) for name, al in aliase.items() if (pos := _treffer(antwort, al)) is not None))
         ergebnisse.append({"frage": frage, "antwort": antwort[:2500], "genannt": [n for _, n in genannt]})
-    protokoll(f"   KI ✓ Sichtbarkeit in KI-Antworten ({len(ergebnisse)} Fragen)")
+    protokoll(f"   AI ✓ visibility in AI answers ({len(ergebnisse)} questions)")
     n = max(1, len(ergebnisse))
     firmen = []
     for name in aliase:

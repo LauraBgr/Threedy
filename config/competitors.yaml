@@ -1,0 +1,202 @@
+# Competitors and sources. A new competitor = a new entry, no programming needed.
+# Edit directly on GitHub (pencil icon -> "Commit changes"); the next run picks up the change.
+# Details for every setting: MAINTENANCE.md
+#
+# name:       display name (also used to find the company in news and AI answers)
+# region:     headquarters or main focus, "EU" or "USA"
+# start:      start page (always captured)
+# sitemap:    true = automatically find matching product, solution, pricing and comparison pages in the sitemap
+# pages:      fixed pages that are always captured. Optionally with their own region and language,
+#             e.g. the German and the US version of the same page for the EU vs. USA comparison
+# news:       search terms for news (Google News and Bing News, EU and USA), one term or a list
+#             quotation marks = exactly this phrase, OR = either term
+# reference:  true = this is Threedy itself, used as the baseline for comparisons
+# aliases:    other names/products by which the company is recognised in AI answers
+#             and to which Threedy's competitor keywords from Google Ads are matched (config/keywords.yaml)
+
+settings:
+  max_pages_per_company: 8          # maximum number of pages captured per company
+  max_news_per_company: 40           # new articles per company and run (older ones stay in the archive)
+  news_max_age_days: 730         # older articles are ignored
+  max_own_press_items: 6          # newest press/blog pages from the company website (only with sitemap: true)
+  schedule_label: weekly (Mondays)       # display only; the real schedule is in .github/workflows/weekly.yml
+  pause_seconds: 2                # waiting time between two requests to the same website
+  archive_max_age_days: 21        # if a website blocks the request (e.g. 403 from GitHub), the Internet Archive copy is used if it is at most this old
+  exclude_pages: [product-tour, guest-user, login, signin, sign-in, signup, sign-up]   # skip sitemap pages containing these parts (tours, logins: hardly any text)
+  page_keywords: [pricing, preise, compare, comparison, vergleich, alternative, product, products, solution, solutions, platform, industr, use-case, usecase, visuali, viewer, digital-twin, produkt, loesung, losung, plattform, spare-part, ersatzteil, point-cloud, documentation]
+
+competitors:
+  - name: Threedy
+    region: EU
+    start: https://threedy.io/
+    sitemap: true
+    news: ['"Threedy" 3D', '"instant3Dhub"']
+    reference: true
+    aliases: [instant3Dhub]
+
+  - name: Vertex Software
+    region: USA
+    start: https://vertex3d.com/
+    sitemap: true
+    aliases: [Vertex Connect, Vertex3D]
+    news: ['"Vertex Software" 3D', '"Vertex Software" PLM', '"Vertex Connect"']
+
+  - name: Tech Soft 3D
+    region: USA
+    start: https://www.techsoft3d.com/
+    sitemap: true
+    # SpinFire (Actify) and Theorem Solutions belong to Tech Soft 3D: actify.com and theorem.com redirect here
+    pages:
+      - {url: https://www.techsoft3d.com/enterprise/spinfire-insight/}
+      - {url: https://www.techsoft3d.com/enterprise/}
+      - {url: https://www.techsoft3d.com/de/enterprise/, region: EU, language: de}
+    aliases: [HOOPS, Tech Soft, Techsoft, SpinFire, Actify, Theorem Solutions, Tetra4D, Tetra 4D, HOOPS AI]
+    news: ['"Tech Soft 3D"', '"HOOPS Exchange" OR "HOOPS Communicator" OR "HOOPS Visualize"', '"SpinFire" OR "Theorem Solutions"']
+
+  - name: KISTERS 3DViewStation
+    region: EU
+    start: https://viewer.kisters.de/en/
+    pages:
+      - {url: https://viewer.kisters.de/en/products/3dviewstation-product-family.html}
+      - {url: https://viewer.kisters.de/en/products/3dviewstation-product-family/3dviewstation-webviewer.html}
+      # KISTERS blocks its German pages (/de/) in robots.txt, so English only
+    aliases: [3DViewStation, KISTERS]
+    news: ['"3DViewStation"', '"KISTERS" 3D viewer']
+
+  - name: PTC Creo View
+    region: USA
+    start: https://www.ptc.com/en/products/creo/creo-view
+    pages:
+      - {url: https://www.ptc.com/de/products/creo/creo-view, region: EU, language: de}
+      - {url: https://www.ptc.com/en/products/creo}
+      - {url: https://www.ptc.com/de/products/creo, region: EU, language: de}
+    aliases: [Creo View, PTC, Creo, Windchill]
+    news: ['"Creo View"', '"PTC" visualization 3D', '"PTC" "digital thread"', '"Windchill AI" OR "PTC" agent']
+
+  - name: Siemens Teamcenter Visualization
+    region: EU
+    start: https://www.siemens.com/de-de/products/teamcenter/     # Teamcenter moved to siemens.com in 2026
+    # same page in several countries: en-gb (EU, English) vs. en-us (USA) shows regional differences without translation effects
+    pages:
+      - {url: https://www.siemens.com/en-gb/products/teamcenter/, region: EU, language: en}
+      - {url: https://www.siemens.com/en-us/products/teamcenter/, region: USA, language: en}
+      - {url: https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/, region: USA, language: en}
+    aliases: [Teamcenter, Siemens NX, NX, Parasolid, Parasolids, I-DEAS, I.DEAS]
+    news: ['"Teamcenter" visualization', '"Teamcenter" Siemens 3D']
+
+  - name: Dassault 3DEXPERIENCE
+    region: EU
+    start: https://www.3ds.com/3dexperience
+    pages:
+      - {url: https://www.3ds.com/de/3dexperience, region: EU, language: de}
+      - {url: https://www.3ds.com/3dexperience-platform}
+      - {url: https://www.3ds.com/virtual-twin}
+      - {url: https://www.3ds.com/de/virtual-twin, region: EU, language: de}
+    aliases: [3DEXPERIENCE, 3D Experience, 3DX, Dassault Systèmes, Dassault Systemes, CATIA, SOLIDWORKS, ICEM Surf, 3DCATIA]
+    news: ['"3DEXPERIENCE" Dassault', '"Dassault Systèmes" "virtual twin"']
+
+  - name: NVIDIA Omniverse
+    region: USA
+    start: https://www.nvidia.com/en-us/omniverse/
+    pages:
+      - {url: https://www.nvidia.com/de-de/omniverse/, region: EU, language: de}
+      - {url: https://www.nvidia.com/de-de/omniverse/solutions/digital-twins/, region: EU, language: de}
+    aliases: [Omniverse, NVIDIA]
+    news: ['"Omniverse" industrial digital twin', '"Omniverse" manufacturing']
+
+  # Added based on Threedy's Google Ads competitor keywords (December 2026)
+  - name: CoLab Software
+    region: USA                    # headquarters Canada, market North America
+    start: https://www.colabsoftware.com/
+    sitemap: true
+    pages:
+      - {url: https://www.colabsoftware.com/product/overview}
+    aliases: [CoLab, Colab Software, AutoReview, AutoReviewer, Co-Lab, CoLabs, colabweb, CoLab Design]
+    news: ['"CoLab Software"', '"CoLab" "design review"']
+
+  - name: Autodesk
+    region: USA
+    start: https://aps.autodesk.com/viewer-sdk          # Viewer SDK of Autodesk Platform Services (web 3D viewer)
+    pages:
+      - {url: https://viewer.autodesk.com/}
+      - {url: https://www.autodesk.com/products/fusion-360/overview}
+      - {url: https://www.autodesk.com/products/fusion-360/fusion-manage}
+      - {url: https://www.autodesk.com/de/products/fusion-360/overview, region: EU, language: de}
+    aliases: [Autodesk Viewer, Autodesk Platform Services, Fusion 360, Autodesk Fusion, Tinkercad, Autodesk Inventor, Inventor, AutoCAD, RealDWG]
+    news: ['"Autodesk Platform Services"', '"Autodesk" viewer 3D', '"Autodesk Fusion" manufacturing']
+
+  # Added based on Threedy_Competitor_Landscape.xlsx (December 2026)
+  - name: Hololight
+    region: EU                     # headquarters Innsbruck (AT), German subsidiary in Ismaning near Munich
+    start: https://hololight.com/
+    sitemap: true
+    pages:
+      - {url: https://hololight.com/industries/defense-aerospace}
+    aliases: [Hololight Hub, Hololight Stream, Hololight Space, Holo-Light]
+    news: ['"Hololight"', '"Hololight Space" OR "Hololight Hub"']
+
+# Market news: industry terms without a company, for trends and new competitors (radar)
+market:
+  news:
+    - '"industrial 3D visualization"'
+    - '"digital twin" manufacturing 3D'
+    - '"CAD viewer" browser'
+    - '"agentic AI" manufacturing'
+    - '"3D-Visualisierung" Industrie'
+    - '"digitaler Zwilling" Fertigung'
+    - '"web-based CAD viewer" OR "browser-based CAD viewer"'
+    - '"CAD collaboration"'
+    - '"spare parts catalog" 3D'
+    - '"point cloud" visualization industrial'
+    - '"3D data" access manufacturing enterprise'
+
+# Competitor radar: finds new companies in the news and rates the threat to Threedy (1–5).
+# Companies with a high threat that are mentioned often enough are monitored automatically (data/auto_wettbewerber.json).
+radar:
+  active: true
+  auto_add: true
+  min_threat: 4                    # 5 = direct competitor, 4 = strong overlap
+  min_mentions: 2              # the company must appear in at least this many articles
+  max_auto: 6               # at most this many automatically added companies
+  exclude: [Schneider Electric, Emerson]  # e.g. [Siemens Energy] – never added, and removed if already added
+  # markets Threedy does not target (from its negative keywords); the AI rates companies there low
+  not_target_markets: [gaming and video games, architecture and BIM, interior and real-estate visualization, 3D printing, medical imaging and anatomy,
+                    animation and VFX, consumer and hobby 3D tools, generative AI for 3D assets and mockups, scientific and data visualization libraries]
+
+# Negative keywords (config/keywords.yaml, group "negative") used as a filter
+negative_filter:
+  market_news: true                 # market articles with a negative keyword in the title are dropped (listed in the dashboard under "Target keywords")
+  radar: true                      # radar companies whose name or product matches are not added
+  ignore: [architecture, free, crash, error, fix, training, retail, course]   # words too general to filter on; they would otherwise remove relevant articles
+
+# Merge equivalent terms: the variants on the right are counted as the term on the left
+keyword_synonyms:
+  design review: [collaborative review, engineering review, design reviews, 3d design review]
+  digital twin: [digital twins, digitaler zwilling, virtual twin]
+  cad viewer: [cad viewers, 3d cad viewer, cad-viewer, web based 3d cad viewer, web-based cad viewer, online cad viewer, 3d cad viewer online, browser-based cad viewer]
+  3d visualization: [3d visualisation, 3d-visualisierung, 3d visualisierung]
+  cad collaboration: [cad collaboration software, collaborative cad, cad-kollaboration]
+  spare parts catalog: [spare parts catalogue, service parts catalog, digital spare parts catalogue, electronic spare parts catalog, ersatzteilkatalog]
+  technical documentation: [3d technical documentation, 3d product documentation, technische dokumentation]
+  point cloud: [point clouds, punktwolke, punktwolken, point cloud visualization, 3d point cloud visualization]
+  product lifecycle management: [plm]
+
+# Visibility in AI answers (AISEO): typical buyer questions asked to the AI every week.
+# Counts which monitored companies appear in the answers (name + aliases).
+ai_visibility:
+  questions:
+    - What are the best software solutions to view and share very large CAD models in a web browser across an enterprise?
+    - Which vendors offer 3D visualization platforms for industrial digital twins?
+    - How can manufacturers give service technicians access to 3D CAD data without installing CAD software?
+    - Which tools support collaborative design reviews of large 3D assemblies?
+    - Which 3D visualization software can be integrated with PLM systems like Teamcenter or Windchill?
+    - Welche Software eignet sich, um große CAD-Daten im Browser zu visualisieren und im Unternehmen zu teilen?
+    - Welche Anbieter gibt es für 3D-Visualisierung in der Fertigungsindustrie?
+    # from Threedy's Solution Awareness keywords and the Frost & Sullivan category (December 2026)
+    - Which software provides 3D data access and collaboration infrastructure for large manufacturing enterprises in Europe?
+    - What is the best web-based 3D CAD viewer for engineering teams?
+    - Which vendors offer interactive 3D spare parts catalogs for after-sales service?
+    - How can I create 3D technical documentation directly from CAD data?
+    - Which tools visualize 3D point clouds together with CAD models in the browser?
+    - Which 3D visualization solutions integrate with SAP?
+    - Which platforms let AI agents access live 3D CAD and PLM data, for example via MCP?

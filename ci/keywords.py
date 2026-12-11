@@ -1,10 +1,10 @@
-"""Threedys eigene Keywords aus Google Ads: Marke, Lösungen, Wettbewerber und Negativ-Keywords.
+"""Threedy's own keywords from Google Ads: branded, solution, competitor and negative keywords.
 
-- `python -m ci keywords <bericht.xlsx> ...` liest die Google-Ads-Exporte und schreibt config/keywords.yaml
-  (welche Gruppe, erkennt das Programm am Dateinamen: branded, solution, competitor, negative).
-- Abdeckung: Kommen Threedys Ziel-Keywords auf den Seiten von Threedy und der Wettbewerber vor?
-- Wettbewerber-Keywords werden den beobachteten Firmen über Name und `aliase` zugeordnet.
-- Negativ-Keywords filtern Markt-News und Radar-Kandidaten (Themen, für die Threedy nicht gefunden werden will).
+- `python -m ci keywords <report.xlsx> ...` reads the Google Ads exports and writes config/keywords.yaml
+  (the group is recognised from the file name: branded, solution, competitor, negative).
+- Coverage: do Threedy's target keywords appear on the pages of Threedy and of the competitors?
+- Competitor keywords are matched to the monitored companies via name and `aliases`.
+- Negative keywords filter market news and radar candidates (topics Threedy does not want to be found for).
 """
 import datetime as dt
 import json
@@ -16,13 +16,13 @@ from pathlib import Path
 
 import yaml
 
-from .pfade import KEYWORDS
+from .pfade import KEYWORDS, KEYWORD_KEYS, uebersetzen
 
 GRUPPEN = {"marke": "branded", "loesungen": "solution", "wettbewerber": "competitor", "negativ": "negative"}
 STATUS_RANG = {"eligible": 0, "limited": 1, "not eligible": 2, "paused": 3}
 
 
-# ---------- Normalisieren und Suchen ----------
+# ---------- Normalising and searching ----------
 
 def norm(kw):
     """'[+autodesk +viewer]' -> 'autodesk viewer'"""
@@ -40,16 +40,16 @@ _cache = {}
 
 
 def enthaelt(text, phrase):
-    """Phrase als ganze Wörter im Text (Leerzeichen/Bindestrich egal: 'web based' = 'web-based')."""
+    """Phrase as whole words in the text (space/hyphen does not matter: 'web based' = 'web-based')."""
     if phrase not in _cache:
         _cache[phrase] = _muster(phrase)
     return bool(_cache[phrase].search(text))
 
 
 def negativ_treffer(text, negative, ignorieren=(), nur_mehrteilig=False):
-    """Erstes Negativ-Keyword, das zum Text passt (oder None).
-    exact = der ganze Text, phrase = die Wortfolge, broad = alle Wörter irgendwo im Text.
-    nur_mehrteilig: einzelne Wörter wie 'architecture' auslassen (für Produktbeschreibungen)."""
+    """First negative keyword that matches the text (or None).
+    exact = the whole text, phrase = the word sequence, broad = all words anywhere in the text.
+    nur_mehrteilig: skip single words like 'architecture' (for product descriptions)."""
     t = norm(text)
     if not t:
         return None
@@ -63,11 +63,11 @@ def negativ_treffer(text, negative, ignorieren=(), nur_mehrteilig=False):
     return None
 
 
-# ---------- Laden ----------
+# ---------- Loading ----------
 
 def laden():
     try:
-        daten = yaml.safe_load(KEYWORDS.read_text(encoding="utf-8")) or {}
+        daten = uebersetzen(yaml.safe_load(KEYWORDS.read_text(encoding="utf-8")) or {}, KEYWORD_KEYS)   # English keys -> internal
     except FileNotFoundError:
         return {}
     daten["stand"] = str(daten.get("stand") or "")
@@ -82,7 +82,7 @@ def filter_einstellungen(cfg):
             "ignorieren": {norm(x) for x in (f.get("ignorieren") or [])}}
 
 
-# ---------- Abdeckung und Zuordnung ----------
+# ---------- Coverage and matching ----------
 
 def auswerten(cfg, firmen, texte, nachrichten):
     kw = cfg.get("keywords") or {}
@@ -97,13 +97,13 @@ def auswerten(cfg, firmen, texte, nachrichten):
         for e in kw.get(gruppe, []):
             k = e["keyword"]
             nutzer = [f for f in andere if enthaelt(texte.get(f["name"], ""), k)]
-            if gruppe == "marke":   # Slogan ohne Markennamen suchen: "threedy 3d for every team" -> "3d for every team"
+            if gruppe == "marke":   # search the slogan without the brand name: "threedy 3d for every team" -> "3d for every team"
                 ohne_marke = re.sub(r"^(threedy|instant3dhub)\s+", "", k)
                 k_seite = ohne_marke if len(ohne_marke.split()) >= 2 else k
             else:
                 k_seite = k
             threedy = bool(ref and enthaelt(texte.get(ref["name"], ""), k_seite))
-            # schwächer: alle Wörter kommen vor, aber nicht als zusammenhängende Phrase
+            # weaker: all words appear, but not as one phrase
             alle_worte = lambda t: all(enthaelt(t, w) for w in k.split())
             woerter = [f["name"] for f in andere if f not in nutzer and alle_worte(texte.get(f["name"], ""))]
             threedy_woerter = bool(ref and not threedy and all(enthaelt(texte.get(ref["name"], ""), w) for w in k_seite.split()))
@@ -122,7 +122,7 @@ def auswerten(cfg, firmen, texte, nachrichten):
     reihenfolge = {"luecke": 0, "offen": 1, "gleichauf": 2, "staerke": 3}
     ziele.sort(key=lambda z: (z["gruppe"] != "loesungen", reihenfolge[z["status"]], -z["impressionen"], z["keyword"]))
 
-    # Wettbewerber-Keywords den beobachteten Firmen zuordnen
+    # match competitor keywords to the monitored companies
     namen = {f["name"]: [norm(a) for a in [f["name"]] + list(next((w.get("aliase") or [] for w in cfg["wettbewerber"] if w["name"] == f["name"]), []))]
              for f in firmen.values() if not f["referenz"]}
     zuordnung = {n: {"firma": n, "region": firmen[n]["region"], "keywords": [], "impressionen": 0, "klicks": 0} for n in namen}
@@ -144,7 +144,7 @@ def auswerten(cfg, firmen, texte, nachrichten):
             "negativ_beispiele": [n["keyword"] for n in neg[:40]]}
 
 
-# ---------- Import aus Google-Ads-Exporten (.xlsx) ----------
+# ---------- Import from Google Ads exports (.xlsx) ----------
 
 def _xlsx_zeilen(pfad):
     ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
@@ -213,29 +213,29 @@ def importieren(dateien):
     for d in dateien:
         g = gruppe_aus_dateiname(Path(d).name)
         if not g:
-            sys.exit(f"Gruppe nicht erkannt: {d} (Dateiname muss branded, solution, competitor oder negative enthalten)")
+            sys.exit(f"Group not recognised: {d} (the file name must contain branded, solution, competitor or negative)")
         eintraege = bericht_lesen(d)
         daten[g] += eintraege
         daten["quellen"].append(Path(d).name)
         print(f"{Path(d).name}: {len(eintraege)} Keywords → {g}")
     zeilen = [
-        "# Threedys Keywords aus Google Ads. Erzeugt mit: python -m ci keywords <Berichte.xlsx>",
-        "# Von Hand ändern ist erlaubt: eine Zeile = ein Keyword. Beim nächsten Import wird die Datei neu geschrieben.",
-        "#",
-        "# marke:        Keywords nur für die Marke Threedy (Slogans, Schreibvarianten)",
-        "# loesungen:    Keywords für Threedys Lösungen – das Dashboard prüft, wer sie auf seinen Seiten verwendet",
-        "# wettbewerber: Keywords zu Wettbewerbern – werden den beobachteten Firmen über Name und aliase zugeordnet",
-        "# negativ:      Keywords, für die Threedy NICHT gefunden werden will – filtern Markt-News und Radar",
-        "# typ: exact = genau dieser Begriff, phrase = diese Wortfolge, broad = alle Wörter irgendwo",
-        f"stand: \"{daten['stand']}\"",
-        f"quellen: {json.dumps(daten['quellen'], ensure_ascii=False)}",
+        "# Threedy's keywords from Google Ads. Generated with: python -m ci keywords <reports.xlsx>",
+        '# Editing by hand is fine: one line = one keyword. The next import rewrites the whole file.',
+        '#',
+        '# branded:     keywords for the Threedy brand only (slogans, spelling variants)',
+        "# solution:    keywords for Threedy's solutions – the dashboard checks who uses them on their pages",
+        '# competitor:  keywords about competitors – matched to the monitored companies via name and aliases',
+        '# negative:    keywords Threedy does NOT want to be found for – they filter market news and the radar',
+        '# match_type:  exact = exactly this term, phrase = this word sequence, broad = all words anywhere',
+        f"updated: \"{daten['stand']}\"",
+        f"sources: {json.dumps(daten['quellen'], ensure_ascii=False)}",
     ]
     for g in GRUPPEN:
-        zeilen.append(f"\n{g}:" + ("" if daten[g] else " []"))
+        zeilen.append(f"\n{GRUPPEN[g]}:" + ("" if daten[g] else " []"))
         for e in daten[g]:
-            teile = [f"keyword: {json.dumps(e['keyword'], ensure_ascii=False)}", f"typ: {json.dumps(', '.join(e['typ']) or 'phrase')}"]
+            teile = [f"keyword: {json.dumps(e['keyword'], ensure_ascii=False)}", f"match_type: {json.dumps(', '.join(e['typ']) or 'phrase')}"]
             if g != "negativ":
-                teile += [f"status: {json.dumps(e['status'])}", f"impressionen: {e['impressionen']}", f"klicks: {e['klicks']}"]
+                teile += [f"status: {json.dumps(e['status'])}", f"impressions: {e['impressionen']}", f"clicks: {e['klicks']}"]
             zeilen.append("  - {" + ", ".join(teile) + "}")
     KEYWORDS.write_text("\n".join(zeilen) + "\n", encoding="utf-8")
-    print(f"Geschrieben: {KEYWORDS}")
+    print(f"Written: {KEYWORDS}")
